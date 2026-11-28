@@ -15945,3 +15945,4 @@ https://www.google.com/maps/place/CFOSg+Pte.+Ltd./data=!4m7!3m6!1s0x31da19211950
 https://www.google.com/maps/place/In+Mind+Cloud+Pte+Ltd/data=!4m7!3m6!1s0x31da190cdecc53f5:0xa9e8956c66e4e9dd!8m2!3d1.2783154!4d103.8487085!16s%2Fg%2F11c3svshmh!19sChIJ9VPM3gwZ2jER3enkZmyV6Kk
 https://www.google.com/maps/place/ECS+Cloud+Infotech+Pte+Ltd/data=!4m7!3m6!1s0x31da1bd4049927cd:0x894079bd73a94fbc!8m2!3d1.2911862!4d103.8137728!16s%2Fg%2F11srz03k0h!19sChIJzSeZBNQb2jERvE-pc715QIk
 https://www.google.com/maps/place/KeyOne+AI+%26+Cloud+Consulting/data=!4m7!3m6!1s0x2d1e468a93a7c6b:0xa7d2a3a1fb38169f!8m2!3d1.314!4d103.84425!16s%2Fg%2F11p1kk8t9n!19sChIJa3w6qWjk0QIRnxY4-6Gj0qc
+https://www.google.com/maps/place/Cloudflare/data=!4m7!3m6!1s0x31da19126dd3b1db:0x313bcebd30441a59!8m2!3d1.2786722!4d103.8473932!16s%2Fg%2F11c0ytf943!19sChIJ27HTbRIZ2jERWRpEML3OOzE
