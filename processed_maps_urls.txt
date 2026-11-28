@@ -15890,3 +15890,4 @@ https://www.google.com/maps/place/A-IT+Software+Services+Pte+Ltd/data=!4m7!3m6!1
 https://www.google.com/maps/place/Trimble+Navigation+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da1871b0cca2c9:0xc280749a0636d8ca!8m2!3d1.2646041!4d103.8186902!16s%2Fg%2F1tjclzwx!19sChIJyaLMsHEY2jERytg2Bpp0gMI
 https://www.google.com/maps/place/Suffescom+-+Mobile+app+development+company/data=!4m7!3m6!1s0x31da194bf914f727:0x80b3b9579adaec0e!8m2!3d1.2777194!4d103.8476191!16s%2Fg%2F11xz2qdcx7!19sChIJJ_cU-UsZ2jERDuzamle5s4A
 https://www.google.com/maps/place/Dassault+Syst%C3%A8mes/data=!4m7!3m6!1s0x31da3d0db80fee01:0xa764b70c604f6d6c!8m2!3d1.2735327!4d103.8412543!16s%2Fg%2F1ptyzk_0z!19sChIJAe4PuA092jERbG1PYAy3ZKc
+https://www.google.com/maps/place/Pegotec+Pte.+Ltd./data=!4m7!3m6!1s0x31da19d8afdd1979:0xe3384dc2a8427fb8!8m2!3d1.278037!4d103.8479783!16s%2Fg%2F11h6nrqs5q!19sChIJeRndr9gZ2jERuH9CqMJNOOM
