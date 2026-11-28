@@ -15909,3 +15909,4 @@ https://www.google.com/maps/place/NextRow+Digital/data=!4m7!3m6!1s0x31da192d242f
 https://www.google.com/maps/place/Codomo+Pte+Ltd/data=!4m7!3m6!1s0x31da197891aa6361:0x58c4dea5ff987e39!8m2!3d1.2756998!4d103.8458098!16s%2Fg%2F11gpk99jrm!19sChIJYWOqkXgZ2jEROX6Y_6XexFg
 https://www.google.com/maps/place/Consul+Guru/data=!4m7!3m6!1s0x31da19a245ca9e1f:0x18aab878d4dec911!8m2!3d1.2782034!4d103.8490529!16s%2Fg%2F11h7f8vlp6!19sChIJH57KRaIZ2jEREcne1Hi4qhg
 https://www.google.com/maps/place/Padlet/data=!4m7!3m6!1s0x31da1927c54e6545:0x54853cba9d9ee206!8m2!3d1.279721!4d103.8404467!16s%2Fg%2F11fmlwqhk3!19sChIJRWVOxScZ2jERBuKenbo8hVQ
+https://www.google.com/maps/place/Bifrost/data=!4m7!3m6!1s0x31da196ab4c75aff:0x7749711f272552f4!8m2!3d1.2782515!4d103.8445204!16s%2Fg%2F11t6vlpbxp!19sChIJ_1rHtGoZ2jER9FIlJx9xSXc
