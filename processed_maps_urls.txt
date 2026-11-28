@@ -16143,3 +16143,6 @@ https://www.google.com/maps/place/Everton+Estate/data=!4m7!3m6!1s0x31da19004cea5
 https://www.google.com/maps/place/Kuo+Properties+Pte+Ltd/data=!4m7!3m6!1s0x31da196ba4cd1865:0xb88a1403a0abedee!8m2!3d1.2734955!4d103.8412354!16s%2Fg%2F1ptw88437!19sChIJZRjNpGsZ2jER7u2roAMUirg
 https://www.google.com/maps/place/Chefd+Club+premium+private+dining/data=!4m7!3m6!1s0x31da1bc3159bc415:0x3785609f02029ac!8m2!3d1.2663184!4d103.8170525!16s%2Fg%2F12jst9m3_!19sChIJFcSbFcMb2jERrCkg8AlWeAM
 https://www.google.com/maps/place/Joelynn+Koh+Real+Estate/data=!4m7!3m6!1s0xb7dbed1d6a21139:0xd2a43baeddd59a15!8m2!3d1.314!4d103.84425!16s%2Fg%2F11m6f8m5xp!19sChIJORGi1tG-fQsRFZrV3a47pNI
+https://www.google.com/maps/place/Hmlet+Cantonment+%28Formerly+Habyt+Cantonment%29/data=!4m10!3m9!1s0x31da19fc52ec11e3:0x75baa32ae98872a5!5m2!4m1!1i2!8m2!3d1.2743761!4d103.8407527!16s%2Fg%2F11h194vd0y!19sChIJ4xHsUvwZ2jERpXKI6SqjunU
+https://www.google.com/maps/place/Colin+Yeo+ERA/data=!4m7!3m6!1s0x31da196c92a816af:0x6c8c79009e661bfb!8m2!3d1.314!4d103.84425!16s%2Fg%2F11mhgq9tnq!19sChIJrxaokmwZ2jER-xtmngB5jGw
+https://www.google.com/maps/place/Leefon+Corporation+Pte+Ltd/data=!4m7!3m6!1s0x31da121c73758541:0x4bd1d5c70886ac75!8m2!3d1.2741029!4d103.8447032!16s%2Fg%2F1tfb8nl9!19sChIJQYV1cxwS2jERdayGCMfV0Us
