@@ -15883,3 +15883,4 @@ https://www.google.com/maps/place/Global+Brands+Group/data=!4m7!3m6!1s0x31da1be2
 https://www.google.com/maps/place/MullenLowe+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da1973a175afdd:0x193828de70de62a0!8m2!3d1.2645465!4d103.8194101!16s%2Fg%2F11f11pfjzq!19sChIJ3a91oXMZ2jERoGLecN4oOBk
 https://www.google.com/maps/place/Apptunix+-+AI+Software+%26+Mobile+App+Development+Company+in+Singapore/data=!4m7!3m6!1s0x31da198057a3d7e7:0x7986f0737a882958!8m2!3d1.2760941!4d103.8481899!16s%2Fg%2F11yrgkm0tp!19sChIJ59ejV4AZ2jERWCmIenPwhnk
 https://www.google.com/maps/place/Trimble+Solutions+%28SEA%29+Pte.+Ltd./data=!4m7!3m6!1s0x31da1bd23d454fff:0x93c8250683450e5b!8m2!3d1.2643457!4d103.818468!16s%2Fg%2F1tkrj9xw!19sChIJ_09FPdIb2jERWw5FgwYlyJM
+https://www.google.com/maps/place/OpenText/data=!4m7!3m6!1s0x31da1be255555555:0xf9dee2fcbc88d604!8m2!3d1.2648448!4d103.8192213!16s%2Fg%2F11c2q34k9p!19sChIJVVVVVeIb2jERBNaIvPzi3vk
