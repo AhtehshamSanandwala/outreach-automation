@@ -16181,3 +16181,6 @@ https://www.google.com/maps/place/Sumitomo+Rubber+Asia+%28Tyre%29/data=!4m7!3m6!
 https://www.google.com/maps/place/Kraft+Foods+Global+Inc./data=!4m7!3m6!1s0x31da1be3cebe21d1:0xe233e74e368b8324!8m2!3d1.265032!4d103.818292!16s%2Fg%2F11b5pht741!19sChIJ0SG-zuMb2jERJIOLNk7nM-I
 https://www.google.com/maps/place/Hempel+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1b006369248d:0xbdc83b8dd08348b3!8m2!3d1.2651468!4d103.8181417!16s%2Fg%2F11zfb7k18d!19sChIJjSRpYwAb2jERs0iD0I07yL0
 https://www.google.com/maps/place/Nihon+Kohden+Singapore/data=!4m7!3m6!1s0x31da1be2677c3765:0x396c5fda3c449b45!8m2!3d1.2648866!4d103.8182751!16s%2Fg%2F1tglwhb6!19sChIJZTd8Z-Ib2jERRZtEPNpfbDk
+https://www.google.com/maps/place/BMW+Asia+Pte+Ltd/data=!4m7!3m6!1s0x31da1be3c913b3bd:0xdf71ec03005b6d89!8m2!3d1.2649188!4d103.8182858!16s%2Fg%2F1tdf8mpw!19sChIJvbMTyeMb2jERiW1bAAPscd8
+https://www.google.com/maps/place/Richful+Lube+Additive+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1b004cf2a249:0x238b937a536350d1!8m2!3d1.2648866!4d103.8182751!16s%2Fg%2F11xgtjsfjc!19sChIJSaLyTAAb2jER0VBjU3qTiyM
+https://www.google.com/maps/place/Mitsui+Elastomers/data=!4m7!3m6!1s0x31da1be22d888f0b:0xaca1350219ddc994!8m2!3d1.2645351!4d103.8184748!16s%2Fg%2F1ptxmlkdl!19sChIJC4-ILeIb2jERlMndGQI1oaw
