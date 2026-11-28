@@ -15911,3 +15911,4 @@ https://www.google.com/maps/place/Consul+Guru/data=!4m7!3m6!1s0x31da19a245ca9e1f
 https://www.google.com/maps/place/Padlet/data=!4m7!3m6!1s0x31da1927c54e6545:0x54853cba9d9ee206!8m2!3d1.279721!4d103.8404467!16s%2Fg%2F11fmlwqhk3!19sChIJRWVOxScZ2jERBuKenbo8hVQ
 https://www.google.com/maps/place/Bifrost/data=!4m7!3m6!1s0x31da196ab4c75aff:0x7749711f272552f4!8m2!3d1.2782515!4d103.8445204!16s%2Fg%2F11t6vlpbxp!19sChIJ_1rHtGoZ2jER9FIlJx9xSXc
 https://www.google.com/maps/place/Solarwinds+Software+Asia+Pte.+Ltd./data=!4m7!3m6!1s0x31da19afa8f5d913:0xa37101cd583f208e!8m2!3d1.2948512!4d103.8597847!16s%2Fg%2F1tdr5pw6!19sChIJE9n1qK8Z2jERjiA_WM0BcaM
+https://www.google.com/maps/place/Strategy+Singapore/data=!4m7!3m6!1s0x31da199d7bf68d61:0x9ad07eb9c0f470d1!8m2!3d1.2739669!4d103.8444453!16s%2Fg%2F1ptzbnbbw!19sChIJYY32e50Z2jER0XD0wLl-0Jo
