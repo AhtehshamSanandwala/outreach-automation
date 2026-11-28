@@ -16173,3 +16173,5 @@ https://www.google.com/maps/place/Woods+Bagot+Singapore/data=!4m7!3m6!1s0x31da19
 https://www.google.com/maps/place/Design+Link+Architects+Pte.+Ltd./data=!4m7!3m6!1s0x31da196d2cbad0eb:0x994025ba33930a9d!8m2!3d1.2776627!4d103.8448332!16s%2Fg%2F1tflcrzb!19sChIJ69C6LG0Z2jERnQqTM7olQJk
 https://www.google.com/maps/place/Lead8+Singapore/data=!4m7!3m6!1s0x31da199985f31909:0x66fff153bdeed4fd!8m2!3d1.2740613!4d103.8445517!16s%2Fg%2F11ts40lb1z!19sChIJCRnzhZkZ2jER_dTuvVPx_2Y
 https://www.google.com/maps/place/One+Works+%28Asia+Pte+Ltd%29/data=!4m7!3m6!1s0x31da1753b55f2169:0xe72321317cbde994!8m2!3d1.2648866!4d103.8182751!16s%2Fg%2F11hdjfq0kz!19sChIJaSFftVMX2jERlOm9fDEhI-c
+https://www.google.com/maps/place/Asahi+Kasei+Plastics+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da1914d2bfad97:0x67648d7c61cd9929!8m2!3d1.2647478!4d103.8192156!16s%2Fg%2F1ptxgrjbp!19sChIJl62_0hQZ2jERKZnNYXyNZGc
+https://www.google.com/maps/place/Mitsui+Chemicals+Asia+Pacific+Ltd/data=!4m7!3m6!1s0x31da1be3b4d09e0b:0x2fb1887b7851c49!8m2!3d1.2647934!4d103.8192617!16s%2Fg%2F1tgby8n4!19sChIJC57QtOMb2jERSRyFt4cY-wI
