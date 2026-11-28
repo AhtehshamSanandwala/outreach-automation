@@ -16122,3 +16122,5 @@ https://www.google.com/maps/place/Finger+Pier+Building/data=!4m7!3m6!1s0x31da191
 https://www.google.com/maps/place/Telok+Blangah+House/data=!4m7!3m6!1s0x31da195f312ad06b:0xa26e897668412b3e!8m2!3d1.2661746!4d103.8233469!16s%2Fg%2F1tplmv48!19sChIJa9AqMV8Z2jERPitBaHaJbqI
 https://www.google.com/maps/place/K-REIT+Asia+Management+Limited/data=!4m7!3m6!1s0x31da1be3c9b19573:0xb1220da4889bcef8!8m2!3d1.2648218!4d103.8182191!16s%2Fg%2F1tdlrt12!19sChIJc5WxyeMb2jER-M6biKQNIrE
 https://www.google.com/maps/place/Harbourfront+Three+Pte+Ltd/data=!4m7!3m6!1s0x31da1bc0bff18ad1:0x507b8801be06e3a8!8m2!3d1.2741782!4d103.7998521!16s%2Fg%2F11qpkd04_y!19sChIJ0Yrxv8Ab2jERqOMGvgGIe1A
+https://www.google.com/maps/place/Shophouse+for+Sale+%26+Rent/data=!4m7!3m6!1s0x31da19412b392b45:0x6ab4191ab5e77234!8m2!3d1.278572!4d103.8437662!16s%2Fg%2F11jwkw5nzh!19sChIJRSs5K0EZ2jERNHLntRoZtGo
+https://www.google.com/maps/place/Master+Real+Estate+Pte.+Ltd./data=!4m7!3m6!1s0x31da1be70d95c3c7:0xb69a64840c5457d1!8m2!3d1.2736865!4d103.8026137!16s%2Fg%2F11j0yhlgtg!19sChIJx8OVDecb2jER0VdUDIRkmrY
