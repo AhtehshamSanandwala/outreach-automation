@@ -16138,3 +16138,5 @@ https://www.google.com/maps/place/Business+Valuation+Singapore/data=!4m7!3m6!1s0
 https://www.google.com/maps/place/Tenant+CS+Private+Limited/data=!4m7!3m6!1s0x31da199c217e27d5:0x55d4d844762a1151!8m2!3d1.278027!4d103.8479839!16s%2Fg%2F11c3w0plxs!19sChIJ1Sd-IZwZ2jERUREqdkTY1FU
 https://www.google.com/maps/place/Brilliance+Capital+Pte.+Ltd./data=!4m7!3m6!1s0x31da197bc9c561cb:0x3f84649e8c630c64!8m2!3d1.2868797!4d103.8401485!16s%2Fg%2F11vbcc5nhz!19sChIJy2HFyXsZ2jERZAxjjJ5khD8
 https://www.google.com/maps/place/Harbour+View+Towers/data=!4m7!3m6!1s0x31da1b88ac2765d3:0xc28d6d0b6a6a30ca!8m2!3d1.2718495!4d103.8087823!16s%2Fg%2F11hzlzg_sx!19sChIJ02UnrIgb2jERyjBqagttjcI
+https://www.google.com/maps/place/DST+International+Property+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da19121926c605:0xe2e653315e08e3e3!8m2!3d1.276003!4d103.8475421!16s%2Fg%2F1tls0c1k!19sChIJBcYmGRIZ2jER4-MIXjFT5uI
+https://www.google.com/maps/place/Everton+Estate/data=!4m7!3m6!1s0x31da19004cea5595:0x6ac24e5280b661e3!8m2!3d1.2770835!4d103.8365479!16s%2Fg%2F11xdgy5d7b!19sChIJlVXqTAAZ2jER42G2gFJOwmo
