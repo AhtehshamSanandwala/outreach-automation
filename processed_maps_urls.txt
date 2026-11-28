@@ -16156,3 +16156,4 @@ https://www.google.com/maps/place/Squire+Mech+Pte+Ltd/data=!4m7!3m6!1s0x31da1768
 https://www.google.com/maps/place/Worley+Singapore/data=!4m7!3m6!1s0x31da1990e7d0ab95:0xb926dfb11f0c47fa!8m2!3d1.2777047!4d103.8008548!16s%2Fg%2F1wfvk5h0!19sChIJlavQ55AZ2jER-kcMH7HfJrk
 https://www.google.com/maps/place/Haskoning/data=!4m7!3m6!1s0x31da1b0bda621027:0x4e2ff145cc54c59f!8m2!3d1.2648866!4d103.8182751!16s%2Fg%2F11mspykvy0!19sChIJJxBi2gsb2jERn8VUzEXxL04
 https://www.google.com/maps/place/RED+Engineering+Tractebel+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da196d7e67d7c5:0xeb6b3df358d8cd06!8m2!3d1.2753676!4d103.8463986!16s%2Fg%2F11c6w16d64!19sChIJxddnfm0Z2jERBs3YWPM9a-s
+https://www.google.com/maps/place/International+Commissioning+%26+Engineering+%7C+Powered+by+Brunel/data=!4m7!3m6!1s0x31da19437ab213f3:0x270611f79d994054!8m2!3d1.2777689!4d103.8483915!16s%2Fg%2F11h27y55x0!19sChIJ8xOyekMZ2jERVECZnfcRBic
