@@ -16214,3 +16214,6 @@ https://www.google.com/maps/place/Messe+D%C3%BCsseldorf+Asia+Pte+Ltd/data=!4m7!3
 https://www.google.com/maps/place/novita+%28TANGS+VivoCity%29/data=!4m7!3m6!1s0x31da19672703e393:0x7e517a4b2004e302!8m2!3d1.2643589!4d103.8223196!16s%2Fg%2F11whdj7nqy!19sChIJk-MDJ2cZ2jERAuMEIEt6UX4
 https://www.google.com/maps/place/Prima+Modern+Machinery+Pte+Ltd/data=!4m7!3m6!1s0x31da1959322afb1d:0xe5d743cd23f7ebb4!8m2!3d1.265116!4d103.825666!16s%2Fg%2F1tw_krrv!19sChIJHfsqMlkZ2jERtOv3I81D1-U
 https://www.google.com/maps/place/HarbourFront+Centre/data=!4m7!3m6!1s0x31da1be268750ce5:0x6369471795110bc1!8m2!3d1.2643689!4d103.8200727!16s%2Fg%2F11bzvck_ly!19sChIJ5Qx1aOIb2jERwQsRlRdHaWM
+https://www.google.com/maps/place/ChairoCorp+International/data=!4m7!3m6!1s0x31da1be2397b6505:0x19d1bea516e664a8!8m2!3d1.264932!4d103.819671!16s%2Fg%2F1ptw7m_ny!19sChIJBWV7OeIb2jERqGTmFqW-0Rk
+https://www.google.com/maps/place/Ta+Han+Enterprise+Pte+Ltd/data=!4m7!3m6!1s0x31da195f312e63f7:0xc35a612f74439a10!8m2!3d1.2662839!4d103.8233922!16s%2Fg%2F1thlwzht!19sChIJ92MuMV8Z2jEREJpDdC9hWsM
+https://www.google.com/maps/place/Rhone+Ma+Singapore/data=!4m7!3m6!1s0x31da1b2a07a17dcb:0x803a7989226d4a53!8m2!3d1.2648139!4d103.8181177!16s%2Fg%2F11thl9k7lh!19sChIJy32hByob2jERU0ptIol5OoA
