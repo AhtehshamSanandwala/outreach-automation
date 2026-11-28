@@ -16133,3 +16133,4 @@ https://www.google.com/maps/place/Mapletree+Lighthouse/data=!4m7!3m6!1s0x31da1be
 https://www.google.com/maps/place/Bank+Of+America+Merrill+Lynch+Harbourfront/data=!4m7!3m6!1s0x31da1be22a2e8c1f:0x3fc984c787d34814!8m2!3d1.2657418!4d103.8188914!16s%2Fg%2F1tlbr7jd!19sChIJH4wuKuIb2jERFEjTh8eEyT8
 https://www.google.com/maps/place/Regus+-+Singapore,+Guoco+Tower/data=!4m7!3m6!1s0x31da191323ae91eb:0x73084ef30507dc17!8m2!3d1.2765322!4d103.8457317!16s%2Fg%2F11clzrg17j!19sChIJ65GuIxMZ2jERF9wHBfNOCHM
 https://www.google.com/maps/place/osDORO/data=!4m7!3m6!1s0x31da194eb68ae657:0x7d645bfa21317a93!8m2!3d1.2784735!4d103.8477807!16s%2Fg%2F11hfszjddp!19sChIJV-aKtk4Z2jERk3oxIfpbZH0
+https://www.google.com/maps/place/Stamford+Land/data=!4m7!3m6!1s0x31da196bbb2e45f7:0x9b236e46424b776f!8m2!3d1.2734955!4d103.8412354!16s%2Fg%2F1w9xzmjp!19sChIJ90Uuu2sZ2jERb3dLQkZuI5s
