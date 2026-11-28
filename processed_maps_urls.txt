@@ -15897,3 +15897,4 @@ https://www.google.com/maps/place/Enerjoy+-+Mobile+App+Development+-+Singapore/d
 https://www.google.com/maps/place/HERE+Technologies/data=!4m7!3m6!1s0x31da19b1d2eaf5b3:0x2677b6971206796c!8m2!3d1.2770424!4d103.8460771!16s%2Fg%2F11gg9ky3_1!19sChIJs_Xq0rEZ2jERbHkGEpe2dyY
 https://www.google.com/maps/place/Gleematic+AI+-+Cognitive+Automation/data=!4m7!3m6!1s0x31da106e3b888231:0xd0b323bd511d81a5!8m2!3d1.2764491!4d103.8458497!16s%2Fg%2F11c1l9m8j9!19sChIJMYKIO24Q2jERpYEdUb0js9A
 https://www.google.com/maps/place/Affluent+Software+Innovations+Pte+Ltd/data=!4m7!3m6!1s0x31da196d4acfec5f:0x86a63106e4913b98!8m2!3d1.275917!4d103.846074!16s%2Fg%2F11b5phptvh!19sChIJX-zPSm0Z2jERmDuR5AYxpoY
+https://www.google.com/maps/place/Zuler+Technology+Pte.+Ltd./data=!4m7!3m6!1s0x31da1b90b00b11ef:0xf1adad7bc26c0050!8m2!3d1.2730905!4d103.8038443!16s%2Fg%2F11qbcdv761!19sChIJ7xELsJAb2jERUABswnutrfE
