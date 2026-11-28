@@ -16178,3 +16178,5 @@ https://www.google.com/maps/place/Mitsui+Chemicals+Asia+Pacific+Ltd/data=!4m7!3m
 https://www.google.com/maps/place/Speedy-Tech+Electronics+Ltd/data=!4m7!3m6!1s0x31da0f8f386411bb:0x2f87fe8ec8c42eb7!8m2!3d1.2648866!4d103.8182751!16s%2Fg%2F1td1mcy2!19sChIJuxFkOI8P2jERty7EyI7-hy8
 https://www.google.com/maps/place/Thomas+Schulte+Ship+Management+Pte.+Ltd./data=!4m7!3m6!1s0x31da1be2484e2be7:0xf979b2f51c385391!8m2!3d1.2642598!4d103.8203037!16s%2Fg%2F11b5plg25_!19sChIJ5ytOSOIb2jERkVM4HPWyefk
 https://www.google.com/maps/place/Sumitomo+Rubber+Asia+%28Tyre%29/data=!4m7!3m6!1s0x31da1be268ffffff:0x70a4751518e9b109!8m2!3d1.2647921!4d103.818827!16s%2Fg%2F11r2rt06tf!19sChIJ____aOIb2jERCbHpGBV1pHA
+https://www.google.com/maps/place/Kraft+Foods+Global+Inc./data=!4m7!3m6!1s0x31da1be3cebe21d1:0xe233e74e368b8324!8m2!3d1.265032!4d103.818292!16s%2Fg%2F11b5pht741!19sChIJ0SG-zuMb2jERJIOLNk7nM-I
+https://www.google.com/maps/place/Hempel+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1b006369248d:0xbdc83b8dd08348b3!8m2!3d1.2651468!4d103.8181417!16s%2Fg%2F11zfb7k18d!19sChIJjSRpYwAb2jERs0iD0I07yL0
