@@ -15915,3 +15915,4 @@ https://www.google.com/maps/place/Strategy+Singapore/data=!4m7!3m6!1s0x31da199d7
 https://www.google.com/maps/place/Sevilla+Innovations+LLP/data=!4m7!3m6!1s0x31da19bc2dfd76a9:0x2156c3acd7b51000!8m2!3d1.2648866!4d103.8182751!16s%2Fg%2F11t4kw3bbp!19sChIJqXb9LbwZ2jERABC116zDViE
 https://www.google.com/maps/place/RegASK/data=!4m7!3m6!1s0x31da1bbd44b9880b:0x2d50cef2a473b1a3!8m2!3d1.274935!4d103.8453116!16s%2Fg%2F11j8hlj2m_!19sChIJC4i5RL0b2jERo7FzpPLOUC0
 https://www.google.com/maps/place/Pinegrow+Pte.+Ltd./data=!4m7!3m6!1s0x31da191344c00001:0xa50ea69471dd99dd!8m2!3d1.2756998!4d103.8458098!16s%2Fg%2F11f_km264s!19sChIJAQDARBMZ2jER3ZndcZSmDqU
+https://www.google.com/maps/place/HarbourFront+Tower+One/data=!4m7!3m6!1s0x31da1be237000001:0x20241fceb4d33b34!8m2!3d1.2647747!4d103.8192602!16s%2Fg%2F11dyzfsp_n!19sChIJAQAAN-Ib2jERNDvTtM4fJCA
