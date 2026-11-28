@@ -16197,3 +16197,5 @@ https://www.google.com/maps/place/Mondelez+Asia+Pacific+Pte+Ltd/data=!4m7!3m6!1s
 https://www.google.com/maps/place/CROWN+Asia+Pacific+Holdings+Pte.+Ltd./data=!4m7!3m6!1s0x31da1b20f9e0789d:0xa1d4b41d6a791073!8m2!3d1.2647934!4d103.8192617!16s%2Fg%2F11sj9h5148!19sChIJnXjg-SAb2jERcxB5ah201KE
 https://www.google.com/maps/place/Casio/data=!4m7!3m6!1s0x31da19589a9f76e3:0xfc0b43566c5dd135!8m2!3d1.2641428!4d103.8223393!16s%2Fg%2F1tf2v9r6!19sChIJ43afmlgZ2jERNdFdbFZDC_w
 https://www.google.com/maps/place/Associated+Liquor+Distributors+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da196743c2961b:0x963ecf559dd6940f!8m2!3d1.2712197!4d103.8284679!16s%2Fg%2F1pt_bzl0w!19sChIJG5bCQ2cZ2jERD5TWnVXPPpY
+https://www.google.com/maps/place/Asahi+Diamond+Industrial+Co+Ltd/data=!4m7!3m6!1s0x31da1be28984c2db:0x11a3e819c2cda490!8m2!3d1.264363!4d103.8217874!16s%2Fg%2F1vyk00pg!19sChIJ28KEieIb2jERkKTNwhnooxE
+https://www.google.com/maps/place/Senoko+Waste-to-Energy+Pte+Ltd/data=!4m7!3m6!1s0x31da1be3cebe21d1:0x7e83da4b94b528b7!8m2!3d1.2650485!4d103.8183483!16s%2Fg%2F1pv2q6l84!19sChIJ0SG-zuMb2jERtyi1lEvag34
