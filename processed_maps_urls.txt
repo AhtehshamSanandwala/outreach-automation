@@ -16154,3 +16154,4 @@ https://www.google.com/maps/place/RicRoyce+Business+Consultants/data=!4m7!3m6!1s
 https://www.google.com/maps/place/DAISY+LIM/data=!4m7!3m6!1s0x31da1927b1fa3d4b:0x2c2c61e03d2f29ef!8m2!3d1.2774096!4d103.8305382!16s%2Fg%2F11swf94ggz!19sChIJSz36sScZ2jER7ykvPeBhLCw
 https://www.google.com/maps/place/Squire+Mech+Pte+Ltd/data=!4m7!3m6!1s0x31da1768918bcc1b:0x9cc6b54abab274a5!8m2!3d1.2769049!4d103.8479309!16s%2Fg%2F1tlblnt6!19sChIJG8yLkWgX2jERpXSyukq1xpw
 https://www.google.com/maps/place/Worley+Singapore/data=!4m7!3m6!1s0x31da1990e7d0ab95:0xb926dfb11f0c47fa!8m2!3d1.2777047!4d103.8008548!16s%2Fg%2F1wfvk5h0!19sChIJlavQ55AZ2jER-kcMH7HfJrk
+https://www.google.com/maps/place/Haskoning/data=!4m7!3m6!1s0x31da1b0bda621027:0x4e2ff145cc54c59f!8m2!3d1.2648866!4d103.8182751!16s%2Fg%2F11mspykvy0!19sChIJJxBi2gsb2jERn8VUzEXxL04
