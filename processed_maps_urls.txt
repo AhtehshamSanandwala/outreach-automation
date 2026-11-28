@@ -15902,3 +15902,5 @@ https://www.google.com/maps/place/HarbourFront+Tower+Two/data=!4m7!3m6!1s0x31da1
 https://www.google.com/maps/place/Tecqubes+Pte+Ltd/data=!4m7!3m6!1s0x31da19341a8629c5:0x4e27bb8804349b5d!8m2!3d1.2756998!4d103.8458098!16s%2Fg%2F11j1hgvgsb!19sChIJxSmGGjQZ2jERXZs0BIi7J04
 https://www.google.com/maps/place/Bizsoft+-+Business+Software+Provider/data=!4m7!3m6!1s0x8e4f260aa9cdcc1f:0xa66266537ccc7f20!8m2!3d1.2760243!4d103.8462631!16s%2Fg%2F11ssv9gnwg!19sChIJH8zNqQomT44RIH_MfFNmYqY
 https://www.google.com/maps/place/Adnovum/data=!4m7!3m6!1s0x31da196b342db591:0x6d0900486646dcc4!8m2!3d1.2731808!4d103.8453116!16s%2Fg%2F1ptxyp3mz!19sChIJkbUtNGsZ2jERxNxGZkgACW0
+https://www.google.com/maps/place/Quincus/data=!4m7!3m6!1s0x31da1942bac03663:0x4d0410f2ea36bc81!8m2!3d1.278027!4d103.8479839!16s%2Fg%2F11j0b3vbjg!19sChIJYzbAukIZ2jERgbw26vIQBE0
+https://www.google.com/maps/place/Q2M+Solutions+PTE+Ltd/data=!4m7!3m6!1s0x31da196127709529:0x931d7606116dba55!8m2!3d1.2789675!4d103.8481609!16s%2Fg%2F11xn3k52k_!19sChIJKZVwJ2EZ2jERVbptEQZ2HZM
