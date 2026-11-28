@@ -15966,3 +15966,4 @@ https://www.google.com/maps/place/Aegis+Technologies+Pte.+Ltd/data=!4m7!3m6!1s0x
 https://www.google.com/maps/place/Soverus+Pte+Ltd/data=!4m7!3m6!1s0x31da198cea82c109:0xf0876ada59957fd4!8m2!3d1.2755675!4d103.7976489!16s%2Fg%2F1pv1061p3!19sChIJCcGC6owZ2jER1H-VWdpqh_A
 https://www.google.com/maps/place/XRATOR/data=!4m7!3m6!1s0x31da19bead8d48e1:0x45190bafca6bd452!8m2!3d1.305243!4d103.8305688!16s%2Fg%2F11s2jxn48l!19sChIJ4UiNrb4Z2jERUtRryq8LGUU
 https://www.google.com/maps/place/Polaris+Infosec/data=!4m7!3m6!1s0x31da198533ac9e57:0xb1fdd14bf616db3c!8m2!3d1.2783062!4d103.8509636!16s%2Fg%2F11fv3yq35h!19sChIJV56sM4UZ2jERPNsW9kvR_bE
+https://www.google.com/maps/place/SECAI+PTE.+LTD./data=!4m7!3m6!1s0x26b57a4c64e27b1d:0x5716a77c86380432!8m2!3d1.2782502!4d103.8508818!16s%2Fg%2F11vxx4yzg8!19sChIJHXviZEx6tSYRMgQ4hnynFlc
