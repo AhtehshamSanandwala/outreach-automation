@@ -15968,3 +15968,4 @@ https://www.google.com/maps/place/XRATOR/data=!4m7!3m6!1s0x31da19bead8d48e1:0x45
 https://www.google.com/maps/place/Polaris+Infosec/data=!4m7!3m6!1s0x31da198533ac9e57:0xb1fdd14bf616db3c!8m2!3d1.2783062!4d103.8509636!16s%2Fg%2F11fv3yq35h!19sChIJV56sM4UZ2jERPNsW9kvR_bE
 https://www.google.com/maps/place/SECAI+PTE.+LTD./data=!4m7!3m6!1s0x26b57a4c64e27b1d:0x5716a77c86380432!8m2!3d1.2782502!4d103.8508818!16s%2Fg%2F11vxx4yzg8!19sChIJHXviZEx6tSYRMgQ4hnynFlc
 https://www.google.com/maps/place/Wavestone+Singapore/data=!4m7!3m6!1s0x31da19b1d2daa2c3:0x9fc93120229d2222!8m2!3d1.2731297!4d103.8447824!16s%2Fg%2F11g9qlqqjk!19sChIJw6La0rEZ2jERIiKdIiAxyZ8
+https://www.google.com/maps/place/Insight+Technology+Solutions+Pte.+Ltd./data=!4m7!3m6!1s0x31da190eb57b962b:0x15b537c6195d2a69!8m2!3d1.2790213!4d103.8486657!16s%2Fg%2F1tj30mq1!19sChIJK5Z7tQ4Z2jERaSpdGcY3tRU
