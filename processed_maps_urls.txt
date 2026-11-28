@@ -16221,3 +16221,5 @@ https://www.google.com/maps/place/putianshoescity01/data=!4m7!3m6!1s0x31da1988c2
 https://www.google.com/maps/place/Gallant+Venture+Ltd./data=!4m7!3m6!1s0x31da19a15197fb03:0x4d84d1d2bf619871!8m2!3d1.2646044!4d103.818689!16s%2Fg%2F1wn315p1!19sChIJA_uXUaEZ2jERcZhhv9LRhE0
 https://www.google.com/maps/place/Chori+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da19e7e21c31f1:0x992abfa18fdfe652!8m2!3d1.2648866!4d103.8182751!16s%2Fg%2F1ptvyw5vf!19sChIJ8TEc4ucZ2jERUubfj6G_Kpk
 https://www.google.com/maps/place/C-J+Transfer+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da1bc1c0996fc5:0xecd822b2cf7d8974!8m2!3d1.2717449!4d103.802537!16s%2Fg%2F1ptwv89s5!19sChIJxW-ZwMEb2jERdIl9z7Ii2Ow
+https://www.google.com/maps/place/Unicos+Tech+Pte+Ltd/data=!4m7!3m6!1s0x31da1be251d055e3:0xdd256880fcf0bba2!8m2!3d1.2640499!4d103.819236!16s%2Fg%2F1pv3g0lzw!19sChIJ41XQUeIb2jERorvw_IBoJd0
+https://www.google.com/maps/place/Chevron+Phillips+Chemicals+Asia+Pte+Ltd/data=!4m7!3m6!1s0x31da19af38dd2bf3:0xc36b12c97fef8910!8m2!3d1.2648866!4d103.8182751!16s%2Fg%2F1tfvwn_4!19sChIJ8yvdOK8Z2jEREInvf8kSa8M
