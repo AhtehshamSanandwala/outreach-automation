@@ -15962,3 +15962,6 @@ https://www.google.com/maps/place/Heron+Technology+Pte+Ltd/data=!4m7!3m6!1s0x31d
 https://www.google.com/maps/place/Positka+FSI+Pte+Ltd/data=!4m7!3m6!1s0x31da1943c271c0d7:0x324fd30a15061a67!8m2!3d1.2756998!4d103.8458098!16s%2Fg%2F11fb2ts6xz!19sChIJ18BxwkMZ2jERZxoGFQrTTzI
 https://www.google.com/maps/place/SUNNIC+PTE+LTD/data=!4m7!3m6!1s0x31da17f3a64d5325:0x1a210b5121e104ba!8m2!3d1.2787959!4d103.848115!16s%2Fg%2F1tkp2hk4!19sChIJJVNNpvMX2jERugThIVELIRo
 https://www.google.com/maps/place/LRQA+Nettitude+-+Cybersecurity+Services/data=!4m7!3m6!1s0x31da1bf04af893f7:0xd38059f4fda49552!8m2!3d1.2736099!4d103.8013468!16s%2Fg%2F11rc7pxwvh!19sChIJ95P4SvAb2jERUpWk_fRZgNM
+https://www.google.com/maps/place/Aegis+Technologies+Pte.+Ltd/data=!4m7!3m6!1s0x31da1b00191c8797:0x16defff9979cb71b!8m2!3d1.2980566!4d103.7900685!16s%2Fg%2F11y2k922fj!19sChIJl4ccGQAb2jERG7ecl_n_3hY
+https://www.google.com/maps/place/Soverus+Pte+Ltd/data=!4m7!3m6!1s0x31da198cea82c109:0xf0876ada59957fd4!8m2!3d1.2755675!4d103.7976489!16s%2Fg%2F1pv1061p3!19sChIJCcGC6owZ2jER1H-VWdpqh_A
+https://www.google.com/maps/place/XRATOR/data=!4m7!3m6!1s0x31da19bead8d48e1:0x45190bafca6bd452!8m2!3d1.305243!4d103.8305688!16s%2Fg%2F11s2jxn48l!19sChIJ4UiNrb4Z2jERUtRryq8LGUU
