@@ -15983,3 +15983,4 @@ https://www.google.com/maps/place/Telekomunikasi+Indonesia+International+Pte+Ltd
 https://www.google.com/maps/place/Adventus+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da1bc11cf23dc3:0xf9132c9413801226!8m2!3d1.2736761!4d103.8015216!16s%2Fg%2F1vy7d300!19sChIJwz3yHMEb2jERJhKAE5QsE_k
 https://www.google.com/maps/place/Capiteq+Pte+Ltd/data=!4m7!3m6!1s0x31da190daec07e7b:0x267fda8fb86d8e4e!8m2!3d1.2787957!4d103.8481161!16s%2Fg%2F11d_1sb7_s!19sChIJe37Arg0Z2jERTo5tuI_afyY
 https://www.google.com/maps/place/Riot+Games+Singapore/data=!4m7!3m6!1s0x31da195769a426e5:0xa69535eba6443532!8m2!3d1.2770617!4d103.8523014!16s%2Fg%2F11sjk14jjz!19sChIJ5SakaVcZ2jERMjVEpus1laY
+https://www.google.com/maps/place/ITO+Security+Pte+Ltd/data=!4m7!3m6!1s0x31da196f1eb63de9:0xc7ba341361fd0755!8m2!3d1.2764127!4d103.8357878!16s%2Fg%2F1tqt75c9!19sChIJ6T22Hm8Z2jERVQf9YRM0usc
