@@ -15994,3 +15994,4 @@ https://www.google.com/maps/place/Lucanet+%28ASEAN%29+Pte.+Ltd./data=!4m7!3m6!1s
 https://www.google.com/maps/place/Cobwebs+Asia+Pte.+Ltd./data=!4m7!3m6!1s0x31da190dddc850c9:0xec5f70133713a994!8m2!3d1.2786889!4d103.8484978!16s%2Fg%2F11h7s4dg5z!19sChIJyVDI3Q0Z2jERlKkTNxNwX-w
 https://www.google.com/maps/place/N.T.M.+Cybersecurity/data=!4m7!3m6!1s0x28d6aebdd745cf35:0x3568422a88d83257!8m2!3d1.314!4d103.84425!16s%2Fg%2F11zgmby7p2!19sChIJNc9F172u1igRVzLYiCpCaDU
 https://www.google.com/maps/place/Infosys+Compaz+Pte+Ltd/data=!4m7!3m6!1s0x31da1b57f2912ff7:0x1ff29494970d9be8!8m2!3d1.2751353!4d103.7985968!16s%2Fg%2F11h0b8vrcp!19sChIJ9y-R8lcb2jER6JsNl5SU8h8
+https://www.google.com/maps/place/UL+International+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da1a4f76ccdaed:0x467deefff7250f4!8m2!3d1.2647934!4d103.8192617!16s%2Fg%2F1tgcjtpr!19sChIJ7drMdk8a2jER9FBy_-_eZwQ
