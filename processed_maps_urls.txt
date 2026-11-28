@@ -16140,3 +16140,4 @@ https://www.google.com/maps/place/Brilliance+Capital+Pte.+Ltd./data=!4m7!3m6!1s0
 https://www.google.com/maps/place/Harbour+View+Towers/data=!4m7!3m6!1s0x31da1b88ac2765d3:0xc28d6d0b6a6a30ca!8m2!3d1.2718495!4d103.8087823!16s%2Fg%2F11hzlzg_sx!19sChIJ02UnrIgb2jERyjBqagttjcI
 https://www.google.com/maps/place/DST+International+Property+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da19121926c605:0xe2e653315e08e3e3!8m2!3d1.276003!4d103.8475421!16s%2Fg%2F1tls0c1k!19sChIJBcYmGRIZ2jER4-MIXjFT5uI
 https://www.google.com/maps/place/Everton+Estate/data=!4m7!3m6!1s0x31da19004cea5595:0x6ac24e5280b661e3!8m2!3d1.2770835!4d103.8365479!16s%2Fg%2F11xdgy5d7b!19sChIJlVXqTAAZ2jER42G2gFJOwmo
+https://www.google.com/maps/place/Kuo+Properties+Pte+Ltd/data=!4m7!3m6!1s0x31da196ba4cd1865:0xb88a1403a0abedee!8m2!3d1.2734955!4d103.8412354!16s%2Fg%2F1ptw88437!19sChIJZRjNpGsZ2jER7u2roAMUirg
