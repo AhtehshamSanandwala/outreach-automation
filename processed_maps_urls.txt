@@ -15997,3 +15997,4 @@ https://www.google.com/maps/place/Infosys+Compaz+Pte+Ltd/data=!4m7!3m6!1s0x31da1
 https://www.google.com/maps/place/UL+International+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da1a4f76ccdaed:0x467deefff7250f4!8m2!3d1.2647934!4d103.8192617!16s%2Fg%2F1tgcjtpr!19sChIJ7drMdk8a2jER9FBy_-_eZwQ
 https://www.google.com/maps/place/Ambassador+Inc+Pte+Ltd/data=!4m7!3m6!1s0x31da1937f7ca5f6b:0x6d59d7c9bb29da29!8m2!3d1.2767137!4d103.8482069!16s%2Fg%2F11ln18yfq8!19sChIJa1_K9zcZ2jERKdopu8nXWW0
 https://www.google.com/maps/place/CloudSEK/data=!4m7!3m6!1s0x31da1975c7a1831d:0x3837397c666b04ef!8m2!3d1.2780609!4d103.8479361!16s%2Fg%2F11h52ypx9d!19sChIJHYOhx3UZ2jER7wRrZnw5Nzg
+https://www.google.com/maps/place/Centific+Global+Solutions+%28SG%29+Pte+Ltd/data=!4m7!3m6!1s0x31da13b2300c0bcd:0x272d268a928966e2!8m2!3d1.2777047!4d103.8008548!16s%2Fg%2F11kc43lkqq!19sChIJzQsMMLIT2jER4maJkoomLSc
