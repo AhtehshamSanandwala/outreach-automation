@@ -16186,3 +16186,8 @@ https://www.google.com/maps/place/Richful+Lube+Additive+%28Singapore%29+Pte+Ltd/
 https://www.google.com/maps/place/Mitsui+Elastomers/data=!4m7!3m6!1s0x31da1be22d888f0b:0xaca1350219ddc994!8m2!3d1.2645351!4d103.8184748!16s%2Fg%2F1ptxmlkdl!19sChIJC4-ILeIb2jERlMndGQI1oaw
 https://www.google.com/maps/place/Valmet/data=!4m7!3m6!1s0x31da1b844855d60f:0xb190c58003de4eb9!8m2!3d1.2642175!4d103.8203582!16s%2Fg%2F11s644h8rj!19sChIJD9ZVSIQb2jERuU7eA4DFkLE
 https://www.google.com/maps/place/Prima+Food+Pte+Ltd/data=!4m7!3m6!1s0x31da1959322afb1d:0x5e1d02a0466ff5af!8m2!3d1.2655343!4d103.8266316!16s%2Fg%2F1tdcjgwc!19sChIJHfsqMlkZ2jERr_VvRqACHV4
+https://www.google.com/maps/place/Compass+Foods+Pte+Ltd/data=!4m7!3m6!1s0x31da1be3b4ce08a9:0x3c430b74073900e3!8m2!3d1.264749!4d103.8191869!16s%2Fg%2F1ptw7m_nz!19sChIJqQjOtOMb2jER4wA5B3QLQzw
+https://www.google.com/maps/place/Tessa+Therapeutics+Ltd/data=!4m7!3m6!1s0x31da19aee3a21395:0x9c87301253e04fbe!8m2!3d1.2647934!4d103.8192617!16s%2Fg%2F11ddwx83sc!19sChIJlROi464Z2jERvk_gUxIwh5w
+https://www.google.com/maps/place/Wellbond+Manufacturing+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da195f36c51c23:0xda83d2facd333aba!8m2!3d1.2661746!4d103.8233469!16s%2Fg%2F1tcxxb5d!19sChIJIxzFNl8Z2jERujozzfrSg9o
+https://www.google.com/maps/place/ExxonMobil/data=!4m7!3m6!1s0x31da1be3b4d09e0b:0x9cb075a5f4cd18bf!8m2!3d1.2648337!4d103.8192371!16s%2Fg%2F1tm1043f!19sChIJC57QtOMb2jERvxjN9KV1sJw
+https://www.google.com/maps/place/Dyson+Global+Headquarters/data=!4m7!3m6!1s0x31da19cdb9d94a59:0xb56c5c749c56dc02!8m2!3d1.2648957!4d103.8247738!16s%2Fg%2F11pklm32gv!19sChIJWUrZuc0Z2jERAtxWnHRcbLU
