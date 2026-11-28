@@ -15896,3 +15896,4 @@ https://www.google.com/maps/place/Avexsoft/data=!4m7!3m6!1s0x31da17e3be54a353:0x
 https://www.google.com/maps/place/Enerjoy+-+Mobile+App+Development+-+Singapore/data=!4m7!3m6!1s0x31da192fe7104e59:0x7d1f7450924b6bdc!8m2!3d1.2752179!4d103.8014338!16s%2Fg%2F11kr8p2d5n!19sChIJWU4Q5y8Z2jER3GtLklB0H30
 https://www.google.com/maps/place/HERE+Technologies/data=!4m7!3m6!1s0x31da19b1d2eaf5b3:0x2677b6971206796c!8m2!3d1.2770424!4d103.8460771!16s%2Fg%2F11gg9ky3_1!19sChIJs_Xq0rEZ2jERbHkGEpe2dyY
 https://www.google.com/maps/place/Gleematic+AI+-+Cognitive+Automation/data=!4m7!3m6!1s0x31da106e3b888231:0xd0b323bd511d81a5!8m2!3d1.2764491!4d103.8458497!16s%2Fg%2F11c1l9m8j9!19sChIJMYKIO24Q2jERpYEdUb0js9A
+https://www.google.com/maps/place/Affluent+Software+Innovations+Pte+Ltd/data=!4m7!3m6!1s0x31da196d4acfec5f:0x86a63106e4913b98!8m2!3d1.275917!4d103.846074!16s%2Fg%2F11b5phptvh!19sChIJX-zPSm0Z2jERmDuR5AYxpoY
