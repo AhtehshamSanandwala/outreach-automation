@@ -16118,3 +16118,6 @@ https://www.google.com/maps/place/Property+Agent+Singapore/data=!4m7!3m6!1s0x31d
 https://www.google.com/maps/place/Trillion+Commercial/data=!4m7!3m6!1s0x31da1911f1d72ad7:0xda7237df52f38cb6!8m2!3d1.278931!4d103.851313!16s%2Fg%2F11_v0stmw!19sChIJ1yrX8REZ2jERtozzUt83cto
 https://www.google.com/maps/place/HuggyHomey+Pte.+Ltd./data=!4m7!3m6!1s0x31da19aedc408251:0xcf68728936de5a29!8m2!3d1.2648866!4d103.8182751!16s%2Fg%2F11bzs0n0f6!19sChIJUYJA3K4Z2jERKVreNolyaM8
 https://www.google.com/maps/place/SHE+Real+Estate/data=!4m7!3m6!1s0x31da1926aefcb071:0xe85af556817769d2!8m2!3d1.2955249!4d103.8584952!16s%2Fg%2F11sv5z_rhh!19sChIJcbD8riYZ2jER0ml3gVb1Wug
+https://www.google.com/maps/place/Finger+Pier+Building/data=!4m7!3m6!1s0x31da19142719a607:0x22a63d19aa6cf466!8m2!3d1.27347!4d103.850465!16s%2Fg%2F12hpbgbh5!19sChIJB6YZJxQZ2jERZvRsqhk9piI
+https://www.google.com/maps/place/Telok+Blangah+House/data=!4m7!3m6!1s0x31da195f312ad06b:0xa26e897668412b3e!8m2!3d1.2661746!4d103.8233469!16s%2Fg%2F1tplmv48!19sChIJa9AqMV8Z2jERPitBaHaJbqI
+https://www.google.com/maps/place/K-REIT+Asia+Management+Limited/data=!4m7!3m6!1s0x31da1be3c9b19573:0xb1220da4889bcef8!8m2!3d1.2648218!4d103.8182191!16s%2Fg%2F1tdlrt12!19sChIJc5WxyeMb2jER-M6biKQNIrE
