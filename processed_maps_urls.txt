@@ -15970,3 +15970,4 @@ https://www.google.com/maps/place/SECAI+PTE.+LTD./data=!4m7!3m6!1s0x26b57a4c64e2
 https://www.google.com/maps/place/Wavestone+Singapore/data=!4m7!3m6!1s0x31da19b1d2daa2c3:0x9fc93120229d2222!8m2!3d1.2731297!4d103.8447824!16s%2Fg%2F11g9qlqqjk!19sChIJw6La0rEZ2jERIiKdIiAxyZ8
 https://www.google.com/maps/place/Insight+Technology+Solutions+Pte.+Ltd./data=!4m7!3m6!1s0x31da190eb57b962b:0x15b537c6195d2a69!8m2!3d1.2790213!4d103.8486657!16s%2Fg%2F1tj30mq1!19sChIJK5Z7tQ4Z2jERaSpdGcY3tRU
 https://www.google.com/maps/place/Sangfor+Technologies+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da179201b30f25:0xdd93371c770a235f!8m2!3d1.3132397!4d103.8602688!16s%2Fg%2F11d_vwv39j!19sChIJJQ-zAZIX2jERXyMKdxw3k90
+https://www.google.com/maps/place/Delta+Spike+Pte+Ltd./data=!4m7!3m6!1s0x31da182ed7dcdeeb:0x344471e6f265bd6a!8m2!3d1.2764491!4d103.8458497!16s%2Fg%2F11lky5frdr!19sChIJ697c1y4Y2jERar1l8uZxRDQ
