@@ -16115,3 +16115,5 @@ https://www.google.com/maps/place/Regus/data=!4m7!3m6!1s0x31da1b42dcf62b23:0x69a
 https://www.google.com/maps/place/OneSLP+Commercial+Property/data=!4m7!3m6!1s0x31da1bc12ac071d9:0xbc06f01752b5247!8m2!3d1.2752154!4d103.801436!16s%2Fg%2F11hzv507_v!19sChIJ2XHAKsEb2jERR1IrdQFvwAs
 https://www.google.com/maps/place/Harbourfront+One+Pte+Ltd/data=!4m7!3m6!1s0x31da1be24e494683:0x26e267628ff8f39e!8m2!3d1.2649831!4d103.8182536!16s%2Fg%2F11hzsvqnnz!19sChIJg0ZJTuIb2jERnvP4j2Jn4iY
 https://www.google.com/maps/place/Property+Agent+Singapore/data=!4m7!3m6!1s0x31da191344c00001:0xed224a40fed8c366!8m2!3d1.2756998!4d103.8458098!16s%2Fg%2F11gg_zm578!19sChIJAQDARBMZ2jERZsPY_kBKIu0
+https://www.google.com/maps/place/Trillion+Commercial/data=!4m7!3m6!1s0x31da1911f1d72ad7:0xda7237df52f38cb6!8m2!3d1.278931!4d103.851313!16s%2Fg%2F11_v0stmw!19sChIJ1yrX8REZ2jERtozzUt83cto
+https://www.google.com/maps/place/HuggyHomey+Pte.+Ltd./data=!4m7!3m6!1s0x31da19aedc408251:0xcf68728936de5a29!8m2!3d1.2648866!4d103.8182751!16s%2Fg%2F11bzs0n0f6!19sChIJUYJA3K4Z2jERKVreNolyaM8
