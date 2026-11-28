@@ -15917,3 +15917,4 @@ https://www.google.com/maps/place/RegASK/data=!4m7!3m6!1s0x31da1bbd44b9880b:0x2d
 https://www.google.com/maps/place/Pinegrow+Pte.+Ltd./data=!4m7!3m6!1s0x31da191344c00001:0xa50ea69471dd99dd!8m2!3d1.2756998!4d103.8458098!16s%2Fg%2F11f_km264s!19sChIJAQDARBMZ2jER3ZndcZSmDqU
 https://www.google.com/maps/place/HarbourFront+Tower+One/data=!4m7!3m6!1s0x31da1be237000001:0x20241fceb4d33b34!8m2!3d1.2647747!4d103.8192602!16s%2Fg%2F11dyzfsp_n!19sChIJAQAAN-Ib2jERNDvTtM4fJCA
 https://www.google.com/maps/place/software+alliances/data=!4m7!3m6!1s0x31da1bec58fd5449:0x73e452b255b1e157!8m2!3d1.2789177!4d103.8414072!16s%2Fg%2F11h_3cq_7r!19sChIJSVT9WOwb2jERV-GxVbJS5HM
+https://www.google.com/maps/place/WerkDone+Smart+Office+-+Business+Digital+Transformation/data=!4m7!3m6!1s0x31da196e0cee297f:0x80ff19c5a2ce9d58!8m2!3d1.2784416!4d103.8477603!16s%2Fg%2F11fvjp_2cz!19sChIJfynuDG4Z2jERWJ3OosUZ_4A
