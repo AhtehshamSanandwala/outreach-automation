@@ -15978,3 +15978,4 @@ https://www.google.com/maps/place/ESET+Asia+Pte+Ltd/data=!4m7!3m6!1s0x31da19120d
 https://www.google.com/maps/place/Axidian/data=!4m7!3m6!1s0x31da1951c5692bc1:0xb8848e35ee29bd79!8m2!3d1.2756998!4d103.8458098!16s%2Fg%2F11m5qk7d5_!19sChIJwStpxVEZ2jEReb0p7jWOhLg
 https://www.google.com/maps/place/Assurity+Trusted+Solutions+%28Corporate+Office%29/data=!4m7!3m6!1s0x31da191343f1da39:0x7930269be2ab75f4!8m2!3d1.2736761!4d103.8015216!16s%2Fg%2F1ptw2rrn4!19sChIJOdrxQxMZ2jER9HWr4psmMHk
 https://www.google.com/maps/place/Booz+Allen+Hamilton/data=!4m7!3m6!1s0x31da190faaaaaaab:0x3c4ca662cccfdf45!8m2!3d1.2791488!4d103.8513189!16s%2Fg%2F11g03np0br!19sChIJq6qqqg8Z2jERRd_PzGKmTDw
+https://www.google.com/maps/place/Ping+Identity/data=!4m7!3m6!1s0x31da199500f2e72f:0x70764bca4b3cb495!8m2!3d1.2785488!4d103.8488543!16s%2Fg%2F11kb71fx0v!19sChIJL-fyAJUZ2jERlbQ8S8pLdnA
