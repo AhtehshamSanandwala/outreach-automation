@@ -15943,3 +15943,4 @@ https://www.google.com/maps/place/Acadia+Training+Pte+Ltd/data=!4m7!3m6!1s0x31da
 https://www.google.com/maps/place/Xiangfeng+It+%26+Development+Pte+Ltd/data=!4m7!3m6!1s0x31da196d4acfec5f:0xf29c120ccdb3f6c0!8m2!3d1.2789778!4d103.8447537!16s%2Fg%2F1tfc_xdg!19sChIJX-zPSm0Z2jERwPazzQwSnPI
 https://www.google.com/maps/place/CFOSg+Pte.+Ltd./data=!4m7!3m6!1s0x31da19211950f3bb:0xd9b290763f951a60!8m2!3d1.2760013!4d103.8459347!16s%2Fg%2F11q938hb_v!19sChIJu_NQGSEZ2jERYBqVP3aQstk
 https://www.google.com/maps/place/In+Mind+Cloud+Pte+Ltd/data=!4m7!3m6!1s0x31da190cdecc53f5:0xa9e8956c66e4e9dd!8m2!3d1.2783154!4d103.8487085!16s%2Fg%2F11c3svshmh!19sChIJ9VPM3gwZ2jER3enkZmyV6Kk
+https://www.google.com/maps/place/ECS+Cloud+Infotech+Pte+Ltd/data=!4m7!3m6!1s0x31da1bd4049927cd:0x894079bd73a94fbc!8m2!3d1.2911862!4d103.8137728!16s%2Fg%2F11srz03k0h!19sChIJzSeZBNQb2jERvE-pc715QIk
