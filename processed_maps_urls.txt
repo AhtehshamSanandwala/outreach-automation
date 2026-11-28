@@ -15981,3 +15981,4 @@ https://www.google.com/maps/place/Booz+Allen+Hamilton/data=!4m7!3m6!1s0x31da190f
 https://www.google.com/maps/place/Ping+Identity/data=!4m7!3m6!1s0x31da199500f2e72f:0x70764bca4b3cb495!8m2!3d1.2785488!4d103.8488543!16s%2Fg%2F11kb71fx0v!19sChIJL-fyAJUZ2jERlbQ8S8pLdnA
 https://www.google.com/maps/place/Telekomunikasi+Indonesia+International+Pte+Ltd+%28Telin+Singapore%29/data=!4m7!3m6!1s0x31da1be239ca2603:0x52a56f1c42ea5b19!8m2!3d1.264727!4d103.8192825!16s%2Fg%2F1trtrv9g!19sChIJAybKOeIb2jERGVvqQhxvpVI
 https://www.google.com/maps/place/Adventus+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da1bc11cf23dc3:0xf9132c9413801226!8m2!3d1.2736761!4d103.8015216!16s%2Fg%2F1vy7d300!19sChIJwz3yHMEb2jERJhKAE5QsE_k
+https://www.google.com/maps/place/Capiteq+Pte+Ltd/data=!4m7!3m6!1s0x31da190daec07e7b:0x267fda8fb86d8e4e!8m2!3d1.2787957!4d103.8481161!16s%2Fg%2F11d_1sb7_s!19sChIJe37Arg0Z2jERTo5tuI_afyY
