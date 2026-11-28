@@ -15986,3 +15986,4 @@ https://www.google.com/maps/place/Riot+Games+Singapore/data=!4m7!3m6!1s0x31da195
 https://www.google.com/maps/place/ITO+Security+Pte+Ltd/data=!4m7!3m6!1s0x31da196f1eb63de9:0xc7ba341361fd0755!8m2!3d1.2764127!4d103.8357878!16s%2Fg%2F1tqt75c9!19sChIJ6T22Hm8Z2jERVQf9YRM0usc
 https://www.google.com/maps/place/Trusted+Source+Pte.+Ltd./data=!4m7!3m6!1s0x31da196b0f46ef4f:0x6528caddbff8cbea!8m2!3d1.2733542!4d103.8423382!16s%2Fg%2F11c3l7_qz8!19sChIJT-9GD2sZ2jER6sv4v93KKGU
 https://www.google.com/maps/place/PastelOps+Pte+Ltd/data=!4m7!3m6!1s0x31da19c4ae03ff57:0x299974b0bfadc645!8m2!3d1.2758528!4d103.8443611!16s%2Fg%2F11nflwwb7l!19sChIJV_8DrsQZ2jERRcatv7B0mSk
+https://www.google.com/maps/place/SCSK+Asia+Pacific+Pte+Ltd/data=!4m7!3m6!1s0x31da192be51409af:0x1785d43bfaada1b3!8m2!3d1.2786632!4d103.8474008!16s%2Fg%2F11h15x9bkk!19sChIJrwkU5SsZ2jERs6Gt-jvUhRc
