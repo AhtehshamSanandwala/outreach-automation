@@ -16054,3 +16054,5 @@ https://www.google.com/maps/place/Space+Edition/data=!4m7!3m6!1s0x31da195f2e1108
 https://www.google.com/maps/place/Action+Teams+Pte+Ltd+-+Team+Building+Singapore,+Corporate,+Teambuilding,+Indoor+%26+Outdoor+Team+Building+Activities/data=!4m7!3m6!1s0x31da1975b6f8b1b3:0xacfdb5439d9bc8e1!8m2!3d1.271972!4d103.838326!16s%2Fg%2F1pv00z9k7!19sChIJs7H4tnUZ2jER4cibnUO1_aw
 https://www.google.com/maps/place/Seiter+IP+Consultants+LLP/data=!4m7!3m6!1s0x31da190953120bcd:0xa0349917d9e6fd65!8m2!3d1.2733085!4d103.8334951!16s%2Fg%2F11bw677vx6!19sChIJzQsSUwkZ2jERZf3m2ReZNKA
 https://www.google.com/maps/place/Psycortex+Private+Limited/data=!4m7!3m6!1s0x31da1964f844beb1:0x52c37b018141f094!8m2!3d1.2647139!4d103.8231658!16s%2Fg%2F11zzxjr6gd!19sChIJsb5E-GQZ2jERlPBBgQF7w1I
+https://www.google.com/maps/place/Norwegian+Petroleum+Consultants+%28NPC%29/data=!4m7!3m6!1s0x31da1be3b4ce08a9:0xe368f03791d31bff!8m2!3d1.2648081!4d103.8192714!16s%2Fg%2F1pty7l610!19sChIJqQjOtOMb2jER_xvTkTfwaOM
+https://www.google.com/maps/place/LHK+%26+Associates%E2%80%8E/data=!4m7!3m6!1s0x31da196b7704f973:0xa8bce50815334524!8m2!3d1.2645679!4d103.818022!16s%2Fg%2F1pt_81t4s!19sChIJc_kEd2sZ2jERJEUzFQjlvKg
