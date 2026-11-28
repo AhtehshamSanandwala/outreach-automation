@@ -16191,3 +16191,5 @@ https://www.google.com/maps/place/Tessa+Therapeutics+Ltd/data=!4m7!3m6!1s0x31da1
 https://www.google.com/maps/place/Wellbond+Manufacturing+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da195f36c51c23:0xda83d2facd333aba!8m2!3d1.2661746!4d103.8233469!16s%2Fg%2F1tcxxb5d!19sChIJIxzFNl8Z2jERujozzfrSg9o
 https://www.google.com/maps/place/ExxonMobil/data=!4m7!3m6!1s0x31da1be3b4d09e0b:0x9cb075a5f4cd18bf!8m2!3d1.2648337!4d103.8192371!16s%2Fg%2F1tm1043f!19sChIJC57QtOMb2jERvxjN9KV1sJw
 https://www.google.com/maps/place/Dyson+Global+Headquarters/data=!4m7!3m6!1s0x31da19cdb9d94a59:0xb56c5c749c56dc02!8m2!3d1.2648957!4d103.8247738!16s%2Fg%2F11pklm32gv!19sChIJWUrZuc0Z2jERAtxWnHRcbLU
+https://www.google.com/maps/place/Singapore+Aromatics+Recovery/data=!4m7!3m6!1s0x31da1be22d888f0b:0x1943c72f87c6ad88!8m2!3d1.2648056!4d103.8191915!16s%2Fg%2F1pv043yh2!19sChIJC4-ILeIb2jERiK3Ghy_HQxk
+https://www.google.com/maps/place/Prima+Limited/data=!4m7!3m6!1s0x31da1973413b786f:0xc43dd75d0eb941e5!8m2!3d1.2655165!4d103.825272!16s%2Fg%2F11pz8k6y46!19sChIJb3g7QXMZ2jER5UG5Dl3XPcQ
