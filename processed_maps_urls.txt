@@ -16589,3 +16589,4 @@ https://www.google.com/maps/place/W360+Group+Pte.+Ltd/data=!4m7!3m6!1s0x31da19db
 https://www.google.com/maps/place/Doctor+Anywhere+%28Corporate+HQ%29/data=!4m7!3m6!1s0x31da179201b30f25:0x6ae44135a57ecc79!8m2!3d1.2736761!4d103.8015216!16s%2Fg%2F11g7cynhk9!19sChIJJQ-zAZIX2jERecx-pTVB5Go
 https://www.google.com/maps/place/mTower/data=!4m7!3m6!1s0x31da1b60865e3ecb:0x2818203655e64e3a!8m2!3d1.2736485!4d103.8012116!16s%2Fg%2F11qqqdbxzf!19sChIJyz5ehmAb2jEROk7mVTYgGCg
 https://www.google.com/maps/place/Alnico+-+Fractional+CMO+Singapore/data=!4m7!3m6!1s0x31da19d421008fa9:0x4f11766efba1786d!8m2!3d1.3191645!4d103.8925348!16s%2Fg%2F11wp38765g!19sChIJqY8AIdQZ2jERbXih-252EU8
+https://www.google.com/maps/place/Elysa/data=!4m7!3m6!1s0x31da190e7744ea37:0x28ac8f2109ce9a9b!8m2!3d1.2864334!4d103.84914!16s%2Fg%2F11cn67j054!19sChIJN-pEdw4Z2jERm5rOCSGPrCg
