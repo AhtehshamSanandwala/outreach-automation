@@ -16620,3 +16620,4 @@ https://www.google.com/maps/place/INK+AND+SHAPE/data=!4m7!3m6!1s0x31da1bc11c5555
 https://www.google.com/maps/place/GS1+Singapore+Limited/data=!4m7!3m6!1s0x31da197d8071940f:0x327a74a9a37a6f32!8m2!3d1.2777047!4d103.8008548!16s%2Fg%2F1ptz53ys0!19sChIJD5RxgH0Z2jERMm96o6l0ejI
 https://www.google.com/maps/place/NowEvents/data=!4m7!3m6!1s0x31da1b1a37c4e0ff:0x29febbe18d0d219f!8m2!3d1.2731549!4d103.8037846!16s%2Fg%2F11s3h2t6nz!19sChIJ_-DENxob2jERnyENjeG7_ik
 https://www.google.com/maps/place/Tequila+Asia-Pacific+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1bc3d8ec3ea5:0x64a4cd99beb29163!8m2!3d1.2737139!4d103.8043446!16s%2Fg%2F1ptxn79j1!19sChIJpT7s2MMb2jERY5GyvpnNpGQ
+https://www.google.com/maps/place/Robert+J.+Steiner+%28S%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1a32d5a9b16b:0x319ea8b732307eb7!8m2!3d1.289444!4d103.8072849!16s%2Fg%2F1pv2byw8g!19sChIJa7Gp1TIa2jERt34wMreonjE
