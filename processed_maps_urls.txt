@@ -16785,3 +16785,4 @@ https://www.google.com/maps/place/NH+Trading/data=!4m7!3m6!1s0x31da1a32d5a9b16b:
 https://www.google.com/maps/place/Fitson+Singapore+Pte.+Ltd./data=!4m7!3m6!1s0x31da17326a17b4df:0x8956841f639ff789!8m2!3d1.2777047!4d103.8008548!16s%2Fg%2F11b6dthf17!19sChIJ37QXajIX2jERifefYx-EVok
 https://www.google.com/maps/place/CorDx/data=!4m7!3m6!1s0x31da1b7aea34cefb:0xcab2ecb57b963043!8m2!3d1.2777047!4d103.8008548!16s%2Fg%2F11x0hmw3_p!19sChIJ-8406nob2jERQzCWe7Xssso
 https://www.google.com/maps/place/Fedegari+Asia+Pte.+Ltd./data=!4m7!3m6!1s0x31da107545d5d5df:0x89cbe72df55570bf!8m2!3d1.2777047!4d103.8008548!16s%2Fg%2F1vh_5x3b!19sChIJ39XVRXUQ2jERv3BV9S3ny4k
+https://www.google.com/maps/place/Fujikura+Asia+Limited/data=!4m7!3m6!1s0x31da1bc11cf23dc3:0x64c452c1e9efd3c3!8m2!3d1.2777047!4d103.8008548!16s%2Fg%2F11bxc5mwyr!19sChIJwz3yHMEb2jERw9Pv6cFSxGQ
