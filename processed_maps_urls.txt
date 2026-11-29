@@ -17768,3 +17768,5 @@ https://www.google.com/maps/place/Exhaust+Control+Industries+%28S%29+Pte+Ltd/dat
 https://www.google.com/maps/place/ASA+Design+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da177283d8cf4d:0x3878832d6b2bcce6!8m2!3d1.3269198!4d103.8745247!16s%2Fg%2F11ny2zqnpr!19sChIJTc_Yg3IX2jER5swray2DeDg
 https://www.google.com/maps/place/Benchmark+Broadcast+Systems+%28S%29+Pte+Ltd/data=!4m7!3m6!1s0x31da179104903521:0x4c0d3abcc499a490!8m2!3d1.3260131!4d103.8791035!16s%2Fg%2F1tf9qblb!19sChIJITWQBJEX2jERkKSZxLw6DUw
 https://www.google.com/maps/place/Saitech+International+Pte+Ltd/data=!4m7!3m6!1s0x31da1913440f714f:0x954613dab499e48d!8m2!3d1.328921!4d103.8793048!16s%2Fg%2F1ptx_nltw!19sChIJT3EPRBMZ2jERjeSZtNoTRpU
+https://www.google.com/maps/place/Maxpro+%28Asia-Pacific%29+E+%26+T+Pte.+Ltd./data=!4m7!3m6!1s0x31da191340ce793b:0x39e14668bf067d00!8m2!3d1.326337!4d103.871598!16s%2Fg%2F119x44545!19sChIJO3nOQBMZ2jERAH0Gv2hG4Tk
+https://www.google.com/maps/place/Hoestar+Inspection+International+Pte+Ltd/data=!4m7!3m6!1s0x31da1781b1cd75b3:0xe7d514373f753eca!8m2!3d1.3297961!4d103.8766118!16s%2Fg%2F1tfttgz3!19sChIJs3XNsYEX2jERyj51PzcU1ec
