@@ -17535,3 +17535,4 @@ https://www.google.com/maps/place/Hyperfam+Pte+Ltd/data=!4m7!3m6!1s0x31da1732194
 https://www.google.com/maps/place/Par3+Software+%28S%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1787d6f8d56b:0xa8ea682590de157d!8m2!3d1.3280433!4d103.8794292!16s%2Fg%2F11f3x59463!19sChIJa9X41ocX2jERfRXekCVo6qg
 https://www.google.com/maps/place/GoCode+Pte+Ltd/data=!4m7!3m6!1s0x31da1779a8510613:0x9024af4945faaf5e!8m2!3d1.3363!4d103.8866183!16s%2Fg%2F11l6sgltyq!19sChIJEwZRqHkX2jERXq_6RUmvJJA
 https://www.google.com/maps/place/JA+Security+and+Innovations+Pte+Ltd/data=!4m7!3m6!1s0x31da19a0c189b9ef:0xf266319eacca2d04!8m2!3d1.3339717!4d103.8858533!16s%2Fg%2F11byl58byx!19sChIJ77mJwaAZ2jERBC3KrJ4xZvI
+https://www.google.com/maps/place/Archer+Logic+%28S%29+Pte+Ltd/data=!4m7!3m6!1s0x31da17f57b53999f:0xe4789e5beaa9ca51!8m2!3d1.3264788!4d103.8936465!16s%2Fg%2F12jshv7_x!19sChIJn5lTe_UX2jERUcqp6lueeOQ
