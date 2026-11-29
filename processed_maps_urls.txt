@@ -16289,3 +16289,4 @@ https://www.google.com/maps/place/Harbourfront/data=!4m7!3m6!1s0x31da1be33cc0751
 https://www.google.com/maps/place/Hanseatic+Offshore+Brokers+Pte+Ltd/data=!4m7!3m6!1s0x31da1939f60fc9d3:0xc9cfae7dea39af78!8m2!3d1.2647163!4d103.8193831!16s%2Fg%2F11r_mmv81s!19sChIJ08kP9jkZ2jEReK856n2uz8k
 https://www.google.com/maps/place/Horizon+Fast+Ferry/data=!4m7!3m6!1s0x31da1be242d8ff93:0x7ce649b85d67c081!8m2!3d1.2638302!4d103.8186167!16s%2Fg%2F11bws8wd9t!19sChIJk__YQuIb2jERgcBnXbhJ5nw
 https://www.google.com/maps/place/Enviroforce+Greenship+Solutions+Pte+Ltd/data=!4m7!3m6!1s0x31da1991f9fcc86b:0x1a81537cf72328f9!8m2!3d1.2764312!4d103.8457609!16s%2Fg%2F11xnp7kpgp!19sChIJa8j8-ZEZ2jER-Sgj93xTgRo
+https://www.google.com/maps/place/KST+Maritime+Pte+Ltd/data=!4m7!3m6!1s0x31da05bb81d01879:0xa16cac4c6531f84f!8m2!3d1.2736485!4d103.8012116!16s%2Fg%2F11bw46r9kd!19sChIJeRjQgbsF2jERT_gxZUysbKE
