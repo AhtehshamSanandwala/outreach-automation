@@ -17128,3 +17128,4 @@ https://www.google.com/maps/place/Ann+Huat+%26+Company+Pte+Ltd/data=!4m7!3m6!1s0
 https://www.google.com/maps/place/Franke+Coffee+Systems+Singapore/data=!4m7!3m6!1s0x31da1782adae4a8d:0x18bcca18f318e52!8m2!3d1.3363541!4d103.8935226!16s%2Fg%2F11n99gtsp3!19sChIJjUqurYIX2jERUo4xj6HMiwE
 https://www.google.com/maps/place/Tokyo+Electron+Singapore+Pte.+Ltd./data=!4m7!3m6!1s0x31da3ce490c92455:0xcdf856b6a2123ef8!8m2!3d1.3175326!4d103.8940963!16s%2Fg%2F11cmyxjqkh!19sChIJVSTJkOQ82jER-D4SorZW-M0
 https://www.google.com/maps/place/LUXASIA+Pte.+Ltd./data=!4m7!3m6!1s0x31da17ec4e26392b:0x54dc254212895478!8m2!3d1.3378124!4d103.8883218!16s%2Fg%2F1thlklf3!19sChIJKzkmTuwX2jEReFSJEkIl3FQ
+https://www.google.com/maps/place/Biosyngen+Pte+Ltd/data=!4m7!3m6!1s0x31da1a4fdc472137:0x9a970e6a418ac144!8m2!3d1.3361338!4d103.8916247!16s%2Fg%2F11h51k4n33!19sChIJNyFH3E8a2jERRMGKQWoOl5o
