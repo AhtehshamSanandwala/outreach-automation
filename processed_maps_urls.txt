@@ -17405,3 +17405,4 @@ https://www.google.com/maps/place/Pegasus+Property+Solutions+Pte+Ltd/data=!4m7!3
 https://www.google.com/maps/place/Tai+seng/data=!4m7!3m6!1s0x31da17007085b2f9:0x96b685b045eb4a1a!8m2!3d1.3411752!4d103.8903008!16s%2Fg%2F11yrst_26t!19sChIJ-bKFcAAX2jERGkrrRbCFtpY
 https://www.google.com/maps/place/The+Origins+Property/data=!4m7!3m6!1s0x31da172750bc607d:0x8a55dd8077cba2b3!8m2!3d1.3590081!4d103.8339108!16s%2Fg%2F11r3m8v9gn!19sChIJfWC8UCcX2jERs6LLd4DdVYo
 https://www.google.com/maps/place/Sky+Green+Condo/data=!4m7!3m6!1s0x31da178c3a546013:0xa84afc531cb7a521!8m2!3d1.3328319!4d103.8867734!16s%2Fg%2F11f31rn792!19sChIJE2BUOowX2jERIaW3HFP8Sqg
+https://www.google.com/maps/place/Phillip+Investor+Centre+Lite+-+Tai+Seng/data=!4m7!3m6!1s0x31da1783f7cde54d:0x1a94f8ab21b4fa72!8m2!3d1.3364947!4d103.8887156!16s%2Fg%2F11h2h0l6zk!19sChIJTeXN94MX2jERcvq0Iav4lBo
