@@ -17787,3 +17787,4 @@ https://www.google.com/maps/place/YUME+ARCHITECTS/data=!4m7!3m6!1s0x31da17007239
 https://www.google.com/maps/place/The+Mossiah/data=!4m7!3m6!1s0x31da11775a646eaf:0x124baf73ee4b51!8m2!3d1.3247645!4d103.8915885!16s%2Fg%2F11kyvjpp1k!19sChIJr25kWncR2jERUUvuc69LEgA
 https://www.google.com/maps/place/JLKC+Architect/data=!4m7!3m6!1s0x31da192aa6806a4d:0x29f6103fa942f83!8m2!3d1.3255999!4d103.8888077!16s%2Fg%2F11ld67x4x_!19sChIJTWqApioZ2jERgy-U-gNhnwI
 https://www.google.com/maps/place/OWAA+Architects/data=!4m7!3m6!1s0x31da179d475989d1:0x60a5042aac83a24c!8m2!3d1.3195647!4d103.8922199!16s%2Fg%2F11t72cvrpm!19sChIJ0YlZR50X2jERTKKDrCoEpWA
+https://www.google.com/maps/place/Arty+Architects/data=!4m7!3m6!1s0x31da1979758f11cb:0x365eed7f76856a4f!8m2!3d1.3157047!4d103.8843289!16s%2Fg%2F11l68xwy4p!19sChIJyxGPdXkZ2jERT2qFdn_tXjY
