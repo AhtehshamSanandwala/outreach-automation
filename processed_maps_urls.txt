@@ -16377,3 +16377,4 @@ https://www.google.com/maps/place/Dezainn+Pte+Ltd/data=!4m7!3m6!1s0x31da19126e24
 https://www.google.com/maps/place/Click+Studio/data=!4m7!3m6!1s0xa4d13bf6a66c80b7:0xaee18db3722c5198!8m2!3d1.314!4d103.84425!16s%2Fg%2F11mchzy4jv!19sChIJt4BspvY70aQRmFEscrON4a4
 https://www.google.com/maps/place/Caribbean+at+Keppel+Bay/data=!4m7!3m6!1s0x31da1b11b153d393:0xd551ff00525336f1!8m2!3d1.2674851!4d103.8161036!16s%2Fg%2F11j3ryd557!19sChIJk9NTsREb2jER8TZTUgD_UdU
 https://www.google.com/maps/place/Aurhome/data=!4m7!3m6!1s0x31da170260d21feb:0x657c26f11b1f6fa9!8m2!3d1.2641657!4d103.8215594!16s%2Fg%2F11j0bfzzcf!19sChIJ6x_SYAIX2jERqW8fG_EmfGU
+https://www.google.com/maps/place/The+Reef+at+King%27s+Dock/data=!4m7!3m6!1s0x31da1be0473a519b:0xfaa065e9ab139f4f!8m2!3d1.265246!4d103.8171953!16s%2Fg%2F11qn6rb8sh!19sChIJm1E6R-Ab2jERT58Tq-lloPo
