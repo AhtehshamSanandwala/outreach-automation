@@ -16675,3 +16675,4 @@ https://www.google.com/maps/place/Avvinya+Tech+Solutions+LLC/data=!4m7!3m6!1s0x3
 https://www.google.com/maps/place/SAP+Asia+Pte+Ltd+-+Alexandra+Technopark+Blk+B/data=!4m7!3m6!1s0x31da1bc776c6c82f:0x7aa4fd3dfa259f4a!8m2!3d1.2774853!4d103.7993961!16s%2Fg%2F1tczsg4b!19sChIJL8jGdscb2jERSp8l-j39pHo
 https://www.google.com/maps/place/Sybase+365+Pte+Ltd/data=!4m7!3m6!1s0x31da1bc7a8eaaaab:0xfdd0ec3bcd6d81e8!8m2!3d1.2778868!4d103.800778!16s%2Fg%2F11b5pj607y!19sChIJq6rqqMcb2jER6IFtzTvs0P0
 https://www.google.com/maps/place/Cloud+Connect/data=!4m7!3m6!1s0x31da1ba279c6e9df:0xc64d2f8ae7d1ca2d!8m2!3d1.297965!4d103.787508!16s%2Fg%2F11g4f0bfgz!19sChIJ3-nGeaIb2jERLcrR54ovTcY
+https://www.google.com/maps/place/Cloud+%26+AI+Infrastructure+Asia/data=!4m7!3m6!1s0x31da19af63b9afad:0xeff4f78bf9c122f0!8m2!3d1.2739122!4d103.8444954!16s%2Fg%2F11h2kbmqdc!19sChIJra-5Y68Z2jER8CLB-Yv39O8
