@@ -16758,3 +16758,4 @@ https://www.google.com/maps/place/Echelon/data=!4m7!3m6!1s0x31da1b2071c2e5f3:0xf
 https://www.google.com/maps/place/Ascentia+Sky/data=!4m7!3m6!1s0x31da1a2b123319c3:0x927821dbe7b0d113!8m2!3d1.290966!4d103.8169839!16s%2Fg%2F1tt1drrb!19sChIJwxkzEisa2jERE9Gw59sheJI
 https://www.google.com/maps/place/Easthouse+Properties+Pte+Ltd/data=!4m7!3m6!1s0x31da1bc6f99aacd9:0x9d9b73083be6b9f!8m2!3d1.2773909!4d103.8018273!16s%2Fg%2F1pv5y2j28!19sChIJ2aya-cYb2jERn2u-gzC32Qk
 https://www.google.com/maps/place/Tokio+Property+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da19bb05e51467:0x9407cdf7522bcfa!8m2!3d1.3010722!4d103.8424588!16s%2Fg%2F1tjgm37w!19sChIJZxTlBbsZ2jER-rwidd98QAk
+https://www.google.com/maps/place/SSL+Holdings+Pte.+Ltd/data=!4m7!3m6!1s0x31da1b05c948da99:0x9f7240573434fba!8m2!3d1.2916751!4d103.812527!16s%2Fg%2F11p5zxd4tl!19sChIJmdpIyQUb2jERuk9DcwUk9wk
