@@ -16748,3 +16748,4 @@ https://www.google.com/maps/place/X+Realtors+Pvt+Ltd/data=!4m7!3m6!1s0x395e9b642
 https://www.google.com/maps/place/Sime+Darby+Business+Centre/data=!4m7!3m6!1s0x31da1beb6ab72cf9:0x59794e11113f9f93!8m2!3d1.2885972!4d103.8065801!16s%2Fg%2F11j8g73gkb!19sChIJ-Sy3ausb2jERk58_ERFOeVk
 https://www.google.com/maps/place/Singapore+Institute+of+Estate+Agents+%28SIEA%29/data=!4m7!3m6!1s0x31da1818677c3f51:0xdfb2153d16f06756!8m2!3d1.2963543!4d103.855945!16s%2Fg%2F11btsvff1b!19sChIJUT98ZxgY2jERVmfwFj0Vst8
 https://www.google.com/maps/place/Jelita+Property+Pte+Ltd/data=!4m7!3m6!1s0x31da1a2cfc172093:0x582bef6799aabc87!8m2!3d1.2912537!4d103.8132165!16s%2Fg%2F11mv_4fg62!19sChIJkyAX_Cwa2jERh7yqmWfvK1g
+https://www.google.com/maps/place/The+Anchorage/data=!4m7!3m6!1s0x31da1a3333607dcb:0x1937c6396ba4a4df!8m2!3d1.289459!4d103.8050655!16s%2Fg%2F12hsc9_zc!19sChIJy31gMzMa2jER36SkaznGNxk
