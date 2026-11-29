@@ -17791,3 +17791,4 @@ https://www.google.com/maps/place/Arty+Architects/data=!4m7!3m6!1s0x31da1979758f
 https://www.google.com/maps/place/Kaizen+Architecture/data=!4m7!3m6!1s0x31da178dc0155555:0x73837b9ba3aaf2e4!8m2!3d1.3084036!4d103.8622518!16s%2Fg%2F11qpkddt37!19sChIJVVUVwI0X2jER5PKqo5t7g3M
 https://www.google.com/maps/place/Forum+Architects+Pte+Ltd/data=!4m7!3m6!1s0x31da190d436cb0d7:0xa853568f6bbafa4e!8m2!3d1.3353491!4d103.8917691!16s%2Fg%2F1tdkv5s0!19sChIJ17BsQw0Z2jERTvq6a49WU6g
 https://www.google.com/maps/place/Dian+Tech+Pte.Ltd./data=!4m7!3m6!1s0x4bb683e0d353d52b:0x5e8b637f1da50b36!8m2!3d1.3252943!4d103.8915414!16s%2Fg%2F11stvr_55_!19sChIJK9VT0-CDtksRNgulHX9ji14
+https://www.google.com/maps/place/GP%2FStudio+Pte+Ltd/data=!4m7!3m6!1s0x31da13d034d63c6d:0x29594ea1ce5ddad3!8m2!3d1.3250644!4d103.8912437!16s%2Fg%2F11pvblr592!19sChIJbTzWNNAT2jER09pdzqFOWSk
