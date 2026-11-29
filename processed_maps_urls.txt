@@ -16652,3 +16652,4 @@ https://www.google.com/maps/place/IOCS+Asia/data=!4m7!3m6!1s0x31da1a32d63fffff:0
 https://www.google.com/maps/place/Toshiba+Electronics+Asia+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1b0073192ded:0x3d374ff3fea11644!8m2!3d1.2772967!4d103.8020465!16s%2Fg%2F11y_zsxtnn!19sChIJ7S0ZcwAb2jERRBah_vNPNz0
 https://www.google.com/maps/place/Adactive+Asia+Pte.+Ltd./data=!4m7!3m6!1s0x31da19bb4d1eb1db:0xd7537f589691fc68!8m2!3d1.3280513!4d103.8764594!16s%2Fg%2F11cjhkm802!19sChIJ27EeTbsZ2jERaPyRllh_U9c
 https://www.google.com/maps/place/Milliken+Asia+Pte+Ltd/data=!4m7!3m6!1s0x31da1bc776c6c82f:0x8bf9bbb6c8f92fcc!8m2!3d1.2777047!4d103.8008548!16s%2Fg%2F1tf33gzq!19sChIJL8jGdscb2jERzC_5yLa7-Ys
+https://www.google.com/maps/place/Power+Automation+Pte+Ltd/data=!4m7!3m6!1s0x31da1a4f02644e07:0x454ba8265e7dcde2!8m2!3d1.277416!4d103.7994388!16s%2Fg%2F1tkkrd2r!19sChIJB05kAk8a2jER4s19XiaoS0U
