@@ -16871,3 +16871,5 @@ https://www.google.com/maps/place/HarbourLink+InnoHub/data=!4m7!3m6!1s0x31da1b00
 https://www.google.com/maps/place/Yishun+Land+Pte+Ltd/data=!4m7!3m6!1s0x31da1bc6f99caacb:0xc7033d943fd01bf3!8m2!3d1.2773909!4d103.8018273!16s%2Fg%2F1ptxn6_sg!19sChIJy6qc-cYb2jER8xvQP5Q9A8c
 https://www.google.com/maps/place/Precious+Sand+Pte+Ltd/data=!4m7!3m6!1s0x31da1bc6fa3ac929:0x2f0d72ffc08e006d!8m2!3d1.2773909!4d103.8018273!16s%2Fg%2F1ptxhmxpb!19sChIJKck6-sYb2jERbQCOwP9yDS8
 https://www.google.com/maps/place/Riverside+Walk+Pte+Ltd/data=!4m7!3m6!1s0x31da1bc6f98251b3:0x7d65beed78c3364b!8m2!3d1.2773909!4d103.8018272!16s%2Fg%2F1ptzpmllz!19sChIJs1GC-cYb2jERSzbDeO2-ZX0
+https://www.google.com/maps/place/Cpl+Estates+Pte+Ltd/data=!4m7!3m6!1s0x31da1bc6fa2f13df:0x6fdee69bb88b1342!8m2!3d1.2774896!4d103.7993483!16s%2Fg%2F1td_w38w!19sChIJ3xMv-sYb2jERQhOLuJvm3m8
+https://www.google.com/maps/place/FCL+Estates+Pte+Ltd/data=!4m7!3m6!1s0x31da1bc6f99aacd9:0xca60c5d277302b13!8m2!3d1.2773909!4d103.8018273!16s%2Fg%2F1ptzc_1k9!19sChIJ2aya-cYb2jEREyswd9LFYMo
