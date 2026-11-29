@@ -16963,3 +16963,4 @@ https://www.google.com/maps/place/Doxals+Engineering+LLP/data=!4m7!3m6!1s0x31da1
 https://www.google.com/maps/place/AZ+Digital+Pte+Ltd/data=!4m7!3m6!1s0x31da1719772f21b5:0x5bab058e3a76280a!8m2!3d1.3286222!4d103.8927463!16s%2Fg%2F11qq_x_kjl!19sChIJtSEvdxkX2jERCih2Oo4Fq1s
 https://www.google.com/maps/place/Icon+Resources+%26+Technologies+Pte+Ltd/data=!4m7!3m6!1s0x31da1787ae9ea527:0x9713fef413bead2b!8m2!3d1.3284054!4d103.8771585!16s%2Fg%2F1vljcvxf!19sChIJJ6WerocX2jERK62-E_T-E5c
 https://www.google.com/maps/place/Trivex/data=!4m7!3m6!1s0x31da1747d96798e7:0x429056423749a784!8m2!3d1.3353884!4d103.8855891!16s%2Fg%2F11rg_k7h9m!19sChIJ55hn2UcX2jERhKdJN0JWkEI
+https://www.google.com/maps/place/Singnet+Solutions+Pte+Ltd/data=!4m7!3m6!1s0x31da165bea1cc9ed:0x1c4b168b0692c810!8m2!3d1.3768659!4d103.8749251!16s%2Fg%2F11cn0qdxxx!19sChIJ7ckc6lsW2jEREMiSBosWSxw
