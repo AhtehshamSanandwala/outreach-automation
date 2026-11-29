@@ -17842,3 +17842,5 @@ https://www.google.com/maps/place/Wihardja+Furniture+Singapore+-+Macpherson/data
 https://www.google.com/maps/place/GATES+PCM+Construction+LTD/data=!4m7!3m6!1s0x31da17f3a815f94d:0xba9b0702f3c07e9!8m2!3d1.3335017!4d103.8871113!16s%2Fg%2F1ygvswgdv!19sChIJTfkVqPMX2jER6Qc8L3CwqQs
 https://www.google.com/maps/place/Preference+Pte+Ltd/data=!4m7!3m6!1s0x31da1786f5aeca5f:0x2db790d1fb052bf4!8m2!3d1.3297403!4d103.8770474!16s%2Fg%2F1tmy2kx3!19sChIJX8qu9YYX2jER9CsF-9GQty0
 https://www.google.com/maps/place/Metraco+Refrigeration+Engineering+Pte.+Ltd./data=!4m7!3m6!1s0x31da0662b97656c7:0xee71ae1869054e01!8m2!3d1.3377342!4d103.6384589!16s%2Fg%2F1td4xc6d!19sChIJx1Z2uWIG2jERAU4FaRiuce4
+https://www.google.com/maps/place/Excelsior+Manufacturing/data=!4m7!3m6!1s0x31da178638c853eb:0xa81c0c1c6d44bf58!8m2!3d1.3295388!4d103.8782523!16s%2Fg%2F11r2rsyhf3!19sChIJ61PIOIYX2jERWL9EbRwMHKg
+https://www.google.com/maps/place/3D-Printing-Hub.Asia/data=!4m7!3m6!1s0x31da1795968a3069:0x87c9646fb3eec8f6!8m2!3d1.3296718!4d103.8783338!16s%2Fg%2F11h8lwkh69!19sChIJaTCKlpUX2jER9sjus29kyYc
