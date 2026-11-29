@@ -17147,3 +17147,5 @@ https://www.google.com/maps/place/Singnergy+Corporation+Pte+Ltd/data=!4m7!3m6!1s
 https://www.google.com/maps/place/Weishen+Industrial+Services/data=!4m7!3m6!1s0x31da1136e2334cb7:0xe168a67fca024f31!8m2!3d1.3379163!4d103.8891158!16s%2Fg%2F1tc_65dq!19sChIJt0wz4jYR2jERMU8Cyn-maOE
 https://www.google.com/maps/place/Bellygood+Caterer/data=!4m7!3m6!1s0x31da17bd2273d4cb:0xcee72b031c58509!8m2!3d1.3355054!4d103.8892064!16s%2Fg%2F11ghlw8yj_!19sChIJy9RzIr0X2jERCYXFMbBy7gw
 https://www.google.com/maps/place/Super-K+Marketing+Pte+Ltd/data=!4m7!3m6!1s0x31da17ecc421512f:0x1e0b7d46f557fbda!8m2!3d1.3389242!4d103.8922625!16s%2Fg%2F1tk60mhm!19sChIJL1EhxOwX2jER2vtX9UZ9Cx4
+https://www.google.com/maps/place/Novem+Healthcare+Pte+Ltd/data=!4m7!3m6!1s0x31da17f3bc7a7ae1:0x2bc6ac0c75c53be!8m2!3d1.3372882!4d103.8885582!16s%2Fg%2F12cnp19vg!19sChIJ4Xp6vPMX2jERvlNcx8BqvAI
+https://www.google.com/maps/place/TSI+Instruments+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da178e3b49bdeb:0x58f91000d6a68e69!8m2!3d1.3350074!4d103.8837291!16s%2Fg%2F1pty7kx9v!19sChIJ671JO44X2jERaY6m1gAQ-Vg
