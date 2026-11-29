@@ -16883,3 +16883,4 @@ https://www.google.com/maps/place/Telok+Blangah+Parcview/data=!4m7!3m6!1s0x31da1
 https://www.google.com/maps/place/Kochin+Agency/data=!4m7!3m6!1s0x31da1bcbdf1e73cd:0x93d10622098490ac!8m2!3d1.2847761!4d103.8025234!16s%2Fg%2F1tddpq67!19sChIJzXMe38sb2jERrJCECSIG0ZM
 https://www.google.com/maps/place/Aloride/data=!4m7!3m6!1s0x31da19806d655555:0x52944d27fe0724af!8m2!3d1.2736761!4d103.8015216!16s%2Fg%2F11hzvc7h42!19sChIJVVVlbYAZ2jERryQH_idNlFI
 https://www.google.com/maps/place/Penanshin+Shipping+Pte+Ltd/data=!4m7!3m6!1s0x31da1965f0fa1847:0xedd6ddc595ada8c3!8m2!3d1.2736761!4d103.8015216!16s%2Fg%2F11h4hl7d3c!19sChIJRxj68GUZ2jERw6itlcXd1u0
+https://www.google.com/maps/place/CPL+Ventures+Pte+Ltd/data=!4m7!3m6!1s0x31da1bc77376b8a9:0x31614d11e3084d0a!8m2!3d1.277291!4d103.799729!16s%2Fg%2F1ptvy32dn!19sChIJqbh2c8cb2jERCk0I4xFNYTE
