@@ -17485,3 +17485,4 @@ https://www.google.com/maps/place/Cambridge+@+MacPherson/data=!4m7!3m6!1s0x31da1
 https://www.google.com/maps/place/Brand+Artistry+Pte+Ltd/data=!4m7!3m6!1s0x31da1980fce3137d:0x36b52eb354770aa0!8m2!3d1.3335017!4d103.8871113!16s%2Fg%2F11jp0cwyr4!19sChIJfRPj_IAZ2jERoAp3VLMutTY
 https://www.google.com/maps/place/Boxdetail/data=!4m7!3m6!1s0x31da17868918d3d9:0xf5d93479ea46167a!8m2!3d1.3299487!4d103.8760102!16s%2Fg%2F1th5x9fl!19sChIJ2dMYiYYX2jERehZG6nk02fU
 https://www.google.com/maps/place/Betime+Building/data=!4m7!3m6!1s0x31da17869393ad5b:0xf6749b4bcfd7a149!8m2!3d1.3299764!4d103.8759305!16s%2Fg%2F1pt_9wsnr!19sChIJW62Tk4YX2jERSaHXz0ubdPY
+https://www.google.com/maps/place/SportyGo/data=!4m7!3m6!1s0x31da1914346e0b89:0x6837477a074a8940!8m2!3d1.3300043!4d103.8759435!16s%2Fg%2F11fsmd14wp!19sChIJiQtuNBQZ2jERQIlKB3pHN2g
