@@ -17416,3 +17416,4 @@ https://www.google.com/maps/place/Telford+Precision+Engineering+Pte.+Ltd./data=!
 https://www.google.com/maps/place/Tangent+Precision+Engineering/data=!4m7!3m6!1s0x31da106b26dcc6a9:0xf45083a74a258766!8m2!3d1.3427906!4d103.7532317!16s%2Fg%2F1tmxt2zl!19sChIJqcbcJmsQ2jERZoclSqeDUPQ
 https://www.google.com/maps/place/TC+Precision+Pte+Ltd/data=!4m7!3m6!1s0x31da171e69debc01:0x41ccbf2140d84892!8m2!3d1.3880194!4d103.8496875!16s%2Fg%2F11wy0q8sd_!19sChIJAbzeaR4X2jERkkjYQCG_zEE
 https://www.google.com/maps/place/James+Precision+Engineering+Pte.+Ltd./data=!4m7!3m6!1s0x31da1ae9dc6e2b69:0x45a7ac29d4491b0a!8m2!3d1.3023258!4d103.7528353!16s%2Fg%2F11b6dpqqm6!19sChIJaStu3Oka2jERChtJ1Cmsp0U
+https://www.google.com/maps/place/Swiss+Precision+Industries+Pte+Ltd/data=!4m7!3m6!1s0x31da0f8773e0ff19:0xb76de53601c2d64d!8m2!3d1.3289449!4d103.6902537!16s%2Fg%2F1xgrkgfs!19sChIJGf_gc4cP2jERTdbCATblbbc
