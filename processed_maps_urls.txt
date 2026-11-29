@@ -17800,3 +17800,4 @@ https://www.google.com/maps/place/OLS+Manufacturing+Co/data=!4m7!3m6!1s0x31da058
 https://www.google.com/maps/place/CKE+Manufacturing/data=!4m7!3m6!1s0x31da16b6051d29d7:0x194586a1125e5a63!8m2!3d1.372274!4d103.925506!16s%2Fg%2F1ts2xszm!19sChIJ1ykdBbYW2jERY1peEqGGRRk
 https://www.google.com/maps/place/Yong+Tai+Loong+Pte+Ltd/data=!4m7!3m6!1s0x31da178eef9c82c9:0xc0393dff95b5fa2e!8m2!3d1.3324353!4d103.8832311!16s%2Fg%2F1tf6d4cz!19sChIJyYKc744X2jERLvq1lf89OcA
 https://www.google.com/maps/place/Alchem+Manufacturing/data=!4m7!3m6!1s0x31da1722d8580feb:0x3b32157473c6d41!8m2!3d1.3266367!4d103.8931462!16s%2Fg%2F11pxnnqnqx!19sChIJ6w9Y2CIX2jERQW08R1chswM
+https://www.google.com/maps/place/HDDoor+Pte+Ltd/data=!4m7!3m6!1s0x31da139934355fab:0xd8ebfd4baef9b005!8m2!3d1.3339459!4d103.8880088!16s%2Fg%2F11fx7f0vw1!19sChIJq181NJkT2jERBbD5rkv969g
