@@ -16584,3 +16584,4 @@ https://www.google.com/maps/place/OMRON+Asia+Pacific+Pte+Ltd+-+Asia+Pacific+Regi
 https://www.google.com/maps/place/Alexandra+Point/data=!4m7!3m6!1s0x31da1bc6f73ae997:0xec34d4ed2fa9c783!8m2!3d1.277561!4d103.802085!16s%2Fg%2F11c1r2_q52!19sChIJl-k698Yb2jERg8epL-3UNOw
 https://www.google.com/maps/place/Webbo/data=!4m7!3m6!1s0x31da17cffacd30f3:0x1dd0704908577492!8m2!3d1.4576123!4d103.8111677!16s%2Fg%2F11jwzzkd_5!19sChIJ8zDN-s8X2jERknRXCElw0B0
 https://www.google.com/maps/place/Omron+Healthcare+Singapore+Pte+Ltd+-+Asia+Pacific+Regional+Office/data=!4m7!3m6!1s0x31da1bc776c6c82f:0x488c2803976ebc63!8m2!3d1.2777047!4d103.8008548!16s%2Fg%2F1tftz20h!19sChIJL8jGdscb2jERY7xulwMojEg
+https://www.google.com/maps/place/Hikvision+Singapore+Pte.+Ltd./data=!4m7!3m6!1s0x31da1725f6ca5b59:0x9e5b97b2c15183d0!8m2!3d1.277416!4d103.7994388!16s%2Fg%2F11c59xkpny!19sChIJWVvK9iUX2jER0INRwbKXW54
