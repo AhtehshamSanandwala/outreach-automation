@@ -17570,3 +17570,4 @@ https://www.google.com/maps/place/Stolz+Engineering+%28Singapore%29+Pte.+Ltd./da
 https://www.google.com/maps/place/CXC+Data+%28BPO,+Contact+Centre,+Helpdesk,+Software+Development%29/data=!4m7!3m6!1s0xa4c95b28ff91803d:0xbd87225b9ebc0bea!8m2!3d1.3290682!4d103.8926521!16s%2Fg%2F11ld8f4qz9!19sChIJPYCR_yhbyaQR6gu8nlsih70
 https://www.google.com/maps/place/Intrinix+Networks+Pte+Ltd/data=!4m7!3m6!1s0x31da1a549609f711:0x22bfeead47a81f66!8m2!3d1.3358415!4d103.8851735!16s%2Fg%2F1thk67v0!19sChIJEfcJllQa2jERZh-oR63uvyI
 https://www.google.com/maps/place/KooBits/data=!4m7!3m6!1s0x31da1a4fd6113e5f:0x48bcef9dde4268b4!8m2!3d1.3144784!4d103.8622554!16s%2Fg%2F1ptxgf4dv!19sChIJXz4R1k8a2jERtGhC3p3vvEg
+https://www.google.com/maps/place/Blended+Concept+Pte+Ltd/data=!4m7!3m6!1s0x31da17ea4e542e2f:0x1d66df9221cc2762!8m2!3d1.3335017!4d103.8871113!16s%2Fg%2F11pzfc714k!19sChIJLy5UTuoX2jERYifMIZLfZh0
