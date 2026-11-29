@@ -16549,3 +16549,4 @@ https://www.google.com/maps/place/JGC+Asia+Pacific+Pte.+Ltd./data=!4m7!3m6!1s0x3
 https://www.google.com/maps/place/Mapletree/data=!4m7!3m6!1s0x31da100a35a2af75:0xa9a95ad3fd680072!8m2!3d1.3295528!4d103.7472213!16s%2Fg%2F11flc0pp3_!19sChIJda-iNQoQ2jERcgBo_dNaqak
 https://www.google.com/maps/place/JGC+Construction+International+Pte.+Ltd./data=!4m7!3m6!1s0x31da100986535cb9:0x99325ee178a6f622!8m2!3d1.2760274!4d103.7993483!16s%2Fg%2F11cn8w6y_3!19sChIJuVxThgkQ2jERIvameOFeMpk
 https://www.google.com/maps/place/Shimizu+Corporation+Singapore+Office/data=!4m7!3m6!1s0x31da1914d1d7d825:0xa80603346d279bcc!8m2!3d1.3107984!4d103.8638211!16s%2Fg%2F1tgnjljq!19sChIJJdjX0RQZ2jERzJsnbTQDBqg
+https://www.google.com/maps/place/Soilbuild+HQ/data=!4m7!3m6!1s0x31da17e9c08e425f:0x8ff92c4e405ed9f9!8m2!3d1.3430233!4d103.8982391!16s%2Fg%2F11f65gm5rc!19sChIJX0KOwOkX2jER-dleQE4s-Y8
