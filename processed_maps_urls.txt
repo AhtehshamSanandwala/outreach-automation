@@ -16754,3 +16754,5 @@ https://www.google.com/maps/place/Alessandrea/data=!4m7!3m6!1s0x31da19806db5b543
 https://www.google.com/maps/place/Delta+House/data=!4m7!3m6!1s0x31da19002b02abf7:0x2478c770b3a7e8d8!8m2!3d1.2910331!4d103.8253857!16s%2Fg%2F11vwvcb80f!19sChIJ96sCKwAZ2jER2Oins3DHeCQ
 https://www.google.com/maps/place/Allegiance+Insurance+Brokers+Pte.+Ltd./data=!4m7!3m6!1s0x31da1bd141f475b9:0x5907753f413b107d!8m2!3d1.2911862!4d103.8137728!16s%2Fg%2F11cm9cwnpm!19sChIJuXX0QdEb2jERfRA7QT91B1k
 https://www.google.com/maps/place/Frasers+Hospitality+Pte+Ltd/data=!4m7!3m6!1s0x31da1981595f37fd:0x8aca5dea3914b4a1!8m2!3d1.2774284!4d103.8017705!16s%2Fg%2F1tfhx2yh!19sChIJ_TdfWYEZ2jERobQUOepdyoo
+https://www.google.com/maps/place/Echelon/data=!4m7!3m6!1s0x31da1b2071c2e5f3:0xf835e812148ed1f6!8m2!3d1.2907109!4d103.8183482!16s%2Fg%2F11h4v7_xr1!19sChIJ8-XCcSAb2jER9tGOFBLoNfg
+https://www.google.com/maps/place/Ascentia+Sky/data=!4m7!3m6!1s0x31da1a2b123319c3:0x927821dbe7b0d113!8m2!3d1.290966!4d103.8169839!16s%2Fg%2F1tt1drrb!19sChIJwxkzEisa2jERE9Gw59sheJI
