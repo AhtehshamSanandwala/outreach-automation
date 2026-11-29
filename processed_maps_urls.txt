@@ -17554,3 +17554,4 @@ https://www.google.com/maps/place/Asure+Pro+Pte+Ltd/data=!4m7!3m6!1s0x31da178071
 https://www.google.com/maps/place/TruVisor+Pte+Ltd/data=!4m7!3m6!1s0x31da1780d394d527:0x4843392a84c0aeb!8m2!3d1.3282443!4d103.8731181!16s%2Fg%2F1ptw49t1z!19sChIJJ9WU04AX2jER6wpMqJIzhAQ
 https://www.google.com/maps/place/Encrypt+Labs+Pte+Ltd/data=!4m7!3m6!1s0x31da179b574d7eb9:0x3c627b2282a68565!8m2!3d1.336867!4d103.8857843!16s%2Fg%2F11t_trgj41!19sChIJuX5NV5sX2jERZYWmgiJ7Yjw
 https://www.google.com/maps/place/DigitalBuild/data=!4m7!3m6!1s0x31da196edca9db15:0xfc550a5c60c5dd2a!8m2!3d1.3260131!4d103.8791035!16s%2Fg%2F11vpfmpcxs!19sChIJFdup3G4Z2jERKt3FYFwKVfw
+https://www.google.com/maps/place/Atreides+Solutions+Pte+Ltd/data=!4m7!3m6!1s0x31da17806044138b:0x161bc837be3de2ed!8m2!3d1.3275222!4d103.8707508!16s%2Fg%2F1ptyyt7xg!19sChIJixNEYIAX2jER7eI9vjfIGxY
