@@ -16687,3 +16687,4 @@ https://www.google.com/maps/place/INStream+Corporation+Pte+Ltd/data=!4m7!3m6!1s0
 https://www.google.com/maps/place/Attila+Cybertech+Pte+Ltd/data=!4m7!3m6!1s0x31da17f9c909c9a5:0xdf56a41b7a6463c3!8m2!3d1.3300131!4d103.8900398!16s%2Fg%2F11gy86lvdt!19sChIJpckJyfkX2jERw2NkehukVt8
 https://www.google.com/maps/place/Keppel+Technology+Solutions+%28formerly+AsiaPac+Technology%29/data=!4m7!3m6!1s0x31da1bd78ea65a37:0x14873538d07bb30!8m2!3d1.2803168!4d103.8199838!16s%2Fg%2F1td4b1vj!19sChIJN1qmjtcb2jERMLsHjVNzSAE
 https://www.google.com/maps/place/Fragrance+Empire+Building/data=!4m7!3m6!1s0x31da1bc0d512c107:0x9c5553be41f187ab!8m2!3d1.2753116!4d103.8013192!16s%2Fg%2F1hf0yd078!19sChIJB8ES1cAb2jERq4fxQb5TVZw
+https://www.google.com/maps/place/Cognex+Singapore/data=!4m7!3m6!1s0x31da191343eb5b27:0x94ea8d738ff9cbd8!8m2!3d1.277016!4d103.797807!16s%2Fg%2F1ptvt7h6x!19sChIJJ1vrQxMZ2jER2Mv5j3ON6pQ
