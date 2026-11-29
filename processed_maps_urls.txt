@@ -17109,3 +17109,4 @@ https://www.google.com/maps/place/Quiksol+Int%27l+Components+Pte+Ltd/data=!4m7!3
 https://www.google.com/maps/place/Tradewinds+Food+Industries+Pte+Ltd/data=!4m7!3m6!1s0x31da3d3a577b8099:0x5df8ff64776a9aed!8m2!3d1.3380408!4d103.8909535!16s%2Fg%2F1ptz2p69s!19sChIJmYB7Vzo92jER7Zpqd2T_-F0
 https://www.google.com/maps/place/Hager+Electro+Systems+Pte+Ltd/data=!4m7!3m6!1s0x31da16586b7032c3:0xd3629080d70d685c!8m2!3d1.3378074!4d103.8883119!16s%2Fg%2F1ptw_zhk3!19sChIJwzJwa1gW2jERXGgN14CQYtM
 https://www.google.com/maps/place/Silicon+Labs/data=!4m7!3m6!1s0x31da16586b5fba5d:0x1f290d20cee027c7!8m2!3d1.3364487!4d103.8890365!16s%2Fg%2F1trc2ghj!19sChIJXbpfa1gW2jERxyfgziANKR8
+https://www.google.com/maps/place/Hyphens+Pharma+Pte+Ltd/data=!4m7!3m6!1s0x31da1791832fccc7:0x94d3dfa5c6f99b34!8m2!3d1.3372882!4d103.8885582!16s%2Fg%2F1wf1_brk!19sChIJx8wvg5EX2jERNJv5xqXf05Q
