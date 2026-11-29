@@ -16426,3 +16426,4 @@ https://www.google.com/maps/place/Golden+Agri+Plaza/data=!4m7!3m6!1s0x31da1bb915
 https://www.google.com/maps/place/SPF+Private+Clients+%28Part+of+Howden%29/data=!4m7!3m6!1s0x31da1911bab00319:0x4b8b51b42eb849be!8m2!3d1.2798851!4d103.8514855!16s%2Fg%2F11gh37fqm5!19sChIJGQOwuhEZ2jERvkm4LrRRi0s
 https://www.google.com/maps/place/Temus/data=!4m7!3m6!1s0x31da1b4b3dbe19c1:0xfbca3280062950d4!8m2!3d1.2756022!4d103.800651!16s%2Fg%2F11spwt66dm!19sChIJwRm-PUsb2jER1FApBoAyyvs
 https://www.google.com/maps/place/Novartis+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1bc0ae931fbd:0x87cc190d6e6f8ab6!8m2!3d1.2760381!4d103.8007292!16s%2Fg%2F119vkpkzq!19sChIJvR-TrsAb2jERtopvbg0ZzIc
+https://www.google.com/maps/place/Content+Company+Pte+Ltd/data=!4m7!3m6!1s0x31da1bc78dc52a07:0xe683d56905c13dd3!8m2!3d1.2976984!4d103.8164894!16s%2Fg%2F11glxg4ppr!19sChIJByrFjccb2jER0z3BBWnVg-Y
