@@ -16762,3 +16762,4 @@ https://www.google.com/maps/place/SSL+Holdings+Pte.+Ltd/data=!4m7!3m6!1s0x31da1b
 https://www.google.com/maps/place/OrangeTee/data=!4m7!3m6!1s0x31da1736771f8fb1:0xf4b2e44740dbe485!8m2!3d1.3313721!4d103.8493656!16s%2Fg%2F11b5pjrt5d!19sChIJsY8fdzYX2jERheTbQEfksvQ
 https://www.google.com/maps/place/The+Alexcier/data=!4m7!3m6!1s0x31da1bb95520771b:0xf2b9dfa378aa9a6e!8m2!3d1.2911081!4d103.8138127!16s%2Fg%2F11gyxjfkjk!19sChIJG3cgVbkb2jERbpqqeKPfufI
 https://www.google.com/maps/place/C+%26+H+Properties+Pte+Ltd/data=!4m7!3m6!1s0x31da1766e6244845:0x8a8e9a7a5882294e!8m2!3d1.3375891!4d103.8458099!16s%2Fg%2F1tmg8yn0!19sChIJRUgk5mYX2jERTimCWHqajoo
+https://www.google.com/maps/place/Alex+Residences/data=!4m7!3m6!1s0x31da1a2ae7f3d67f:0xfb7bab82a9781023!8m2!3d1.2904764!4d103.8189484!16s%2Fg%2F11f2dr6rq0!19sChIJf9bz5yoa2jERIxB4qYKre_s
