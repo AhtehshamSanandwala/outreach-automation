@@ -17126,3 +17126,5 @@ https://www.google.com/maps/place/Anox+Studio/data=!4m7!3m6!1s0x31da17ed172e0e6d
 https://www.google.com/maps/place/OSI+Electronics+Pte+Ltd/data=!4m7!3m6!1s0x31da177d1ca973c3:0xc8bc013cfa999d83!8m2!3d1.3297011!4d103.8755198!16s%2Fg%2F1td1rzjy!19sChIJw3OpHH0X2jERg52Z-jwBvMg
 https://www.google.com/maps/place/Ann+Huat+%26+Company+Pte+Ltd/data=!4m7!3m6!1s0x31da19c9258b6df7:0xe8a11e1b65537f3f!8m2!3d1.3387212!4d103.8904229!16s%2Fg%2F1tfq6rjq!19sChIJ922LJckZ2jERP39TZRseoeg
 https://www.google.com/maps/place/Franke+Coffee+Systems+Singapore/data=!4m7!3m6!1s0x31da1782adae4a8d:0x18bcca18f318e52!8m2!3d1.3363541!4d103.8935226!16s%2Fg%2F11n99gtsp3!19sChIJjUqurYIX2jERUo4xj6HMiwE
+https://www.google.com/maps/place/Tokyo+Electron+Singapore+Pte.+Ltd./data=!4m7!3m6!1s0x31da3ce490c92455:0xcdf856b6a2123ef8!8m2!3d1.3175326!4d103.8940963!16s%2Fg%2F11cmyxjqkh!19sChIJVSTJkOQ82jER-D4SorZW-M0
+https://www.google.com/maps/place/LUXASIA+Pte.+Ltd./data=!4m7!3m6!1s0x31da17ec4e26392b:0x54dc254212895478!8m2!3d1.3378124!4d103.8883218!16s%2Fg%2F1thlklf3!19sChIJKzkmTuwX2jEReFSJEkIl3FQ
