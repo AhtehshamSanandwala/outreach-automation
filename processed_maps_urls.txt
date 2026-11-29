@@ -17779,3 +17779,5 @@ https://www.google.com/maps/place/Atelier+Design+Architects/data=!4m7!3m6!1s0x31
 https://www.google.com/maps/place/NICH+Architects/data=!4m7!3m6!1s0x31da17013d938ccb:0xfc7d8ffef52b780f!8m2!3d1.326571!4d103.8775179!16s%2Fg%2F11w1zc_r9_!19sChIJy4yTPQEX2jERD3gr9f6Pffw
 https://www.google.com/maps/place/Provolk+Architects/data=!4m7!3m6!1s0x31da1872692ec089:0x8ee9f04490e899a0!8m2!3d1.3157443!4d103.8803946!16s%2Fg%2F11b90kxf48!19sChIJicAuaXIY2jERoJnokETw6Y4
 https://www.google.com/maps/place/Katerior+Design+Pte+Ltd/data=!4m7!3m6!1s0x31da17e4f0b3cf09:0x59ecf4f434b5117b!8m2!3d1.3322298!4d103.889676!16s%2Fg%2F11ks48zn4j!19sChIJCc-z8OQX2jERexG1NPT07Fk
+https://www.google.com/maps/place/Swan+%26+Maclaren/data=!4m7!3m6!1s0x31da191dd03c68b9:0x2cfe0e7b28cbde20!8m2!3d1.2932346!4d103.8430569!16s%2Fg%2F11rn7mbqzy!19sChIJuWg80B0Z2jERIN7LKHsO_iw
+https://www.google.com/maps/place/New+%26+Kawakami+Architects/data=!4m7!3m6!1s0x31da191b5981e101:0xf663268fc75c6d1!8m2!3d1.3195647!4d103.8922199!16s%2Fg%2F11vdq6z_bm!19sChIJAeGBWRsZ2jER0cZ1_GgyZg8
