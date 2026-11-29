@@ -17789,3 +17789,4 @@ https://www.google.com/maps/place/JLKC+Architect/data=!4m7!3m6!1s0x31da192aa6806
 https://www.google.com/maps/place/OWAA+Architects/data=!4m7!3m6!1s0x31da179d475989d1:0x60a5042aac83a24c!8m2!3d1.3195647!4d103.8922199!16s%2Fg%2F11t72cvrpm!19sChIJ0YlZR50X2jERTKKDrCoEpWA
 https://www.google.com/maps/place/Arty+Architects/data=!4m7!3m6!1s0x31da1979758f11cb:0x365eed7f76856a4f!8m2!3d1.3157047!4d103.8843289!16s%2Fg%2F11l68xwy4p!19sChIJyxGPdXkZ2jERT2qFdn_tXjY
 https://www.google.com/maps/place/Kaizen+Architecture/data=!4m7!3m6!1s0x31da178dc0155555:0x73837b9ba3aaf2e4!8m2!3d1.3084036!4d103.8622518!16s%2Fg%2F11qpkddt37!19sChIJVVUVwI0X2jER5PKqo5t7g3M
+https://www.google.com/maps/place/Forum+Architects+Pte+Ltd/data=!4m7!3m6!1s0x31da190d436cb0d7:0xa853568f6bbafa4e!8m2!3d1.3353491!4d103.8917691!16s%2Fg%2F1tdkv5s0!19sChIJ17BsQw0Z2jERTvq6a49WU6g
