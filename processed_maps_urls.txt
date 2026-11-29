@@ -16780,3 +16780,4 @@ https://www.google.com/maps/place/W+Architects+Pte+Ltd+-+Henderson+Road/data=!4m
 https://www.google.com/maps/place/Hort+House/data=!4m7!3m6!1s0x31da1bc63ee8945d:0xfe3b5313b3309165!8m2!3d1.2789749!4d103.8025336!16s%2Fg%2F11gdkpq0cn!19sChIJXZToPsYb2jERZZEwsxNTO_4
 https://www.google.com/maps/place/WASAA+ARCHITECTS/data=!4m7!3m6!1s0x31da1972925fb5fd:0x6049b2ddcb29e37!8m2!3d1.280549!4d103.8425629!16s%2Fg%2F11g8_319vm!19sChIJ_bVfknIZ2jERN56y3C2bBAY
 https://www.google.com/maps/place/Miaja+Design+Group+Pte+Ltd/data=!4m7!3m6!1s0x31da19ea343e956f:0x2e1c2435401f63ce!8m2!3d1.2910049!4d103.8252844!16s%2Fg%2F11b7rxk137!19sChIJb5U-NOoZ2jERzmMfQDUkHC4
+https://www.google.com/maps/place/Point+Architects/data=!4m7!3m6!1s0x31da19755d0e5287:0xe21047ebad2d9c2c!8m2!3d1.2858214!4d103.8090805!16s%2Fg%2F1tgxr124!19sChIJh1IOXXUZ2jERLJwtretHEOI
