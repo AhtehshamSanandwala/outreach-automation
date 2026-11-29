@@ -17117,3 +17117,4 @@ https://www.google.com/maps/place/XP+Power+Limited/data=!4m7!3m6!1s0x31da183a49b
 https://www.google.com/maps/place/AcMetal+Engineering/data=!4m7!3m6!1s0x31da17933cfaaaab:0xc805cc28a343cb99!8m2!3d1.3386848!4d103.8899766!16s%2Fg%2F11j00sfknj!19sChIJq6r6PJMX2jERmctDoyjMBcg
 https://www.google.com/maps/place/Sivantos+Pte.+Ltd./data=!4m7!3m6!1s0x31da17928f0103a3:0x24584076fa165afb!8m2!3d1.3358008!4d103.888722!16s%2Fg%2F11f013s83n!19sChIJowMBj5IX2jER-1oW-nZAWCQ
 https://www.google.com/maps/place/Yew+Lee+Metal+Works+Pte+Ltd/data=!4m7!3m6!1s0x31da17edabf55c53:0x7d0ad348bbd3e9f7!8m2!3d1.3375503!4d103.894197!16s%2Fg%2F1thck8jj!19sChIJU1z1q-0X2jER9-nTu0jTCn0
+https://www.google.com/maps/place/Seco+Tools+%28SEA%29+Pte+Ltd/data=!4m7!3m6!1s0x31da18224ecefe7d:0x797dcd39a5dc93dd!8m2!3d1.3353491!4d103.8917691!16s%2Fg%2F1pt_zjh4w!19sChIJff7OTiIY2jER3ZPcpTnNfXk
