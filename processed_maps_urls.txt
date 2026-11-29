@@ -16668,3 +16668,6 @@ https://www.google.com/maps/place/Netvirta+Singapore+Pte.+Ltd./data=!4m7!3m6!1s0
 https://www.google.com/maps/place/Athixx/data=!4m7!3m6!1s0x31da199408735d1f:0x24dc62ebc6d80d8f!8m2!3d1.323861!4d103.861971!16s%2Fg%2F11lz1c0n45!19sChIJH11zCJQZ2jERjw3Yxuti3CQ
 https://www.google.com/maps/place/Connect+Energy+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da190ebf6ee907:0x36ac85b922c412da!8m2!3d1.2752678!4d103.8013553!16s%2Fg%2F1pt_lfjh9!19sChIJB-luvw4Z2jER2hLEIrmFrDY
 https://www.google.com/maps/place/Manhattan+Associates+Software+Pte+Ltd/data=!4m7!3m6!1s0x31da1912061369b9:0x515d74433f41f4b0!8m2!3d1.2803614!4d103.8489934!16s%2Fg%2F1ptvqb30p!19sChIJuWkTBhIZ2jERsPRBP0N0XVE
+https://www.google.com/maps/place/10Tacle+Pte+Ltd/data=!4m7!3m6!1s0x31da171936da3667:0xfe3d1b2e58f81a08!8m2!3d1.3300642!4d103.8938017!16s%2Fg%2F11kfbxyq03!19sChIJZzbaNhkX2jERCBr4WC4bPf4
+https://www.google.com/maps/place/Microhelp+Computing+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da19af87ac0637:0x2d6e4499ee5cbcb9!8m2!3d1.3045939!4d103.8647445!16s%2Fg%2F1ptx_th2_!19sChIJNwash68Z2jERubxc7plEbi0
+https://www.google.com/maps/place/OMRON+ATC/data=!4m7!3m6!1s0x31da1bc774e932e5:0xb7c4840a693163e7!8m2!3d1.277429!4d103.7994521!16s%2Fg%2F11hbts3h8x!19sChIJ5TLpdMcb2jER52MxaQqExLc
