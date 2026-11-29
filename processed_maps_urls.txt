@@ -17654,3 +17654,5 @@ https://www.google.com/maps/place/PropertyOne+-+%E2%80%94+Della+Tan+%28Singapore
 https://www.google.com/maps/place/One+KA+@+MacPherson/data=!4m7!3m6!1s0x31da17be70536feb:0xec84b06e4d126e51!8m2!3d1.3324348!4d103.8822747!16s%2Fg%2F11t4yqxtpt!19sChIJ629TcL4X2jERUW4STW6whOw
 https://www.google.com/maps/place/MacPherson+Garden+Estate/data=!4m7!3m6!1s0x31da171f2e65b221:0xd4e163d7529ee84d!8m2!3d1.3321561!4d103.8803716!16s%2Fg%2F11p029khyd!19sChIJIbJlLh8X2jERTeieUtdj4dQ
 https://www.google.com/maps/place/Heap+Seng+Group+Building/data=!4m7!3m6!1s0x31da19baaa49012b:0xdf2ff6e175b958b9!8m2!3d1.3293967!4d103.8745169!16s%2Fg%2F1v3lmgdr!19sChIJKwFJqroZ2jERuVi5deH2L98
+https://www.google.com/maps/place/Da+Vinci+Land/data=!4m7!3m6!1s0x31da178ee3f44869:0x1f5a449df7f45926!8m2!3d1.3324132!4d103.8828855!16s%2Fg%2F11fj1tcp29!19sChIJaUj0444X2jERJln0951EWh8
+https://www.google.com/maps/place/Open+Fields+%7C+Coworking+Space,+Shared+Office+Space+Rental+%26+Events+Space+Rental+Singapore/data=!4m7!3m6!1s0x31da178de612acd3:0x1e4a00c426edf31c!8m2!3d1.3347375!4d103.8860345!16s%2Fg%2F11gcdpy_nn!19sChIJ06wS5o0X2jERHPPtJsQASh4
