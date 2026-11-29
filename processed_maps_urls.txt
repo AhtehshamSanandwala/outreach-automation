@@ -16656,3 +16656,4 @@ https://www.google.com/maps/place/Power+Automation+Pte+Ltd/data=!4m7!3m6!1s0x31d
 https://www.google.com/maps/place/Omron+Electronic+Components+Pte+Ltd+-+Regional+Office+For+Electronic+Components/data=!4m7!3m6!1s0x31da1bc776c6c82f:0xb747876481b5a8b!8m2!3d1.2777047!4d103.8008548!16s%2Fg%2F1tct676v!19sChIJL8jGdscb2jERi1obSHZ4dAs
 https://www.google.com/maps/place/AspenTech+Pte+Ltd/data=!4m7!3m6!1s0x31da19b3e2dffdcf:0x803eb98d5e8dda34!8m2!3d1.2998657!4d103.7882475!16s%2Fg%2F1thscfw_!19sChIJz_3f4rMZ2jERNNqNXo25PoA
 https://www.google.com/maps/place/Apar+Technologies+Pte+Ltd/data=!4m7!3m6!1s0x31da19121603cc4b:0xda591ab2a7607b83!8m2!3d1.2787645!4d103.8494168!16s%2Fg%2F1tfthqs2!19sChIJS8wDFhIZ2jERg3tgp7IaWdo
+https://www.google.com/maps/place/Intergraph+Process,+Power+And+Offshore+Pte+Ltd/data=!4m7!3m6!1s0x31da1bb34b5abdc3:0x3e3a1025f6fae6cf!8m2!3d1.2736761!4d103.8015216!16s%2Fg%2F11j00shcrd!19sChIJw71aS7Mb2jERz-b69iUQOj4
