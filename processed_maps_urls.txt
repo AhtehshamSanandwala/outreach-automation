@@ -16455,3 +16455,4 @@ https://www.google.com/maps/place/Micrologic+Solutions/data=!4m7!3m6!1s0x31da177
 https://www.google.com/maps/place/SecureCiRT+Pte+Ltd/data=!4m7!3m6!1s0x31da19cd93ec10fb:0xaeeb1e0552e3df08!8m2!3d1.2811803!4d103.8495012!16s%2Fg%2F1ptwhl6bk!19sChIJ-xDsk80Z2jERCN_jUgUe664
 https://www.google.com/maps/place/Axiler/data=!4m7!3m6!1s0x31da19ee845fd63d:0x770305c3e7dbb018!8m2!3d1.2854549!4d103.8493327!16s%2Fg%2F11x6qqydfh!19sChIJPdZfhO4Z2jERGLDb58MFA3c
 https://www.google.com/maps/place/cynapse.ai+%28Regional+Office%29/data=!4m7!3m6!1s0x31da1a4dd5b12b99:0x9c0fec2dc4edf0f8!8m2!3d1.2968366!4d103.7867605!16s%2Fg%2F11h51k41rj!19sChIJmSux1U0a2jER-PDtxC3sD5w
+https://www.google.com/maps/place/SYNthesize+Pte+Ltd/data=!4m7!3m6!1s0x31da192f5588b9e1:0xf56a28de418c2bf8!8m2!3d1.3353806!4d103.8855849!16s%2Fg%2F11h3pn637w!19sChIJ4bmIVS8Z2jER-CuMQd4oavU
