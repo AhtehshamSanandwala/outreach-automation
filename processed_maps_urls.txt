@@ -17676,3 +17676,5 @@ https://www.google.com/maps/place/TS+Corporation+Pte+Ltd/data=!4m7!3m6!1s0x31da1
 https://www.google.com/maps/place/JVA+Venture+Pte+Ltd/data=!4m7!3m6!1s0x31da173e9d564555:0x96467aed58c91fbd!8m2!3d1.3281681!4d103.8789744!16s%2Fg%2F1pt_bzwnl!19sChIJVUVWnT4X2jERvR_JWO16RpY
 https://www.google.com/maps/place/Weston+Vision+Realty+Pte+Ltd/data=!4m7!3m6!1s0x31da1bcd96f7084f:0xc08ba42fa93dcbb9!8m2!3d1.3324304!4d103.8822598!16s%2Fg%2F11h7s48qvm!19sChIJTwj3ls0b2jERucs9qS-ki8A
 https://www.google.com/maps/place/Internio+Design+%28East+Showroom%29/data=!4m7!3m6!1s0x31da1703bb2f10af:0x20f247659eba3246!8m2!3d1.3299764!4d103.8759315!16s%2Fg%2F11spvtv95w!19sChIJrxAvuwMX2jERRjK6nmVH8iA
+https://www.google.com/maps/place/JL+Homes+at+MacPherson/data=!4m7!3m6!1s0x31da17a2eb5d4c31:0x355988dd4093ed95!8m2!3d1.3299693!4d103.8758488!16s%2Fg%2F11rj_npbgc!19sChIJMUxd66IX2jERle2TQN2IWTU
+https://www.google.com/maps/place/Pebble+Green+Developments+Pte+Ltd/data=!4m7!3m6!1s0x31da196add490031:0x84aa3095f6cacfc!8m2!3d1.3249501!4d103.8800577!16s%2Fg%2F11qmnnlxbk!19sChIJMQBJ3WoZ2jER_KxsXwmjSgg
