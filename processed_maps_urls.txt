@@ -16407,3 +16407,4 @@ https://www.google.com/maps/place/Mapletree+Business+City/data=!4m7!3m6!1s0x31da
 https://www.google.com/maps/place/IFUN+SINGAPORE+PTE.+LTD/data=!4m7!3m6!1s0x31da1beb059ecd23:0x1de29b80f7d65a68!8m2!3d1.2750524!4d103.7989175!16s%2Fg%2F11t4wv7fzt!19sChIJI82eBesb2jERaFrW94Cb4h0
 https://www.google.com/maps/place/SG+Digital+Office+%28SDO%29/data=!4m7!3m6!1s0x31da1b37bf14fa07:0x81b2f6b0482faed9!8m2!3d1.2742694!4d103.8000332!16s%2Fg%2F11jw4gt2kv!19sChIJB_oUvzcb2jER2a4vSLD2soE
 https://www.google.com/maps/place/Infocomm+Media+Development+Authority+%28IMDA%29/data=!4m7!3m6!1s0x31da1a4ff594fb9b:0xa6f2618e26d150eb!8m2!3d1.2742611!4d103.7996985!16s%2Fg%2F1tj47_qm!19sChIJm_uU9U8a2jER61DRJo5h8qY
+https://www.google.com/maps/place/SAP+Asia+Pte+Ltd./data=!4m7!3m6!1s0x31da1bbf5f20d8c5:0xfa916886ebc94f77!8m2!3d1.2748666!4d103.7980585!16s%2Fg%2F1v5k0jpw!19sChIJxdggX78b2jERd0_J64Zokfo
