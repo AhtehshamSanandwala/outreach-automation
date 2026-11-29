@@ -17742,3 +17742,4 @@ https://www.google.com/maps/place/RTI+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da
 https://www.google.com/maps/place/Uv+Resources+Pte+Ltd/data=!4m7!3m6!1s0x31da178763bd78b3:0x529b0b0e393810e!8m2!3d1.3299764!4d103.8759316!16s%2Fg%2F1tfjn6f2!19sChIJs3i9Y4cX2jERDoGT47CwKQU
 https://www.google.com/maps/place/Cappitech+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da1787be223eb5:0x473eeed67b27af01!8m2!3d1.3276219!4d103.878057!16s%2Fg%2F11b5pkvv10!19sChIJtT4ivocX2jERAa8ne9buPkc
 https://www.google.com/maps/place/TSM+Consultancy+Pte.+Ltd./data=!4m7!3m6!1s0x31da108f7c96bf83:0x12a41e8568c2dc1d!8m2!3d1.3344555!4d103.8858001!16s%2Fg%2F1ptybsr4v!19sChIJg7-WfI8Q2jERHdzCaIUepBI
+https://www.google.com/maps/place/ST+Semiconductor+Testing+PTE+LTD/data=!4m7!3m6!1s0x31da1777d56e2177:0x4fca5c0fb84a9d33!8m2!3d1.3339451!4d103.8820858!16s%2Fg%2F11z_fv08nj!19sChIJdyFu1XcX2jERM51KuA9cyk8
