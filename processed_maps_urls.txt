@@ -16483,3 +16483,4 @@ https://www.google.com/maps/place/FUJIFILM+Asia+Pacific+Pte.+Ltd./data=!4m7!3m6!
 https://www.google.com/maps/place/Khansama+@+Pasir+Panjang+%2F+Mapletree/data=!4m7!3m6!1s0x31da1b2e246627b5:0x232efc2dd76e6708!8m2!3d1.2757523!4d103.7995161!16s%2Fg%2F11q7g0kb67!19sChIJtSdmJC4b2jERCGdu1y38LiM
 https://www.google.com/maps/place/Medtronic+Singapore+Operations+Pte+Ltd/data=!4m7!3m6!1s0x31da3cdacfffffff:0xea094c6e30734a64!8m2!3d1.3363587!4d103.972094!16s%2Fg%2F1tdpznbx!19sChIJ____z9o82jERZEpzMG5MCeo
 https://www.google.com/maps/place/Mapletree+Building/data=!4m7!3m6!1s0x31da1657ebf524d3:0x4321680e0a68bde9!8m2!3d1.372373!4d103.8691823!16s%2Fg%2F11dfvqz6k0!19sChIJ0yT161cW2jER6b1oCg5oIUM
+https://www.google.com/maps/place/MillionParcel/data=!4m7!3m6!1s0x31da11fe48288515:0xd6d7cd908c3a56cb!8m2!3d1.3128545!4d103.6948591!16s%2Fg%2F11h2mp71bz!19sChIJFYUoSP4R2jERy1Y6jJDN19Y
