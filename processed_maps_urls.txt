@@ -16753,3 +16753,4 @@ https://www.google.com/maps/place/Alexis/data=!4m7!3m6!1s0x31da1a32fcec5fef:0x6a
 https://www.google.com/maps/place/Alessandrea/data=!4m7!3m6!1s0x31da19806db5b543:0x7048af64d9e65b58!8m2!3d1.2904878!4d103.8223957!16s%2Fg%2F1ptwx6kv6!19sChIJQ7W1bYAZ2jERWFvm2WSvSHA
 https://www.google.com/maps/place/Delta+House/data=!4m7!3m6!1s0x31da19002b02abf7:0x2478c770b3a7e8d8!8m2!3d1.2910331!4d103.8253857!16s%2Fg%2F11vwvcb80f!19sChIJ96sCKwAZ2jER2Oins3DHeCQ
 https://www.google.com/maps/place/Allegiance+Insurance+Brokers+Pte.+Ltd./data=!4m7!3m6!1s0x31da1bd141f475b9:0x5907753f413b107d!8m2!3d1.2911862!4d103.8137728!16s%2Fg%2F11cm9cwnpm!19sChIJuXX0QdEb2jERfRA7QT91B1k
+https://www.google.com/maps/place/Frasers+Hospitality+Pte+Ltd/data=!4m7!3m6!1s0x31da1981595f37fd:0x8aca5dea3914b4a1!8m2!3d1.2774284!4d103.8017705!16s%2Fg%2F1tfhx2yh!19sChIJ_TdfWYEZ2jERobQUOepdyoo
