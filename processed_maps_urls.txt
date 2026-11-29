@@ -16503,3 +16503,4 @@ https://www.google.com/maps/place/Logistics+Executive/data=!4m7!3m6!1s0x31da190c
 https://www.google.com/maps/place/SHOPLINE+Singapore/data=!4m7!3m6!1s0x31da1959d162b2b5:0xea0697c097827130!8m2!3d1.2750001!4d103.79789!16s%2Fg%2F11qnb1tvc7!19sChIJtbJi0VkZ2jERMHGCl8CXBuo
 https://www.google.com/maps/place/Sim+Solutions+Pte+Ltd/data=!4m7!3m6!1s0x31da17f6201ac0bb:0x8acea09d61e16297!8m2!3d1.3360689!4d103.8819501!16s%2Fg%2F11gh4m6vvr!19sChIJu8AaIPYX2jERl2LhYZ2gzoo
 https://www.google.com/maps/place/Maple+Freight+Express+%28s%29+Pte+Ltd/data=!4m7!3m6!1s0x31da17878599fd63:0xd601e73ca5420ca8!8m2!3d1.3355977!4d103.8996388!16s%2Fg%2F12m90gh9k!19sChIJY_2ZhYcX2jERqAxCpTznAdY
+https://www.google.com/maps/place/Mapletree+Logistics+Hub/data=!4m7!3m6!1s0x31da0570a646379d:0x1c6cd7eb38ff2b57!8m2!3d1.317894!4d103.689201!16s%2Fg%2F1tdy1_0r!19sChIJnTdGpnAF2jERVyv_OOvXbBw
