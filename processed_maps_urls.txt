@@ -17826,3 +17826,4 @@ https://www.google.com/maps/place/AA/data=!4m7!3m6!1s0x31da17869393ad5b:0x980bbf
 https://www.google.com/maps/place/ENGEL+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da1786f9b60725:0x5cf82e61f1d9a8f5!8m2!3d1.3272367!4d103.87895!16s%2Fg%2F1w6r5swv!19sChIJJQe2-YYX2jER9ajZ8WEu-Fw
 https://www.google.com/maps/place/MORNING+SG+Service+Center/data=!4m7!3m6!1s0x31da17fedc80d351:0xd8222d4c5948831d!8m2!3d1.3296884!4d103.8755711!16s%2Fg%2F11rfr6d3gw!19sChIJUdOA3P4X2jERHYNIWUwtItg
 https://www.google.com/maps/place/Burkert+Singapore+Pte.+Ltd./data=!4m7!3m6!1s0x31da181df22888e3:0xe3275b8aa800cd76!8m2!3d1.3335017!4d103.8871113!16s%2Fg%2F1tjx_02d!19sChIJ44go8h0Y2jERds0AqIpbJ-M
+https://www.google.com/maps/place/Fagor+Automation/data=!4m7!3m6!1s0x31da1786eb2d1693:0x280b45197ef8db76!8m2!3d1.329672!4d103.875627!16s%2Fg%2F1td10sj8!19sChIJkxYt64YX2jERdtv4fhlFCyg
