@@ -16660,3 +16660,4 @@ https://www.google.com/maps/place/Intergraph+Process,+Power+And+Offshore+Pte+Ltd
 https://www.google.com/maps/place/Asalta+Technologies+Pte.+Ltd./data=!4m7!3m6!1s0x31da190af022f51b:0xf5459308b80c6099!8m2!3d1.310114!4d103.8630152!16s%2Fg%2F1tfg0lqt!19sChIJG_Ui8AoZ2jERmWAMuAiTRfU
 https://www.google.com/maps/place/Q+Squared+Solutions+Laboratory/data=!4m7!3m6!1s0x31da1bc776eaaaab:0x5487fb1a599f630e!8m2!3d1.2774511!4d103.7994578!16s%2Fg%2F11j2xmmtpk!19sChIJq6rqdscb2jERDmOfWRr7h1Q
 https://www.google.com/maps/place/Lexagle/data=!4m7!3m6!1s0x31da178dda400001:0xea077f1cc97678dd!8m2!3d1.3341904!4d103.885701!16s%2Fg%2F11qpkcz99f!19sChIJAQBA2o0X2jER3Xh2yRx_B-o
+https://www.google.com/maps/place/Thesis+Pte+Ltd/data=!4m7!3m6!1s0x31da1bf596f376c3:0x6b081156a231f4c8!8m2!3d1.276338!4d103.7971787!16s%2Fg%2F11rvhl_qfq!19sChIJw3bzlvUb2jERyPQxolYRCGs
