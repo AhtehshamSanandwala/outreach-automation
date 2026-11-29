@@ -16600,3 +16600,4 @@ https://www.google.com/maps/place/Teamwork+Unlocked/data=!4m7!3m6!1s0x31da1b000c
 https://www.google.com/maps/place/BMW+Performance+Motors/data=!4m7!3m6!1s0x31da1b590a4307d5:0xd6bec4c9c2e1f5cf!8m2!3d1.2900609!4d103.8074722!16s%2Fg%2F1v0lh8tm!19sChIJ1QdDClkb2jERz_XhwsnEvtY
 https://www.google.com/maps/place/The+Gym+Pod+@+Alexandra+Technopark/data=!4m7!3m6!1s0x31da1b7f666d13ed:0xd4382d0db268233e!8m2!3d1.2773931!4d103.8014932!16s%2Fg%2F11h5smszf5!19sChIJ7RNtZn8b2jERPiNosg0tONQ
 https://www.google.com/maps/place/Growth+Marketing+Studio/data=!4m7!3m6!1s0x31da1b8f995dc83d:0x68d5b2e9175fa49c!8m2!3d1.326506!4d103.812645!16s%2Fg%2F11rd9c_8nd!19sChIJPchdmY8b2jERnKRfF-my1Wg
+https://www.google.com/maps/place/OMRON+Healthcare+Service+Centre/data=!4m7!3m6!1s0x31da1bc7747ccf1d:0x507f355ed33c57fe!8m2!3d1.2773763!4d103.7996954!16s%2Fg%2F11fy4pbb7d!19sChIJHc98dMcb2jER_lc80141f1A
