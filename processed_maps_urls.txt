@@ -17812,3 +17812,4 @@ https://www.google.com/maps/place/ADOORE/data=!4m7!3m6!1s0x31da190fc96824e3:0x7f
 https://www.google.com/maps/place/H%26S+Chemicals+Co.+Ltd/data=!4m7!3m6!1s0x31da1786eb2d1693:0x615b738ae3e2879a!8m2!3d1.3298528!4d103.8754104!16s%2Fg%2F1pty3959q!19sChIJkxYt64YX2jERmofi44pzW2E
 https://www.google.com/maps/place/Singapore+Machinery+Co+Pte+Ltd/data=!4m7!3m6!1s0x31da17bcd03bee67:0xb210f2b98f53034f!8m2!3d1.3439508!4d103.8857444!16s%2Fg%2F1tdmmkrn!19sChIJZ-470LwX2jERTwNTj7nyELI
 https://www.google.com/maps/place/Mixim+Industries+S+P+A/data=!4m7!3m6!1s0x31da17867cce0cd7:0x49a8908c9eb1c643!8m2!3d1.3304242!4d103.8770257!16s%2Fg%2F1pty7rd1x!19sChIJ1wzOfIYX2jERQ8axnoyQqEk
+https://www.google.com/maps/place/Sin+Ming+Industries+Pte+Ltd/data=!4m7!3m6!1s0x31da18256a267c13:0x886914d4741b05ec!8m2!3d1.3184899!4d103.876362!16s%2Fg%2F1thp5j12!19sChIJE3wmaiUY2jER7AUbdNQUaYg
