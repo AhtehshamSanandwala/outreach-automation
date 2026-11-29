@@ -17784,3 +17784,5 @@ https://www.google.com/maps/place/New+%26+Kawakami+Architects/data=!4m7!3m6!1s0x
 https://www.google.com/maps/place/Axis+Architects+Planners/data=!4m7!3m6!1s0x31da1bb933b9cc67:0xa615060a1a87d85d!8m2!3d1.3350249!4d103.8836791!16s%2Fg%2F1ttp_mt6!19sChIJZ8y5M7kb2jERXdiHGgoGFaY
 https://www.google.com/maps/place/Couple+Abode+Pte+Ltd/data=!4m7!3m6!1s0x31da1942b8bea78d:0xd265a1ecaa5fc3fc!8m2!3d1.3334411!4d103.8917197!16s%2Fg%2F11gjm9w7mm!19sChIJjae-uEIZ2jER_MNfquyhZdI
 https://www.google.com/maps/place/YUME+ARCHITECTS/data=!4m7!3m6!1s0x31da17007239ba63:0x89bee79d9e39a117!8m2!3d1.3304823!4d103.8781974!16s%2Fg%2F11zbh1dhns!19sChIJY7o5cgAX2jERF6E5np3nvok
+https://www.google.com/maps/place/The+Mossiah/data=!4m7!3m6!1s0x31da11775a646eaf:0x124baf73ee4b51!8m2!3d1.3247645!4d103.8915885!16s%2Fg%2F11kyvjpp1k!19sChIJr25kWncR2jERUUvuc69LEgA
+https://www.google.com/maps/place/JLKC+Architect/data=!4m7!3m6!1s0x31da192aa6806a4d:0x29f6103fa942f83!8m2!3d1.3255999!4d103.8888077!16s%2Fg%2F11ld67x4x_!19sChIJTWqApioZ2jERgy-U-gNhnwI
