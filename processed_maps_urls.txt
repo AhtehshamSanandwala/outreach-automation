@@ -16955,3 +16955,4 @@ https://www.google.com/maps/place/Acclivis/data=!4m7!3m6!1s0x31da1a4f788cac73:0x
 https://www.google.com/maps/place/Titansoft+Pte+Ltd/data=!4m7!3m6!1s0x31da196b893cfce3:0xeaedf4a971e7e258!8m2!3d1.3333602!4d103.8843651!16s%2Fg%2F1hc2pnzpn!19sChIJ4_w8iWsZ2jERWOLncan07eo
 https://www.google.com/maps/place/SESAMi+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da196a8c4c8cff:0x938c19d933b259d5!8m2!3d1.3385352!4d103.8882876!16s%2Fg%2F1tg9f1q5!19sChIJ_4xMjGoZ2jER1VmyM9kZjJM
 https://www.google.com/maps/place/SystexAsia+Pte.+Ltd./data=!4m7!3m6!1s0x31da17d6882db269:0x12438dd6d58d2e76!8m2!3d1.3352949!4d103.8918953!16s%2Fg%2F1tf4bk1l!19sChIJabItiNYX2jERdi6N1daNQxI
+https://www.google.com/maps/place/LYK+Mobile+Repair+-+Tai+Seng/data=!4m7!3m6!1s0x31da17920e1f356b:0xbfac8cbdb0eb7ab1!8m2!3d1.3361877!4d103.8863883!16s%2Fg%2F11dfgwj2yk!19sChIJazUfDpIX2jERsXrrsL2MrL8
