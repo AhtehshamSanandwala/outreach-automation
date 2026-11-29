@@ -16751,3 +16751,4 @@ https://www.google.com/maps/place/Jelita+Property+Pte+Ltd/data=!4m7!3m6!1s0x31da
 https://www.google.com/maps/place/The+Anchorage/data=!4m7!3m6!1s0x31da1a3333607dcb:0x1937c6396ba4a4df!8m2!3d1.289459!4d103.8050655!16s%2Fg%2F12hsc9_zc!19sChIJy31gMzMa2jER36SkaznGNxk
 https://www.google.com/maps/place/Alexis/data=!4m7!3m6!1s0x31da1a32fcec5fef:0x6a401df0ec8fb3d3!8m2!3d1.2913174!4d103.8074006!16s%2Fg%2F11hzsw1p7b!19sChIJ71_s_DIa2jER07OP7PAdQGo
 https://www.google.com/maps/place/Alessandrea/data=!4m7!3m6!1s0x31da19806db5b543:0x7048af64d9e65b58!8m2!3d1.2904878!4d103.8223957!16s%2Fg%2F1ptwx6kv6!19sChIJQ7W1bYAZ2jERWFvm2WSvSHA
+https://www.google.com/maps/place/Delta+House/data=!4m7!3m6!1s0x31da19002b02abf7:0x2478c770b3a7e8d8!8m2!3d1.2910331!4d103.8253857!16s%2Fg%2F11vwvcb80f!19sChIJ96sCKwAZ2jER2Oins3DHeCQ
