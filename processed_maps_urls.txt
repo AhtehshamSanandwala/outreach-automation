@@ -16395,3 +16395,4 @@ https://www.google.com/maps/place/funtasyisland/data=!4m7!3m6!1s0x31da1be268ffff
 https://www.google.com/maps/place/Scimex+Precision+Engineering+Pte.+Ltd./data=!4m7!3m6!1s0x31da106b26dcc6a9:0xcfed065acce0fcaa!8m2!3d1.3362743!4d103.7531859!16s%2Fg%2F1tf13cvt!19sChIJqcbcJmsQ2jERqvzgzFoG7c8
 https://www.google.com/maps/place/LNE+Precision+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da1bd80202b9d7:0xdd44933b003e90b3!8m2!3d1.279821!4d103.821259!16s%2Fg%2F1ptzgqy_l!19sChIJ17kCAtgb2jERs5A-ADuTRN0
 https://www.google.com/maps/place/Precision+Fabricators+%28S%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1ab486f4db91:0xf70c18b6e2e681e4!8m2!3d1.3124096!4d103.7315292!16s%2Fg%2F1trqdqts!19sChIJkdv0hrQa2jER5IHm4rYYDPc
+https://www.google.com/maps/place/DHL+Supply+Chain/data=!4m7!3m6!1s0x31da1b348208fd23:0xef2ae34621807d50!8m2!3d1.2642175!4d103.8203582!16s%2Fg%2F11stngtz75!19sChIJI_0IgjQb2jERUH2AIUbjKu8
