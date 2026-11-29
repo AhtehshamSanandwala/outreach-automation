@@ -17803,3 +17803,5 @@ https://www.google.com/maps/place/Alchem+Manufacturing/data=!4m7!3m6!1s0x31da172
 https://www.google.com/maps/place/HDDoor+Pte+Ltd/data=!4m7!3m6!1s0x31da139934355fab:0xd8ebfd4baef9b005!8m2!3d1.3339459!4d103.8880088!16s%2Fg%2F11fx7f0vw1!19sChIJq181NJkT2jERBbD5rkv969g
 https://www.google.com/maps/place/Flexco+Pte+Ltd/data=!4m7!3m6!1s0x31da1368bd42b351:0xba0ce3561e9dfbee!8m2!3d1.3296884!4d103.8755711!16s%2Fg%2F11cpfw2ll5!19sChIJUbNCvWgT2jER7vudHlbjDLo
 https://www.google.com/maps/place/Telescope+Studios/data=!4m7!3m6!1s0x31da17e6883c4ec7:0x1357ce569fceed58!8m2!3d1.3280133!4d103.8703229!16s%2Fg%2F11fjdjzzq9!19sChIJx048iOYX2jERWO3On1bOVxM
+https://www.google.com/maps/place/KLS+Industries/data=!4m7!3m6!1s0x31da17867cb7608b:0x3eeb13f83c10d0e8!8m2!3d1.3304578!4d103.8770542!16s%2Fg%2F1ptz3y5dj!19sChIJi2C3fIYX2jER6NAQPPgT6z4
+https://www.google.com/maps/place/WODE+Singapore/data=!4m7!3m6!1s0x31da17e09838bf1b:0x2714abc28d30404d!8m2!3d1.329853!4d103.8767251!16s%2Fg%2F11h04md48w!19sChIJG784mOAX2jERTUAwjcKrFCc
