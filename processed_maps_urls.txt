@@ -16942,3 +16942,4 @@ https://www.google.com/maps/place/Asia+Apparel+Pte+Ltd/data=!4m7!3m6!1s0x31da178
 https://www.google.com/maps/place/Vodien+Singapore/data=!4m7!3m6!1s0x31da190af022f51b:0xacbcc9c0d93e7594!8m2!3d1.3358931!4d103.8870524!16s%2Fg%2F1whdfwfc!19sChIJG_Ui8AoZ2jERlHU-2cDJvKw
 https://www.google.com/maps/place/Retail+Asia+Publishing+Pte+Ltd+-+Tai+Seng/data=!4m7!3m6!1s0x31da17930ac58319:0x47a03cb2b402edf7!8m2!3d1.339131!4d103.888424!16s%2Fg%2F1ptvtflkt!19sChIJGYPFCpMX2jER9-0CtLI8oEc
 https://www.google.com/maps/place/Tata+Communications/data=!4m7!3m6!1s0x31da178d45f7fea7:0x52737f8cf6ad15ef!8m2!3d1.336588!4d103.888801!16s%2Fg%2F1tg32qp8!19sChIJp_73RY0X2jER7xWt9ox_c1I
+https://www.google.com/maps/place/Valiram+Singapore/data=!4m7!3m6!1s0x31da1792a2f934ff:0x80747fcd8b5ed8fd!8m2!3d1.3371997!4d103.8891417!16s%2Fg%2F1ptyrv6n7!19sChIJ_zT5opIX2jER_dhei81_dIA
