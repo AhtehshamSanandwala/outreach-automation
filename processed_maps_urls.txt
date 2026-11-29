@@ -16474,3 +16474,4 @@ https://www.google.com/maps/place/Maps+Design+Studio/data=!4m7!3m6!1s0x31da19b6d
 https://www.google.com/maps/place/Allergan+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da1bc11b63f16b:0xddd17762c294e00!8m2!3d1.2752284!4d103.798457!16s%2Fg%2F1tfhcyn1!19sChIJa_FjG8Eb2jERAE4pLHYX3Q0
 https://www.google.com/maps/place/Hilti+Singapore/data=!4m7!3m6!1s0x31da1ba93ebc12d7:0x889b52e7b9b99a40!8m2!3d1.2756512!4d103.8003462!16s%2Fg%2F1tfsqdbz!19sChIJ1xK8Pqkb2jERQJq5uedSm4g
 https://www.google.com/maps/place/Pfizer/data=!4m7!3m6!1s0x31da1a55aaaaaaab:0x9ef74f9334d2f394!8m2!3d1.2756551!4d103.8007489!16s%2Fg%2F11dxr_c065!19sChIJq6qqqlUa2jERlPPSNJNP954
+https://www.google.com/maps/place/DSM/data=!4m7!3m6!1s0x31da1bbf5f20d8c5:0x8e8f1692a6bd001f!8m2!3d1.2747929!4d103.7978089!16s%2Fg%2F11c5b06xh2!19sChIJxdggX78b2jERHwC9ppIWj44
