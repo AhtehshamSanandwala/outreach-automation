@@ -16892,3 +16892,4 @@ https://www.google.com/maps/place/Fraser+and+Neave,+Limited/data=!4m7!3m6!1s0x31
 https://www.google.com/maps/place/Cafe+ON:DO/data=!4m7!3m6!1s0x31da1b8eb6e8f3e3:0x6665f062d06d5922!8m2!3d1.2872753!4d103.8054027!16s%2Fg%2F11z607spr4!19sChIJ4_Poto4b2jERIllt0GLwZWY
 https://www.google.com/maps/place/Neua+Dental+@+Alexandra/data=!4m7!3m6!1s0x31da1bccbefbfc2f:0xaf9a82f5f1740789!8m2!3d1.2872753!4d103.8054027!16s%2Fg%2F11b86tt0zy!19sChIJL_z7vswb2jERiQd08fWCmq8
 https://www.google.com/maps/place/Town+Hall+Clinic/data=!4m7!3m6!1s0x31da1bc6d4b7edd5:0x1c38110056a9b22f!8m2!3d1.2774598!4d103.8001353!16s%2Fg%2F11cjqsx5cn!19sChIJ1e231MYb2jERL7KpVgAROBw
+https://www.google.com/maps/place/Alexander+Dental+Associates/data=!4m7!3m6!1s0x31da19dd8933d03b:0x9a2c1c195ad5425a!8m2!3d1.3045755!4d103.8340344!16s%2Fg%2F1ptwgzcmw!19sChIJO9Azid0Z2jERWkLVWhkcLJo
