@@ -17515,3 +17515,4 @@ https://www.google.com/maps/place/Prism+Creative+Designs/data=!4m7!3m6!1s0x31da1
 https://www.google.com/maps/place/Norton+Engineering+Services/data=!4m7!3m6!1s0x31da1785f0e42f01:0x23945be328f1162e!8m2!3d1.331732!4d103.879124!16s%2Fg%2F1ptxg7z91!19sChIJAS_k8IUX2jERLhbxKONblCM
 https://www.google.com/maps/place/NodesPay+Tekh+Pte+Ltd+%28now+part+of+J+Lim+Piling%29/data=!4m7!3m6!1s0x31da17c72c2ce06b:0xcbc65658785bf6e5!8m2!3d1.3299763!4d103.8759314!16s%2Fg%2F11t9svj2g3!19sChIJa-AsLMcX2jER5fZbeFhWxss
 https://www.google.com/maps/place/ASZ+Technologies/data=!4m7!3m6!1s0x31da179910b387e9:0x38d40f3ba76e9442!8m2!3d1.3291749!4d103.8736983!16s%2Fg%2F11zylvc_bk!19sChIJ6YezEJkX2jERQpRupzsP1Dg
+https://www.google.com/maps/place/Signbox+Microsystems+Pte+Ltd/data=!4m7!3m6!1s0x31da1781326cb577:0xe22978f57014419e!8m2!3d1.3291766!4d103.8734069!16s%2Fg%2F1ptwrn_jc!19sChIJd7VsMoEX2jERnkEUcPV4KeI
