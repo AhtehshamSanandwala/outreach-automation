@@ -17820,3 +17820,5 @@ https://www.google.com/maps/place/Watson+E+P+Industries+Pte+Ltd/data=!4m7!3m6!1s
 https://www.google.com/maps/place/Yamazaki+Mazak+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da0588a7576463:0x79784db922a1f71b!8m2!3d1.3238272!4d103.6726176!16s%2Fg%2F1v_v_x0j!19sChIJY2RXp4gF2jERG_ehIrlNeHk
 https://www.google.com/maps/place/PIE+Manufacturing+Pte+Ltd/data=!4m7!3m6!1s0x31da1767155d9393:0x4fa5ce4cee58a7f5!8m2!3d1.3522622!4d103.8911279!16s%2Fg%2F11y0z9mtfp!19sChIJk5NdFWcX2jER9adY7kzOpU8
 https://www.google.com/maps/place/Pacific+Spring+Manufacturing/data=!4m7!3m6!1s0x31da178614f0f855:0x9415fe49757a5ef3!8m2!3d1.3297373!4d103.8783884!16s%2Fg%2F1tfqyyg2!19sChIJVfjwFIYX2jER8156dUn-FZQ
+https://www.google.com/maps/place/Advance+Healthcare+Pte+Ltd/data=!4m7!3m6!1s0x31da17869393ad5b:0xe6dcbfdec0f2b6d2!8m2!3d1.3299929!4d103.8759387!16s%2Fg%2F1ptvsmbpg!19sChIJW62Tk4YX2jER0rbywN6_3OY
+https://www.google.com/maps/place/Quick+Werkz/data=!4m7!3m6!1s0x31da176ed25ad311:0x2c9571b4414b51a0!8m2!3d1.3303822!4d103.8768465!16s%2Fg%2F11vz3rvvzt!19sChIJEdNa0m4X2jERoFFLQbRxlSw
