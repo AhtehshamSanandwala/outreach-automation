@@ -16451,3 +16451,4 @@ https://www.google.com/maps/place/Synthesize+Labs+Pte+Ltd/data=!4m7!3m6!1s0xa834
 https://www.google.com/maps/place/Amadeus+GDS+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da19b06386bbe1:0x148d7983ae87cf92!8m2!3d1.2748303!4d103.7997775!16s%2Fg%2F1tfmkxkd!19sChIJ4buGY7AZ2jERks-HroN5jRQ
 https://www.google.com/maps/place/Mapletree+Facilities+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da1bc1c1bb8d11:0xc3245d3a364ff632!8m2!3d1.2736761!4d103.8015216!16s%2Fg%2F1tfz7q3r!19sChIJEY27wcEb2jERMvZPNjpdJMM
 https://www.google.com/maps/place/Cybersecurity+Technologies+Pte+Ltd/data=!4m7!3m6!1s0x31da106d0b41518b:0xfeee27f41d30ac8e!8m2!3d1.3376732!4d103.7546974!16s%2Fg%2F1ptvxsq6p!19sChIJi1FBC20Q2jERjqwwHfQn7v4
+https://www.google.com/maps/place/Micrologic+Solutions/data=!4m7!3m6!1s0x31da17705e6e923f:0x31f82a8ffb9fa3cb!8m2!3d1.3252858!4d103.8915532!16s%2Fg%2F11c6pnk180!19sChIJP5JuXnAX2jERy6Of-48q-DE
