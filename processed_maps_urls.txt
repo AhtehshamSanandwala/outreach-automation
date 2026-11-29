@@ -17458,3 +17458,5 @@ https://www.google.com/maps/place/Gong+Yuan+Ma+La+Tang+@+18+Tai+Seng/data=!4m7!3
 https://www.google.com/maps/place/Queen%27s+Coffee+Pte+Ltd/data=!4m7!3m6!1s0x31da178d1518fd89:0xb0f22ca7a8db6ee8!8m2!3d1.3345385!4d103.8896025!16s%2Fg%2F11dym8mhx4!19sChIJif0YFY0X2jER6G7bqKcs8rA
 https://www.google.com/maps/place/Chee+Seng+Oil+Factory+Pte+Ltd/data=!4m7!3m6!1s0x31da17c89e7b604f:0x17f8f9b65d0f058c!8m2!3d1.4559177!4d103.8043968!16s%2Fg%2F1tkdzgq_!19sChIJT2B7nsgX2jERjAUPXbb5-Bc
 https://www.google.com/maps/place/CS+Fresh+Great+World/data=!4m7!3m6!1s0x31da19835f9379bb:0x7411f34d396d2a2c!8m2!3d1.2942052!4d103.8319203!16s%2Fg%2F1v41xzdl!19sChIJu3mTX4MZ2jERLCptOU3zEXQ
+https://www.google.com/maps/place/Salvation+army/data=!4m7!3m6!1s0x31da17004fec2f21:0xf95e3df828c786e2!8m2!3d1.3358756!4d103.8877164!16s%2Fg%2F11x5kl4qcv!19sChIJIS_sTwAX2jER4obHKPg9Xvk
+https://www.google.com/maps/place/Danish+Breweries+Pte+Ltd/data=!4m7!3m6!1s0x31da179acbde8aa9:0x6fc850107b28b401!8m2!3d1.337702!4d103.894895!16s%2Fg%2F11j2rlc39g!19sChIJqYrey5oX2jERAbQoexBQyG8
