@@ -17675,3 +17675,4 @@ https://www.google.com/maps/place/Target+Home+Pte+Ltd/data=!4m7!3m6!1s0x31da1786
 https://www.google.com/maps/place/TS+Corporation+Pte+Ltd/data=!4m7!3m6!1s0x31da1786c3047cf7:0xfe77216ad6fcff1d!8m2!3d1.3295952!4d103.8751863!16s%2Fg%2F11h7s4f1v_!19sChIJ93wEw4YX2jERHf_81mohd_4
 https://www.google.com/maps/place/JVA+Venture+Pte+Ltd/data=!4m7!3m6!1s0x31da173e9d564555:0x96467aed58c91fbd!8m2!3d1.3281681!4d103.8789744!16s%2Fg%2F1pt_bzwnl!19sChIJVUVWnT4X2jERvR_JWO16RpY
 https://www.google.com/maps/place/Weston+Vision+Realty+Pte+Ltd/data=!4m7!3m6!1s0x31da1bcd96f7084f:0xc08ba42fa93dcbb9!8m2!3d1.3324304!4d103.8822598!16s%2Fg%2F11h7s48qvm!19sChIJTwj3ls0b2jERucs9qS-ki8A
+https://www.google.com/maps/place/Internio+Design+%28East+Showroom%29/data=!4m7!3m6!1s0x31da1703bb2f10af:0x20f247659eba3246!8m2!3d1.3299764!4d103.8759315!16s%2Fg%2F11spvtv95w!19sChIJrxAvuwMX2jERRjK6nmVH8iA
