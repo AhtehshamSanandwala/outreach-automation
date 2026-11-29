@@ -16591,3 +16591,5 @@ https://www.google.com/maps/place/mTower/data=!4m7!3m6!1s0x31da1b60865e3ecb:0x28
 https://www.google.com/maps/place/Alnico+-+Fractional+CMO+Singapore/data=!4m7!3m6!1s0x31da19d421008fa9:0x4f11766efba1786d!8m2!3d1.3191645!4d103.8925348!16s%2Fg%2F11wp38765g!19sChIJqY8AIdQZ2jERbXih-252EU8
 https://www.google.com/maps/place/Elysa/data=!4m7!3m6!1s0x31da190e7744ea37:0x28ac8f2109ce9a9b!8m2!3d1.2864334!4d103.84914!16s%2Fg%2F11cn67j054!19sChIJN-pEdw4Z2jERm5rOCSGPrCg
 https://www.google.com/maps/place/e-Alchemists+-+AI+Visibility+Agency/data=!4m7!3m6!1s0x31da190bff96b13f:0xf3d0466636477546!8m2!3d1.285184!4d103.8488954!16s%2Fg%2F119wx2wz4!19sChIJP7GW_wsZ2jERRnVHNmZG0PM
+https://www.google.com/maps/place/Air-Studios/data=!4m7!3m6!1s0x31da1981ba7bf3d7:0x8a7f49224ab5c749!8m2!3d1.2910264!4d103.8253564!16s%2Fg%2F1ptypm39m!19sChIJ1_N7uoEZ2jERSce1SiJJf4o
+https://www.google.com/maps/place/SME+Centre@SMF/data=!4m7!3m6!1s0x31da197d8071940f:0x7eb857c8a5c562d2!8m2!3d1.2777047!4d103.8008548!16s%2Fg%2F11bw14_7md!19sChIJD5RxgH0Z2jER0mLFpchXuH4
