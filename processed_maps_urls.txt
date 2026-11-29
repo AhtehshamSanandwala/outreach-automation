@@ -16987,3 +16987,4 @@ https://www.google.com/maps/place/Cloudfx+Pte+Ltd/data=!4m7!3m6!1s0x31da199dd46f
 https://www.google.com/maps/place/STT+Singapore+5/data=!4m7!3m6!1s0x31da178d5ec973b1:0x41d959cb64143e39!8m2!3d1.335344!4d103.8902246!16s%2Fg%2F11f00m0fs1!19sChIJsXPJXo0X2jEROT4UZMtZ2UE
 https://www.google.com/maps/place/Resolvo+Systems+Pte+Ltd/data=!4m7!3m6!1s0x31da170442159213:0x70fd8a1f69fb3d12!8m2!3d1.3363827!4d103.8871603!16s%2Fg%2F11qrd4hvrt!19sChIJE5IVQgQX2jEREj37aR-K_XA
 https://www.google.com/maps/place/Assure+IT/data=!4m7!3m6!1s0x31da19b396b3974f:0x163fbf525e5c9468!8m2!3d1.3282421!4d103.8731232!16s%2Fg%2F11bytv_zgg!19sChIJT5ezlrMZ2jERaJRcXlK_PxY
+https://www.google.com/maps/place/Infotect+Security+Pte+Ltd/data=!4m7!3m6!1s0x31da17c73371e699:0xb2a2cbc93b6f4418!8m2!3d1.3363827!4d103.8871603!16s%2Fg%2F11qqsnmhd5!19sChIJmeZxM8cX2jERGERvO8nLorI
