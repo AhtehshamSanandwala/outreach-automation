@@ -16507,3 +16507,4 @@ https://www.google.com/maps/place/Mapletree+Logistics+Hub/data=!4m7!3m6!1s0x31da
 https://www.google.com/maps/place/MAP+Supply+Chain+Soutions+Pvt+Ltd/data=!4m7!3m6!1s0xa74ad4151ba2cbcd:0x47a91faf73c86304!8m2!3d31.4911049!4d74.3153619!16s%2Fg%2F11vwnz260n!19sChIJzcuiGxXUSqcRBGPIc68fqUc
 https://www.google.com/maps/place/Rocktree+Logistics+Pte+Ltd/data=!4m7!3m6!1s0x31da190c163f3e5b:0x8310046dba22f28b!8m2!3d1.283276!4d103.849632!16s%2Fg%2F11c6tt56y4!19sChIJWz4_FgwZ2jERi_Iium0EEIM
 https://www.google.com/maps/place/YCH+ChemPark/data=!4m7!3m6!1s0x31da057e78dd627d:0x530f77aa7d7fd4ec!8m2!3d1.3251701!4d103.6885981!16s%2Fg%2F1tgwk5xl!19sChIJfWLdeH4F2jER7NR_fap3D1M
+https://www.google.com/maps/place/Intermoor/data=!4m7!3m6!1s0x31da3c45f5d62e9d:0xa85526cfa51f9e1a!8m2!3d1.3218295!4d103.8753103!16s%2Fg%2F1tf9_j29!19sChIJnS7W9UU82jERGp4fpc8mVag
