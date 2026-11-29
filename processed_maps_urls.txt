@@ -17568,3 +17568,4 @@ https://www.google.com/maps/place/Rekuda+Pte+Ltd/data=!4m7!3m6!1s0x31da173c219e1
 https://www.google.com/maps/place/MAVR+Lab+Pte+Ltd/data=!4m7!3m6!1s0x31da171d2d6b3653:0x96ef8f6eb741b764!8m2!3d1.328866!4d103.8792847!16s%2Fg%2F11q26rwcx6!19sChIJUzZrLR0X2jERZLdBt26P75Y
 https://www.google.com/maps/place/Stolz+Engineering+%28Singapore%29+Pte.+Ltd./data=!4m7!3m6!1s0x31da178e2cb3b85b:0xbd4e19436f026213!8m2!3d1.3277975!4d103.8747734!16s%2Fg%2F11f01411vt!19sChIJW7izLI4X2jERE2ICb0MZTr0
 https://www.google.com/maps/place/CXC+Data+%28BPO,+Contact+Centre,+Helpdesk,+Software+Development%29/data=!4m7!3m6!1s0xa4c95b28ff91803d:0xbd87225b9ebc0bea!8m2!3d1.3290682!4d103.8926521!16s%2Fg%2F11ld8f4qz9!19sChIJPYCR_yhbyaQR6gu8nlsih70
+https://www.google.com/maps/place/Intrinix+Networks+Pte+Ltd/data=!4m7!3m6!1s0x31da1a549609f711:0x22bfeead47a81f66!8m2!3d1.3358415!4d103.8851735!16s%2Fg%2F1thk67v0!19sChIJEfcJllQa2jERZh-oR63uvyI
