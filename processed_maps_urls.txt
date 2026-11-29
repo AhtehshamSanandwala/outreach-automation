@@ -16478,3 +16478,4 @@ https://www.google.com/maps/place/DSM/data=!4m7!3m6!1s0x31da1bbf5f20d8c5:0x8e8f1
 https://www.google.com/maps/place/Mapletree+Hi-Tech+Park+@+Kallang+Way/data=!4m7!3m6!1s0x31da19d25819f5eb:0xe6f3f08d916abdf!8m2!3d1.3218295!4d103.8753103!16s%2Fg%2F11sjzhj73q!19sChIJ6_UZWNIZ2jER36sW2Qg_bw4
 https://www.google.com/maps/place/Nike+Office/data=!4m7!3m6!1s0x31da1bbf5f20d8c5:0x16eeb755a23c1259!8m2!3d1.27486!4d103.797787!16s%2Fg%2F11b620z0hx!19sChIJxdggX78b2jERWRI8olW37hY
 https://www.google.com/maps/place/Mapletree+Ubi/data=!4m7!3m6!1s0x31da17f51eff90f3:0x122d53864df2d8b5!8m2!3d1.328984!4d103.8934611!16s%2Fg%2F11gy0lf8l3!19sChIJ85D_HvUX2jERtdjyTYZTLRI
+https://www.google.com/maps/place/Ricoh+Asia+Pacific+Pte+Ltd/data=!4m7!3m6!1s0x31da19979126792f:0x48863c238d796803!8m2!3d1.2750524!4d103.7989175!16s%2Fg%2F11bxd7n8_p!19sChIJL3kmkZcZ2jERA2h5jSM8hkg
