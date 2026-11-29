@@ -17673,3 +17673,4 @@ https://www.google.com/maps/place/31+Tannery+Lane/data=!4m7!3m6!1s0x31da172d6920
 https://www.google.com/maps/place/Kallang+Basin+Industrial+Estate/data=!4m7!3m6!1s0x31da182e9b7ea475:0xcda749cedb8cb2d2!8m2!3d1.3201014!4d103.8742438!16s%2Fg%2F12hkbxm92!19sChIJdaR-my4Y2jER0rKM285Jp80
 https://www.google.com/maps/place/Target+Home+Pte+Ltd/data=!4m7!3m6!1s0x31da17869393ad5b:0x596582def3b15f20!8m2!3d1.3299929!4d103.8759387!16s%2Fg%2F1pt_1pm_5!19sChIJW62Tk4YX2jERIF-x896CZVk
 https://www.google.com/maps/place/TS+Corporation+Pte+Ltd/data=!4m7!3m6!1s0x31da1786c3047cf7:0xfe77216ad6fcff1d!8m2!3d1.3295952!4d103.8751863!16s%2Fg%2F11h7s4f1v_!19sChIJ93wEw4YX2jERHf_81mohd_4
+https://www.google.com/maps/place/JVA+Venture+Pte+Ltd/data=!4m7!3m6!1s0x31da173e9d564555:0x96467aed58c91fbd!8m2!3d1.3281681!4d103.8789744!16s%2Fg%2F1pt_bzwnl!19sChIJVUVWnT4X2jERvR_JWO16RpY
