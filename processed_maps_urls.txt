@@ -17135,3 +17135,4 @@ https://www.google.com/maps/place/Seager+Inc.+Pte+Ltd/data=!4m7!3m6!1s0x31da1792
 https://www.google.com/maps/place/J.+P.+Electronics+Pte.+Ltd./data=!4m7!3m6!1s0x31da178da915d19f:0x4db43a9332ef2062!8m2!3d1.3387725!4d103.8879028!16s%2Fg%2F1tjs_fw_!19sChIJn9EVqY0X2jERYiDvMpM6tE0
 https://www.google.com/maps/place/Firestone+Bakery+@+Upper+Paya+Lebar/data=!4m7!3m6!1s0x31da1722b02f2465:0xd3046bc1ff25d2df!8m2!3d1.3395459!4d103.885569!16s%2Fg%2F11fqtzp4dj!19sChIJZSQvsCIX2jER39Il_8FrBNM
 https://www.google.com/maps/place/Semiconductor+Technologies+%26+Instruments+Pte+Ltd/data=!4m7!3m6!1s0x31da19cb16cdc017:0x34b210c696c844d5!8m2!3d1.3106993!4d103.8656597!16s%2Fg%2F1tfhcyl6!19sChIJF8DNFssZ2jER1UTIlsYQsjQ
+https://www.google.com/maps/place/PEGASUS+SEWING+MACHINE+PTE+LTD/data=!4m7!3m6!1s0x31da179104903521:0x83190e4e372f656a!8m2!3d1.3342745!4d103.8898857!16s%2Fg%2F1tdjnnqd!19sChIJITWQBJEX2jERamUvN04OGYM
