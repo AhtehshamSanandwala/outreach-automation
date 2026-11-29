@@ -17354,3 +17354,5 @@ https://www.google.com/maps/place/E+%26+M+Technology+Pte+Ltd/data=!4m7!3m6!1s0x3
 https://www.google.com/maps/place/STK+M%26E+ENGINEERING+SERVICES+PTE.+LTD./data=!4m7!3m6!1s0x423980df0121a3bf:0x9f9396287f7916ac!8m2!3d1.304213!4d103.850834!16s%2Fg%2F11mt2wny47!19sChIJv6MhAd-AOUIRrBZ5fyiWk58
 https://www.google.com/maps/place/WTC+M+%26+E+Pte+Ltd/data=!4m7!3m6!1s0x31da1792138714c3:0x61933bed230cee1a!8m2!3d1.336474!4d103.8866!16s%2Fg%2F1tgpvq67!19sChIJwxSHE5IX2jERGu4MI-07k2E
 https://www.google.com/maps/place/S.M.E.+Electrical+Co.+%28Pte.%29+Ltd./data=!4m7!3m6!1s0x31da181b8fd63121:0xe83d5d16338a2baf!8m2!3d1.3443538!4d103.8865095!16s%2Fg%2F11c1wrffqf!19sChIJITHWjxsY2jERryuKMxZdPeg
+https://www.google.com/maps/place/TEXAS+M%26E+ENGINEERING/data=!4m7!3m6!1s0x31da15c8a1048703:0x7125e0f32d7a2f2a!8m2!3d1.4505198!4d103.8320298!16s%2Fg%2F11yhsttcrj!19sChIJA4cEocgV2jERKi96LfPgJXE
+https://www.google.com/maps/place/A%26R+-+A%26A,+M%26E,+Renovation,+Aluminium,+Metal+%26+Stainless+Steel+Works/data=!4m7!3m6!1s0x31da175c04717999:0xdb03b02f86b56049!8m2!3d1.3773227!4d103.870697!16s%2Fg%2F11f7h3pvm4!19sChIJmXlxBFwX2jERSWC1hi-wA9s
