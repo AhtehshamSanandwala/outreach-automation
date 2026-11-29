@@ -16887,3 +16887,4 @@ https://www.google.com/maps/place/CPL+Ventures+Pte+Ltd/data=!4m7!3m6!1s0x31da1bc
 https://www.google.com/maps/place/CPL+Boon+Lay+Pte+Ltd/data=!4m7!3m6!1s0x31da1bc77376b8a9:0xefbca462fa2e989!8m2!3d1.277291!4d103.799729!16s%2Fg%2F1ptxg323s!19sChIJqbh2c8cb2jERiemiL0bK-w4
 https://www.google.com/maps/place/AJINOMOTO+%28SINGAPORE%29+PTE+LTD/data=!4m7!3m6!1s0x31da1bc11b63f16b:0xbb143416fb6b25b6!8m2!3d1.2736761!4d103.8015216!16s%2Fg%2F1tcwnnp5!19sChIJa_FjG8Eb2jERtiVr-xY0FLs
 https://www.google.com/maps/place/FoodBarn+Alexandra/data=!4m7!3m6!1s0x31da1bc7a918f9e9:0x8a6dd44aa461ab54!8m2!3d1.2770751!4d103.7998223!16s%2Fg%2F1ptzjfl1q!19sChIJ6fkYqccb2jERVKthpErUbYo
+https://www.google.com/maps/place/SATS+Food+Services+Pte.+Ltd.+Alexandra+Road/data=!4m7!3m6!1s0x31da1bca56bd18f3:0xb1e2803880717b52!8m2!3d1.2866255!4d103.8011548!16s%2Fg%2F11f5q92scm!19sChIJ8xi9Vsob2jERUntxgDiA4rE
