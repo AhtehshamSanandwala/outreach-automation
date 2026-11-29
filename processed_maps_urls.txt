@@ -16644,3 +16644,4 @@ https://www.google.com/maps/place/Anacle+Systems+Ltd/data=!4m7!3m6!1s0x31da100a8
 https://www.google.com/maps/place/Jensen+Asia+Pte+Ltd/data=!4m7!3m6!1s0x31da1bd20abf4be5:0xa8b470376139a04f!8m2!3d1.2771932!4d103.8000727!16s%2Fg%2F1tdyygmd!19sChIJ5Uu_CtIb2jERT6A5YTdwtKg
 https://www.google.com/maps/place/Sunpro+Inno+Apps+Pte+Ltd/data=!4m7!3m6!1s0x31da181867073899:0xb371604a79a110d7!8m2!3d1.3372562!4d103.9028896!16s%2Fg%2F11fzf04nbl!19sChIJmTgHZxgY2jER1xCheUpgcbM
 https://www.google.com/maps/place/Advanced+Synergic+Pte+Ltd/data=!4m7!3m6!1s0x31da1bb89ed02c45:0x51bee0d141148e72!8m2!3d1.2765815!4d103.7982747!16s%2Fg%2F1ptyhn21z!19sChIJRSzQnrgb2jERco4UQdHgvlE
+https://www.google.com/maps/place/ATE+-+Advanced+Technology+Enterprise+Pte+Ltd/data=!4m7!3m6!1s0x31da17e4d57fe397:0xe29363162a5ffeb7!8m2!3d1.335449!4d103.9055003!16s%2Fg%2F1v3hxh9j!19sChIJl-N_1eQX2jERt_5fKhZjk-I
