@@ -17487,3 +17487,4 @@ https://www.google.com/maps/place/Boxdetail/data=!4m7!3m6!1s0x31da17868918d3d9:0
 https://www.google.com/maps/place/Betime+Building/data=!4m7!3m6!1s0x31da17869393ad5b:0xf6749b4bcfd7a149!8m2!3d1.3299764!4d103.8759305!16s%2Fg%2F1pt_9wsnr!19sChIJW62Tk4YX2jERSaHXz0ubdPY
 https://www.google.com/maps/place/SportyGo/data=!4m7!3m6!1s0x31da1914346e0b89:0x6837477a074a8940!8m2!3d1.3300043!4d103.8759435!16s%2Fg%2F11fsmd14wp!19sChIJiQtuNBQZ2jERQIlKB3pHN2g
 https://www.google.com/maps/place/Landmark+Print+Pte+Ltd/data=!4m7!3m6!1s0x31da13ebbef2a869:0xe006b108ecfd9a!8m2!3d1.3348354!4d103.9652111!16s%2Fg%2F11k9cghyz5!19sChIJaajyvusT2jERmv3sCLEG4AA
+https://www.google.com/maps/place/Astrix+Visual/data=!4m7!3m6!1s0x31da17397d20eb2b:0x40de374555c0974c!8m2!3d1.3278892!4d103.8729097!16s%2Fg%2F11z0j47g79!19sChIJK-sgfTkX2jERTJfAVUU33kA
