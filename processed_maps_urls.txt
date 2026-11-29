@@ -16380,3 +16380,4 @@ https://www.google.com/maps/place/Aurhome/data=!4m7!3m6!1s0x31da170260d21feb:0x6
 https://www.google.com/maps/place/The+Reef+at+King%27s+Dock/data=!4m7!3m6!1s0x31da1be0473a519b:0xfaa065e9ab139f4f!8m2!3d1.265246!4d103.8171953!16s%2Fg%2F11qn6rb8sh!19sChIJm1E6R-Ab2jERT58Tq-lloPo
 https://www.google.com/maps/place/Keppel+Infrastructure+Fund+Management+Pte+Ltd/data=!4m7!3m6!1s0x31da1bb915c5f051:0x75aa6667a8e7ab59!8m2!3d1.2648222!4d103.8182322!16s%2Fg%2F1ptxgln6j!19sChIJUfDFFbkb2jERWavnqGdmqnU
 https://www.google.com/maps/place/Mount+Faber+Lodge/data=!4m7!3m6!1s0x31da195e5482481b:0x96991ae2f59a2409!8m2!3d1.2692182!4d103.8246029!16s%2Fg%2F1pty6n945!19sChIJG0iCVF4Z2jERCSSa9eIamZY
+https://www.google.com/maps/place/Keppel+DC+REIT+Management+Pte.+Ltd./data=!4m7!3m6!1s0x31da190c91787835:0x1fb3d9b020a4a4b4!8m2!3d1.2649081!4d103.8182644!16s%2Fg%2F11b7c58hf7!19sChIJNXh4kQwZ2jERtKSkILDZsx8
