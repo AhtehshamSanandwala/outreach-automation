@@ -17750,3 +17750,4 @@ https://www.google.com/maps/place/Skylane/data=!4m7!3m6!1s0x31da1827e1a6f8a5:0x5
 https://www.google.com/maps/place/Bumisinga+Construction+Pte.+Ltd./data=!4m7!3m6!1s0x31da1311862ebc0d:0x62ae9924ec0ff4f8!8m2!3d1.3299764!4d103.8759315!16s%2Fg%2F11h51k45sc!19sChIJDbwuhhET2jER-PQP7CSZrmI
 https://www.google.com/maps/place/Coza+International+Pte+Ltd/data=!4m7!3m6!1s0x31da17862f927593:0x521dbdc1a23bdc58!8m2!3d1.3292335!4d103.8790129!16s%2Fg%2F1hdzv9qkw!19sChIJk3WSL4YX2jERWNw7osG9HVI
 https://www.google.com/maps/place/Macgyver+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da17718a26d6d1:0xe72f408777ff6a87!8m2!3d1.3297944!4d103.8766113!16s%2Fg%2F1tlvm19j!19sChIJ0dYminEX2jERh2r_d4dAL-c
+https://www.google.com/maps/place/Avance+Academy+%28Singapore%29/data=!4m7!3m6!1s0x31da17b6fec5a1f9:0xd44110f9b5d08315!8m2!3d1.32963!4d103.8756669!16s%2Fg%2F11sr88fc4p!19sChIJ-aHF_rYX2jERFYPQtfkQQdQ
