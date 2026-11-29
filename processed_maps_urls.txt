@@ -17758,3 +17758,4 @@ https://www.google.com/maps/place/YJP+Surveyors/data=!4m7!3m6!1s0x31da1787160768
 https://www.google.com/maps/place/OHMZ+and+Associates/data=!4m7!3m6!1s0x31da1791e8400001:0x813d07fb1c4115b2!8m2!3d1.3363403!4d103.8840416!16s%2Fg%2F11h4djh_lw!19sChIJAQBA6JEX2jERshVBHPsHPYE
 https://www.google.com/maps/place/MICA+Technology+Pte.+Ltd./data=!4m7!3m6!1s0x31da17ee32c74111:0xd90c89704636a68d!8m2!3d1.328613!4d103.8767001!16s%2Fg%2F1pty5594x!19sChIJEUHHMu4X2jERjaY2RnCJDNk
 https://www.google.com/maps/place/Sun+Dynamic+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da176b689fd70f:0x356ad0e2131ed65b!8m2!3d1.3266706!4d103.875488!16s%2Fg%2F11v5fb_s05!19sChIJD9efaGsX2jERW9YeE-LQajU
+https://www.google.com/maps/place/Singapore+Quality+Institute/data=!4m7!3m6!1s0x31da1a8d63ea7c69:0x924201c3cf9441f0!8m2!3d1.3316833!4d103.87933!16s%2Fg%2F11bwqg5z4h!19sChIJaXzqY40a2jER8EGUz8MBQpI
