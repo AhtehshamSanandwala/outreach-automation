@@ -16420,3 +16420,5 @@ https://www.google.com/maps/place/Best+World+International+Limited/data=!4m7!3m6
 https://www.google.com/maps/place/Allmaster+Pte+Ltd/data=!4m7!3m6!1s0x31da3d273f5f1283:0xb8db06fdc9fdef39!8m2!3d1.3844337!4d103.9718494!16s%2Fg%2F11rzpp4w48!19sChIJgxJfPyc92jEROe_9yf0G27g
 https://www.google.com/maps/place/BidMatrix/data=!4m7!3m6!1s0x31da1904daefac6b:0x89b4a5473360ec63!8m2!3d1.2792289!4d103.8487538!16s%2Fg%2F11t7jypvf2!19sChIJa6zv2gQZ2jERY-xgM0eltIk
 https://www.google.com/maps/place/IGG+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da1bf4e4721cbf:0x87a6b129bf6f7a2a!8m2!3d1.2751353!4d103.7985968!16s%2Fg%2F11ghs45yps!19sChIJvxxy5PQb2jERKnpvvymxpoc
+https://www.google.com/maps/place/Supreme+Parents+%28Bizvents+Pte+Ltd%29/data=!4m7!3m6!1s0x31da3cd793ffffff:0xcc5ff6db730dffa5!8m2!3d1.3371382!4d103.8613001!16s%2Fg%2F11fmwv9_4j!19sChIJ____k9c82jERpf8Nc9v2X8w
+https://www.google.com/maps/place/Hitachi+Asia+Ltd./data=!4m7!3m6!1s0x31da3d0dba4af2bb:0x43e763be8fb86b8c!8m2!3d1.2750524!4d103.7989175!16s%2Fg%2F1tfsqddh!19sChIJu_JKug092jERjGu4j75j50M
