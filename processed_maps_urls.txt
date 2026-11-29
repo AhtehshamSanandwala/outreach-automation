@@ -16972,3 +16972,5 @@ https://www.google.com/maps/place/Smart+Living+Gallery+Flagship/data=!4m7!3m6!1s
 https://www.google.com/maps/place/Digital+Reality+Pte+Ltd/data=!4m7!3m6!1s0x31da1912d4e4b5df:0xa3d43b99ed6fafbc!8m2!3d1.3264632!4d103.896365!16s%2Fg%2F1tf67l2j!19sChIJ37Xk1BIZ2jERvK9v7Zk71KM
 https://www.google.com/maps/place/SOLIDWORKS+Singapore+-+SEACAD+Technologies+Pte+Ltd/data=!4m7!3m6!1s0x31da106d80fbc921:0x242423a324ff3ea3!8m2!3d1.3282443!4d103.8731181!16s%2Fg%2F1td9smcb!19sChIJIcn7gG0Q2jERoz7_JKMjJCQ
 https://www.google.com/maps/place/Siege+Advanced+Manufacturing/data=!4m7!3m6!1s0x31da146d784f95df:0x67804b5f010f89c!8m2!3d1.3762866!4d103.8653773!16s%2Fg%2F11dx9h70d_!19sChIJ35VPeG0U2jERnPgQ8LUEeAY
+https://www.google.com/maps/place/vCargo+Cloud+Pte+Ltd/data=!4m7!3m6!1s0x31da1bac5813fc3b:0xb70c6a6fe096590!8m2!3d1.3377396!4d103.889064!16s%2Fg%2F12ml2yq8t!19sChIJO_wTWKwb2jERkGUJ_qbGcAs
+https://www.google.com/maps/place/Cloudassist+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da1818603fe7d5:0x325db7af316ad387!8m2!3d1.3166453!4d103.8926958!16s%2Fg%2F11fm4x_bc1!19sChIJ1ec_YBgY2jERh9NqMa-3XTI
