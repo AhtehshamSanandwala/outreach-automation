@@ -17696,3 +17696,4 @@ https://www.google.com/maps/place/Singapore+Property/data=!4m7!3m6!1s0x2115c4ae7
 https://www.google.com/maps/place/SRS+ENGINEERING+SERVICES+PTE+LTD/data=!4m7!3m6!1s0x4aed2143fe68a36d:0x1f0f175e45d992fc!8m2!3d1.3250967!4d103.8789083!16s%2Fg%2F11npf2cw3c!19sChIJbaNo_kMh7UoR_JLZRV4XDx8
 https://www.google.com/maps/place/I.EM+Engineering+Consultant/data=!4m7!3m6!1s0x31da17b130748d57:0xee26bbf9ae05f54c!8m2!3d1.3577976!4d103.8845426!16s%2Fg%2F11b5pj97fw!19sChIJV410MLEX2jERTPUFrvm7Ju4
 https://www.google.com/maps/place/UK+Cool+Pte+Ltd/data=!4m7!3m6!1s0x31da17e3b16a5d9b:0x47d25c338a4d98ee!8m2!3d1.3335017!4d103.8871113!16s%2Fg%2F11b_021zwp!19sChIJm11qseMX2jER7phNijNc0kc
+https://www.google.com/maps/place/KMK+ENGINEERING+%26+CONSTRUCTION+PTE+LTD/data=!4m7!3m6!1s0x31da17fbc1364583:0x45f006dab3f8a026!8m2!3d1.3296083!4d103.8783009!16s%2Fg%2F11rq1__y5k!19sChIJg0U2wfsX2jERJqD4s9oG8EU
