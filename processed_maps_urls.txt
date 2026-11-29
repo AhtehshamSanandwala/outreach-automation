@@ -16586,3 +16586,4 @@ https://www.google.com/maps/place/Webbo/data=!4m7!3m6!1s0x31da17cffacd30f3:0x1dd
 https://www.google.com/maps/place/Omron+Healthcare+Singapore+Pte+Ltd+-+Asia+Pacific+Regional+Office/data=!4m7!3m6!1s0x31da1bc776c6c82f:0x488c2803976ebc63!8m2!3d1.2777047!4d103.8008548!16s%2Fg%2F1tftz20h!19sChIJL8jGdscb2jERY7xulwMojEg
 https://www.google.com/maps/place/Hikvision+Singapore+Pte.+Ltd./data=!4m7!3m6!1s0x31da1725f6ca5b59:0x9e5b97b2c15183d0!8m2!3d1.277416!4d103.7994388!16s%2Fg%2F11c59xkpny!19sChIJWVvK9iUX2jER0INRwbKXW54
 https://www.google.com/maps/place/W360+Group+Pte.+Ltd/data=!4m7!3m6!1s0x31da19db9e18baeb:0x162727824de83d27!8m2!3d1.2996057!4d103.8557191!16s%2Fg%2F11h54wyprs!19sChIJ67oYntsZ2jERJz3oTYInJxY
+https://www.google.com/maps/place/Doctor+Anywhere+%28Corporate+HQ%29/data=!4m7!3m6!1s0x31da179201b30f25:0x6ae44135a57ecc79!8m2!3d1.2736761!4d103.8015216!16s%2Fg%2F11g7cynhk9!19sChIJJQ-zAZIX2jERecx-pTVB5Go
