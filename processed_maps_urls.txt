@@ -16547,3 +16547,4 @@ https://www.google.com/maps/place/GMS+service+Pte+Ltd/data=!4m7!3m6!1s0x31da0fd0
 https://www.google.com/maps/place/MEMPHIS+MARINE+%26+OFFSHORE+SDN+BHD/data=!4m7!3m6!1s0x31da09007b68fe09:0xce347a7047a346ad!8m2!3d1.3678026!4d103.5790765!16s%2Fg%2F11y3hkqmwz!19sChIJCf5oewAJ2jERrUajR3B6NM4
 https://www.google.com/maps/place/JGC+Asia+Pacific+Pte.+Ltd./data=!4m7!3m6!1s0x31da1aa0aab6a4bf:0xabaf5def76e2cea2!8m2!3d1.2756022!4d103.800651!16s%2Fg%2F1tkskwwp!19sChIJv6S2qqAa2jERos7idu9dr6s
 https://www.google.com/maps/place/Mapletree/data=!4m7!3m6!1s0x31da100a35a2af75:0xa9a95ad3fd680072!8m2!3d1.3295528!4d103.7472213!16s%2Fg%2F11flc0pp3_!19sChIJda-iNQoQ2jERcgBo_dNaqak
+https://www.google.com/maps/place/JGC+Construction+International+Pte.+Ltd./data=!4m7!3m6!1s0x31da100986535cb9:0x99325ee178a6f622!8m2!3d1.2760274!4d103.7993483!16s%2Fg%2F11cn8w6y_3!19sChIJuVxThgkQ2jERIvameOFeMpk
