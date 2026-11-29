@@ -16391,3 +16391,4 @@ https://www.google.com/maps/place/The+Pearl+@+Mount+Faber/data=!4m7!3m6!1s0x31da
 https://www.google.com/maps/place/Blk22,+The+Reef+at+King%E2%80%99s+Dock/data=!4m7!3m6!1s0x31da1b002ad186cb:0x7680fd41b1dae013!8m2!3d1.2645717!4d103.8170551!16s%2Fg%2F11ltt87f5h!19sChIJy4bRKgAb2jERE-DasUH9gHY
 https://www.google.com/maps/place/Wong+Fook+Kwong/data=!4m7!3m6!1s0x31da195f31d7820b:0xa0290292908aac47!8m2!3d1.2661446!4d103.8238593!16s%2Fg%2F1thmbxzy!19sChIJC4LXMV8Z2jERR6yKkJICKaA
 https://www.google.com/maps/place/Blk+34/data=!4m7!3m6!1s0x31da1bf04f9c2acb:0x1269388c6026f153!8m2!3d1.2655574!4d103.8148315!16s%2Fg%2F11vhd5hv5t!19sChIJyyqcT_Ab2jERU_EmYIw4aRI
+https://www.google.com/maps/place/funtasyisland/data=!4m7!3m6!1s0x31da1be268ffffff:0x3af158439c730b7c!8m2!3d1.2642175!4d103.8203582!16s%2Fg%2F11h4djh2_q!19sChIJ____aOIb2jERfAtznENY8To
