@@ -17687,3 +17687,5 @@ https://www.google.com/maps/place/Vin%27s+Automotive+Group+Car+Parallel+Importer
 https://www.google.com/maps/place/MacPherson+Mall/data=!4m7!3m6!1s0x31da1785f0e42f01:0xe92d7a36d41e070!8m2!3d1.3317621!4d103.8794484!16s%2Fg%2F11bz_0b1sv!19sChIJAS_k8IUX2jERcOBBbaPXkg4
 https://www.google.com/maps/place/Sharely+Warehouse+Building/data=!4m7!3m6!1s0x31da172dd310752f:0x1bfc6192e0227608!8m2!3d1.3272478!4d103.8783294!16s%2Fg%2F11j8vc6lgn!19sChIJL3UQ0y0X2jERCHYi4JJh_Bs
 https://www.google.com/maps/place/Green+Chapter+Pte+Ltd/data=!4m7!3m6!1s0x31da1a891addc239:0x2a63fda8afeb1a88!8m2!3d1.3327685!4d103.8850433!16s%2Fg%2F1tx12x4p!19sChIJOcLdGoka2jERiBrrr6j9Yyo
+https://www.google.com/maps/place/12+Tannery+Road/data=!4m7!3m6!1s0x31da17c0302a18bd:0xcd91620f66ad5021!8m2!3d1.3289412!4d103.8765411!16s%2Fg%2F11v5f14ws_!19sChIJvRgqMMAX2jERIVCtZg9ikc0
+https://www.google.com/maps/place/AWG+Insurance+Brokers+Pte+Ltd/data=!4m7!3m6!1s0x31da19756d0a14c5:0x4a34f9f5ee34b2dc!8m2!3d1.3296485!4d103.8756607!16s%2Fg%2F1v3gpfb9!19sChIJxRQKbXUZ2jER3LI07vX5NEo
