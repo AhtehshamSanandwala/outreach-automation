@@ -17793,3 +17793,4 @@ https://www.google.com/maps/place/Forum+Architects+Pte+Ltd/data=!4m7!3m6!1s0x31d
 https://www.google.com/maps/place/Dian+Tech+Pte.Ltd./data=!4m7!3m6!1s0x4bb683e0d353d52b:0x5e8b637f1da50b36!8m2!3d1.3252943!4d103.8915414!16s%2Fg%2F11stvr_55_!19sChIJK9VT0-CDtksRNgulHX9ji14
 https://www.google.com/maps/place/GP%2FStudio+Pte+Ltd/data=!4m7!3m6!1s0x31da13d034d63c6d:0x29594ea1ce5ddad3!8m2!3d1.3250644!4d103.8912437!16s%2Fg%2F11pvblr592!19sChIJbTzWNNAT2jER09pdzqFOWSk
 https://www.google.com/maps/place/Xcube+Architects/data=!4m7!3m6!1s0x31da179201d00001:0xd9bc7e5e189888cb!8m2!3d1.3358564!4d103.885446!16s%2Fg%2F11hz178krg!19sChIJAQDQAZIX2jERy4iYGF5-vNk
+https://www.google.com/maps/place/JAD+Architects+LLP/data=!4m7!3m6!1s0x31da181eb2cf84ed:0xe97b4f161ca23953!8m2!3d1.3215945!4d103.8961497!16s%2Fg%2F11c707x_gq!19sChIJ7YTPsh4Y2jERUzmiHBZPe-k
