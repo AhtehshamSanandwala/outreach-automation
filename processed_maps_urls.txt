@@ -17859,3 +17859,4 @@ https://www.google.com/maps/place/Lion+Industrial/data=!4m7!3m6!1s0x31da181f8ed7
 https://www.google.com/maps/place/Japan+Automatic+Machine+Singapore+Pte.+Ltd./data=!4m7!3m6!1s0x31da1786562ddbb3:0xb597364ca06d88c6!8m2!3d1.3290113!4d103.8793071!16s%2Fg%2F1tdw5ksj!19sChIJs9stVoYX2jERxohtoEw2l7U
 https://www.google.com/maps/place/MyDesk.SG/data=!4m7!3m6!1s0x31da173a7c776a41:0x24e1bfb0bb090613!8m2!3d1.3296598!4d103.8785276!16s%2Fg%2F11rb3dq44g!19sChIJQWp3fDoX2jEREwYJu7C_4SQ
 https://www.google.com/maps/place/Gp+Manufacturing+%28S%29+Pte+Ltd/data=!4m7!3m6!1s0x31da3c4efbdc1975:0xd813bc3021f02f7f!8m2!3d1.375146!4d103.969127!16s%2Fg%2F1tmpsht6!19sChIJdRnc-0482jERfy_wITC8E9g
+https://www.google.com/maps/place/Lock%2BStore+%28Macpherson%29/data=!4m7!3m6!1s0x31da17904d8648ff:0x182266c39d9ace4f!8m2!3d1.3296055!4d103.8753987!16s%2Fg%2F12jm3w5ky!19sChIJ_0iGTZAX2jERT86ancNmIhg
