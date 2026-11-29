@@ -16619,3 +16619,4 @@ https://www.google.com/maps/place/Epson+Singapore+Pte+Ltd+%28Regional+HQ%29/data
 https://www.google.com/maps/place/INK+AND+SHAPE/data=!4m7!3m6!1s0x31da1bc11c555555:0xce3cb5d35267b68c!8m2!3d1.2736761!4d103.8015216!16s%2Fg%2F11hz1809ht!19sChIJVVVVHMEb2jERjLZnUtO1PM4
 https://www.google.com/maps/place/GS1+Singapore+Limited/data=!4m7!3m6!1s0x31da197d8071940f:0x327a74a9a37a6f32!8m2!3d1.2777047!4d103.8008548!16s%2Fg%2F1ptz53ys0!19sChIJD5RxgH0Z2jERMm96o6l0ejI
 https://www.google.com/maps/place/NowEvents/data=!4m7!3m6!1s0x31da1b1a37c4e0ff:0x29febbe18d0d219f!8m2!3d1.2731549!4d103.8037846!16s%2Fg%2F11s3h2t6nz!19sChIJ_-DENxob2jERnyENjeG7_ik
+https://www.google.com/maps/place/Tequila+Asia-Pacific+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1bc3d8ec3ea5:0x64a4cd99beb29163!8m2!3d1.2737139!4d103.8043446!16s%2Fg%2F1ptxn79j1!19sChIJpT7s2MMb2jERY5GyvpnNpGQ
