@@ -16651,3 +16651,4 @@ https://www.google.com/maps/place/PDSVISION+Pte+Ltd/data=!4m7!3m6!1s0x31da19835f
 https://www.google.com/maps/place/IOCS+Asia/data=!4m7!3m6!1s0x31da1a32d63fffff:0x28d23b6905c624ea!8m2!3d1.2896577!4d103.8072266!16s%2Fg%2F11h4dhz55c!19sChIJ__8_1jIa2jER6iTGBWk70ig
 https://www.google.com/maps/place/Toshiba+Electronics+Asia+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1b0073192ded:0x3d374ff3fea11644!8m2!3d1.2772967!4d103.8020465!16s%2Fg%2F11y_zsxtnn!19sChIJ7S0ZcwAb2jERRBah_vNPNz0
 https://www.google.com/maps/place/Adactive+Asia+Pte.+Ltd./data=!4m7!3m6!1s0x31da19bb4d1eb1db:0xd7537f589691fc68!8m2!3d1.3280513!4d103.8764594!16s%2Fg%2F11cjhkm802!19sChIJ27EeTbsZ2jERaPyRllh_U9c
+https://www.google.com/maps/place/Milliken+Asia+Pte+Ltd/data=!4m7!3m6!1s0x31da1bc776c6c82f:0x8bf9bbb6c8f92fcc!8m2!3d1.2777047!4d103.8008548!16s%2Fg%2F1tf33gzq!19sChIJL8jGdscb2jERzC_5yLa7-Ys
