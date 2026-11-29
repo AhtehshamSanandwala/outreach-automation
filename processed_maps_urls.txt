@@ -17847,3 +17847,6 @@ https://www.google.com/maps/place/3D-Printing-Hub.Asia/data=!4m7!3m6!1s0x31da179
 https://www.google.com/maps/place/CKD+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da1786552b24ed:0xb1e98eedb1b57c93!8m2!3d1.3287!4d103.87687!16s%2Fg%2F1tkdzgq7!19sChIJ7SQrVYYX2jERk3y1se2O6bE
 https://www.google.com/maps/place/Express+Autoshine+@+OneKA+MacPherson+%28Car+Wash+,+Tinting+,+SONAX+Coating,+Fumigation%29%29/data=!4m7!3m6!1s0x31da1720197e5cc1:0x7c925edffda16bc7!8m2!3d1.3325126!4d103.8823049!16s%2Fg%2F11lzp1mq16!19sChIJwVx-GSAX2jERx2uh_d9eknw
 https://www.google.com/maps/place/Cheng+Meng/data=!4m7!3m6!1s0x31da17866e4efaf5:0x9be222a16f75c08b!8m2!3d1.3299714!4d103.8773237!16s%2Fg%2F1w_vkt4f!19sChIJ9fpOboYX2jERi8B1b6Ei4ps
+https://www.google.com/maps/place/Ministry+Of+Print/data=!4m7!3m6!1s0x31da177a11d9c5ef:0xff1c400bd24f1015!8m2!3d1.3276265!4d103.8786023!16s%2Fg%2F1tgqfyb1!19sChIJ78XZEXoX2jERFRBP0gtAHP8
+https://www.google.com/maps/place/Value+xpress/data=!4m7!3m6!1s0x31da17bd29460eb5:0x2366490e83192957!8m2!3d1.3319981!4d103.8825167!16s%2Fg%2F11mqx71zsy!19sChIJtQ5GKb0X2jERVykZgw5JZiM
+https://www.google.com/maps/place/Par+Manufacturing+Pte+Ltd/data=!4m7!3m6!1s0x31da0ff5d34c0aab:0x647f6ae4ee440a2d!8m2!3d1.3296279!4d103.7111095!16s%2Fg%2F1ptyn_8jk!19sChIJqwpM0_UP2jERLQpE7uRqf2Q
