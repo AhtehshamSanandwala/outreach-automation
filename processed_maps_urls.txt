@@ -16662,3 +16662,4 @@ https://www.google.com/maps/place/Q+Squared+Solutions+Laboratory/data=!4m7!3m6!1
 https://www.google.com/maps/place/Lexagle/data=!4m7!3m6!1s0x31da178dda400001:0xea077f1cc97678dd!8m2!3d1.3341904!4d103.885701!16s%2Fg%2F11qpkcz99f!19sChIJAQBA2o0X2jER3Xh2yRx_B-o
 https://www.google.com/maps/place/Thesis+Pte+Ltd/data=!4m7!3m6!1s0x31da1bf596f376c3:0x6b081156a231f4c8!8m2!3d1.276338!4d103.7971787!16s%2Fg%2F11rvhl_qfq!19sChIJw3bzlvUb2jERyPQxolYRCGs
 https://www.google.com/maps/place/Edelosoft/data=!4m7!3m6!1s0x31da22d475e8562b:0xb287f8b75c4d06ee!8m2!3d1.2962426!4d103.8532723!16s%2Fg%2F11c70c2k24!19sChIJK1boddQi2jER7gZNXLf4h7I
+https://www.google.com/maps/place/Smoove+Xperience+Pte+Ltd/data=!4m7!3m6!1s0x31da19267ab0744d:0xd171517e1d2675e2!8m2!3d1.2963713!4d103.8544458!16s%2Fg%2F11p01g0zw0!19sChIJTXSweiYZ2jER4nUmHX5RcdE
