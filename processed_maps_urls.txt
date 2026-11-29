@@ -16638,3 +16638,4 @@ https://www.google.com/maps/place/Microsoft+Operations+Pte.,+Ltd./data=!4m7!3m6!
 https://www.google.com/maps/place/Hewlett+Packard+Enterprise/data=!4m7!3m6!1s0x31da1bcf00000001:0xb955db155074d48e!8m2!3d1.2823681!4d103.805136!16s%2Fg%2F11g7262htd!19sChIJAQAAAM8b2jERjtR0UBXbVbk
 https://www.google.com/maps/place/Glory+Global+Solutions+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da196affffffff:0xf1a5318ca3129a72!8m2!3d1.2778307!4d103.8003943!16s%2Fg%2F11hd55mx83!19sChIJ_____2oZ2jERcpoSo4wxpfE
 https://www.google.com/maps/place/Device+Technologies+Private+Limited/data=!4m7!3m6!1s0x31da19120f708381:0x678f821b7b0c96be!8m2!3d1.2777047!4d103.8008548!16s%2Fg%2F11m__jw183!19sChIJgYNwDxIZ2jERvpYMexuCj2c
+https://www.google.com/maps/place/Sulzer+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da057874f9a39d:0xf0a2a07b1eac6d6b!8m2!3d1.2772087!4d103.7997877!16s%2Fg%2F1tp24sl2!19sChIJnaP5dHgF2jERa22sHnugovA
