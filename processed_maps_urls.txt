@@ -17656,3 +17656,4 @@ https://www.google.com/maps/place/MacPherson+Garden+Estate/data=!4m7!3m6!1s0x31d
 https://www.google.com/maps/place/Heap+Seng+Group+Building/data=!4m7!3m6!1s0x31da19baaa49012b:0xdf2ff6e175b958b9!8m2!3d1.3293967!4d103.8745169!16s%2Fg%2F1v3lmgdr!19sChIJKwFJqroZ2jERuVi5deH2L98
 https://www.google.com/maps/place/Da+Vinci+Land/data=!4m7!3m6!1s0x31da178ee3f44869:0x1f5a449df7f45926!8m2!3d1.3324132!4d103.8828855!16s%2Fg%2F11fj1tcp29!19sChIJaUj0444X2jERJln0951EWh8
 https://www.google.com/maps/place/Open+Fields+%7C+Coworking+Space,+Shared+Office+Space+Rental+%26+Events+Space+Rental+Singapore/data=!4m7!3m6!1s0x31da178de612acd3:0x1e4a00c426edf31c!8m2!3d1.3347375!4d103.8860345!16s%2Fg%2F11gcdpy_nn!19sChIJ06wS5o0X2jERHPPtJsQASh4
+https://www.google.com/maps/place/Singapore+Property+Ryan/data=!4m7!3m6!1s0x31da174f58ca25b3:0xaa806c03c551f36f!8m2!3d1.3423266!4d103.8450714!16s%2Fg%2F11tm_jj75f!19sChIJsyXKWE8X2jERb_NRxQNsgKo
