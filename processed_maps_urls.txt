@@ -16480,3 +16480,4 @@ https://www.google.com/maps/place/Nike+Office/data=!4m7!3m6!1s0x31da1bbf5f20d8c5
 https://www.google.com/maps/place/Mapletree+Ubi/data=!4m7!3m6!1s0x31da17f51eff90f3:0x122d53864df2d8b5!8m2!3d1.328984!4d103.8934611!16s%2Fg%2F11gy0lf8l3!19sChIJ85D_HvUX2jERtdjyTYZTLRI
 https://www.google.com/maps/place/Ricoh+Asia+Pacific+Pte+Ltd/data=!4m7!3m6!1s0x31da19979126792f:0x48863c238d796803!8m2!3d1.2750524!4d103.7989175!16s%2Fg%2F11bxd7n8_p!19sChIJL3kmkZcZ2jERA2h5jSM8hkg
 https://www.google.com/maps/place/FUJIFILM+Asia+Pacific+Pte.+Ltd./data=!4m7!3m6!1s0x31da17942609f015:0x5c068552c769bb52!8m2!3d1.2751353!4d103.7985968!16s%2Fg%2F1tkbvr5r!19sChIJFfAJJpQX2jERUrtpx1KFBlw
+https://www.google.com/maps/place/Khansama+@+Pasir+Panjang+%2F+Mapletree/data=!4m7!3m6!1s0x31da1b2e246627b5:0x232efc2dd76e6708!8m2!3d1.2757523!4d103.7995161!16s%2Fg%2F11q7g0kb67!19sChIJtSdmJC4b2jERCGdu1y38LiM
