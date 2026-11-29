@@ -17454,3 +17454,4 @@ https://www.google.com/maps/place/Fun+Toast/data=!4m7!3m6!1s0x31da1792f06a19f3:0
 https://www.google.com/maps/place/Food+from+the+Heart/data=!4m7!3m6!1s0x31da19e7edb1a2d1:0xf2811346b681d499!8m2!3d1.3375176!4d103.8829543!16s%2Fg%2F11c3k6l3wm!19sChIJ0aKx7ecZ2jERmdSBtkYTgfI
 https://www.google.com/maps/place/CUCKOO+International+Singapore/data=!4m7!3m6!1s0x31da19da46d687e7:0xf89b6df9cccabeb4!8m2!3d1.3364364!4d103.8872352!16s%2Fg%2F11h0vvn8my!19sChIJ54fWRtoZ2jERtL7KzPltm_g
 https://www.google.com/maps/place/Saap+Saap+Thai+@+Tai+Seng/data=!4m7!3m6!1s0x31da17005b493ec1:0xe760c240e57eddc3!8m2!3d1.3364487!4d103.8890365!16s%2Fg%2F11vy6404xj!19sChIJwT5JWwAX2jERw91-5UDCYOc
+https://www.google.com/maps/place/Gong+Yuan+Ma+La+Tang+@+18+Tai+Seng/data=!4m7!3m6!1s0x31da17dc91fda9a1:0x59d603bb1e4b05ca!8m2!3d1.3362164!4d103.8885799!16s%2Fg%2F11m8ln_lbf!19sChIJoan9kdwX2jERygVLHrsD1lk
