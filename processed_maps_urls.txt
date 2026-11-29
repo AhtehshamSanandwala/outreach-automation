@@ -16875,3 +16875,4 @@ https://www.google.com/maps/place/Cpl+Estates+Pte+Ltd/data=!4m7!3m6!1s0x31da1bc6
 https://www.google.com/maps/place/FCL+Estates+Pte+Ltd/data=!4m7!3m6!1s0x31da1bc6f99aacd9:0xca60c5d277302b13!8m2!3d1.2773909!4d103.8018273!16s%2Fg%2F1ptzc_1k9!19sChIJ2aya-cYb2jEREyswd9LFYMo
 https://www.google.com/maps/place/Stirling+Residences/data=!4m7!3m6!1s0x31da1bf1fa501407:0xf457b36858211172!8m2!3d1.2920084!4d103.8055081!16s%2Fg%2F11h10358xn!19sChIJBxRQ-vEb2jERchEhWGizV_Q
 https://www.google.com/maps/place/FCL+Boon+Lay+Pte+Ltd/data=!4m7!3m6!1s0x31da1bc6f9814b6b:0x52b5c1dbab1e65a0!8m2!3d1.2773909!4d103.8018273!16s%2Fg%2F11b5phvrh3!19sChIJa0uB-cYb2jERoGUeq9vBtVI
+https://www.google.com/maps/place/Anchor+Developments+Pte+Ltd/data=!4m7!3m6!1s0x31da1bc6fa2f13df:0xe62a5e356ffb2a85!8m2!3d1.2774896!4d103.7993483!16s%2Fg%2F1td27vl7!19sChIJ3xMv-sYb2jERhSr7bzVeKuY
