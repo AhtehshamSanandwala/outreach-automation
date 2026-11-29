@@ -16428,3 +16428,4 @@ https://www.google.com/maps/place/Temus/data=!4m7!3m6!1s0x31da1b4b3dbe19c1:0xfbc
 https://www.google.com/maps/place/Novartis+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1bc0ae931fbd:0x87cc190d6e6f8ab6!8m2!3d1.2760381!4d103.8007292!16s%2Fg%2F119vkpkzq!19sChIJvR-TrsAb2jERtopvbg0ZzIc
 https://www.google.com/maps/place/Content+Company+Pte+Ltd/data=!4m7!3m6!1s0x31da1bc78dc52a07:0xe683d56905c13dd3!8m2!3d1.2976984!4d103.8164894!16s%2Fg%2F11glxg4ppr!19sChIJByrFjccb2jER0z3BBWnVg-Y
 https://www.google.com/maps/place/Essential+Werkz+Pte+Ltd/data=!4m7!3m6!1s0x31da17b5a0aa0219:0xdf1ad34e49787b60!8m2!3d1.3272367!4d103.87895!16s%2Fg%2F1tg137p9!19sChIJGQKqoLUX2jERYHt4SU7TGt8
+https://www.google.com/maps/place/Simplee+Tech+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da1b007ebae0db:0x716517ddf2e99653!8m2!3d1.2899558!4d103.8032775!16s%2Fg%2F11wncycfjc!19sChIJ2-C6fgAb2jERU5bp8t0XZXE
