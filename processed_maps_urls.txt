@@ -17456,3 +17456,4 @@ https://www.google.com/maps/place/CUCKOO+International+Singapore/data=!4m7!3m6!1
 https://www.google.com/maps/place/Saap+Saap+Thai+@+Tai+Seng/data=!4m7!3m6!1s0x31da17005b493ec1:0xe760c240e57eddc3!8m2!3d1.3364487!4d103.8890365!16s%2Fg%2F11vy6404xj!19sChIJwT5JWwAX2jERw91-5UDCYOc
 https://www.google.com/maps/place/Gong+Yuan+Ma+La+Tang+@+18+Tai+Seng/data=!4m7!3m6!1s0x31da17dc91fda9a1:0x59d603bb1e4b05ca!8m2!3d1.3362164!4d103.8885799!16s%2Fg%2F11m8ln_lbf!19sChIJoan9kdwX2jERygVLHrsD1lk
 https://www.google.com/maps/place/Queen%27s+Coffee+Pte+Ltd/data=!4m7!3m6!1s0x31da178d1518fd89:0xb0f22ca7a8db6ee8!8m2!3d1.3345385!4d103.8896025!16s%2Fg%2F11dym8mhx4!19sChIJif0YFY0X2jER6G7bqKcs8rA
+https://www.google.com/maps/place/Chee+Seng+Oil+Factory+Pte+Ltd/data=!4m7!3m6!1s0x31da17c89e7b604f:0x17f8f9b65d0f058c!8m2!3d1.4559177!4d103.8043968!16s%2Fg%2F1tkdzgq_!19sChIJT2B7nsgX2jERjAUPXbb5-Bc
