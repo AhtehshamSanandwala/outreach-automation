@@ -17822,3 +17822,5 @@ https://www.google.com/maps/place/PIE+Manufacturing+Pte+Ltd/data=!4m7!3m6!1s0x31
 https://www.google.com/maps/place/Pacific+Spring+Manufacturing/data=!4m7!3m6!1s0x31da178614f0f855:0x9415fe49757a5ef3!8m2!3d1.3297373!4d103.8783884!16s%2Fg%2F1tfqyyg2!19sChIJVfjwFIYX2jER8156dUn-FZQ
 https://www.google.com/maps/place/Advance+Healthcare+Pte+Ltd/data=!4m7!3m6!1s0x31da17869393ad5b:0xe6dcbfdec0f2b6d2!8m2!3d1.3299929!4d103.8759387!16s%2Fg%2F1ptvsmbpg!19sChIJW62Tk4YX2jER0rbywN6_3OY
 https://www.google.com/maps/place/Quick+Werkz/data=!4m7!3m6!1s0x31da176ed25ad311:0x2c9571b4414b51a0!8m2!3d1.3303822!4d103.8768465!16s%2Fg%2F11vz3rvvzt!19sChIJEdNa0m4X2jERoFFLQbRxlSw
+https://www.google.com/maps/place/AA/data=!4m7!3m6!1s0x31da17869393ad5b:0x980bbf3cd4b64980!8m2!3d1.3299614!4d103.8759439!16s%2Fg%2F1ptxmsbsh!19sChIJW62Tk4YX2jERgEm21Dy_C5g
+https://www.google.com/maps/place/ENGEL+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da1786f9b60725:0x5cf82e61f1d9a8f5!8m2!3d1.3272367!4d103.87895!16s%2Fg%2F1w6r5swv!19sChIJJQe2-YYX2jER9ajZ8WEu-Fw
