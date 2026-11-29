@@ -16495,3 +16495,4 @@ https://www.google.com/maps/place/Bando+Chemical+Industries+%28s%29+Pte+Ltd/data
 https://www.google.com/maps/place/Bow+%26+Arrow+Packaging+Co/data=!4m7!3m6!1s0x31da1bc0ab058e39:0xdb161092d8b7947c!8m2!3d1.2751782!4d103.7986666!16s%2Fg%2F1tczbds_!19sChIJOY4Fq8Ab2jERfJS32JIQFts
 https://www.google.com/maps/place/Nippon+Paint+Holdings+Singapore+Pte+Ltd+%28NIPSEA+Group%29/data=!4m7!3m6!1s0x31da19835c367057:0x67d6d8a4016485d!8m2!3d1.2750999!4d103.7991266!16s%2Fg%2F1tdzt769!19sChIJV3A2XIMZ2jERXUgWQIptfQY
 https://www.google.com/maps/place/Helu-Trans+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1bc0f463f2c3:0x4e4af983ae04e872!8m2!3d1.2730211!4d103.8013363!16s%2Fg%2F1ptw0t5mq!19sChIJw_Jj9MAb2jERcugEroP5Sk4
+https://www.google.com/maps/place/Redington+Distribution+Pte+Limited/data=!4m7!3m6!1s0x31da191209e8122f:0xd2155fbabbbd0285!8m2!3d1.2751353!4d103.7985968!16s%2Fg%2F1w8w7jbx!19sChIJLxLoCRIZ2jERhQK9u7pfFdI
