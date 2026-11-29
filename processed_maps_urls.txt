@@ -16983,3 +16983,4 @@ https://www.google.com/maps/place/TS+Cloud+Pte.+Ltd./data=!4m7!3m6!1s0x31da193ea
 https://www.google.com/maps/place/Cloud+Mile+Pte.+Ltd./data=!4m7!3m6!1s0x31da19149c6aaaab:0x25fa2106bed67e60!8m2!3d1.2956745!4d103.8589973!16s%2Fg%2F11j00shb3v!19sChIJq6pqnBQZ2jERYH7WvgYh-iU
 https://www.google.com/maps/place/CITIC+Telecom+International+CPC/data=!4m7!3m6!1s0x31da19b029dff551:0xe765f1793ebda996!8m2!3d1.3363292!4d103.8930831!16s%2Fg%2F1vr39pv6!19sChIJUfXfKbAZ2jERlqm9PnnxZec
 https://www.google.com/maps/place/Muu+Consulting+Pte+Ltd/data=!4m7!3m6!1s0x31da19af855856cb:0x185710f0ae5c5a69!8m2!3d1.3177101!4d103.893902!16s%2Fg%2F1v3lmgdc!19sChIJy1ZYha8Z2jERaVpcrvAQVxg
+https://www.google.com/maps/place/Cloudfx+Pte+Ltd/data=!4m7!3m6!1s0x31da199dd46f194d:0x2f29744e81082ad5!8m2!3d1.2912776!4d103.8388997!16s%2Fg%2F1z4507j98!19sChIJTRlv1J0Z2jER1SoIgU50KS8
