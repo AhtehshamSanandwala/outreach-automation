@@ -16240,3 +16240,5 @@ https://www.google.com/maps/place/PSA+Horizons/data=!4m7!3m6!1s0x31da1b131f756d4
 https://www.google.com/maps/place/Hup+Soon+Cheong+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da19671cc99bad:0xa465c8f6e1ba5815!8m2!3d1.2733681!4d103.828835!16s%2Fg%2F1vxw5sxt!19sChIJrZvJHGcZ2jERFVi64fbIZaQ
 https://www.google.com/maps/place/CHINASIN+MARINE+ENGINEERING+PTE.+LTD./data=!4m7!3m6!1s0x31da190b329cfa35:0x60c18d44eff759ea!8m2!3d1.2760013!4d103.8459347!16s%2Fg%2F11z34lfndf!19sChIJNfqcMgsZ2jER6ln370SNwWA
 https://www.google.com/maps/place/Y.H.H+Marine+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da05f002c3db75:0x94b7dda05df10fe4!8m2!3d1.3103607!4d103.6984185!16s%2Fg%2F1ptz53b6n!19sChIJddvDAvAF2jER5A_xXaDdt5Q
+https://www.google.com/maps/place/Concept+Design+Marine+Pte.+Ltd/data=!4m7!3m6!1s0x31da191343eb5b27:0x6ca2fbb6f586f13e!8m2!3d1.2757!4d103.84581!16s%2Fg%2F11b_2phgc6!19sChIJJ1vrQxMZ2jERPvGG9bb7omw
+https://www.google.com/maps/place/Nautek+Marine+Pte+Ltd/data=!4m7!3m6!1s0x31da1be24df92865:0xc5f61cba71acadb9!8m2!3d1.2640499!4d103.819236!16s%2Fg%2F1wf1_bz9!19sChIJZSj5TeIb2jERua2scboc9sU
