@@ -16944,3 +16944,4 @@ https://www.google.com/maps/place/Retail+Asia+Publishing+Pte+Ltd+-+Tai+Seng/data
 https://www.google.com/maps/place/Tata+Communications/data=!4m7!3m6!1s0x31da178d45f7fea7:0x52737f8cf6ad15ef!8m2!3d1.336588!4d103.888801!16s%2Fg%2F1tg32qp8!19sChIJp_73RY0X2jER7xWt9ox_c1I
 https://www.google.com/maps/place/Valiram+Singapore/data=!4m7!3m6!1s0x31da1792a2f934ff:0x80747fcd8b5ed8fd!8m2!3d1.3371997!4d103.8891417!16s%2Fg%2F1ptyrv6n7!19sChIJ_zT5opIX2jER_dhei81_dIA
 https://www.google.com/maps/place/FoodPoint+@+Tai+Seng/data=!4m7!3m6!1s0x31da17827ead602f:0x1abaf3b6e2ac249b!8m2!3d1.3344217!4d103.8867599!16s%2Fg%2F11m6k1vw_7!19sChIJL2CtfoIX2jERmySs4rbzuho
+https://www.google.com/maps/place/TM+Design+Associates+Pte+Ltd/data=!4m7!3m6!1s0x31da17234d1e3725:0x641722c772d3b7a8!8m2!3d1.3358931!4d103.8870524!16s%2Fg%2F11v4mm0jl8!19sChIJJTceTSMX2jERqLfTcsciF2Q
