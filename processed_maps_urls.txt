@@ -16634,3 +16634,4 @@ https://www.google.com/maps/place/Aurionpro+Transit+Pte+Ltd/data=!4m7!3m6!1s0x31
 https://www.google.com/maps/place/Atomionics+Pte.+Ltd./data=!4m7!3m6!1s0x31da1bdd7cea18c9:0x756706531e4335c1!8m2!3d1.2774102!4d103.7994377!16s%2Fg%2F11h_z7vt9_!19sChIJyRjqfN0b2jERwTVDHlMGZ3U
 https://www.google.com/maps/place/PALO+IT+Singapore/data=!4m7!3m6!1s0x31da190b691fac67:0xd46d174d644d334d!8m2!3d1.2953681!4d103.8552474!16s%2Fg%2F1ptz6tz7b!19sChIJZ6wfaQsZ2jERTTNNZE0XbdQ
 https://www.google.com/maps/place/Microsoft+Regional+Sales+Corporation/data=!4m7!3m6!1s0x31da1bc776c6c82f:0xefba34f22768ac2!8m2!3d1.2777196!4d103.7991768!16s%2Fg%2F1tdldtgw!19sChIJL8jGdscb2jERwop2Ik-j-w4
+https://www.google.com/maps/place/Microsoft+Operations+Pte.,+Ltd./data=!4m7!3m6!1s0x31da1bc776eaaaab:0x3b2c84ed51a9cf54!8m2!3d1.277416!4d103.7994388!16s%2Fg%2F11fnwhq5nt!19sChIJq6rqdscb2jERVM-pUe2ELDs
