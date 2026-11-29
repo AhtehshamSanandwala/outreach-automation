@@ -16916,3 +16916,4 @@ https://www.google.com/maps/place/LayerPlay/data=!4m7!3m6!1s0x31da1793bb08b197:0
 https://www.google.com/maps/place/Pixel+Tech+Pte+Ltd/data=!4m7!3m6!1s0x31da1793a7647fd5:0x1fe6279524461006!8m2!3d1.3390824!4d103.8877278!16s%2Fg%2F1tf1lbcw!19sChIJ1X9kp5MX2jERBhBGJJUn5h8
 https://www.google.com/maps/place/Racks+Central/data=!4m7!3m6!1s0x31da17ed16aa6873:0x934e9014aceff078!8m2!3d1.3370546!4d103.8930824!16s%2Fg%2F11df7jrr2d!19sChIJc2iqFu0X2jERePDvrBSQTpM
 https://www.google.com/maps/place/ESGpedia+Pte+Ltd/data=!4m7!3m6!1s0x31da193ca7769ef1:0x3dc13b9a1d8d1b0f!8m2!3d1.3378816!4d103.8881128!16s%2Fg%2F11fszbq3dh!19sChIJ8Z52pzwZ2jERDxuNHZo7wT0
+https://www.google.com/maps/place/Allegro+Print+Pte+Ltd/data=!4m7!3m6!1s0x31da19cc391b5623:0xa56dc151912e4a0d!8m2!3d1.3390824!4d103.8877278!16s%2Fg%2F1ptynnlsy!19sChIJI1YbOcwZ2jERDUoukVHBbaU
