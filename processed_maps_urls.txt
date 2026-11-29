@@ -16990,3 +16990,4 @@ https://www.google.com/maps/place/Assure+IT/data=!4m7!3m6!1s0x31da19b396b3974f:0
 https://www.google.com/maps/place/Infotect+Security+Pte+Ltd/data=!4m7!3m6!1s0x31da17c73371e699:0xb2a2cbc93b6f4418!8m2!3d1.3363827!4d103.8871603!16s%2Fg%2F11qqsnmhd5!19sChIJmeZxM8cX2jERGERvO8nLorI
 https://www.google.com/maps/place/Pacific+Internet+%28S%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1792e2845a07:0x6eceb4dd4fe2d7ff!8m2!3d1.3363292!4d103.8930831!16s%2Fg%2F11cmmwr350!19sChIJB1qE4pIX2jER_9fiT920zm4
 https://www.google.com/maps/place/Pragma+-+Cyber+Security+and+Regulatory+Consultancy/data=!4m7!3m6!1s0x31da19f2c32de48f:0x3d231ed07c17188b!8m2!3d1.2801536!4d103.8414145!16s%2Fg%2F11gh9q2ny9!19sChIJj-Qtw_IZ2jERixgXfNAeIz0
+https://www.google.com/maps/place/Wisict/data=!4m7!3m6!1s0x31da1738c35c4fe5:0xbc66dab8aec90eaf!8m2!3d1.3380217!4d103.888886!16s%2Fg%2F11w_vqnqsf!19sChIJ5U9cwzgX2jERrw7JrrjaZrw
