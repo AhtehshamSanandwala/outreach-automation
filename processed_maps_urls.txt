@@ -16486,3 +16486,4 @@ https://www.google.com/maps/place/Mapletree+Building/data=!4m7!3m6!1s0x31da1657e
 https://www.google.com/maps/place/MillionParcel/data=!4m7!3m6!1s0x31da11fe48288515:0xd6d7cd908c3a56cb!8m2!3d1.3128545!4d103.6948591!16s%2Fg%2F11h2mp71bz!19sChIJFYUoSP4R2jERy1Y6jJDN19Y
 https://www.google.com/maps/place/AMB+Packaging+Pte+Ltd/data=!4m7!3m6!1s0x31da1341ccdfe09f:0x1be7ac0100fffa89!8m2!3d1.457979!4d103.800999!16s%2Fg%2F1tk60mc4!19sChIJn-DfzEET2jERifr_AAGs5xs
 https://www.google.com/maps/place/MegaPac+Industries+Pte+Ltd/data=!4m7!3m6!1s0x31da059306fe1a21:0x9c6fd080533bd0ce!8m2!3d1.3155027!4d103.6618883!16s%2Fg%2F1ptv_6v4r!19sChIJIRr-BpMF2jERztA7U4DQb5w
+https://www.google.com/maps/place/Ricoh+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1be33bcf52b1:0xd1ff243660b84bdd!8m2!3d1.275215!4d103.7991181!16s%2Fg%2F11hy_qcgb2!19sChIJsVLPO-Mb2jER3Uu4YDYk_9E
