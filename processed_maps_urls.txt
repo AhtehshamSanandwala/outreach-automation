@@ -16406,3 +16406,4 @@ https://www.google.com/maps/place/Dental+on+the+Bay/data=!4m7!3m6!1s0x31da1958ba
 https://www.google.com/maps/place/Mapletree+Business+City/data=!4m7!3m6!1s0x31da1bc1c1bb8d11:0xe0eb605f8b2ff167!8m2!3d1.2746046!4d103.7990299!16s%2Fg%2F1tjkc9jn!19sChIJEY27wcEb2jERZ_Evi19g6-A
 https://www.google.com/maps/place/IFUN+SINGAPORE+PTE.+LTD/data=!4m7!3m6!1s0x31da1beb059ecd23:0x1de29b80f7d65a68!8m2!3d1.2750524!4d103.7989175!16s%2Fg%2F11t4wv7fzt!19sChIJI82eBesb2jERaFrW94Cb4h0
 https://www.google.com/maps/place/SG+Digital+Office+%28SDO%29/data=!4m7!3m6!1s0x31da1b37bf14fa07:0x81b2f6b0482faed9!8m2!3d1.2742694!4d103.8000332!16s%2Fg%2F11jw4gt2kv!19sChIJB_oUvzcb2jER2a4vSLD2soE
+https://www.google.com/maps/place/Infocomm+Media+Development+Authority+%28IMDA%29/data=!4m7!3m6!1s0x31da1a4ff594fb9b:0xa6f2618e26d150eb!8m2!3d1.2742611!4d103.7996985!16s%2Fg%2F1tj47_qm!19sChIJm_uU9U8a2jER61DRJo5h8qY
