@@ -17576,3 +17576,4 @@ https://www.google.com/maps/place/1cloudstar/data=!4m7!3m6!1s0x31da17f612ef6773:
 https://www.google.com/maps/place/CLOUD+INFO+TECH+PTE.+LTD/data=!4m7!3m6!1s0x31da1749034cc0bd:0x3fe4c87656762cee!8m2!3d1.3027164!4d103.8530965!16s%2Fg%2F11l6lg4wcp!19sChIJvcBMA0kX2jER7ix2VnbI5D8
 https://www.google.com/maps/place/Eemont+Private+Limited/data=!4m7!3m6!1s0x31da1b5f388a7985:0x8710d862f94bd1bc!8m2!3d1.3335017!4d103.8871113!16s%2Fg%2F11j2yzqzvj!19sChIJhXmKOF8b2jERvNFL-WLYEIc
 https://www.google.com/maps/place/SignCloud/data=!4m7!3m6!1s0x31da17812c3eb499:0xf1c01c394f3fa215!8m2!3d1.3290989!4d103.8735203!16s%2Fg%2F11hz182whj!19sChIJmbQ-LIEX2jERFaI_TzkcwPE
+https://www.google.com/maps/place/E-Collap/data=!4m7!3m6!1s0x31da1786c7ce39c3:0xf096e19c14c0f410!8m2!3d1.3297596!4d103.8745779!16s%2Fg%2F11fmw_rjtf!19sChIJwznOx4YX2jEREPTAFJzhlvA
