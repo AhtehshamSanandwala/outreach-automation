@@ -17299,3 +17299,5 @@ https://www.google.com/maps/place/OBAYASHI+SINGAPORE+PRIVATE+LIMITED/data=!4m7!3
 https://www.google.com/maps/place/Quek+Hock+Seng/data=!4m7!3m6!1s0x31da107276b3d7d5:0x9bfeda095748790b!8m2!3d1.3361264!4d103.7559197!16s%2Fg%2F1tfsqczx!19sChIJ1dezdnIQ2jERC3lIVwna_ps
 https://www.google.com/maps/place/Eng+Seng+Construction+Pte+Ltd/data=!4m7!3m6!1s0x31da1102d19f5263:0x90fddea699c92777!8m2!3d1.3371067!4d103.7516359!16s%2Fg%2F11ntf5w0y8!19sChIJY1Kf0QIR2jERdyfJmabe_ZA
 https://www.google.com/maps/place/Gim+Tian+Civil+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da3d136d9e930d:0x6f0dadb5c80fff11!8m2!3d1.3828192!4d103.9721763!16s%2Fg%2F11hzmp2jkt!19sChIJDZOebRM92jEREf8PyLWtDW8
+https://www.google.com/maps/place/Shingda+Construction+Pte+Ltd/data=!4m7!3m6!1s0x31da125d001c2507:0x8522eb87726da213!8m2!3d1.4340196!4d103.7506299!16s%2Fg%2F1thc_9qv!19sChIJByUcAF0S2jERE6JtcofrIoU
+https://www.google.com/maps/place/Z+L+CONSTRUCTION/data=!4m7!3m6!1s0x31da17a468c1cbbf:0xacdfe977b31c6f34!8m2!3d1.4511074!4d103.7916515!16s%2Fg%2F1tfckvzq!19sChIJv8vBaKQX2jERNG8cs3fp36w
