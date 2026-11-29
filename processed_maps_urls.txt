@@ -17751,3 +17751,5 @@ https://www.google.com/maps/place/Bumisinga+Construction+Pte.+Ltd./data=!4m7!3m6
 https://www.google.com/maps/place/Coza+International+Pte+Ltd/data=!4m7!3m6!1s0x31da17862f927593:0x521dbdc1a23bdc58!8m2!3d1.3292335!4d103.8790129!16s%2Fg%2F1hdzv9qkw!19sChIJk3WSL4YX2jERWNw7osG9HVI
 https://www.google.com/maps/place/Macgyver+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da17718a26d6d1:0xe72f408777ff6a87!8m2!3d1.3297944!4d103.8766113!16s%2Fg%2F1tlvm19j!19sChIJ0dYminEX2jERh2r_d4dAL-c
 https://www.google.com/maps/place/Avance+Academy+%28Singapore%29/data=!4m7!3m6!1s0x31da17b6fec5a1f9:0xd44110f9b5d08315!8m2!3d1.32963!4d103.8756669!16s%2Fg%2F11sr88fc4p!19sChIJ-aHF_rYX2jERFYPQtfkQQdQ
+https://www.google.com/maps/place/Sen-Tech+Global+Pte+Ltd/data=!4m7!3m6!1s0x31da17e327942f13:0x11c95cc4f226dad!8m2!3d1.3297527!4d103.8767546!16s%2Fg%2F11bytn0ngz!19sChIJEy-UJ-MX2jERrW0iT8yVHAE
+https://www.google.com/maps/place/Dterm+Engineering+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da178e47bc6f25:0xcdb0904c1dc00b69!8m2!3d1.3344348!4d103.8833555!16s%2Fg%2F11hb1ls31k!19sChIJJW-8R44X2jERaQvAHUyQsM0
