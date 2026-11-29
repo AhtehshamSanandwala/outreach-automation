@@ -16677,3 +16677,4 @@ https://www.google.com/maps/place/Sybase+365+Pte+Ltd/data=!4m7!3m6!1s0x31da1bc7a
 https://www.google.com/maps/place/Cloud+Connect/data=!4m7!3m6!1s0x31da1ba279c6e9df:0xc64d2f8ae7d1ca2d!8m2!3d1.297965!4d103.787508!16s%2Fg%2F11g4f0bfgz!19sChIJ3-nGeaIb2jERLcrR54ovTcY
 https://www.google.com/maps/place/Cloud+%26+AI+Infrastructure+Asia/data=!4m7!3m6!1s0x31da19af63b9afad:0xeff4f78bf9c122f0!8m2!3d1.2739122!4d103.8444954!16s%2Fg%2F11h2kbmqdc!19sChIJra-5Y68Z2jER8CLB-Yv39O8
 https://www.google.com/maps/place/CloudPay+Asia+Pte+Ltd/data=!4m7!3m6!1s0x31da1bc7a8eaaaab:0xdd0eef737ca0fb13!8m2!3d1.2847487!4d103.8519923!16s%2Fg%2F1ptw7mpxj!19sChIJq6rqqMcb2jERE_ugfHPvDt0
+https://www.google.com/maps/place/Rah+Tech+Pte+Ltd/data=!4m7!3m6!1s0x31da16b0d0f9b287:0xd1ad757cb0a6adaa!8m2!3d1.2910068!4d103.8253469!16s%2Fg%2F1q6bcbvp3!19sChIJh7L50LAW2jERqq2msHx1rdE
