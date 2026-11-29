@@ -17518,3 +17518,4 @@ https://www.google.com/maps/place/ASZ+Technologies/data=!4m7!3m6!1s0x31da179910b
 https://www.google.com/maps/place/Signbox+Microsystems+Pte+Ltd/data=!4m7!3m6!1s0x31da1781326cb577:0xe22978f57014419e!8m2!3d1.3291766!4d103.8734069!16s%2Fg%2F1ptwrn_jc!19sChIJd7VsMoEX2jERnkEUcPV4KeI
 https://www.google.com/maps/place/Orient+Software+Development+Corporation+-+Top+Software+Development+Company+in+Singapore/data=!4m7!3m6!1s0x31da1b57dc2b89a7:0x9ee6371367e9db97!8m2!3d1.3005314!4d103.8508826!16s%2Fg%2F11tbtytsdl!19sChIJp4kr3Fcb2jERl9vpZxM35p4
 https://www.google.com/maps/place/Pathi+Elcom+Pte+Ltd,+Software+Development+Company,+Singapore/data=!4m7!3m6!1s0x31da171d3bb429c9:0xa81f389277586c78!8m2!3d1.3684344!4d103.8977086!16s%2Fg%2F11j3932jt6!19sChIJySm0Ox0X2jEReGxYd5I4H6g
+https://www.google.com/maps/place/Appzgate+Solutions+Pte+Ltd/data=!4m7!3m6!1s0x31da1793d33fffff:0x5d7caea4029cb082!8m2!3d1.3381801!4d103.885777!16s%2Fg%2F11g10jl7mf!19sChIJ__8_05MX2jERgrCcAqSufF0
