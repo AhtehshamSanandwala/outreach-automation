@@ -16550,3 +16550,5 @@ https://www.google.com/maps/place/Mapletree/data=!4m7!3m6!1s0x31da100a35a2af75:0
 https://www.google.com/maps/place/JGC+Construction+International+Pte.+Ltd./data=!4m7!3m6!1s0x31da100986535cb9:0x99325ee178a6f622!8m2!3d1.2760274!4d103.7993483!16s%2Fg%2F11cn8w6y_3!19sChIJuVxThgkQ2jERIvameOFeMpk
 https://www.google.com/maps/place/Shimizu+Corporation+Singapore+Office/data=!4m7!3m6!1s0x31da1914d1d7d825:0xa80603346d279bcc!8m2!3d1.3107984!4d103.8638211!16s%2Fg%2F1tgnjljq!19sChIJJdjX0RQZ2jERzJsnbTQDBqg
 https://www.google.com/maps/place/Soilbuild+HQ/data=!4m7!3m6!1s0x31da17e9c08e425f:0x8ff92c4e405ed9f9!8m2!3d1.3430233!4d103.8982391!16s%2Fg%2F11f65gm5rc!19sChIJX0KOwOkX2jER-dleQE4s-Y8
+https://www.google.com/maps/place/Mapletree+Investments+Pte+Ltd/data=!4m7!3m6!1s0x31da13f370981b67:0xbc9ab93dda58fbf7!8m2!3d1.4552409!4d103.8117546!16s%2Fg%2F11gy0lcbf1!19sChIJZxuYcPMT2jER9_tY2j25mrw
+https://www.google.com/maps/place/TOKYU+CONSTRUCTION+CO.,+LTD./data=!4m7!3m6!1s0x31da1bcdc82a4aa3:0xb807c843931f0d72!8m2!3d1.2752093!4d103.8014332!16s%2Fg%2F11ghdr5dt8!19sChIJo0oqyM0b2jERcg0fk0PIB7g
