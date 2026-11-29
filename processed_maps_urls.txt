@@ -16671,3 +16671,4 @@ https://www.google.com/maps/place/Manhattan+Associates+Software+Pte+Ltd/data=!4m
 https://www.google.com/maps/place/10Tacle+Pte+Ltd/data=!4m7!3m6!1s0x31da171936da3667:0xfe3d1b2e58f81a08!8m2!3d1.3300642!4d103.8938017!16s%2Fg%2F11kfbxyq03!19sChIJZzbaNhkX2jERCBr4WC4bPf4
 https://www.google.com/maps/place/Microhelp+Computing+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da19af87ac0637:0x2d6e4499ee5cbcb9!8m2!3d1.3045939!4d103.8647445!16s%2Fg%2F1ptx_th2_!19sChIJNwash68Z2jERubxc7plEbi0
 https://www.google.com/maps/place/OMRON+ATC/data=!4m7!3m6!1s0x31da1bc774e932e5:0xb7c4840a693163e7!8m2!3d1.277429!4d103.7994521!16s%2Fg%2F11hbts3h8x!19sChIJ5TLpdMcb2jER52MxaQqExLc
+https://www.google.com/maps/place/Avvinya+Tech+Solutions+LLC/data=!4m7!3m6!1s0x31da174384e1182b:0x92ff688816e7444f!8m2!3d1.3304823!4d103.8781974!16s%2Fg%2F11w36m7620!19sChIJKxjhhEMX2jERT0TnFoho_5I
