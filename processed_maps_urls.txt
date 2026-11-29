@@ -17100,3 +17100,5 @@ https://www.google.com/maps/place/Teckwah+Industrial+Corporation+Pte+Ltd/data=!4
 https://www.google.com/maps/place/Kramer+Electronics+Asia+Pacific+Pte+Ltd/data=!4m7!3m6!1s0x31da17f66b149ba3:0x137dd83101d80656!8m2!3d1.336262!4d103.8929818!16s%2Fg%2F1wn315kf!19sChIJo5sUa_YX2jERVgbYATHYfRM
 https://www.google.com/maps/place/Prosemi+Pte+Ltd/data=!4m7!3m6!1s0x31da16f6feeb4c25:0xe913f816e2dbfadd!8m2!3d1.3379014!4d103.8925591!16s%2Fg%2F1ptw9jqwy!19sChIJJUzr_vYW2jER3frb4hb4E-k
 https://www.google.com/maps/place/Jie+Bakery+%28Tai+Seng%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1793ceb31987:0x3cfac7209336854a!8m2!3d1.3383891!4d103.8865023!16s%2Fg%2F1tcytymn!19sChIJhxmzzpMX2jERSoU2kyDH-jw
+https://www.google.com/maps/place/AMD/data=!4m7!3m6!1s0x31da17001e21408f:0xc46eaff79cc34f29!8m2!3d1.3355765!4d103.8915598!16s%2Fg%2F11lnqn_2jt!19sChIJj0AhHgAX2jERKU_DnPevbsQ
+https://www.google.com/maps/place/Mikron+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da3c4f82b0aa01:0xf69fa869f854a820!8m2!3d1.3390824!4d103.8877278!16s%2Fg%2F1ptwdjkgq!19sChIJAaqwgk882jERIKhU-Gmon_Y
