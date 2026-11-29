@@ -17130,3 +17130,4 @@ https://www.google.com/maps/place/Tokyo+Electron+Singapore+Pte.+Ltd./data=!4m7!3
 https://www.google.com/maps/place/LUXASIA+Pte.+Ltd./data=!4m7!3m6!1s0x31da17ec4e26392b:0x54dc254212895478!8m2!3d1.3378124!4d103.8883218!16s%2Fg%2F1thlklf3!19sChIJKzkmTuwX2jEReFSJEkIl3FQ
 https://www.google.com/maps/place/Biosyngen+Pte+Ltd/data=!4m7!3m6!1s0x31da1a4fdc472137:0x9a970e6a418ac144!8m2!3d1.3361338!4d103.8916247!16s%2Fg%2F11h51k4n33!19sChIJNyFH3E8a2jERRMGKQWoOl5o
 https://www.google.com/maps/place/Artiiso+Premium+Furniture/data=!4m7!3m6!1s0x31da17ef49ecbab9:0xc0c75bc678728d28!8m2!3d1.3390824!4d103.8877278!16s%2Fg%2F11h9g9mpxl!19sChIJubrsSe8X2jERKI1yeMZbx8A
+https://www.google.com/maps/place/STMicroelectronics+Asia+Pacific+Pte+Ltd/data=!4m7!3m6!1s0x31da17645b538933:0xec48ac3945ba93c2!8m2!3d1.3316335!4d103.852211!16s%2Fg%2F1wn_3mfd!19sChIJM4lTW2QX2jERwpO6RTmsSOw
