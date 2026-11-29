@@ -16386,3 +16386,4 @@ https://www.google.com/maps/place/The+Keystone+%28HarbourFront%29/data=!4m10!3m9
 https://www.google.com/maps/place/Harbour+Suites/data=!4m7!3m6!1s0x31da1967329288d3:0x661f0a4c188febcf!8m2!3d1.2723608!4d103.8276457!16s%2Fg%2F1ptwg5z7x!19sChIJ04iSMmcZ2jERz-uPGEwKH2Y
 https://www.google.com/maps/place/Management+Corpn+Strata+Title+No+737/data=!4m7!3m6!1s0x31da195f31d7820b:0x8b1f08036db51f8c!8m2!3d1.2661446!4d103.8238593!16s%2Fg%2F1tj47_pg!19sChIJC4LXMV8Z2jERjB-1bQMIH4s
 https://www.google.com/maps/place/Block+10+The+Reef+at+King%27s+Dock/data=!4m7!3m6!1s0x31da1b004a7390fd:0x46358cac4c73666b!8m2!3d1.2659781!4d103.8178443!16s%2Fg%2F11wmt9ldpz!19sChIJ_ZBzSgAb2jERa2ZzTKyMNUY
+https://www.google.com/maps/place/Zenith+Yacht+Charters/data=!4m7!3m6!1s0x31da0f667a1e9f01:0xec1ccb859172bc3!8m2!3d1.2648866!4d103.8182751!16s%2Fg%2F11q962j4by!19sChIJAZ8eemYP2jERwysXWbjMwQ4
