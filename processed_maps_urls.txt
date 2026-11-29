@@ -17549,3 +17549,4 @@ https://www.google.com/maps/place/Centricore+%28S%29+Pte.+Ltd./data=!4m7!3m6!1s0
 https://www.google.com/maps/place/Rochement/data=!4m7!3m6!1s0x31da198f68622361:0xfbae3cce1517e592!8m2!3d1.3238998!4d103.8869435!16s%2Fg%2F11g0gxx6gt!19sChIJYSNiaI8Z2jERkuUXFc48rvs
 https://www.google.com/maps/place/MIM+%28S%29+Pte+Ltd/data=!4m7!3m6!1s0x31da173c7eca8195:0xc39a62cb5b60f8fe!8m2!3d1.3297944!4d103.8766113!16s%2Fg%2F1tfnqj86!19sChIJlYHKfjwX2jER_vhgW8timsM
 https://www.google.com/maps/place/PsiberTech+Solutions+Pte+Ltd/data=!4m7!3m6!1s0x31da1460534e0227:0xe5c9327b22e3bfb3!8m2!3d1.436958!4d103.8421412!16s%2Fg%2F1q5bs0f2q!19sChIJJwJOU2AU2jERs7_jInsyyeU
+https://www.google.com/maps/place/IT-FIXED+PTE+LTD/data=!4m7!3m6!1s0x31da183cd5390723:0x66783248f8bfc519!8m2!3d1.3249467!4d103.8800548!16s%2Fg%2F11g8dgstx4!19sChIJIwc51TwY2jERGcW_-EgyeGY
