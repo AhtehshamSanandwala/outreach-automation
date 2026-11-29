@@ -16794,3 +16794,4 @@ https://www.google.com/maps/place/Atech+Industrial+Supplies+%28S%29+Pte+Ltd/data
 https://www.google.com/maps/place/iJooz+-+Pure+Fruit+Juice+On+the+Go/data=!4m7!3m6!1s0x31da1bf0a4eaddd1:0xd8027e03618db276!8m2!3d1.2777047!4d103.8008548!16s%2Fg%2F11grt2cghb!19sChIJ0d3qpPAb2jERdrKNYQN-Atg
 https://www.google.com/maps/place/Cogindo+Agreko/data=!4m7!3m6!1s0x31da1bc7a8eaaaab:0xfeb0b1352fcd584b!8m2!3d1.2778868!4d103.800778!16s%2Fg%2F1ptymrm13!19sChIJq6rqqMcb2jERS1jNLzWxsP4
 https://www.google.com/maps/place/Singapore+Maritime+Academy+%28SMA%29/data=!4m7!3m6!1s0x31da1a674b8abdd1:0x8c0056b8366499ce!8m2!3d1.309149!4d103.7811413!16s%2Fg%2F11c3w3rv86!19sChIJ0b2KS2ca2jERzplkNrhWAIw
+https://www.google.com/maps/place/Aal+Tech+Marine+%26+Industrial+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da05a271c76ea3:0xcfa474ebea5188f8!8m2!3d1.3082974!4d103.6750174!16s%2Fg%2F11b6sfwvff!19sChIJo27HcaIF2jER-IhR6ut0pM8
