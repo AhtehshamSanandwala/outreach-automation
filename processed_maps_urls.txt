@@ -17575,3 +17575,4 @@ https://www.google.com/maps/place/Net+Force+Software+Design+Pte+Ltd/data=!4m7!3m
 https://www.google.com/maps/place/1cloudstar/data=!4m7!3m6!1s0x31da17f612ef6773:0xe5ec3d6b63193a7f!8m2!3d1.3126932!4d103.8627401!16s%2Fg%2F11fm4yj50n!19sChIJc2fvEvYX2jERfzoZY2s97OU
 https://www.google.com/maps/place/CLOUD+INFO+TECH+PTE.+LTD/data=!4m7!3m6!1s0x31da1749034cc0bd:0x3fe4c87656762cee!8m2!3d1.3027164!4d103.8530965!16s%2Fg%2F11l6lg4wcp!19sChIJvcBMA0kX2jER7ix2VnbI5D8
 https://www.google.com/maps/place/Eemont+Private+Limited/data=!4m7!3m6!1s0x31da1b5f388a7985:0x8710d862f94bd1bc!8m2!3d1.3335017!4d103.8871113!16s%2Fg%2F11j2yzqzvj!19sChIJhXmKOF8b2jERvNFL-WLYEIc
+https://www.google.com/maps/place/SignCloud/data=!4m7!3m6!1s0x31da17812c3eb499:0xf1c01c394f3fa215!8m2!3d1.3290989!4d103.8735203!16s%2Fg%2F11hz182whj!19sChIJmbQ-LIEX2jERFaI_TzkcwPE
