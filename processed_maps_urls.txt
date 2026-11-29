@@ -17684,3 +17684,4 @@ https://www.google.com/maps/place/weFix.sg/data=!4m7!3m6!1s0x31da181e37227715:0x
 https://www.google.com/maps/place/Astra+8+Pte+Ltd/data=!4m7!3m6!1s0x31da17ae89546d8b:0xa96a86e72856a1d0!8m2!3d1.3288653!4d103.8782896!16s%2Fg%2F11vpl0lc4j!19sChIJi21Uia4X2jER0KFWKOeGaqk
 https://www.google.com/maps/place/Singapore+Housing+Company/data=!4m7!3m6!1s0x31da1754bead2ac5:0xae3ef99a622f18fa!8m2!3d1.3265456!4d103.8755699!16s%2Fg%2F11fr1nx_qr!19sChIJxSqtvlQX2jER-hgvYpr5Pq4
 https://www.google.com/maps/place/Vin%27s+Automotive+Group+Car+Parallel+Importer+Singapore+%28Macpherson+Showroom%29/data=!4m7!3m6!1s0x31da17fce8095089:0x227501054120a01e!8m2!3d1.3324304!4d103.8822598!16s%2Fg%2F11xl1cw2dr!19sChIJiVAJ6PwX2jERHqAgQQUBdSI
+https://www.google.com/maps/place/MacPherson+Mall/data=!4m7!3m6!1s0x31da1785f0e42f01:0xe92d7a36d41e070!8m2!3d1.3317621!4d103.8794484!16s%2Fg%2F11bz_0b1sv!19sChIJAS_k8IUX2jERcOBBbaPXkg4
