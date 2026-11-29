@@ -17114,3 +17114,4 @@ https://www.google.com/maps/place/Joo+Heng+Engineering+Pte+Ltd/data=!4m7!3m6!1s0
 https://www.google.com/maps/place/esmo+Asia+Pte.+Ltd./data=!4m7!3m6!1s0x31da1aa0b5048cf1:0x7394c19d772de370!8m2!3d1.3377903!4d103.8951622!16s%2Fg%2F1tdqd_5c!19sChIJ8YwEtaAa2jERcOMtd53BlHM
 https://www.google.com/maps/place/Servier+%28S%29+Pte+Ltd/data=!4m7!3m6!1s0x31da181f987e3fed:0x48eeed8c6d3ce182!8m2!3d1.3363292!4d103.8930831!16s%2Fg%2F11bx1y1fln!19sChIJ7T9-mB8Y2jERguE8bYzt7kg
 https://www.google.com/maps/place/XP+Power+Limited/data=!4m7!3m6!1s0x31da183a49b00323:0xf763ea30fb31c895!8m2!3d1.3368648!4d103.8913646!16s%2Fg%2F1ptyk6fb1!19sChIJIwOwSToY2jERlcgx-zDqY_c
+https://www.google.com/maps/place/AcMetal+Engineering/data=!4m7!3m6!1s0x31da17933cfaaaab:0xc805cc28a343cb99!8m2!3d1.3386848!4d103.8899766!16s%2Fg%2F11j00sfknj!19sChIJq6r6PJMX2jERmctDoyjMBcg
