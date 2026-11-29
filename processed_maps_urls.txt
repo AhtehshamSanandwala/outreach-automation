@@ -16351,3 +16351,5 @@ https://www.google.com/maps/place/Ansana/data=!4m7!3m6!1s0x31da1968a1b4eec3:0x29
 https://www.google.com/maps/place/Mai+Space+Pte.+Ltd./data=!4m7!3m6!1s0xa06a4d0921998055:0x62ad34a7637996be!8m2!3d1.264002!4d103.812509!16s%2Fg%2F11q3mrqs8v!19sChIJVYCZIQlNaqARvpZ5Y6c0rWI
 https://www.google.com/maps/place/D%27trax+Design+Pte+Ltd/data=!4m7!3m6!1s0x31da19733222af33:0x7ff5b36d4626fa48!8m2!3d1.2756636!4d103.8456087!16s%2Fg%2F1tfb_k25!19sChIJM68iMnMZ2jERSPomRm2z9X8
 https://www.google.com/maps/place/Homestyling+by+Anshu/data=!4m7!3m6!1s0xa82dd0280b011001:0xbafcf2f7b31d8b21!8m2!3d1.314!4d103.84425!16s%2Fg%2F11zz4yvnln!19sChIJARABCyjQLagRIYsds_fy_Lo
+https://www.google.com/maps/place/Hanes+Design+Associati/data=!4m7!3m6!1s0x66d1562446950a75:0x704ad18bb4eae47e!8m2!3d13.1947461!4d79.6377608!16s%2Fg%2F11vxyypflq!19sChIJdQqVRiRW0WYRfuTqtIvRSnA
+https://www.google.com/maps/place/Loong+Chern+Interior+Construction/data=!4m7!3m6!1s0x31da1bdcc42013e9:0x3814b7f79247cf61!8m2!3d1.2741194!4d103.810621!16s%2Fg%2F1tfhx31x!19sChIJ6RMgxNwb2jERYc9Hkve3FDg
