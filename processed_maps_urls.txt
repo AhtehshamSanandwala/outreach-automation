@@ -17671,3 +17671,5 @@ https://www.google.com/maps/place/Cresthill+Group+Limited/data=!4m7!3m6!1s0x31da
 https://www.google.com/maps/place/Lease+Smart/data=!4m7!3m6!1s0x31da178751afdbb9:0x4a6cdaa3c3e01ed6!8m2!3d1.326844!4d103.874309!16s%2Fg%2F11ggsn5xp5!19sChIJuduvUYcX2jER1h7gw6PabEo
 https://www.google.com/maps/place/31+Tannery+Lane/data=!4m7!3m6!1s0x31da172d6920d7eb:0x2bc0962693bbf900!8m2!3d1.3287451!4d103.8762921!16s%2Fg%2F11kqwl92xc!19sChIJ69cgaS0X2jERAPm7kyaWwCs
 https://www.google.com/maps/place/Kallang+Basin+Industrial+Estate/data=!4m7!3m6!1s0x31da182e9b7ea475:0xcda749cedb8cb2d2!8m2!3d1.3201014!4d103.8742438!16s%2Fg%2F12hkbxm92!19sChIJdaR-my4Y2jER0rKM285Jp80
+https://www.google.com/maps/place/Target+Home+Pte+Ltd/data=!4m7!3m6!1s0x31da17869393ad5b:0x596582def3b15f20!8m2!3d1.3299929!4d103.8759387!16s%2Fg%2F1pt_1pm_5!19sChIJW62Tk4YX2jERIF-x896CZVk
+https://www.google.com/maps/place/TS+Corporation+Pte+Ltd/data=!4m7!3m6!1s0x31da1786c3047cf7:0xfe77216ad6fcff1d!8m2!3d1.3295952!4d103.8751863!16s%2Fg%2F11h7s4f1v_!19sChIJ93wEw4YX2jERHf_81mohd_4
