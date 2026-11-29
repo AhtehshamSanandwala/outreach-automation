@@ -17551,3 +17551,4 @@ https://www.google.com/maps/place/MIM+%28S%29+Pte+Ltd/data=!4m7!3m6!1s0x31da173c
 https://www.google.com/maps/place/PsiberTech+Solutions+Pte+Ltd/data=!4m7!3m6!1s0x31da1460534e0227:0xe5c9327b22e3bfb3!8m2!3d1.436958!4d103.8421412!16s%2Fg%2F1q5bs0f2q!19sChIJJwJOU2AU2jERs7_jInsyyeU
 https://www.google.com/maps/place/IT-FIXED+PTE+LTD/data=!4m7!3m6!1s0x31da183cd5390723:0x66783248f8bfc519!8m2!3d1.3249467!4d103.8800548!16s%2Fg%2F11g8dgstx4!19sChIJIwc51TwY2jERGcW_-EgyeGY
 https://www.google.com/maps/place/Asure+Pro+Pte+Ltd/data=!4m7!3m6!1s0x31da178071a09851:0x1edebd03a7875a67!8m2!3d1.3327842!4d103.8844507!16s%2Fg%2F11sskybpfh!19sChIJUZigcYAX2jERZ1qHpwO93h4
+https://www.google.com/maps/place/TruVisor+Pte+Ltd/data=!4m7!3m6!1s0x31da1780d394d527:0x4843392a84c0aeb!8m2!3d1.3282443!4d103.8731181!16s%2Fg%2F1ptw49t1z!19sChIJJ9WU04AX2jER6wpMqJIzhAQ
