@@ -16642,3 +16642,5 @@ https://www.google.com/maps/place/Sulzer+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31d
 https://www.google.com/maps/place/Aurionpro+Solutions+Pte+Ltd/data=!4m7!3m6!1s0x31da1bc76d38ec2f:0x8bea24cc0c01ad8b!8m2!3d1.2769752!4d103.7998194!16s%2Fg%2F11cn7td925!19sChIJL-w4bccb2jERi60BDMwk6os
 https://www.google.com/maps/place/Anacle+Systems+Ltd/data=!4m7!3m6!1s0x31da100a87f29a03:0x3e4b52a84eed87e7!8m2!3d1.2993179!4d103.7875768!16s%2Fg%2F1pty348zt!19sChIJA5ryhwoQ2jER54ftTqhSSz4
 https://www.google.com/maps/place/Jensen+Asia+Pte+Ltd/data=!4m7!3m6!1s0x31da1bd20abf4be5:0xa8b470376139a04f!8m2!3d1.2771932!4d103.8000727!16s%2Fg%2F1tdyygmd!19sChIJ5Uu_CtIb2jERT6A5YTdwtKg
+https://www.google.com/maps/place/Sunpro+Inno+Apps+Pte+Ltd/data=!4m7!3m6!1s0x31da181867073899:0xb371604a79a110d7!8m2!3d1.3372562!4d103.9028896!16s%2Fg%2F11fzf04nbl!19sChIJmTgHZxgY2jER1xCheUpgcbM
+https://www.google.com/maps/place/Advanced+Synergic+Pte+Ltd/data=!4m7!3m6!1s0x31da1bb89ed02c45:0x51bee0d141148e72!8m2!3d1.2765815!4d103.7982747!16s%2Fg%2F1ptyhn21z!19sChIJRSzQnrgb2jERco4UQdHgvlE
