@@ -16865,3 +16865,4 @@ https://www.google.com/maps/place/The+Anchorage+370+Lobby+4/data=!4m7!3m6!1s0x31
 https://www.google.com/maps/place/Marine+Parade+View+Pte+Ltd/data=!4m7!3m6!1s0x31da1bc6f98e858f:0xff4eeb73ef46ce73!8m2!3d1.2773648!4d103.8021102!16s%2Fg%2F1ptvt82sv!19sChIJj4WO-cYb2jERc85G73PrTv8
 https://www.google.com/maps/place/Alexis+Condominium+Car+Park/data=!4m7!3m6!1s0x31da1b004fa67b05:0x7d076bc9228598ec!8m2!3d1.291316!4d103.8075135!16s%2Fg%2F11vrhqqcf6!19sChIJBXumTwAb2jER7JiFIslrB30
 https://www.google.com/maps/place/Queens+Peak/data=!4m7!3m6!1s0x31da15babce535a1:0xf63b8b59c7b90ec1!8m2!3d1.2948713!4d103.8067512!16s%2Fg%2F11g190lw3m!19sChIJoTXlvLoV2jERwQ65x1mLO_Y
+https://www.google.com/maps/place/Punggol+Residences+Pte+Ltd/data=!4m7!3m6!1s0x31da1bc6fa34f3d3:0x5c2cd7ace88bc899!8m2!3d1.2773647!4d103.8021103!16s%2Fg%2F1pv5_1_6v!19sChIJ0_M0-sYb2jERmciL6KzXLFw
