@@ -17566,3 +17566,4 @@ https://www.google.com/maps/place/DinePlan+-+Complete+Software+for+Restaurants,+
 https://www.google.com/maps/place/Designerworks/data=!4m7!3m6!1s0x31da17523f9ba383:0x3a0ecd8fca02fba0!8m2!3d1.3369513!4d103.8852352!16s%2Fg%2F11qlczcb5k!19sChIJg6ObP1IX2jERoPsCyo_NDjo
 https://www.google.com/maps/place/Rekuda+Pte+Ltd/data=!4m7!3m6!1s0x31da173c219e18bb:0x7b85b0537532d3e4!8m2!3d1.3354256!4d103.8843349!16s%2Fg%2F11h3qw62_4!19sChIJuxieITwX2jER5NMydVOwhXs
 https://www.google.com/maps/place/MAVR+Lab+Pte+Ltd/data=!4m7!3m6!1s0x31da171d2d6b3653:0x96ef8f6eb741b764!8m2!3d1.328866!4d103.8792847!16s%2Fg%2F11q26rwcx6!19sChIJUzZrLR0X2jERZLdBt26P75Y
+https://www.google.com/maps/place/Stolz+Engineering+%28Singapore%29+Pte.+Ltd./data=!4m7!3m6!1s0x31da178e2cb3b85b:0xbd4e19436f026213!8m2!3d1.3277975!4d103.8747734!16s%2Fg%2F11f01411vt!19sChIJW7izLI4X2jERE2ICb0MZTr0
