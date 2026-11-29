@@ -16854,3 +16854,4 @@ https://www.google.com/maps/place/E3+Design+Pte+Ltd/data=!4m7!3m6!1s0x28d708d8f2
 https://www.google.com/maps/place/ELL+Associates+Pte+Ltd/data=!4m7!3m6!1s0x31da19c4dca55239:0x74b281b04ec7311c!8m2!3d1.3182598!4d103.8813786!16s%2Fg%2F11h5ldyzr1!19sChIJOVKl3MQZ2jERHDHHTrCBsnQ
 https://www.google.com/maps/place/The+Interlace/data=!4m7!3m6!1s0x31da1bc8dc9ae68b:0xd4c6d5e13179dd18!8m2!3d1.2828268!4d103.8032375!16s%2Fg%2F11hzsvx59v!19sChIJi-aa3Mgb2jERGN15MeHVxtQ
 https://www.google.com/maps/place/T-Est+Pte+Ltd/data=!4m7!3m6!1s0x31da1bc76d0dce73:0x7d202abd8a9e5278!8m2!3d1.276996!4d103.7997628!16s%2Fg%2F11b6dfkmgn!19sChIJc84Nbccb2jEReFKeir0qIH0
+https://www.google.com/maps/place/HaoHaoGuo+Realty/data=!4m7!3m6!1s0x31da1b975e07da37:0xe6e20be37221f3c6!8m2!3d1.2737139!4d103.8043446!16s%2Fg%2F11nb2c40v7!19sChIJN9oHXpcb2jERxvMhcuML4uY
