@@ -17142,3 +17142,4 @@ https://www.google.com/maps/place/Kuo+Hsin+Pte+Ltd/data=!4m7!3m6!1s0x31da17ecc60
 https://www.google.com/maps/place/BELIFT/data=!4m7!3m6!1s0x31da17d7f4534251:0x41c9106ffcad0621!8m2!3d1.3380217!4d103.888886!16s%2Fg%2F11ll9lz32x!19sChIJUUJT9NcX2jERIQat_G8QyUE
 https://www.google.com/maps/place/3+Tai+Seng+Drive+-+Space+for+Rent/data=!4m7!3m6!1s0x31da17ed195ad3d1:0xc8261a2c54483c17!8m2!3d1.3376255!4d103.8927706!16s%2Fg%2F11b6d627ty!19sChIJ0dNaGe0X2jERFzxIVCwaJsg
 https://www.google.com/maps/place/Tai+Sin+Power+Distribution+Pte+Ltd/data=!4m7!3m6!1s0x31da0590cf4228c1:0x89693fa87a7068b6!8m2!3d1.314006!4d103.669134!16s%2Fg%2F1v9gghpy!19sChIJwShCz5AF2jERtmhweqg_aYk
+https://www.google.com/maps/place/TVI+Pte+Ltd+%28TVIFOOD%29/data=!4m7!3m6!1s0x31da178e44ed8eff:0x1bb7fd31a32f6e51!8m2!3d1.333921!4d103.8835399!16s%2Fg%2F11d_7kyj7v!19sChIJ_47tRI4X2jERUW4vozH9txs
