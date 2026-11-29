@@ -16337,3 +16337,5 @@ https://www.google.com/maps/place/Hazor+Interior/data=!4m7!3m6!1s0x31da19001f809
 https://www.google.com/maps/place/Doubleuid+Pte+Ltd/data=!4m7!3m6!1s0x2dfeca36afa815a3:0x82707bc662f07acd!8m2!3d1.314!4d103.84425!16s%2Fg%2F11vdls0jdc!19sChIJoxWorzbK_i0RzXrwYsZ7cII
 https://www.google.com/maps/place/Bompipi+Living/data=!4m7!3m6!1s0x31da191ce31debd5:0xc213a01e5f411386!8m2!3d1.278636!4d103.843993!16s%2Fg%2F11z749t2nl!19sChIJ1esd4xwZ2jERhhNBXx6gE8I
 https://www.google.com/maps/place/Northern+ID+Pte+Ltd/data=!4m7!3m6!1s0x31da1958e0ea186b:0xf29a26baf4f6d8ef!8m2!3d1.278037!4d103.8479783!16s%2Fg%2F11nq936_pw!19sChIJaxjq4FgZ2jER79j29LommvI
+https://www.google.com/maps/place/ALLS+Interior+Design/data=!4m7!3m6!1s0x31da1938613be453:0x6c221513a10413e9!8m2!3d1.2767137!4d103.8482069!16s%2Fg%2F11wbzbnyn4!19sChIJU-Q7YTgZ2jER6RMEoRMVImw
+https://www.google.com/maps/place/LP+Interiors+%26+Furnishings/data=!4m7!3m6!1s0x31da195f312e63f7:0xa01dd789e38d528b!8m2!3d1.2661149!4d103.8233862!16s%2Fg%2F1tmg8yqw!19sChIJ92MuMV8Z2jERi1KN44nXHaA
