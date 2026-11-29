@@ -17154,3 +17154,4 @@ https://www.google.com/maps/place/Asia+Plastic+Manufacturing+Company+Pte+Ltd/dat
 https://www.google.com/maps/place/DenseLight+Semiconductors+Pte.+Ltd./data=!4m7!3m6!1s0x31da3ce380c542fb:0x515c376d9ff0fc33!8m2!3d1.3515799!4d103.9667364!16s%2Fg%2F1tm_zrgk!19sChIJ-0LFgOM82jERM_zwn203XFE
 https://www.google.com/maps/place/19+Tai+Seng+Drive/data=!4m7!3m6!1s0x31da17ecfe110231:0x7478bbb85cd8c1e7!8m2!3d1.3379886!4d103.8937827!16s%2Fg%2F1ptzzyfv9!19sChIJMQIR_uwX2jER58HYXLi7eHQ
 https://www.google.com/maps/place/Katrin+BJ+Pte+Ltd/data=!4m7!3m6!1s0x31da17f53326edd3:0x6150f47e1b4aa041!8m2!3d1.3378092!4d103.8926298!16s%2Fg%2F1tm0qpbn!19sChIJ0-0mM_UX2jERQaBKG370UGE
+https://www.google.com/maps/place/Celestica/data=!4m7!3m6!1s0x31da165816aaaaab:0x5952b4fe3ac8daca!8m2!3d1.3745743!4d103.8691399!16s%2Fg%2F11qnk7r6xr!19sChIJq6qqFlgW2jERytrIOv60Ulk
