@@ -17140,3 +17140,4 @@ https://www.google.com/maps/place/Carlo+Gavazzi+Automation+S%27pore+Pte.+Ltd./da
 https://www.google.com/maps/place/BabybyJitta+@+Tai+Seng+%28By+JittaSG%29/data=!4m7!3m6!1s0x31da1759c298f9dd:0x9a8fa79143b6de62!8m2!3d1.3362412!4d103.8821841!16s%2Fg%2F11r4pys_p4!19sChIJ3fmYwlkX2jERYt62Q5Gnj5o
 https://www.google.com/maps/place/Kuo+Hsin+Pte+Ltd/data=!4m7!3m6!1s0x31da17ecc6039af7:0x49095c79a51f37f0!8m2!3d1.3384441!4d103.8916781!16s%2Fg%2F1trxgt60!19sChIJ95oDxuwX2jER8DcfpXlcCUk
 https://www.google.com/maps/place/BELIFT/data=!4m7!3m6!1s0x31da17d7f4534251:0x41c9106ffcad0621!8m2!3d1.3380217!4d103.888886!16s%2Fg%2F11ll9lz32x!19sChIJUUJT9NcX2jERIQat_G8QyUE
+https://www.google.com/maps/place/3+Tai+Seng+Drive+-+Space+for+Rent/data=!4m7!3m6!1s0x31da17ed195ad3d1:0xc8261a2c54483c17!8m2!3d1.3376255!4d103.8927706!16s%2Fg%2F11b6d627ty!19sChIJ0dNaGe0X2jERFzxIVCwaJsg
