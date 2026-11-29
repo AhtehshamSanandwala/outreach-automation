@@ -17403,3 +17403,4 @@ https://www.google.com/maps/place/Crown+Workspace+-+Tai+Seng/data=!4m7!3m6!1s0x3
 https://www.google.com/maps/place/Tri+Property+Asset+Management/data=!4m7!3m6!1s0x31da191251d00001:0xb1629e8eadadfd42!8m2!3d1.3177101!4d103.893902!16s%2Fg%2F11fm4yknh4!19sChIJAQDQURIZ2jERQv2trY6eYrE
 https://www.google.com/maps/place/Pegasus+Property+Solutions+Pte+Ltd/data=!4m7!3m6!1s0x31da19354482f435:0xc1baef9f17e8c99a!8m2!3d1.3138182!4d103.88663!16s%2Fg%2F11vhdmzjqc!19sChIJNfSCRDUZ2jERmsnoF5_vusE
 https://www.google.com/maps/place/Tai+seng/data=!4m7!3m6!1s0x31da17007085b2f9:0x96b685b045eb4a1a!8m2!3d1.3411752!4d103.8903008!16s%2Fg%2F11yrst_26t!19sChIJ-bKFcAAX2jERGkrrRbCFtpY
+https://www.google.com/maps/place/The+Origins+Property/data=!4m7!3m6!1s0x31da172750bc607d:0x8a55dd8077cba2b3!8m2!3d1.3590081!4d103.8339108!16s%2Fg%2F11r3m8v9gn!19sChIJfWC8UCcX2jERs6LLd4DdVYo
