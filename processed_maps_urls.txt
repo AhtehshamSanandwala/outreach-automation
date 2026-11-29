@@ -16710,3 +16710,4 @@ https://www.google.com/maps/place/CNPLaw+LLP/data=!4m7!3m6!1s0x31da190a8a0c3b39:
 https://www.google.com/maps/place/Everest+Assurance+PAC/data=!4m7!3m6!1s0x31da1938514dfbcb:0x757cbe6c9642b40!8m2!3d1.2997413!4d103.8606547!16s%2Fg%2F11h3mw0d74!19sChIJy_tNUTgZ2jERQCtkyebLVwc
 https://www.google.com/maps/place/Vantage+Automotive+Centre/data=!4m7!3m6!1s0x31da1a3329d60ddd:0x208fc51c687c65f9!8m2!3d1.2896939!4d103.8070749!16s%2Fg%2F11r3yycwpd!19sChIJ3Q3WKTMa2jER-WV8aBzFjyA
 https://www.google.com/maps/place/BYD+Alexandra/data=!4m7!3m6!1s0x31da1a32d63fffff:0xcf4276ae5152544!8m2!3d1.2896577!4d103.8072266!16s%2Fg%2F11fsls4qsf!19sChIJ__8_1jIa2jERRCUV5Won9Aw
+https://www.google.com/maps/place/Tan+Rajah+%26+Cheah/data=!4m7!3m6!1s0x31da190953a264e1:0xe2cb8aa29ee2a53d!8m2!3d1.285507!4d103.850455!16s%2Fg%2F1tj43dzh!19sChIJ4WSiUwkZ2jERPaXinqKKy-I
