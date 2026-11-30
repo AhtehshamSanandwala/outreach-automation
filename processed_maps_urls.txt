@@ -20636,3 +20636,5 @@ https://www.google.com/maps/place/Mediashock+-+Singapore+Corporate+Video+Product
 https://www.google.com/maps/place/PI+%28Physik+Instrumente%29+Southeast+Asia/data=!4m7!3m6!1s0x31da172f5fd14e77:0x7c066b40ad72fdbd!8m2!3d1.3595762!4d103.8337422!16s%2Fg%2F11c55v52z6!19sChIJd07RXy8X2jERvf1yrUBrBnw
 https://www.google.com/maps/place/Bosch+Rexroth+Regional+Training+Centre+%28BRRTC%29/data=!4m7!3m6!1s0x31da0fadc9c649dd:0x55ec146d70d26116!8m2!3d1.3475744!4d103.8412838!16s%2Fg%2F11s3q3496z!19sChIJ3UnGya0P2jERFmHScG0U7FU
 https://www.google.com/maps/place/Avetics+Global/data=!4m7!3m6!1s0x31da1a4fd6113e5f:0x808e4a0e134bb135!8m2!3d1.3564043!4d103.837677!16s%2Fg%2F1ptwj1sg2!19sChIJXz4R1k8a2jERNbFLEw5KjoA
+https://www.google.com/maps/place/SubZero+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da17e479dd5a5b:0xa0bb579e756851f8!8m2!3d1.358606!4d103.833566!16s%2Fg%2F11kj7ybb46!19sChIJW1rdeeQX2jER-FFodZ5Xu6A
+https://www.google.com/maps/place/Koshin+Kogyo+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da17fabf13b17b:0x6851bb4a181b60a1!8m2!3d1.3517161!4d103.8429493!16s%2Fg%2F11fmf1qmhd!19sChIJe7ETv_oX2jERoWAbGEq7UWg
