@@ -20300,3 +20300,5 @@ https://www.google.com/maps/place/Accretive+Learning+Therapy+Centre/data=!4m7!3m
 https://www.google.com/maps/place/Thomson+V+One/data=!4m7!3m6!1s0x31da173ae5baaaab:0xf7d5ddd07f6673f1!8m2!3d1.3532036!4d103.8356195!16s%2Fg%2F11fnwhst6f!19sChIJq6q65ToX2jER8XNmf9Dd1fc
 https://www.google.com/maps/place/Kaisei+Security+Agency+Pte+Ltd/data=!4m7!3m6!1s0x31da16d1bb3e057d:0xe253f06a83bc9027!8m2!3d1.3584998!4d103.8336464!16s%2Fg%2F1tf3lf89!19sChIJfQU-u9EW2jERJ5C8g2rwU-I
 https://www.google.com/maps/place/Omnix+International+Pte+Ltd/data=!4m7!3m6!1s0x31da173ef72eaccd:0x45db31dae0447f69!8m2!3d1.3483351!4d103.8416883!16s%2Fg%2F1v6wlvfp!19sChIJzawu9z4X2jERaX9E4Nox20U
+https://www.google.com/maps/place/Teahee+SG+%7C+Singapore+Tea+Experience+%26+Team+Bonding+Studio/data=!4m7!3m6!1s0x31da17a02abf5735:0x3eff620828ff97fc!8m2!3d1.3505904!4d103.8426434!16s%2Fg%2F11hdj5pp3g!19sChIJNVe_KqAX2jER_Jf_KAhi_z4
+https://www.google.com/maps/place/HDB+Bishan+Branch/data=!4m7!3m6!1s0x31da17141b550db7:0xcbdf574de911a84a!8m2!3d1.349651!4d103.8498961!16s%2Fg%2F1tfthqn3!19sChIJtw1VGxQX2jERSqgR6U1X38s
