@@ -21373,3 +21373,4 @@ https://www.google.com/maps/place/KABAM+Robotics/data=!4m7!3m6!1s0x31da17cad6bb0
 https://www.google.com/maps/place/Axcelis+Technologies,+Pte.+Ltd./data=!4m7!3m6!1s0x31da165a2df8c603:0xc3f0a3e2ccc62b5d!8m2!3d1.3765827!4d103.8751293!16s%2Fg%2F11f4pn6vgn!19sChIJA8b4LVoW2jERXSvGzOKj8MM
 https://www.google.com/maps/place/ST+Engineering+Electronics+Infosoft/data=!4m7!3m6!1s0x31da169700cc4121:0x9ca8ee1bddffec58!8m2!3d1.390082!4d103.8478321!16s%2Fg%2F1q6bl61rl!19sChIJIUHMAJcW2jERWOz_3RvuqJw
 https://www.google.com/maps/place/COMBUILDER+PTE+LTD/data=!4m7!3m6!1s0x31da17ca89d29569:0x2ef64d389e6ef461!8m2!3d1.3890822!4d103.8494351!16s%2Fg%2F11c59wq9vy!19sChIJaZXSicoX2jERYfRunjhN9i4
+https://www.google.com/maps/place/SilverActivities/data=!4m7!3m6!1s0x31da19052d0d4eb5:0x1a76edd4ace4b34b!8m2!3d1.377395!4d103.8652062!16s%2Fg%2F11h_7mzt_n!19sChIJtU4NLQUZ2jERS7PkrNTtdho
