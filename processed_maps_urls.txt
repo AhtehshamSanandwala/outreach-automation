@@ -21049,3 +21049,4 @@ https://www.google.com/maps/place/Block+272+HDB+Bishan/data=!4m7!3m6!1s0x31da172
 https://www.google.com/maps/place/Inter-State+Realty+Pte+Ltd/data=!4m7!3m6!1s0x31da173a85378e13:0x2f0dcca4975b7f13!8m2!3d1.352848!4d103.833808!16s%2Fg%2F1vvr3rqg!19sChIJE443hToX2jERE39bl6TMDS8
 https://www.google.com/maps/place/Block+241+HDB+Bishan/data=!4m7!3m6!1s0x31da171f660d3f59:0xda5cc5efd48e5f66!8m2!3d1.3608077!4d103.845425!16s%2Fg%2F12h_dvthr!19sChIJWT8NZh8X2jERZl-O1O_FXNo
 https://www.google.com/maps/place/B292+HDB+Bishan/data=!4m7!3m6!1s0x31da17186d6f413f:0xc1f8ac810c4af90d!8m2!3d1.3560697!4d103.8456739!16s%2Fg%2F12hkb38qj!19sChIJP0FvbRgX2jERDflKDIGs-ME
+https://www.google.com/maps/place/Block+229+HDB+Bishan/data=!4m7!3m6!1s0x31da1718920c3f5f:0xce1c797ff88dd14b!8m2!3d1.35761!4d103.8461269!16s%2Fg%2F12hkqmp4l!19sChIJXz8MkhgX2jERS9GN-H95HM4
