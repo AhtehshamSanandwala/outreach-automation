@@ -20446,3 +20446,7 @@ https://www.google.com/maps/place/LS2+Design+%26+Construction+Pte+Ltd/data=!4m7!
 https://www.google.com/maps/place/LN+Living+Concepts/data=!4m7!3m6!1s0x31da176886cc1b07:0x1535338b2fe940be!8m2!3d1.350097!4d103.8412699!16s%2Fg%2F11njhltdsz!19sChIJBxvMhmgX2jERvkDpL4szNRU
 https://www.google.com/maps/place/BizSaver+Pte+Ltd/data=!4m7!3m6!1s0x31da178e00c5f9bf:0xa0823e9d160666aa!8m2!3d1.3498452!4d103.8406927!16s%2Fg%2F11cp7rx8fj!19sChIJv_nFAI4X2jERqmYGFp0-gqA
 https://www.google.com/maps/place/36+Interior+Pte+Ltd/data=!4m7!3m6!1s0x31da1751b85087e7:0x361b86b3a1c9fd5f!8m2!3d1.3584677!4d103.8336641!16s%2Fg%2F11wff382rs!19sChIJ54dQuFEX2jERX_3JobOGGzY
+https://www.google.com/maps/place/Design+Living+Pte+Ltd/data=!4m7!3m6!1s0x31da1710b549c071:0x846f0b15cd0a191!8m2!3d1.3562166!4d103.8375806!16s%2Fg%2F11krk98xhq!19sChIJccBJtRAX2jERkaHQXLHwRgg
+https://www.google.com/maps/place/MAPEX/data=!4m7!3m6!1s0x31da1700517f795b:0xb62d40ddb0845b36!8m2!3d1.348939!4d103.8408832!16s%2Fg%2F11xl0vp9jz!19sChIJW3l_UQAX2jERNluEsN1ALbY
+https://www.google.com/maps/place/Skai+Atelier/data=!4m7!3m6!1s0x31da17532ef72b75:0x94093efccedcd1a4!8m2!3d1.3585101!4d103.8340312!16s%2Fg%2F11x2w9znyd!19sChIJdSv3LlMX2jERpNHczvw-CZQ
+https://www.google.com/maps/place/Thomson+V+One/data=!4m7!3m6!1s0x31da173ae5baaaab:0xf7d5ddd07f6673f1!8m2!3d1.3532036!4d103.8356195!16s%2Fg%2F11fnwhst6f!19sChIJq6q65ToX2jER8XNmf9Dd1fc
