@@ -20130,3 +20130,5 @@ https://www.google.com/maps/place/TYH+Consulting+Engineers/data=!4m7!3m6!1s0x100
 https://www.google.com/maps/place/I-Works+Solutions+Pte.+Ltd./data=!4m7!3m6!1s0x31da173dd02d3947:0x41070a59d4049b71!8m2!3d1.3504903!4d103.8425488!16s%2Fg%2F1tfzt_vl!19sChIJRzkt0D0X2jERcZsE1FkKB0E
 https://www.google.com/maps/place/FengShui+Master+Liang+Consultancy/data=!4m7!3m6!1s0x31da157bc782bbff:0x4d823168efc9c1fb!8m2!3d1.3581502!4d103.8332378!16s%2Fg%2F11rvd1j0wy!19sChIJ_7uCx3sV2jER-8HJ72gxgk0
 https://www.google.com/maps/place/Gabkotech+Innovations+Pte+Ltd/data=!4m7!3m6!1s0x31da172607a3dad9:0xd7d9461fdbdeebdb!8m2!3d1.3589573!4d103.8340143!16s%2Fg%2F11fm4yhtvz!19sChIJ2dqjByYX2jER2-ve2x9G2dc
+https://www.google.com/maps/place/TAC-Group+Pte+Ltd+%28HQ%29/data=!4m7!3m6!1s0x31da19f2014ab1b5:0xf8eebcd163581edf!8m2!3d1.3598486!4d103.8343731!16s%2Fg%2F11h7dcrv0l!19sChIJtbFKAfIZ2jER3x5YY9G87vg
+https://www.google.com/maps/place/Rever+Bgorgeous+Pte+Ltd/data=!4m7!3m6!1s0x31da17cd145633b7:0xe551208ba891d419!8m2!3d1.3501963!4d103.8411354!16s%2Fg%2F11n0bxyj52!19sChIJtzNWFM0X2jERGdSRqIsgUeU
