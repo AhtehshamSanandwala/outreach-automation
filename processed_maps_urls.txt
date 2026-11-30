@@ -20493,3 +20493,7 @@ https://www.google.com/maps/place/Volarious/data=!4m7!3m6!1s0x31da1b6f0790c925:0
 https://www.google.com/maps/place/Heng+Boon+Seng+Construction+Pte+Ltd/data=!4m7!3m6!1s0x31da173daa074e41:0x82bcb8d9c65a6dea!8m2!3d1.3523842!4d103.8423119!16s%2Fg%2F1vbnlxnd!19sChIJQU4Hqj0X2jER6m1axtm4vII
 https://www.google.com/maps/place/K.S.+Wong+Consulting+Engineer/data=!4m7!3m6!1s0x31da173e0c4c61ad:0x100eaf4b6e9c8add!8m2!3d1.3496871!4d103.8436754!16s%2Fg%2F1ptx8lpdq!19sChIJrWFMDD4X2jER3YqcbkuvDhA
 https://www.google.com/maps/place/Meyer+Housewares+Singapore/data=!4m7!3m6!1s0x31da1077f39b073d:0x5ef448b67e174985!8m2!3d1.348939!4d103.8408832!16s%2Fg%2F1ptyvrly1!19sChIJPQeb83cQ2jERhUkXfrZI9F4
+https://www.google.com/maps/place/AN+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da1917e16dfcdb:0x3f5f650077d39ba8!8m2!3d1.3096942!4d103.8544569!16s%2Fg%2F11z0x2v_d9!19sChIJ2_xt4RcZ2jERqJvTdwBlXz8
+https://www.google.com/maps/place/NC+Staflex+Singapore+Dynic+Japan+Group/data=!4m7!3m6!1s0x31da1727e63142d1:0x490b154c21e1ee34!8m2!3d1.3630834!4d103.834051!16s%2Fg%2F1ptx910l3!19sChIJ0UIx5icX2jERNO7hIUwVC0k
+https://www.google.com/maps/place/ENKON+INTERNATIONAL/data=!4m7!3m6!1s0x31da173dbe90be01:0xedf4e98aabdf99b9!8m2!3d1.3513659!4d103.8430923!16s%2Fg%2F1tm1mzpc!19sChIJAb6Qvj0X2jERuZnfq4rp9O0
+https://www.google.com/maps/place/Kunda+Consulting+Engineers/data=!4m7!3m6!1s0x31da173dbe2e2501:0x9497c29301d7075e!8m2!3d1.3519925!4d103.8428878!16s%2Fg%2F11b5pj5k9l!19sChIJASUuvj0X2jERXgfXAZPCl5Q
