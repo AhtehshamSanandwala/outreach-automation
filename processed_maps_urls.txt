@@ -20658,3 +20658,7 @@ https://www.google.com/maps/place/Sure+Industrial+Singapore+Pte+Ltd/data=!4m7!3m
 https://www.google.com/maps/place/FlaktGroup+Singapore+Pte+Ltd+1834*/data=!4m7!3m6!1s0x31da1998721d154b:0xeb5f0235db2960e9!8m2!3d1.3586404!4d103.8340972!16s%2Fg%2F1td9b8jp!19sChIJSxUdcpgZ2jER6WAp2zUCX-s
 https://www.google.com/maps/place/Nihon+Industrial+Products+Pte+Ltd/data=!4m7!3m6!1s0x31da1724ecc1b6e3:0x4ef41c6519889625!8m2!3d1.3584969!4d103.8335499!16s%2Fg%2F1tcvlsql!19sChIJ47bB7CQX2jERJZaIGWUc9E4
 https://www.google.com/maps/place/Rezeca+Renewables+Pte+Ltd/data=!4m7!3m6!1s0x31da173da4f44741:0x1f1a7fa33d996385!8m2!3d1.3484473!4d103.8407564!16s%2Fg%2F1q665zd50!19sChIJQUf0pD0X2jERhWOZPaN_Gh8
+https://www.google.com/maps/place/Whyzee+%7C+Birthday+Cake+Delivery+Singapore/data=!4m7!3m6!1s0x31da1b93fca6f603:0x2c681b5f0700dc26!8m2!3d1.3534784!4d103.8355969!16s%2Fg%2F11h6qhpxkx!19sChIJA_am_JMb2jERJtwAB18baCw
+https://www.google.com/maps/place/Taihan+Electric+Wire+Co.+Ltd/data=!4m7!3m6!1s0x31da173e5c23f735:0xa4fa0d27ecd52a0c!8m2!3d1.3487115!4d103.8423324!16s%2Fg%2F1ptw0rnsb!19sChIJNfcjXD4X2jERDCrV7CcN-qQ
+https://www.google.com/maps/place/Force+of+Nature+Singapore/data=!4m7!3m6!1s0x31da17ac8b8218eb:0x6062df50a3706570!8m2!3d1.3494771!4d103.8414653!16s%2Fg%2F11n0xvrd3c!19sChIJ6xiCi6wX2jERcGVwo1DfYmA
+https://www.google.com/maps/place/SAFETY+FIRST+%28FIRE%29+SG/data=!4m7!3m6!1s0x31da1774ee354f01:0xa86cdb5d7ae669be!8m2!3d1.3584498!4d103.8336633!16s%2Fg%2F11sbr4gwfj!19sChIJAU817nQX2jERvmnmel3bbKg
