@@ -20565,3 +20565,7 @@ https://www.google.com/maps/place/Long+Sin+Battery+Co/data=!4m7!3m6!1s0x31da173a
 https://www.google.com/maps/place/EML+Architects/data=!4m7!3m6!1s0x31da19a1348881bd:0xac08fc1e6b3a6f4c!8m2!3d1.3594885!4d103.833788!16s%2Fg%2F1ptxn6_qz!19sChIJvYGINKEZ2jERTG86ax78CKw
 https://www.google.com/maps/place/MasterPro/data=!4m7!3m6!1s0x31da17f249328adb:0xf4dcb8f84ad63ef5!8m2!3d1.3580295!4d103.8334895!16s%2Fg%2F11h84y4vnl!19sChIJ24oySfIX2jER9T7WSvi43PQ
 https://www.google.com/maps/place/Locus+Habitat+-+Luxury+Furniture+Store,+Chesterfield+Sofa,+Leather+Sofa,+Leather+Trunks+Maker/data=!4m7!3m6!1s0x31da1725f6ca4f35:0xd417be243b21d45e!8m2!3d1.3585287!4d103.8338145!16s%2Fg%2F11bw_6414w!19sChIJNU_K9iUX2jERXtQhOyS-F9Q
+https://www.google.com/maps/place/Earthscape+Concepts+Pte+Ltd/data=!4m7!3m6!1s0x31da173da487a7f5:0xf181d26c6b75bdd2!8m2!3d1.3598084!4d103.8344479!16s%2Fg%2F1ptyrwrgr!19sChIJ9aeHpD0X2jER0r11a2zSgfE
+https://www.google.com/maps/place/Tramondos+Industries/data=!4m7!3m6!1s0x31da173a8cbc97b1:0xb259e59f1ac712fd!8m2!3d1.3525762!4d103.8349522!16s%2Fg%2F1tnmp72h!19sChIJsZe8jDoX2jER_RLHGp_lWbI
+https://www.google.com/maps/place/Porterbox+Studio/data=!4m7!3m6!1s0x31da170012eaee31:0x7195bb762aea2548!8m2!3d1.359372!4d103.833872!16s%2Fg%2F11zh7330c6!19sChIJMe7qEgAX2jERSCXqKna7lXE
+https://www.google.com/maps/place/Kong+Beng+Stationery+%26+Sports+Pte+Ltd/data=!4m7!3m6!1s0x31da173c2a97f15f:0x467134670022e51d!8m2!3d1.3497663!4d103.8419639!16s%2Fg%2F1thx63b3!19sChIJX_GXKjwX2jERHeUiAGc0cUY
