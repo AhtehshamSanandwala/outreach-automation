@@ -21071,3 +21071,5 @@ https://www.google.com/maps/place/Block+256+HDB+Bishan/data=!4m7!3m6!1s0x31da172
 https://www.google.com/maps/place/Block+176+HDB+Bishan/data=!4m7!3m6!1s0x31da1712520d4d7b:0x8e7b9589e53c74a5!8m2!3d1.3484553!4d103.8538909!16s%2Fg%2F12h_jnkz3!19sChIJe00NUhIX2jERpXQ85YmVe44
 https://www.google.com/maps/place/Block+214+HDB+Bishan/data=!4m7!3m6!1s0x31da171904c548c5:0x6279c87bb42fe704!8m2!3d1.3574938!4d103.8483954!16s%2Fg%2F12jw0jdqz!19sChIJxUjFBBkX2jERBOcvtHvIeWI
 https://www.google.com/maps/place/Block+242+HDB+Bishan/data=!4m7!3m6!1s0x31da1721d60c2d69:0x664aa16d53b25331!8m2!3d1.3613523!4d103.8449493!16s%2Fg%2F12hp2tx6d!19sChIJaS0M1iEX2jERMVOyU22hSmY
+https://www.google.com/maps/place/Block+222+HDB+Bishan/data=!4m7!3m6!1s0x31da17191f356bcb:0x7b529c89fae37fc!8m2!3d1.3580557!4d103.8481877!16s%2Fg%2F12hs9th4m!19sChIJy2s1HxkX2jER_Deun8gptQc
+https://www.google.com/maps/place/Dualcircles+Bicycles+Rental+%28Appointment+Only%29/data=!4m7!3m6!1s0x31da16e0e28ae905:0xb1d4059cab2d2816!8m2!3d1.3513701!4d103.8432938!16s%2Fg%2F11f26pfmzs!19sChIJBemK4uAW2jERFigtq5wF1LE
