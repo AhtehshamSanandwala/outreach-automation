@@ -20049,3 +20049,5 @@ https://www.google.com/maps/place/Gabkotech+Innovations+Pte+Ltd/data=!4m7!3m6!1s
 https://www.google.com/maps/place/Louken+Group/data=!4m7!3m6!1s0x31da1981ba7bf3d7:0xc0a31588599046ed!8m2!3d1.2967926!4d103.786762!16s%2Fg%2F12q4xqn2n!19sChIJ1_N7uoEZ2jER7UaQWYgVo8A
 https://www.google.com/maps/place/PIF+Capital+%28S%29+Pte+Ltd/data=!4m7!3m6!1s0x31da199e8efa490f:0x84440bda32929bc1!8m2!3d1.3581502!4d103.8332378!16s%2Fg%2F11f1583y_y!19sChIJD0n6jp4Z2jERwZuSMtoLRIQ
 https://www.google.com/maps/place/MyDesign+Interiors+Pte+Ltd/data=!4m7!3m6!1s0x31da173b03692a3d:0x680f640fd3e595d7!8m2!3d1.352907!4d103.8362536!16s%2Fg%2F1ptw_z5wy!19sChIJPSppAzsX2jER15Xl0w9kD2g
+https://www.google.com/maps/place/Weng+Cheong+Com-Tech/data=!4m7!3m6!1s0x31da1715b4c3ce73:0x13b9285b6524eae1!8m2!3d1.3489574!4d103.8480291!16s%2Fg%2F1tf8qm4p!19sChIJc87DtBUX2jER4eokZVsouRM
+https://www.google.com/maps/place/Flavour+Agency+Pte+Ltd/data=!4m7!3m6!1s0x31da19c2578cf9b7:0x9ace28514e842858!8m2!3d1.3589776!4d103.8340358!16s%2Fg%2F11c6zxngf5!19sChIJt_mMV8IZ2jERWCiETlEozpo
