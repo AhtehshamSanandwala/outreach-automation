@@ -20634,3 +20634,5 @@ https://www.google.com/maps/place/Premo+International+Pte+Ltd/data=!4m7!3m6!1s0x
 https://www.google.com/maps/place/NC+Staflex+Singapore+Dynic+Japan+Group/data=!4m7!3m6!1s0x31da1727e63142d1:0x490b154c21e1ee34!8m2!3d1.3630834!4d103.834051!16s%2Fg%2F1ptx910l3!19sChIJ0UIx5icX2jERNO7hIUwVC0k
 https://www.google.com/maps/place/Mediashock+-+Singapore+Corporate+Video+Production+Company/data=!4m7!3m6!1s0x31da19a50a7f5c39:0xd531324f9488ea8!8m2!3d1.348293!4d103.842527!16s%2Fg%2F1pp2vgrcd!19sChIJOVx_CqUZ2jERqI5I-SQTUw0
 https://www.google.com/maps/place/PI+%28Physik+Instrumente%29+Southeast+Asia/data=!4m7!3m6!1s0x31da172f5fd14e77:0x7c066b40ad72fdbd!8m2!3d1.3595762!4d103.8337422!16s%2Fg%2F11c55v52z6!19sChIJd07RXy8X2jERvf1yrUBrBnw
+https://www.google.com/maps/place/Bosch+Rexroth+Regional+Training+Centre+%28BRRTC%29/data=!4m7!3m6!1s0x31da0fadc9c649dd:0x55ec146d70d26116!8m2!3d1.3475744!4d103.8412838!16s%2Fg%2F11s3q3496z!19sChIJ3UnGya0P2jERFmHScG0U7FU
+https://www.google.com/maps/place/Avetics+Global/data=!4m7!3m6!1s0x31da1a4fd6113e5f:0x808e4a0e134bb135!8m2!3d1.3564043!4d103.837677!16s%2Fg%2F1ptwj1sg2!19sChIJXz4R1k8a2jERNbFLEw5KjoA
