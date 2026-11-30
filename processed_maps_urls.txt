@@ -20610,3 +20610,4 @@ https://www.google.com/maps/place/SKP+BISHAN+JUNCTION+8/data=!4m7!3m6!1s0x31da17
 https://www.google.com/maps/place/Octopak/data=!4m7!3m6!1s0x2b7b08df67823b75:0xacde438cc0b11e!8m2!3d1.3584498!4d103.8336633!16s%2Fg%2F11nxfmfh7p!19sChIJdTuCZ98IeysRHrHAjEPerAA
 https://www.google.com/maps/place/Hela+Spice+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da173dd02d3947:0x54f4dad8f2c75d21!8m2!3d1.3504369!4d103.8424248!16s%2Fg%2F1xfsl7w6!19sChIJRzkt0D0X2jERIV3H8tja9FQ
 https://www.google.com/maps/place/Gamita+Pak-IT+Pte.+Ltd./data=!4m7!3m6!1s0x31da18290aa08f7b:0xc9610249012e2f1e!8m2!3d1.348164!4d103.8425763!16s%2Fg%2F1tglkd_m!19sChIJe4-gCikY2jERHi8uAUkCYck
+https://www.google.com/maps/place/TAG+Industrial+Pte+Ltd/data=!4m7!3m6!1s0x31da17258bbe04a7:0xa3f097f2068a3cb1!8m2!3d1.3580841!4d103.8334031!16s%2Fg%2F11fnwhc04r!19sChIJpwS-iyUX2jERsTyKBvKX8KM
