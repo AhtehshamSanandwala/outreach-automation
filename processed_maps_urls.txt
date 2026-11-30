@@ -21185,3 +21185,6 @@ https://www.google.com/maps/place/The+Science+Clinic/data=!4m7!3m6!1s0x31da172ee
 https://www.google.com/maps/place/Eye+Care+Clinic+Bishan/data=!4m7!3m6!1s0x31da171fea03d325:0xb6d3e63dda77fc6b!8m2!3d1.348388!4d103.849097!16s%2Fg%2F11fk407zd8!19sChIJJdMD6h8X2jERa_x32j3m07Y
 https://www.google.com/maps/place/Tan+%26+Yik+Clinic+%26+Surgery/data=!4m7!3m6!1s0x31da17146185cff3:0x510fc46689a6997c!8m2!3d1.347648!4d103.8494606!16s%2Fg%2F1tjgm321!19sChIJ88-FYRQX2jERfJmmiWbED1E
 https://www.google.com/maps/place/O2+Lung+Centre+%28Mount+Alvernia%29/data=!4m7!3m6!1s0x31da176d2cc82b0b:0x3e6f042fbcc22cf6!8m2!3d1.3420964!4d103.8379293!16s%2Fg%2F11b6q3r4h9!19sChIJCyvILG0X2jER9izCvC8Ebz4
+https://www.google.com/maps/place/L+%26+L+Family+Medicine+Clinic/data=!4m7!3m6!1s0x31da173ac398845f:0xf7d5b22028918d2e!8m2!3d1.35293!4d103.836309!16s%2Fg%2F1v3kd_v7!19sChIJX4SYwzoX2jERLo2RKCCy1fc
+https://www.google.com/maps/place/SportsIN+%7C+Shoulder+Elbow+Orthopaedic+Clinic+%28Mount+Alvernia%29/data=!4m7!3m6!1s0x31da17ea01f7ea7f:0xf18927df8b9c4144!8m2!3d1.3416368!4d103.8372638!16s%2Fg%2F11m9wk2zy8!19sChIJf-r3AeoX2jERREGci98nifE
+https://www.google.com/maps/place/DR%2B+Medical+%26+Paincare+Upper+Thomson/data=!4m7!3m6!1s0x31da173a4d58423f:0x40698adcbf8f8861!8m2!3d1.3518641!4d103.8360587!16s%2Fg%2F1tgcpcw4!19sChIJP0JYTToX2jERYYiPv9yKaUA
