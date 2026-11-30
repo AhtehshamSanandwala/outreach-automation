@@ -20528,3 +20528,5 @@ https://www.google.com/maps/place/DL+Trading+and+Engineering+Pte+Ltd/data=!4m7!3
 https://www.google.com/maps/place/Esfira+Pte.+Ltd./data=!4m7!3m6!1s0x31da173e5ea71865:0xeab0c80d80a65b03!8m2!3d1.3489608!4d103.8420992!16s%2Fg%2F1vyk00ff!19sChIJZRinXj4X2jERA1umgA3IsOo
 https://www.google.com/maps/place/Zenitant+Pte+Ltd/data=!4m7!3m6!1s0x31da1a40c1b2b257:0x70333d1a230c9453!8m2!3d1.3484625!4d103.8407606!16s%2Fg%2F11c1ws8xy8!19sChIJV7KywUAa2jERU5QMIxo9M3A
 https://www.google.com/maps/place/Sure+Industrial+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da173e98c0bd51:0x3b13b2d5f7b139e4!8m2!3d1.3498475!4d103.8407312!16s%2Fg%2F1ptyqnpj5!19sChIJUb3AmD4X2jER5Dmx99WyEzs
+https://www.google.com/maps/place/NYK+Engineering+Consultant/data=!4m7!3m6!1s0x31da17023e228503:0xbf4d1e76179f555!8m2!3d1.3627776!4d103.861075!16s%2Fg%2F1ptwppj80!19sChIJA4UiPgIX2jERVfV5YefR9As
+https://www.google.com/maps/place/FlaktGroup+Singapore+Pte+Ltd+1834*/data=!4m7!3m6!1s0x31da1998721d154b:0xeb5f0235db2960e9!8m2!3d1.3586404!4d103.8340972!16s%2Fg%2F1td9b8jp!19sChIJSxUdcpgZ2jER6WAp2zUCX-s
