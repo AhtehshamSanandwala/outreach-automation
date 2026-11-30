@@ -20400,3 +20400,7 @@ https://www.google.com/maps/place/Terence+Tham+Sengkang+Punggol+Resale+Property+
 https://www.google.com/maps/place/Darren+Chua/data=!4m7!3m6!1s0x31da0f0370c8a011:0x699464722bcf83c8!8m2!3d1.350273!4d103.8485368!16s%2Fg%2F11nnl5ck56!19sChIJEaDIcAMP2jERyIPPK3JklGk
 https://www.google.com/maps/place/Tan+Daniel+Property/data=!4m7!3m6!1s0x31da1949212f64c1:0x97f17e91eadb5536!8m2!3d1.3498452!4d103.8406927!16s%2Fg%2F11s233vbtv!19sChIJwWQvIUkZ2jERNlXb6pF-8Zc
 https://www.google.com/maps/place/JOYA+Architects+Pte+Ltd/data=!4m7!3m6!1s0x8cce1806df7251cb:0xce39de2a801fe627!8m2!3d1.3565887!4d103.8379444!16s%2Fg%2F11msfsslps!19sChIJy1Fy3wYYzowRJ-YfgCreOc4
+https://www.google.com/maps/place/Eugene+Ho+-+Real+Estate/data=!4m7!3m6!1s0x4505fa712c9a7b2b:0x921333ee2f1cfad6!8m2!3d1.3591741!4d103.8342374!16s%2Fg%2F11l5v9q6j6!19sChIJK3uaLHH6BUUR1vocL-4zE5I
+https://www.google.com/maps/place/Strata+AMC+Pte+Ltd/data=!4m7!3m6!1s0x31da173db8c57b93:0x88c03ac7dd0b7264!8m2!3d1.3513659!4d103.8430923!16s%2Fg%2F1tfk6jcw!19sChIJk3vFuD0X2jERZHIL3cc6wIg
+https://www.google.com/maps/place/Studioshen/data=!4m7!3m6!1s0x31da199a399cb6d9:0xeecfb926d3fcaa7e!8m2!3d1.3519089!4d103.8428151!16s%2Fg%2F11rf91zshq!19sChIJ2bacOZoZ2jERfqr80ya5z-4
+https://www.google.com/maps/place/JOJA+Interior+Studio/data=!4m7!3m6!1s0x31da178bff46a083:0x106a328f7084e5e1!8m2!3d1.3501963!4d103.8411354!16s%2Fg%2F11kc246f2k!19sChIJg6BG_4sX2jER4eWEcI8yahA
