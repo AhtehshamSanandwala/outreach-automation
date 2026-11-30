@@ -21494,3 +21494,5 @@ https://www.google.com/maps/place/Ying+Chye+Engineering/data=!4m7!3m6!1s0x31da14
 https://www.google.com/maps/place/CD+ENVIRONT+ENGINEERING/data=!4m7!3m6!1s0x31da1782f1013069:0xc1fa336ae69c07fe!8m2!3d1.3775442!4d103.8757058!16s%2Fg%2F11fj43tj4m!19sChIJaTAB8YIX2jER_gec5moz-sE
 https://www.google.com/maps/place/BCD+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da1658d94fe83f:0xc8678fa8ee5cb0aa!8m2!3d1.3771567!4d103.8701815!16s%2Fg%2F1tdr0tpm!19sChIJP-hP2VgW2jERqrBc7qiPZ8g
 https://www.google.com/maps/place/CCTS+Engineering+Services.+Pte+Ltd/data=!4m7!3m6!1s0x31da170332192abb:0x18453bb7978f920!8m2!3d1.360963!4d103.856748!16s%2Fg%2F1pty4jk0w!19sChIJuyoZMgMX2jERIPl4ebtThAE
+https://www.google.com/maps/place/EMPORIS/data=!4m7!3m6!1s0x31da17060ca4357d:0x9bc3ee6ee9e7392e!8m2!3d1.3559386!4d103.8628613!16s%2Fg%2F11h52ynknx!19sChIJfTWkDAYX2jERLjnn6W7uw5s
+https://www.google.com/maps/place/Soon+Yan+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da182c1d74a1db:0xe76ba638a4e6f50d!8m2!3d1.3442055!4d103.8851302!16s%2Fg%2F11hzvcfw6m!19sChIJ26F0HSwY2jERDfXmpDima-c
