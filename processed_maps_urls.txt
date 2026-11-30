@@ -20820,3 +20820,6 @@ https://www.google.com/maps/place/Hongrong+Engineering+Pte+Ltd./data=!4m7!3m6!1s
 https://www.google.com/maps/place/Trump+Construction+Material+Co.+Ltd/data=!4m7!3m6!1s0x31da1730982ed8a7:0x55f56628232a41eb!8m2!3d1.3513267!4d103.8325213!16s%2Fg%2F1ptxglbb2!19sChIJp9gumDAX2jER60EqIyhm9VU
 https://www.google.com/maps/place/Curve+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da1760066c97bd:0x8144a6dc536453e0!8m2!3d1.3590576!4d103.8335229!16s%2Fg%2F11v5ft6321!19sChIJvZdsBmAX2jER4FNkU9ymRIE
 https://www.google.com/maps/place/iJooz+-+Pure+Fruit+Juice+On+the+Go/data=!4m7!3m6!1s0x31da19f688522897:0x6881d3c125f85f73!8m2!3d1.3648882!4d103.830676!16s%2Fg%2F11wqprvxgg!19sChIJlyhSiPYZ2jERc1_4JcHTgWg
+https://www.google.com/maps/place/Tarsan+International+Pte.+Ltd./data=!4m7!3m6!1s0x31da178750407143:0x49e49cbde75da510!8m2!3d1.3594912!4d103.8337897!16s%2Fg%2F1tgh520n!19sChIJQ3FAUIcX2jEREKVd572c5Ek
+https://www.google.com/maps/place/International+Bearings+Pte+Ltd/data=!4m7!3m6!1s0x31da107422397bfb:0x45709959a98b5308!8m2!3d1.3300398!4d103.7580409!16s%2Fg%2F1v42c96s!19sChIJ-3s5InQQ2jERCFOLqVmZcEU
+https://www.google.com/maps/place/PLG+Materials+Pte+Ltd/data=!4m7!3m6!1s0x31da173dbe956921:0x7b2ecd34188fddbe!8m2!3d1.3513714!4d103.8430959!16s%2Fg%2F11fmx05ygh!19sChIJIWmVvj0X2jERvt2PGDTNLns
