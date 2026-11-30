@@ -21383,3 +21383,4 @@ https://www.google.com/maps/place/IMatrix+Digital+Pte+Ltd/data=!4m7!3m6!1s0x31da
 https://www.google.com/maps/place/m3vo/data=!4m7!3m6!1s0x31da17e2f8883171:0xee2adc51c6b17ccf!8m2!3d1.3895353!4d103.8494888!16s%2Fg%2F11zh5sgdbr!19sChIJcTGI-OIX2jERz3yxxlHcKu4
 https://www.google.com/maps/place/Toolbone/data=!4m7!3m6!1s0x31da17c1a391b9d1:0x5fdbb8d092504ee5!8m2!3d1.3567861!4d103.873032!16s%2Fg%2F11r8x7z486!19sChIJ0bmRo8EX2jER5U5QktC4218
 https://www.google.com/maps/place/One+Chuan+Grove/data=!4m7!3m6!1s0x31da17558fce0d9f:0x36c24a17cb666a8f!8m2!3d1.3505387!4d103.8613411!16s%2Fg%2F11z_wb8wz1!19sChIJnw3Oj1UX2jERj2pmyxdKwjY
+https://www.google.com/maps/place/Cloud+Society+Computing+Solution+LLP/data=!4m7!3m6!1s0x31da1647456e6a5d:0x9305ead5476cc90e!8m2!3d1.3771868!4d103.8903456!16s%2Fg%2F11c59xhr_k!19sChIJXWpuRUcW2jERDslsR9XqBZM
