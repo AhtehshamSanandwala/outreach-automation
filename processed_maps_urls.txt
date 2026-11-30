@@ -21087,3 +21087,4 @@ https://www.google.com/maps/place/Kaiser+Precision+Engineering+Pte+Ltd/data=!4m7
 https://www.google.com/maps/place/Centrepoint+Precision+Engineering+%26+Trading+Co/data=!4m7!3m6!1s0x31da176b893e1915:0x55a4afe45b066568!8m2!3d1.3428223!4d103.8509529!16s%2Fg%2F1tdyygbn!19sChIJFRk-iWsX2jERaGUGW-SvpFU
 https://www.google.com/maps/place/Leetech+Precision+Engineering+Co/data=!4m7!3m6!1s0x31da177a6c9cd785:0xe13cc11439269fed!8m2!3d1.3349452!4d103.8606449!16s%2Fg%2F1ptymrlyx!19sChIJhdecbHoX2jER7Z8mORTBPOE
 https://www.google.com/maps/place/BTech+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da170332192abb:0xc8b243484aab7b1c!8m2!3d1.360963!4d103.856748!16s%2Fg%2F1pt_1ckxf!19sChIJuyoZMgMX2jERHHurSkhDssg
+https://www.google.com/maps/place/TLT+Precision+Engineering/data=!4m7!3m6!1s0x31da16f12141a791:0x44a46550a088a0b0!8m2!3d1.3712154!4d103.8630504!16s%2Fg%2F1hc7c5j5l!19sChIJkadBIfEW2jERsKCIoFBlpEQ
