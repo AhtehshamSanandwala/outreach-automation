@@ -20704,3 +20704,5 @@ https://www.google.com/maps/place/Mealfit/data=!4m7!3m6!1s0x31da17dffa9afb7b:0x2
 https://www.google.com/maps/place/KitchenBASE+@+Bishan/data=!4m7!3m6!1s0x31da178639935bc9:0xd56e61f97e93828a!8m2!3d1.3510818!4d103.8425524!16s%2Fg%2F11nnd7y6n8!19sChIJyVuTOYYX2jERioKTfvlhbtU
 https://www.google.com/maps/place/Pansar+Singapore+Pte.+Ltd./data=!4m7!3m6!1s0x31da173e5ea71865:0x82f485a27c9047c4!8m2!3d1.3489552!4d103.8420959!16s%2Fg%2F1txx_ty5!19sChIJZRinXj4X2jERxEeQfKKF9II
 https://www.google.com/maps/place/AVX%2FKyocera+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da173e9e57b85d:0xf019121e199635f4!8m2!3d1.349847!4d103.840684!16s%2Fg%2F1ptybb2jp!19sChIJXbhXnj4X2jER9DWWGR4SGfA
+https://www.google.com/maps/place/Smart+Control+Technology+Pte+Ltd/data=!4m7!3m6!1s0x31da19d4c00925d1:0x75457219523e4774!8m2!3d1.3562166!4d103.8375806!16s%2Fg%2F11q1s7pkqg!19sChIJ0SUJwNQZ2jERdEc-UhlyRXU
+https://www.google.com/maps/place/81+Pork+Supplier+@+Shunfu/data=!4m7!3m6!1s0x31da179da39db8cf:0xf0ef8329d41b4471!8m2!3d1.3520079!4d103.8372206!16s%2Fg%2F11fjt1fnck!19sChIJz7ido50X2jERcUQb1CmD7_A
