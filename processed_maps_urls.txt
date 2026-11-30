@@ -21280,3 +21280,7 @@ https://www.google.com/maps/place/Siteidenity/data=!4m7!3m6!1s0x31da17a59ff2898b
 https://www.google.com/maps/place/Pixels+and+Pieces+%28Serangoon%29+%7C+Singapore%27s+Premier+Board+Game+%26+Console+Cafe/data=!4m7!3m6!1s0x31da172a4622f1cf:0xec3b77ec7e8e2464!8m2!3d1.3643378!4d103.8651395!16s%2Fg%2F11wjkrxrqm!19sChIJz_EiRioX2jERZCSOfux3O-w
 https://www.google.com/maps/place/The+Social+Room/data=!4m7!3m6!1s0x31da176361a48b51:0xa759bd4fe02d2766!8m2!3d1.3519335!4d103.8622033!16s%2Fg%2F11xkld6td3!19sChIJUYukYWMX2jERZict4E-9Wac
 https://www.google.com/maps/place/Singapore+Site+Studio/data=!4m7!3m6!1s0x31da17a79fd735d9:0xa3d80c5ca1add8b9!8m2!3d1.3664402!4d103.8740143!16s%2Fg%2F11x74tqsg_!19sChIJ2TXXn6cX2jERuditoVwM2KM
+https://www.google.com/maps/place/iLab+Digital+Marketing/data=!4m7!3m6!1s0xa8c4e8b0b5e69ca1:0xaa0d0acea4898b13!8m2!3d1.314!4d103.84425!16s%2Fg%2F11nc40d2t2!19sChIJoZzmtbDoxKgRE4uJpM4KDao
+https://www.google.com/maps/place/Wordsmith+Learning+Hub+Pte.+Ltd.+%28Main+Centre%29/data=!4m7!3m6!1s0x31da171311155555:0x8a8c516ef84e458b!8m2!3d1.3503007!4d103.8689694!16s%2Fg%2F11h7s4hhrn!19sChIJVVUVERMX2jERi0VO-G5RjIo
+https://www.google.com/maps/place/Tc.DigitalHouse+l+Water+Heater+Specialist/data=!4m7!3m6!1s0x31da17402270471b:0x98a7e6bc6d6a912b!8m2!3d1.3539782!4d103.8786504!16s%2Fg%2F11mv4xpcxg!19sChIJG0dwIkAX2jERK5Fqbbzmp5g
+https://www.google.com/maps/place/PRISM%2B+NEX/data=!4m7!3m6!1s0x31da174ad5e43f2d:0x7c40cdc2bb0e1498!8m2!3d1.3506853!4d103.8719911!16s%2Fg%2F11td8879k5!19sChIJLT_k1UoX2jERmBQOu8LNQHw
