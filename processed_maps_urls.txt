@@ -20069,3 +20069,5 @@ https://www.google.com/maps/place/Ninopaix+Networks/data=!4m7!3m6!1s0x31da17cdc9
 https://www.google.com/maps/place/DesignTech+Technologies+Singapore+PTE.+Ltd/data=!4m7!3m6!1s0x31da173c263cfd91:0x3cebf126203117!8m2!3d1.3501963!4d103.8411354!16s%2Fg%2F11j8h0rvpw!19sChIJkf08JjwX2jERFzEgJvHrPAA
 https://www.google.com/maps/place/I-OneiT+Pte+Ltd/data=!4m7!3m6!1s0x31da1725f6850211:0x39c62f5bc09d337f!8m2!3d1.358535!4d103.8333701!16s%2Fg%2F1ptxcjcpj!19sChIJEQKF9iUX2jERfzOdwFsvxjk
 https://www.google.com/maps/place/Tinkercademy+%28Tinkertanker+Pte+Ltd%29/data=!4m7!3m6!1s0x31da1792302c537d:0x456b1d230157c5aa!8m2!3d1.3510818!4d103.8425524!16s%2Fg%2F11bymt7zj6!19sChIJfVMsMJIX2jERqsVXASMda0U
+https://www.google.com/maps/place/Syntellect+Telesystems+Pte+Ltd/data=!4m7!3m6!1s0x31da1a4ef53fbe29:0xb29665ed7a40684c!8m2!3d1.3519521!4d103.8429144!16s%2Fg%2F1tznjwl0!19sChIJKb4_9U4a2jERTGhAeu1llrI
+https://www.google.com/maps/place/Safiro+Systems/data=!4m7!3m6!1s0x31da19b6bb6bfeb5:0x9c946ccee6ede439!8m2!3d1.3588891!4d103.8340344!16s%2Fg%2F1ptwngs2_!19sChIJtf5ru7YZ2jEROeTt5s5slJw
