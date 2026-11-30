@@ -21401,3 +21401,4 @@ https://www.google.com/maps/place/ACE+HYPERTECH+PTE.+LTD./data=!4m7!3m6!1s0x44f9
 https://www.google.com/maps/place/Aperia+Cloud+Services+Pte.+Ltd./data=!4m7!3m6!1s0x31da17af86cd00b1:0xc0c3b6b6d81bc209!8m2!3d1.3862158!4d103.8449205!16s%2Fg%2F11wfxr9yny!19sChIJsQDNhq8X2jERCcIb2La2w8A
 https://www.google.com/maps/place/Centurion+Information+Security/data=!4m7!3m6!1s0x31da191340b02fe3:0xc4957dc3b8163f79!8m2!3d1.314!4d103.84425!16s%2Fg%2F11bw3fdjtg!19sChIJ4y-wQBMZ2jEReT8WuMN9lcQ
 https://www.google.com/maps/place/Epoka+Singapore+Pte.+Ltd./data=!4m7!3m6!1s0x31da183acc6a991d:0x67f63b958dc0b1c1!8m2!3d1.3760554!4d103.8735621!16s%2Fg%2F11mv_4c5bz!19sChIJHZlqzDoY2jERwbHAjZU79mc
+https://www.google.com/maps/place/Movel+AI/data=!4m7!3m6!1s0x31da1b26845bf88d:0x3fb51ffa5cefe9bd!8m2!3d1.3757915!4d103.8726115!16s%2Fg%2F11j7yx53hl!19sChIJjfhbhCYb2jERvenvXPoftT8
