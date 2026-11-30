@@ -20425,3 +20425,4 @@ https://www.google.com/maps/place/L%26Y+Building/data=!4m7!3m6!1s0x31da173db709e
 https://www.google.com/maps/place/CPF+Bishan+Building/data=!4m7!3m6!1s0x31da17d73969a153:0x64ad25178478b281!8m2!3d1.3497501!4d103.8492459!16s%2Fg%2F11sjb2knbb!19sChIJU6FpOdcX2jERgbJ4hBclrWQ
 https://www.google.com/maps/place/Lee+Tuck+Onn+Registered+Surveyor/data=!4m7!3m6!1s0x31da173daaaaaaab:0xee6f064ffe1c4b7b!8m2!3d1.3510818!4d103.8425524!16s%2Fg%2F11snpl5qgb!19sChIJq6qqqj0X2jERe0sc_k8Gb-4
 https://www.google.com/maps/place/Jadescape/data=!4m7!3m6!1s0x31da17907a5f4413:0x678a535ec8f6f4af!8m2!3d1.351651!4d103.8391216!16s%2Fg%2F11rr_y_lmv!19sChIJE0RfepAX2jERr_T2yF5Timc
+https://www.google.com/maps/place/Bishan+8/data=!4m7!3m6!1s0x31da1715c6aad52b:0x66b638dd6df1f1ff!8m2!3d1.3491779!4d103.8467621!16s%2Fg%2F1q62ms_pv!19sChIJK9WqxhUX2jER__Hxbd04tmY
