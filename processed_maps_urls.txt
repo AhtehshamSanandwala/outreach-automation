@@ -20640,3 +20640,6 @@ https://www.google.com/maps/place/SubZero+Services+Pte+Ltd/data=!4m7!3m6!1s0x31d
 https://www.google.com/maps/place/Koshin+Kogyo+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da17fabf13b17b:0x6851bb4a181b60a1!8m2!3d1.3517161!4d103.8429493!16s%2Fg%2F11fmf1qmhd!19sChIJe7ETv_oX2jERoWAbGEq7UWg
 https://www.google.com/maps/place/HITOP+INDUSTRIAL+HOLDINGS+%28SINGAPORE%29+PTE.+LTD./data=!4m7!3m6!1s0x31da173a60f4eca3:0x64c29b5c7ffe7058!8m2!3d1.3594885!4d103.833788!16s%2Fg%2F11zy5j8wl1!19sChIJo-z0YDoX2jERWHD-f1ybwmQ
 https://www.google.com/maps/place/Kong+Beng+Industrial+Building/data=!4m7!3m6!1s0x31da173e805af369:0x923df47bd69b5bd3!8m2!3d1.3497107!4d103.8419363!16s%2Fg%2F11f57w9_3j!19sChIJafNagD4X2jER01ub1nv0PZI
+https://www.google.com/maps/place/Print+Express+%28Home+Business%29/data=!4m7!3m6!1s0x31da17c520b8f853:0x5bdec24e0a86cda4!8m2!3d1.3630104!4d103.8340855!16s%2Fg%2F11vxw24qh3!19sChIJU_i4IMUX2jERpM2GCk7C3ls
+https://www.google.com/maps/place/AMX+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da173e8fbf5ccf:0x805d37edfe104449!8m2!3d1.3494801!4d103.8415544!16s%2Fg%2F1tdcjgrk!19sChIJz1y_jz4X2jERSUQQ_u03XYA
+https://www.google.com/maps/place/GT+Radial+Singapore/data=!4m7!3m6!1s0x31da173db709ec7f:0xfcae23391d74b071!8m2!3d1.3513!4d103.842522!16s%2Fg%2F1ptzlqhy9!19sChIJf-wJtz0X2jERcbB0HTkjrvw
