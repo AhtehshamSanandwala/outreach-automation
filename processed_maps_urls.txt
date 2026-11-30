@@ -20717,3 +20717,5 @@ https://www.google.com/maps/place/Prospects+Kinetic/data=!4m7!3m6!1s0x31da17a36c
 https://www.google.com/maps/place/RPT+International+Pte+Ltd/data=!4m7!3m6!1s0x31da1725ac92a2b7:0xe60c5de06310ffc!8m2!3d1.3573957!4d103.8359718!16s%2Fg%2F1ptxfyl6j!19sChIJt6KSrCUX2jER_A8xBt7FYA4
 https://www.google.com/maps/place/Associated+Enterprises+%28s%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1725b0000001:0xf23bcf0bba1dbab7!8m2!3d1.3575494!4d103.835471!16s%2Fg%2F1td02khd!19sChIJAQAAsCUX2jERt7odugvPO_I
 https://www.google.com/maps/place/Aeradio+Technology+Pte+Ltd/data=!4m7!3m6!1s0x31da173c35ad972b:0xcc548bf06a1b142b!8m2!3d1.3510244!4d103.8417888!16s%2Fg%2F1tcy1ttn!19sChIJK5etNTwX2jERKxQbavCLVMw
+https://www.google.com/maps/place/SKP+BISHAN+JUNCTION+8/data=!4m7!3m6!1s0x31da179a0d31a4ed:0x87587bf13f1e2f5e!8m2!3d1.3506232!4d103.8485037!16s%2Fg%2F11q23sjc29!19sChIJ7aQxDZoX2jERXi8eP_F7WIc
+https://www.google.com/maps/place/Asia+Pacific+Centric+Pte+Ltd/data=!4m7!3m6!1s0x31da174933a6802b:0x93c90cf99b969bd0!8m2!3d1.3584677!4d103.8336641!16s%2Fg%2F11jmxb0hqs!19sChIJK4CmM0kX2jER0JuWm_kMyZM
