@@ -21405,3 +21405,4 @@ https://www.google.com/maps/place/Movel+AI/data=!4m7!3m6!1s0x31da1b26845bf88d:0x
 https://www.google.com/maps/place/Affinity+at+Serangoon/data=!4m7!3m6!1s0x31da1bd511f7089f:0x393046eb778edb19!8m2!3d1.3664402!4d103.8740143!16s%2Fg%2F11fjmghcq9!19sChIJnwj3EdUb2jERGduOd-tGMDk
 https://www.google.com/maps/place/ITE+Headquarters+%26+ITE+College+Central/data=!4m7!3m6!1s0x31da16e84c362445:0x5c37585cc46eb695!8m2!3d1.3777917!4d103.8563337!16s%2Fm%2F02rn1pj!19sChIJRSQ2TOgW2jERlbZuxFxYN1w
 https://www.google.com/maps/place/UTAC+USG2/data=!4m7!3m6!1s0x31da16f75a655cc1:0x629bcd96b33c302a!8m2!3d1.3738813!4d103.8632589!16s%2Fg%2F11c2pl7787!19sChIJwVxlWvcW2jERKjA8s5bNm2I
+https://www.google.com/maps/place/BeeX+Autonomous+Systems/data=!4m7!3m6!1s0x31da1b5ef0b0f905:0xbb2dac162f38cb33!8m2!3d1.376194!4d103.866174!16s%2Fg%2F11fmwv8lc0!19sChIJBfmw8F4b2jERM8s4LxasLbs
