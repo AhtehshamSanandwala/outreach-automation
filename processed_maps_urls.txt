@@ -20885,3 +20885,5 @@ https://www.google.com/maps/place/Exponent+Pte.+Ltd./data=!4m7!3m6!1s0x31da17260
 https://www.google.com/maps/place/Bishan-Ang+Mo+Kio+Park+Site+Office/data=!4m7!3m6!1s0x31da171e94b35045:0xcb65d60b729d423!8m2!3d1.3596397!4d103.8503459!16s%2Fg%2F11b7fbwwy4!19sChIJRVCzlB4X2jERI9Qpt2Bdtgw
 https://www.google.com/maps/place/SLKS+%26+Young+Construction+Pte+Ltd/data=!4m7!3m6!1s0x31da106d7716c7e1:0x85e01332a0f05600!8m2!3d1.3519089!4d103.8428151!16s%2Fg%2F1ptyjpn5y!19sChIJ4ccWd20Q2jERAFbwoDIT4IU
 https://www.google.com/maps/place/Downer+Pte+Ltd/data=!4m7!3m6!1s0x31da1768c45be4d1:0x5cf6055d919296aa!8m2!3d1.3498656!4d103.8492521!16s%2Fg%2F1tdyhqq8!19sChIJ0eRbxGgX2jERqpaSkV0F9lw
+https://www.google.com/maps/place/MR+Paint+%26+Construction+Pte+Ltd/data=!4m7!3m6!1s0x31da1384318b8265:0xfea68ee576f4e480!8m2!3d1.3565887!4d103.8379444!16s%2Fg%2F11khc3g0qm!19sChIJZYKLMYQT2jERgOT0duWOpv4
+https://www.google.com/maps/place/XRY+WATERPROOFING+%26+PLUMBING+PTE.+LTD./data=!4m7!3m6!1s0xa7f8cad8eab575a9:0xaca89f58c665241!8m2!3d1.3584494!4d103.8336654!16s%2Fg%2F11sv18xp2y!19sChIJqXW16tjK-KcRQVJmjPWJygo
