@@ -20856,3 +20856,5 @@ https://www.google.com/maps/place/Stewart+Engineering+Works+%28S%29+Pte+Ltd/data
 https://www.google.com/maps/place/AMS+Marine+Pte+Ltd/data=!4m7!3m6!1s0x31da0ff5ff660ee3:0x62271e0c6606e446!8m2!3d1.3339678!4d103.6972428!16s%2Fg%2F1tj7yh38!19sChIJ4w5m__UP2jERRuQGZgweJ2I
 https://www.google.com/maps/place/Hongrong+Engineering+Pte+Ltd./data=!4m7!3m6!1s0x31da173b05b0cb1d:0xc797ca664cc88df4!8m2!3d1.3525469!4d103.8368801!16s%2Fg%2F1tgyt6mt!19sChIJHcuwBTsX2jER9I3ITGbKl8c
 https://www.google.com/maps/place/Marine+Support+Pte.+Ltd./data=!4m7!3m6!1s0x31da19b37ebffd11:0x4a453b02827bf611!8m2!3d1.3510861!4d103.8418277!16s%2Fg%2F11mr2_kpwv!19sChIJEf2_frMZ2jEREfZ7ggI7RUo
+https://www.google.com/maps/place/DEME+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da19b3fc2e2d89:0x2d5f5afb02dca0f8!8m2!3d1.3474491!4d103.8415517!16s%2Fg%2F11bxs445l2!19sChIJiS0u_LMZ2jER-KDcAvtaXy0
+https://www.google.com/maps/place/Duprex+Offshore+Pte+Ltd/data=!4m7!3m6!1s0x31da17ecff150a1b:0x866564a943a3ecca!8m2!3d1.3723032!4d103.8610838!16s%2Fg%2F11gy0l6762!19sChIJGwoV_-wX2jERyuyjQ6lkZYY
