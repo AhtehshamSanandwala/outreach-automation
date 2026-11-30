@@ -20501,3 +20501,5 @@ https://www.google.com/maps/place/Mediashock+-+Singapore+Corporate+Video+Product
 https://www.google.com/maps/place/Hyundai+Engineering+%26+Construction+Co+Limited/data=!4m7!3m6!1s0x31da17141f5e19b9:0x95132c69abe6c596!8m2!3d1.3497066!4d103.8491943!16s%2Fg%2F11cs5pc780!19sChIJuRleHxQX2jERlsXmq2ksE5U
 https://www.google.com/maps/place/Ascent+Materials+Consultants+Pte+Ltd/data=!4m7!3m6!1s0x31da16e1cf8ff3d3:0x8e017eaeff21c8c3!8m2!3d1.3644538!4d103.848672!16s%2Fg%2F11g0lc4wtp!19sChIJ0_OPz-EW2jERw8gh_65-AY4
 https://www.google.com/maps/place/Avetics+Global/data=!4m7!3m6!1s0x31da1a4fd6113e5f:0x808e4a0e134bb135!8m2!3d1.3564043!4d103.837677!16s%2Fg%2F1ptwj1sg2!19sChIJXz4R1k8a2jERNbFLEw5KjoA
+https://www.google.com/maps/place/Deep+Automation+%28S%29+Pte+Ltd/data=!4m7!3m6!1s0x31da17f9a23e9e91:0x7cfc9e8242e9fa8b!8m2!3d1.3584498!4d103.8336633!16s%2Fg%2F11r6b7hk3c!19sChIJkZ4-ovkX2jERi_rpQoKe_Hw
+https://www.google.com/maps/place/Koshin+Kogyo+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da17fabf13b17b:0x6851bb4a181b60a1!8m2!3d1.3517161!4d103.8429493!16s%2Fg%2F11fmf1qmhd!19sChIJe7ETv_oX2jERoWAbGEq7UWg
