@@ -20417,3 +20417,5 @@ https://www.google.com/maps/place/M38/data=!4m7!3m6!1s0x31da1714eed680f7:0xb4718
 https://www.google.com/maps/place/Red+Door+GM/data=!4m7!3m6!1s0x2f92cae7038eac27:0x7655f616bed61ac1!8m2!3d1.3489035!4d103.8483015!16s%2Fg%2F11tt29chr8!19sChIJJ6yOA-fKki8RwRrWvhb2VXY
 https://www.google.com/maps/place/Patsfield+Services/data=!4m7!3m6!1s0x31da173e85c06dd7:0x70c0a6a7608228d4!8m2!3d1.3494771!4d103.8414653!16s%2Fg%2F11mr2_jf4d!19sChIJ123AhT4X2jER1CiCYKemwHA
 https://www.google.com/maps/place/Sin+Ming+Plaza/data=!4m7!3m6!1s0x31da173a56a2288f:0x115abb238f81f203!8m2!3d1.352457!4d103.8357242!16s%2Fg%2F12hx2bxmp!19sChIJjyiiVjoX2jERA_KBjyO7WhE
+https://www.google.com/maps/place/ECOlink+Division+%28Your+Fixed+Rate+Agent+Partner+%29/data=!4m7!3m6!1s0x31da17cca4750705:0x76a2462a58313b18!8m2!3d1.3404772!4d103.8457645!16s%2Fg%2F11v6cd8l3k!19sChIJBQd1pMwX2jERGDsxWCpGonY
+https://www.google.com/maps/place/Seasons+View/data=!4m7!3m6!1s0x31da173c56824c51:0x9045e2f82ed71d97!8m2!3d1.3522479!4d103.8414646!16s%2Fg%2F11b6dnpwv5!19sChIJUUyCVjwX2jERlx3XLvjiRZA
