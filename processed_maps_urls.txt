@@ -20638,3 +20638,5 @@ https://www.google.com/maps/place/Bosch+Rexroth+Regional+Training+Centre+%28BRRT
 https://www.google.com/maps/place/Avetics+Global/data=!4m7!3m6!1s0x31da1a4fd6113e5f:0x808e4a0e134bb135!8m2!3d1.3564043!4d103.837677!16s%2Fg%2F1ptwj1sg2!19sChIJXz4R1k8a2jERNbFLEw5KjoA
 https://www.google.com/maps/place/SubZero+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da17e479dd5a5b:0xa0bb579e756851f8!8m2!3d1.358606!4d103.833566!16s%2Fg%2F11kj7ybb46!19sChIJW1rdeeQX2jER-FFodZ5Xu6A
 https://www.google.com/maps/place/Koshin+Kogyo+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da17fabf13b17b:0x6851bb4a181b60a1!8m2!3d1.3517161!4d103.8429493!16s%2Fg%2F11fmf1qmhd!19sChIJe7ETv_oX2jERoWAbGEq7UWg
+https://www.google.com/maps/place/HITOP+INDUSTRIAL+HOLDINGS+%28SINGAPORE%29+PTE.+LTD./data=!4m7!3m6!1s0x31da173a60f4eca3:0x64c29b5c7ffe7058!8m2!3d1.3594885!4d103.833788!16s%2Fg%2F11zy5j8wl1!19sChIJo-z0YDoX2jERWHD-f1ybwmQ
+https://www.google.com/maps/place/Kong+Beng+Industrial+Building/data=!4m7!3m6!1s0x31da173e805af369:0x923df47bd69b5bd3!8m2!3d1.3497107!4d103.8419363!16s%2Fg%2F11f57w9_3j!19sChIJafNagD4X2jER01ub1nv0PZI
