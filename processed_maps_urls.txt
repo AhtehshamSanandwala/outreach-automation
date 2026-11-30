@@ -21136,3 +21136,5 @@ https://www.google.com/maps/place/Kettle-Pi-Der/data=!4m7!3m6!1s0x31da1730286ab3
 https://www.google.com/maps/place/Shixiangge%E9%A3%9F%E9%A6%99%E9%98%81/data=!4m7!3m6!1s0x31da1716bc75e59f:0xfe0df8c78ca279f0!8m2!3d1.3507064!4d103.8495319!16s%2Fg%2F11csq8hd7w!19sChIJn-V1vBYX2jER8HmijMf4Df4
 https://www.google.com/maps/place/Nexwav+International+Pte+Ltd/data=!4m7!3m6!1s0x31da1725f0dc8dc3:0xcb55f68b0813892a!8m2!3d1.3590521!4d103.8335647!16s%2Fg%2F1ptvwqjh2!19sChIJw43c8CUX2jERKokTCIv2Vcs
 https://www.google.com/maps/place/Ocean+King%27s+Eating+House/data=!4m7!3m6!1s0x31da17243b44b7c7:0xc2d7624cf23a87a4!8m2!3d1.358747!4d103.837157!16s%2Fg%2F1ptz81mqd!19sChIJx7dEOyQX2jERpIc68kxi18I
+https://www.google.com/maps/place/Jagger+Pte+Ltd+%28Singapore+HQ%29/data=!4m7!3m6!1s0x31da173dafb9c689:0x9a8cfb15b3c06e9b!8m2!3d1.3518208!4d103.842508!16s%2Fg%2F11f4pmbdr2!19sChIJica5rz0X2jERm27AsxX7jJo
+https://www.google.com/maps/place/iJooz+-+Pure+Fruit+Juice+On+the+Go/data=!4m7!3m6!1s0x31da1789a8e97b0d:0x4d80e9a7bcd3ac66!8m2!3d1.3516657!4d103.8391208!16s%2Fg%2F11y8thhtrp!19sChIJDXvpqIkX2jERZqzTvKfpgE0
