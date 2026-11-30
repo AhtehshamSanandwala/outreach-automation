@@ -20029,3 +20029,4 @@ https://www.google.com/maps/place/JJ+Media+Hub/data=!4m7!3m6!1s0x31da179fbc9bbd0
 https://www.google.com/maps/place/Macro-Integration+Pte+Ltd/data=!4m7!3m6!1s0x31da177fda48318d:0x990328ab5c07d059!8m2!3d1.3483355!4d103.8415127!16s%2Fg%2F1tk8l2w4!19sChIJjTFI2n8X2jERWdAHXKsoA5k
 https://www.google.com/maps/place/OurCodeLab/data=!4m7!3m6!1s0x8a68753ef20fbd6f:0xa845b44cc0071eb3!8m2!3d1.314!4d103.84425!16s%2Fg%2F11rcsrn8qf!19sChIJb70P8j51aIoRsx4HwEy0Rag
 https://www.google.com/maps/place/TechTIQ+Solutions+-+App+Development+Agency/data=!4m7!3m6!1s0x31da1782c938ca91:0x8ad61fbf4dbf365a!8m2!3d1.3327926!4d103.9049583!16s%2Fg%2F11wwqf9sf7!19sChIJkco4yYIX2jERWja_Tb8f1oo
+https://www.google.com/maps/place/randr.agency/data=!4m7!3m6!1s0x31da174d119e6d9b:0xba6045a8bdaf42dd!8m2!3d1.352974!4d103.8352849!16s%2Fg%2F11ng691vl_!19sChIJm22eEU0X2jER3UKvvahFYLo
