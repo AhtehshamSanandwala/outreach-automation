@@ -20302,3 +20302,6 @@ https://www.google.com/maps/place/Kaisei+Security+Agency+Pte+Ltd/data=!4m7!3m6!1
 https://www.google.com/maps/place/Omnix+International+Pte+Ltd/data=!4m7!3m6!1s0x31da173ef72eaccd:0x45db31dae0447f69!8m2!3d1.3483351!4d103.8416883!16s%2Fg%2F1v6wlvfp!19sChIJzawu9z4X2jERaX9E4Nox20U
 https://www.google.com/maps/place/Teahee+SG+%7C+Singapore+Tea+Experience+%26+Team+Bonding+Studio/data=!4m7!3m6!1s0x31da17a02abf5735:0x3eff620828ff97fc!8m2!3d1.3505904!4d103.8426434!16s%2Fg%2F11hdj5pp3g!19sChIJNVe_KqAX2jER_Jf_KAhi_z4
 https://www.google.com/maps/place/HDB+Bishan+Branch/data=!4m7!3m6!1s0x31da17141b550db7:0xcbdf574de911a84a!8m2!3d1.349651!4d103.8498961!16s%2Fg%2F1tfthqn3!19sChIJtw1VGxQX2jERSqgR6U1X38s
+https://www.google.com/maps/place/Scanrich+Resources+Pte+Ltd/data=!4m7!3m6!1s0x31da172feb31ac13:0x1109f06ca1051aa!8m2!3d1.3570503!4d103.8320547!16s%2Fg%2F1ptxy0p67!19sChIJE6wx6y8X2jERqlEQygafEAE
+https://www.google.com/maps/place/Blue+Speed+Construction+Pte+Ltd+-+Rope+Access+and+Building+Services/data=!4m7!3m6!1s0x31da1725f6ae177f:0xfff4302b3346e5be!8m2!3d1.3594587!4d103.8340604!16s%2Fg%2F1hc2ws8q4!19sChIJfxeu9iUX2jERvuVGMysw9P8
+https://www.google.com/maps/place/Audrey+Lin+%28Singapore+Real+Estate%29/data=!4m7!3m6!1s0x822f73adbf0e52c7:0x20229e446782c7eb!8m2!3d1.314!4d103.84425!16s%2Fg%2F11zynhssvw!19sChIJx1IOv61zL4IR68eCZ0SeIiA
