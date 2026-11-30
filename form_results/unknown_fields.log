@@ -65,3 +65,5 @@
 2026-11-26T04:12:08.203Z | https://singapore-accountingservices.com/contact-us/ | label="Preferred Consultation Date" name="form_fields[c_preferred_date]" id="form-field-c_preferred_date" ph="" type=text
 2026-11-26T04:12:08.207Z | https://singapore-accountingservices.com/contact-us/ | label="Preferred Consultation Time" name="form_fields[c_preferred_time]" id="form-field-c_preferred_time" ph="" type=text
 2026-11-26T04:20:01.243Z | https://www.songcho.com.sg/Enquiry | label="Search" name="ctl00$SearchBox1$txtSearch" id="ctl00_SearchBox1_txtSearch" ph="Search in Song-Cho..." type=text
+2026-11-30T05:15:03.674Z | https://www.freshaccounting.biz/contact-us/ | label="Annual revenue" name="field_24" id="wsf-1-field-24" ph="Annual revenue (in that Currency)" type=text
+2026-11-30T05:16:02.390Z | https://www.cla-ts.com/contact-us/ | label="Send" name="form_fields[field_how_did_hear]" id="form-field-field_how_did_hear" ph="How Did You Hear About Us?*" type=text

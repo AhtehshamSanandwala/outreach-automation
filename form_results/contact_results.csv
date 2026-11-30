@@ -1015,3 +1015,55 @@ https://www.choochiang.com/about-us/,Failed,No contact form detected,Loaded,6.8,
 https://www.songcho.com.sg/Enquiry,Failed,,Loaded,2.2,Opened,Found,7,"company,full_name,address,select:COUNTRY,email,phone,message","first_name,last_name,website,job_title,subject,budget",,Image OCR failed at pre-submit,,
 https://www.fairmont-singapore.com/meetings-events/,Failed,No contact form detected,Loaded,8.0,Opened,Not found,,,,,,,
 https://www.fairmont-singapore.com/meetings-events/,Failed,No contact form detected,Loaded,8.0,Opened,Not found,,,,,,,
+https://www.impossible.sg/our-services/seo-consultant-singapore/,Success,Verified thank-you / redirect,Loaded,0.8,Opened,Found,5,"full_name,phone,email,website,message","first_name,last_name,company,job_title,subject,budget,address",,Not present,Clicked: 'Submit' (score=120),Success detected
+https://buzzwerkz.digital/,Failed,No contact form detected,Loaded,7.4,Opened,Not found,,,,,,,
+https://www.absolutedigital.sg/about,Failed,Submitted but no confirmation detected,Loaded,1.8,Opened,Found,4,"first_name,phone,email,message","last_name,full_name,company,website,job_title,subject,budget,address",,Not present,Clicked: 'Submit' (score=65),No confirmation
+https://neo360.digital/,Failed,No contact form detected,Loaded,1.7,Opened,Not found,,,,,,,
+https://affluencepr.com/,Failed,No form fields detected,Loaded,18.6,Opened,Found,0,,,,,,
+https://www.asiapacdigital.com/about,Skipped,Page load timeout,Timeout,,,,,,,,,,
+https://coolerinsights.com/about-us/,Failed,No contact form detected,Loaded,2.0,Opened,Not found,,,,,,,
+https://www.digitalmarket.sg/search-engine-optimization-seo/seo-consultant/,Failed,No contact form detected,Loaded,2.8,Opened,Not found,,,,,,,
+https://mymarketingfox.org/about-us/,Success,Verified thank-you / redirect,Loaded,2.9,Opened,Found,4,"full_name,phone,email,message","first_name,last_name,company,website,job_title,subject,budget,address",,Auto-solved at post-submit: Image CAPTCHA,form.submit(): form[0],Success detected
+https://aarnee-global.com/about-us/,Failed,Submitted but no confirmation detected,Loaded,7.2,Opened,Found,4,"first_name,phone,email,message","last_name,full_name,company,website,job_title,subject,budget,address",,Auto-solved at post-submit: reCAPTCHA v2,Clicked: 'Send Now' (score=110),No confirmation
+https://www.marketlight.com.sg/,Failed,No contact form detected,Loaded,1.9,Not found,Not found,,,,,,,
+https://www.adtomica.com/,Failed,No contact form detected,Loaded,2.8,Opened,Not found,,,,,,,
+https://assembled.sg/about-assembled-market-research-singapore,Failed,No contact form detected,Loaded,4.3,Opened,Not found,,,,,,,
+https://www.firstpage.com.sg/about-us/,Success,Verified thank-you / redirect,Loaded,5.5,Opened,Found,5,"full_name,email,phone,website,message","first_name,last_name,company,job_title,subject,budget,address",,Auto-solved at pre-submit: Image CAPTCHA,Clicked: 'Send' (score=120),Success detected
+https://www.splashdigitallabs.com/,Failed,Submitted but no confirmation detected,Loaded,2.4,Opened,Found,4,"message,first_name,email,company","last_name,full_name,phone,website,job_title,subject,budget,address",,Auto-solved at post-submit: reCAPTCHA v2,form.submit(): form[0],No confirmation
+https://mapletreemedia.com/about-us/,Success,Verified thank-you / redirect,Loaded,3.5,Opened,Found,5,"full_name,email,company,select:What do you need help with?,message","first_name,last_name,phone,website,job_title,subject,budget,address",,Not present,Clicked: 'Send Message →' (score=110),Success detected
+https://nextlevel.sg/,Success,Verified thank-you / redirect,Loaded,1.0,Opened,Found,4,"full_name,email,phone,message","first_name,last_name,company,website,job_title,subject,budget,address",,Not present,Clicked: 'Submit' (score=105),Success detected
+https://cz.com.sg/about-us/,Failed,No contact form detected,Loaded,2.6,Opened,Not found,,,,,,,
+https://kjadvisorygroup.com/,Failed,No form fields detected,Loaded,15.8,Opened,Found,0,,,,,,
+https://www.smats.net/about-us/,Skipped,Page load timeout,Timeout,,,,,,,,,,
+https://www.precursor.com.sg/en/about-precursor/,Failed,,Loaded,3.3,Opened,Found,2,"first_name,email","last_name,full_name,phone,company,website,job_title,subject,message,budget,address",,Image OCR failed at pre-submit,,
+https://www.excellencesg.com/about-us/,Success,Verified thank-you / redirect,Loaded,3.3,Opened,Found,4,"full_name,phone,email,message","first_name,last_name,company,website,job_title,subject,budget,address",,Auto-solved at post-submit: reCAPTCHA v2,Clicked: 'SUBMIT' (score=120),Success detected
+https://www.leeandhew.com.sg/about-us/,Failed,No contact form detected,Loaded,1.3,Opened,Not found,,,,,,,
+https://www.freshaccounting.biz/about-us/,Failed,Submitted but no confirmation detected,Loaded,2.4,Opened,Found,9,"full_name,job_title,company,select:Company location,email,phone,select:Accounting currency,select:Which of our services is of interest?,message","first_name,last_name,website,subject,budget,address",,Not present,Clicked: 'Submit' (score=105),No confirmation
+https://krestonhelmitalib.com.sg/about-us/,Success,Verified thank-you / redirect,Loaded,1.6,Opened,Found,5,"first_name,last_name,email,phone,message","full_name,company,website,job_title,subject,budget,address",,Not present,Clicked: 'Submit' (score=120),Success detected
+https://www.cla-ts.com/contact-us/,Failed,Submitted but no confirmation detected,Loaded,3.7,Opened,Found,8,"first_name,last_name,company,job_title,email,phone,select:form_fields[field_service_enquire],message","full_name,website,subject,budget,address",,Not present,Clicked: 'Send' (score=105),No confirmation
+http://www.athel.com.sg/,Failed,No contact form detected,Loaded,7.9,Opened,Not found,,,,,,,
+https://klp.com.sg/about-us/,Success,Verified thank-you / redirect,Loaded,1.7,Opened,Found,5,"full_name,phone,email,subject,message","first_name,last_name,company,website,job_title,budget,address",,Not present,Clicked: 'Speak To Our Team' (score=90),Success detected
+https://www.corporateservicessingapore.com/contact-us/request-call-back/,Success,Verified thank-you / redirect,Loaded,3.7,Opened,Found,7,"first_name,last_name,email,select:Country Code,phone,select:Best Time To Call,message","full_name,company,website,job_title,subject,budget,address",,Not present,Clicked: 'SEND' (score=105),Success detected
+https://se1ac.com/about,Failed,No contact form detected,Loaded,3.1,Opened,Not found,,,,,,,
+https://www.caseylinco.com.sg/about-us/,Failed,No contact form detected,Loaded,3.4,Opened,Not found,,,,,,,
+https://www.accountingconsultancy.com/about-us/,Success,Verified thank-you / redirect,Loaded,3.7,Opened,Found,5,"full_name,email,phone,subject,message","first_name,last_name,company,website,job_title,budget,address",,Not present,Clicked: 'Submit Now' (score=95),Success detected
+https://ytkmgt.com.sg/,Failed,No contact form detected,Loaded,1.4,Opened,Not found,,,,,,,
+https://www.tanchan-cpa.com/about-us/,Failed,Submitted but no confirmation detected,Loaded,2.7,Opened,Found,6,"full_name,email,phone,select:menu-127,select:menu-128,message","first_name,last_name,company,website,job_title,subject,budget,address",,Not present,Clicked: 'Submit' (score=120),No confirmation
+https://www.medel.com/about-medel,Failed,hCaptcha response not solved at pre-submit,Loaded,1.9,Opened,Found,5,"first_name,last_name,email,select:Country of Residence,message","full_name,phone,company,website,job_title,subject,budget,address",,Not solved at pre-submit: hCaptcha response,,
+https://tigerequipments.com/,Failed,No contact form detected,Loaded,1.3,Opened,Not found,,,,,,,
+https://www.multicoasia.com/about-us/,Failed,Submitted but no confirmation detected,Loaded,9.0,Opened,Found,4,"full_name,email,phone,message","first_name,last_name,company,website,job_title,subject,budget,address",,Auto-solved at post-submit: reCAPTCHA v2,Clicked: 'Send Message' (score=120),No confirmation
+https://www.activeaging.com.sg/about-us.html,Failed,No contact form detected,Loaded,2.4,Opened,Not found,,,,,,,
+https://multicopowerdrive.com/About-Us,Failed,No contact form detected,Loaded,3.5,Opened,Not found,,,,,,,
+http://www.avi-tech.com.sg/,Failed,No contact form detected,Loaded,3.1,Opened,Not found,,,,,,,
+https://www.sunlink.com.sg/aboutus/,Failed,No contact form detected,Loaded,4.9,Not found,Not found,,,,,,,
+https://www.20dbhearing.com/,Failed,No contact form detected,Loaded,1.1,Opened,Not found,,,,,,,
+https://www.ijooz.com/about-us,Failed,No contact form detected,Loaded,1.4,Opened,Not found,,,,,,,
+https://tridentet.com/about-us/,Failed,No contact form detected,Loaded,3.9,Opened,Not found,,,,,,,
+http://www.digihub.com.sg/,Success,Verified thank-you / redirect,Loaded,11.5,Opened,Found,5,"full_name,email,phone,subject,message","first_name,last_name,company,website,job_title,budget,address",,Not present,Clicked: 'SUBMIT NOW' (score=110),Success detected
+https://www.pan-west.com/pages/contact-us,Failed,hCaptcha response not solved at pre-submit,Loaded,1.8,Opened,Found,3,"full_name,email,message","first_name,last_name,phone,company,website,job_title,subject,budget,address",,Not solved at pre-submit: hCaptcha response,,
+https://solutino.com/about-us/,Failed,No form fields detected,Loaded,3.4,Opened,Found,0,,,,,,
+https://shop.redmanshop.com/pages/contact-us,Success,Verified thank-you / redirect,Loaded,2.4,Opened,Found,4,"full_name,email,phone,message","first_name,last_name,company,website,job_title,subject,budget,address",,Not present,Clicked: 'Send' (score=105),Success detected
+https://www.bosch.com.sg/contact/,Skipped,Page load timeout,Timeout,,,,,,,,,,
+https://idarts.com.sg/,Failed,No contact form detected,Loaded,0.5,Opened,Not found,,,,,,,
+https://www.pernod-ricard.com/en/locations,Partial,Submitted but missing: email  name,Loaded,1.9,Opened,Found,3,"phone,select:Change language,select:Change language","first_name,last_name,full_name,email,company,website,job_title,subject,message,budget,address",,Not present,Clicked: 'OK' (score=120),Success detected
+https://www.pernod-ricard.com/en/locations,Partial,Submitted but missing: email  name,Loaded,1.9,Opened,Found,3,"phone,select:Change language,select:Change language","first_name,last_name,full_name,email,company,website,job_title,subject,message,budget,address",,Not present,Clicked: 'OK' (score=120),Success detected
