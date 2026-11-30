@@ -20060,3 +20060,6 @@ https://www.google.com/maps/place/Engineering+Corporate+Solutions+Pte.+Ltd./data
 https://www.google.com/maps/place/iMin+Technology+Pte+Ltd/data=!4m7!3m6!1s0x31da19ecb2ee4647:0xf8d8ade5858801b8!8m2!3d1.3475866!4d103.8412963!16s%2Fg%2F11j4npyzk_!19sChIJR0busuwZ2jERuAGIheWt2Pg
 https://www.google.com/maps/place/Fixics+Solutions+%28S%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1bd7d069ad2d:0x5894e81f09206d68!8m2!3d1.3392632!4d103.7573987!16s%2Fg%2F1td3__pw!19sChIJLa1p0Ncb2jERaG0gCR_olFg
 https://www.google.com/maps/place/GlobalTix/data=!4m7!3m6!1s0x31da19cf922fc219:0x8e69e491b24a0d51!8m2!3d1.3475866!4d103.8412963!16s%2Fg%2F11f3zvt5gl!19sChIJGcIvks8Z2jERUQ1KspHkaY4
+https://www.google.com/maps/place/Idea+Pro+Pte.+Ltd./data=!4m7!3m6!1s0x31da1725f6ae177f:0x10ea940d9e91e034!8m2!3d1.3584677!4d103.8336641!16s%2Fg%2F1hc4kshg3!19sChIJfxeu9iUX2jERNOCRng2U6hA
+https://www.google.com/maps/place/BusinessIT+Pte+Ltd/data=!4m7!3m6!1s0x31da17125ce41769:0x2022f862dc91a546!8m2!3d1.3520229!4d103.843028!16s%2Fg%2F11g0zpfzkx!19sChIJaRfkXBIX2jERRqWR3GL4IiA
+https://www.google.com/maps/place/CADIT+Consultants+Asia+Pte+Ltd/data=!4m7!3m6!1s0x31da17248d2521d1:0x7d44d4e6b8324876!8m2!3d1.3563787!4d103.8374764!16s%2Fg%2F1tksf9lb!19sChIJ0SEljSQX2jERdkgyuObURH0
