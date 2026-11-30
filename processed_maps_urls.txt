@@ -20504,3 +20504,4 @@ https://www.google.com/maps/place/Avetics+Global/data=!4m7!3m6!1s0x31da1a4fd6113
 https://www.google.com/maps/place/Deep+Automation+%28S%29+Pte+Ltd/data=!4m7!3m6!1s0x31da17f9a23e9e91:0x7cfc9e8242e9fa8b!8m2!3d1.3584498!4d103.8336633!16s%2Fg%2F11r6b7hk3c!19sChIJkZ4-ovkX2jERi_rpQoKe_Hw
 https://www.google.com/maps/place/Koshin+Kogyo+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da17fabf13b17b:0x6851bb4a181b60a1!8m2!3d1.3517161!4d103.8429493!16s%2Fg%2F11fmf1qmhd!19sChIJe7ETv_oX2jERoWAbGEq7UWg
 https://www.google.com/maps/place/Kong+Beng+Industrial+Building/data=!4m7!3m6!1s0x31da173e805af369:0x923df47bd69b5bd3!8m2!3d1.3497107!4d103.8419363!16s%2Fg%2F11f57w9_3j!19sChIJafNagD4X2jER01ub1nv0PZI
+https://www.google.com/maps/place/Institution+of+Fire+Engineers+%28Singapore%29/data=!4m7!3m6!1s0x31da16f6feeb4c25:0xc787eda8cba272b1!8m2!3d1.3585101!4d103.8340312!16s%2Fg%2F1ptvt2l_f!19sChIJJUzr_vYW2jERsXKiy6jth8c
