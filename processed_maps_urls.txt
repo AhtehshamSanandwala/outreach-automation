@@ -21471,3 +21471,4 @@ https://www.google.com/maps/place/T+LAND/data=!4m7!3m6!1s0x31da16599d97bc61:0x11
 https://www.google.com/maps/place/Samantha+Koh+Real+Estate/data=!4m7!3m6!1s0x31da17cd7e421b21:0x834a99ad92c96192!8m2!3d1.3638038!4d103.8662346!16s%2Fg%2F11ln18b8bc!19sChIJIRtCfs0X2jERkmHJkq2ZSoM
 https://www.google.com/maps/place/Serangoon+Garden+Estate/data=!4m7!3m6!1s0x31da16fe49157cab:0x6bc5cc5223db03c1!8m2!3d1.3639688!4d103.8658082!16zL20vMDViZ2p6!19sChIJq3wVSf4W2jERwQPbI1LMxWs
 https://www.google.com/maps/place/Mber+Co-Living+%26+Serviced+Apartments/data=!4m7!3m6!1s0x31da1700725bbd0d:0xc57295bb5e2a5570!8m2!3d1.353313!4d103.876678!16s%2Fg%2F11xz30pbgb!19sChIJDb1bcgAX2jERcFUqXruVcsU
+https://www.google.com/maps/place/Belgravia+Ace/data=!4m7!3m6!1s0x31da17a3c7bbd611:0xb6b7886e4f48784a!8m2!3d1.381017!4d103.8649672!16s%2Fg%2F11pwvtxy4q!19sChIJEda7x6MX2jERSnhIT26It7Y
