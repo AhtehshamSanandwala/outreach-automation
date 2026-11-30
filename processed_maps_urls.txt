@@ -20517,3 +20517,5 @@ https://www.google.com/maps/place/BESH+Consultants/data=!4m7!3m6!1s0x31da17149f4
 https://www.google.com/maps/place/Delight+OptoElectronics+Pte.+Ltd./data=!4m7!3m6!1s0x31da16071e541bb1:0xaa97467ecf4a7dbf!8m2!3d1.3584749!4d103.8334702!16s%2Fg%2F11gbfmwfpf!19sChIJsRtUHgcW2jERv31Kz35Gl6o
 https://www.google.com/maps/place/Thymn+Pte.+Ltd./data=!4m7!3m6!1s0x31da17f66e9d353b:0xe8daf7bd67c80db1!8m2!3d1.3489883!4d103.8409103!16s%2Fg%2F1tcvrc4v!19sChIJOzWdbvYX2jERsQ3IZ7332ug
 https://www.google.com/maps/place/Shiv+Rudras+Mystical+Engineering+-+Rudraksha+Gemstones+Singapore/data=!4m7!3m6!1s0x31da1725eccb3d99:0x4de4b4a51884d85b!8m2!3d1.3584677!4d103.8336641!16s%2Fg%2F11gc_14flb!19sChIJmT3L7CUX2jERW9iEGKW05E0
+https://www.google.com/maps/place/Jackie%27s+Enterprises+%28S%29+Pte+Ltd/data=!4m7!3m6!1s0x31da173dbaf81269:0x421413887f9f2035!8m2!3d1.3514653!4d103.8426635!16s%2Fg%2F1tmz4fsc!19sChIJaRL4uj0X2jERNSCff4gTFEI
+https://www.google.com/maps/place/VSL+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da1350e984cbbb:0xbf19fc5c98714295!8m2!3d1.3483408!4d103.8416915!16s%2Fg%2F1tdctmkd!19sChIJu8uE6VAT2jERlUJxmFz8Gb8
