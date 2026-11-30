@@ -20433,3 +20433,4 @@ https://www.google.com/maps/place/EML+Architects/data=!4m7!3m6!1s0x31da19a134888
 https://www.google.com/maps/place/Thomson+V+Two/data=!4m7!3m6!1s0x31da17862d2548a1:0x926c52909faf929b!8m2!3d1.353405!4d103.8357573!16s%2Fg%2F11h5rcmx63!19sChIJoUglLYYX2jERm5Kvn5BSbJI
 https://www.google.com/maps/place/Hock+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da1725e4d414b7:0xe6fba0a02590eb66!8m2!3d1.3594755!4d103.8339683!16s%2Fg%2F11c1wt0r70!19sChIJtxTU5CUX2jERZuuQJaCg--Y
 https://www.google.com/maps/place/Earthscape+Concepts+Pte+Ltd/data=!4m7!3m6!1s0x31da173da487a7f5:0xf181d26c6b75bdd2!8m2!3d1.3598084!4d103.8344479!16s%2Fg%2F1ptyrwrgr!19sChIJ9aeHpD0X2jER0r11a2zSgfE
+https://www.google.com/maps/place/Porterbox+Studio/data=!4m7!3m6!1s0x31da170012eaee31:0x7195bb762aea2548!8m2!3d1.359372!4d103.833872!16s%2Fg%2F11zh7330c6!19sChIJMe7qEgAX2jERSCXqKna7lXE
