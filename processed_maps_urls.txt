@@ -20774,3 +20774,5 @@ https://www.google.com/maps/place/Metal+B+Pte+Ltd/data=!4m7!3m6!1s0x31da1783ac5a
 https://www.google.com/maps/place/Alarm+Supply/data=!4m7!3m6!1s0x31da173dbe90be01:0x46415f1348d5e3fe!8m2!3d1.3513701!4d103.8432938!16s%2Fg%2F1vqmfwrf!19sChIJAb6Qvj0X2jER_uPVSBNfQUY
 https://www.google.com/maps/place/Xmicro+Solution+Pte+Ltd/data=!4m7!3m6!1s0x31da173e9e50e8d3:0xfae3f5f268905400!8m2!3d1.349847!4d103.840684!16s%2Fg%2F1tjclzsh!19sChIJ0-hQnj4X2jERAFSQaPL14_o
 https://www.google.com/maps/place/Jin+International+Pte+Ltd/data=!4m7!3m6!1s0x31da173dcefd83a1:0x9f18f3761bd00bba!8m2!3d1.3504979!4d103.8424625!16s%2Fg%2F1ptzlqtrn!19sChIJoYP9zj0X2jERugvQG3bzGJ8
+https://www.google.com/maps/place/Osa+Industries+Pte+Ltd/data=!4m7!3m6!1s0x31da173db8c57b93:0x61d4f1e10ade28cc!8m2!3d1.3511161!4d103.843117!16s%2Fg%2F1tfb423w!19sChIJk3vFuD0X2jERzCjeCuHx1GE
+https://www.google.com/maps/place/Fidz+Pest+Management/data=!4m7!3m6!1s0x31da17046dee94a5:0x99175669309c1667!8m2!3d1.3584677!4d103.8336641!16s%2Fg%2F11fm49r30r!19sChIJpZTubQQX2jERZxacMGlWF5k
