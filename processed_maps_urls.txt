@@ -21140,3 +21140,5 @@ https://www.google.com/maps/place/Jagger+Pte+Ltd+%28Singapore+HQ%29/data=!4m7!3m
 https://www.google.com/maps/place/iJooz+-+Pure+Fruit+Juice+On+the+Go/data=!4m7!3m6!1s0x31da1789a8e97b0d:0x4d80e9a7bcd3ac66!8m2!3d1.3516657!4d103.8391208!16s%2Fg%2F11y8thhtrp!19sChIJDXvpqIkX2jERZqzTvKfpgE0
 https://www.google.com/maps/place/Serene+SkinLab/data=!4m7!3m6!1s0x31da171a517c6b47:0x5a47ce6ac63864fd!8m2!3d1.3584677!4d103.8336641!16s%2Fg%2F11f6y_ns6x!19sChIJR2t8URoX2jER_WQ4xmrOR1o
 https://www.google.com/maps/place/iJooz+-+Pure+Fruit+Juice+On+the+Go/data=!4m7!3m6!1s0x31da17bd4f633355:0x22480dede7e431d5!8m2!3d1.3602711!4d103.8356639!16s%2Fg%2F11krbpgm6j!19sChIJVTNjT70X2jER1THk5-0NSCI
+https://www.google.com/maps/place/Ah+Huat+Coffee+%28Home+Based%29/data=!4m7!3m6!1s0x31da177c9189ca5d:0xed831ea6f3172e1d!8m2!3d1.3551054!4d103.8379091!16s%2Fg%2F11xrk_n1kf!19sChIJXcqJkXwX2jERHS4X86Yeg-0
+https://www.google.com/maps/place/The+Cheese+Shop,+Upper+Thomson/data=!4m7!3m6!1s0x31da17415049cb3d:0x9ea374912acc751e!8m2!3d1.3548586!4d103.8308906!16s%2Fg%2F11q1t13rrs!19sChIJPctJUEEX2jERHnXMKpF0o54
