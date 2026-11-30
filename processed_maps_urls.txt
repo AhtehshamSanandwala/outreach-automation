@@ -20850,3 +20850,5 @@ https://www.google.com/maps/place/Pico+Consultancy+Pte+Ltd/data=!4m7!3m6!1s0x31d
 https://www.google.com/maps/place/LN+Flooring/data=!4m7!3m6!1s0x31da178ed8d561b9:0x735e0a139310a7fe!8m2!3d1.348097!4d103.8398733!16s%2Fg%2F11x0w_r5sd!19sChIJuWHV2I4X2jER_qcQkxMKXnM
 https://www.google.com/maps/place/SoCool+Pte+Ltd+-+Aircon+Servicing+Singapore/data=!4m7!3m6!1s0x31da3d6c317d8cbd:0xee7887014dacbfd0!8m2!3d1.3586566!4d103.8335869!16s%2Fg%2F113hsyqns!19sChIJvYx9MWw92jER0L-sTQGHeO4
 https://www.google.com/maps/place/VENZ+SG+PTE+LTD/data=!4m7!3m6!1s0x31da173d06945a99:0x1b27cd61dd7ec824!8m2!3d1.3590081!4d103.8339108!16s%2Fg%2F1ptx8lpdn!19sChIJmVqUBj0X2jERJMh-3WHNJxs
+https://www.google.com/maps/place/Ocean+Power+Marine+Engrg+Pte.+Ltd./data=!4m7!3m6!1s0x31da172453d507ff:0x15bc2fc913ac3367!8m2!3d1.3577528!4d103.8358839!16s%2Fg%2F1th1rkmb!19sChIJ_wfVUyQX2jERZzOsE8kvvBU
+https://www.google.com/maps/place/TUFFI-IMD+PTE+LTD/data=!4m7!3m6!1s0x31da17243616c0a3:0xb5b6cb75143ccf88!8m2!3d1.3582157!4d103.8364729!16s%2Fg%2F1v5fpdsv!19sChIJo8AWNiQX2jERiM88FHXLtrU
