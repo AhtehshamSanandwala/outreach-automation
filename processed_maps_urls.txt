@@ -20453,3 +20453,7 @@ https://www.google.com/maps/place/Thomson+V+One/data=!4m7!3m6!1s0x31da173ae5baaa
 https://www.google.com/maps/place/Kaisei+Security+Agency+Pte+Ltd/data=!4m7!3m6!1s0x31da16d1bb3e057d:0xe253f06a83bc9027!8m2!3d1.3584998!4d103.8336464!16s%2Fg%2F1tf3lf89!19sChIJfQU-u9EW2jERJ5C8g2rwU-I
 https://www.google.com/maps/place/OLIO+PTE+LTD/data=!4m7!3m6!1s0x31da176e83c66287:0xc797a72dadfbe3e8!8m2!3d1.3520229!4d103.843028!16s%2Fg%2F11js57_p6s!19sChIJh2LGg24X2jER6OP7rS2nl8c
 https://www.google.com/maps/place/HDB+Bishan+Branch/data=!4m7!3m6!1s0x31da17141b550db7:0xcbdf574de911a84a!8m2!3d1.349651!4d103.8498961!16s%2Fg%2F1tfthqn3!19sChIJtw1VGxQX2jERSqgR6U1X38s
+https://www.google.com/maps/place/Blue+Speed+Construction+Pte+Ltd+-+Rope+Access+and+Building+Services/data=!4m7!3m6!1s0x31da1725f6ae177f:0xfff4302b3346e5be!8m2!3d1.3594587!4d103.8340604!16s%2Fg%2F1hc2ws8q4!19sChIJfxeu9iUX2jERvuVGMysw9P8
+https://www.google.com/maps/place/ATA+Architects+Pte+Ltd/data=!4m7!3m6!1s0x31da173a596aae7b:0xc609bf8f6e36e698!8m2!3d1.3521946!4d103.8350892!16s%2Fg%2F1ptyz30k7!19sChIJe65qWToX2jERmOY2bo-_CcY
+https://www.google.com/maps/place/Audrey+Lin+%28Singapore+Real+Estate%29/data=!4m7!3m6!1s0x822f73adbf0e52c7:0x20229e446782c7eb!8m2!3d1.314!4d103.84425!16s%2Fg%2F11zynhssvw!19sChIJx1IOv61zL4IR68eCZ0SeIiA
+https://www.google.com/maps/place/Artspaze+Pte.+Ltd./data=!4m7!3m6!1s0x31da17329c32ff0f:0x94fcaec2ba98c5b!8m2!3d1.3594885!4d103.833788!16s%2Fg%2F11fqsyk4bk!19sChIJD_8ynDIX2jERW4ypK-zKTwk
