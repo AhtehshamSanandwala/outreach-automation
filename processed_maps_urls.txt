@@ -20094,3 +20094,5 @@ https://www.google.com/maps/place/Clear+Sky+Technologies+Pte+Ltd/data=!4m7!3m6!1
 https://www.google.com/maps/place/Macro-Integration+Pte+Ltd/data=!4m7!3m6!1s0x31da177fda48318d:0x990328ab5c07d059!8m2!3d1.3483355!4d103.8415127!16s%2Fg%2F1tk8l2w4!19sChIJjTFI2n8X2jERWdAHXKsoA5k
 https://www.google.com/maps/place/OurCodeLab/data=!4m7!3m6!1s0x8a68753ef20fbd6f:0xa845b44cc0071eb3!8m2!3d1.314!4d103.84425!16s%2Fg%2F11rcsrn8qf!19sChIJb70P8j51aIoRsx4HwEy0Rag
 https://www.google.com/maps/place/OZARK+SOLUTIONS/data=!4m7!3m6!1s0x31da173e9e6cc0a3:0xdcec73203409ff9e!8m2!3d1.3498452!4d103.8406927!16s%2Fg%2F11kpkcbkkv!19sChIJo8Bsnj4X2jERnv8JNCBz7Nw
+https://www.google.com/maps/place/PINES+MANAGEMENT+CONSULTING+PTE.LTD/data=!4m7!3m6!1s0x31da17ea5b8aa991:0x550d5981e074928d!8m2!3d1.3584677!4d103.8336641!16s%2Fg%2F11gycwnbt4!19sChIJkamKW-oX2jERjZJ04IFZDVU
+https://www.google.com/maps/place/Creative+Business+Management+Pte+Ltd/data=!4m7!3m6!1s0x31da1725e55896dd:0x98b55baf52d63ca0!8m2!3d1.3583818!4d103.8340526!16s%2Fg%2F1pv0tbbf_!19sChIJ3ZZY5SUX2jERoDzWUq9btZg
