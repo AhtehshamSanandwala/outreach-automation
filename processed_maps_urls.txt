@@ -20969,3 +20969,4 @@ https://www.google.com/maps/place/Oloid+Studio/data=!4m7!3m6!1s0x31da170e387191b
 https://www.google.com/maps/place/Rubiks+Studio/data=!4m7!3m6!1s0x31da17b1673d3695:0x968900092b76a3fd!8m2!3d1.3483408!4d103.8416915!16s%2Fg%2F11ky5vk72z!19sChIJlTY9Z7EX2jER_aN2KwkAiZY
 https://www.google.com/maps/place/Renoshield+Pte+Ltd/data=!4m7!3m6!1s0x31da17a6a9398389:0xc8b49c4c786df20f!8m2!3d1.3586404!4d103.8340972!16s%2Fg%2F11vxvnm410!19sChIJiYM5qaYX2jERD_JteEyctMg
 https://www.google.com/maps/place/Butler+Interior/data=!4m7!3m6!1s0x31da1725f3ea3acf:0x4621ed7ea82b3e3f!8m2!3d1.3584677!4d103.8336641!16s%2Fg%2F11lgy3c2h_!19sChIJzzrq8yUX2jERPz4rqH7tIUY
+https://www.google.com/maps/place/GoDesign+Pte+Ltd/data=!4m7!3m6!1s0x8cc11e599c54b141:0x69a183419f77a6e8!8m2!3d1.3875648!4d103.8289445!16s%2Fg%2F11tf1zzppw!19sChIJQbFUnFkewYwR6KZ3n0GDoWk
