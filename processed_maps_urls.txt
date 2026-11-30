@@ -21181,3 +21181,5 @@ https://www.google.com/maps/place/Goodhealth+medical+%26+surgery/data=!4m7!3m6!1
 https://www.google.com/maps/place/Harmony+Health+Clinic+%26+Surgery/data=!4m7!3m6!1s0x31da17e37437832b:0x6a19b80dd79dcd6a!8m2!3d1.354614!4d103.8360062!16s%2Fg%2F11wqy6jwrl!19sChIJK4M3dOMX2jERas2d1w24GWo
 https://www.google.com/maps/place/HMI+OneCare+Clinic+Bishan/data=!4m7!3m6!1s0x31da1710679518fb:0x51c57fe7f73f4569!8m2!3d1.3576948!4d103.844134!16s%2Fg%2F11s5wpc_6h!19sChIJ-xiVZxAX2jERaUU_9-d_xVE
 https://www.google.com/maps/place/Singapore+Cancer+Society+Clinic+@+Bishan/data=!4m7!3m6!1s0x31da17169ba093dd:0xb897fa3d8dc0728f!8m2!3d1.3506808!4d103.8487631!16s%2Fg%2F11bycgfq1_!19sChIJ3ZOgmxYX2jERj3LAjT36l7g
+https://www.google.com/maps/place/The+Science+Clinic/data=!4m7!3m6!1s0x31da172ee07f1907:0x41853fc9acc7c56a!8m2!3d1.352457!4d103.8357242!16s%2Fg%2F11fk0qzvfm!19sChIJBxl_4C4X2jERasXHrMk_hUE
+https://www.google.com/maps/place/Eye+Care+Clinic+Bishan/data=!4m7!3m6!1s0x31da171fea03d325:0xb6d3e63dda77fc6b!8m2!3d1.348388!4d103.849097!16s%2Fg%2F11fk407zd8!19sChIJJdMD6h8X2jERa_x32j3m07Y
