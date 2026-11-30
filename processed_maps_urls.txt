@@ -20753,3 +20753,7 @@ https://www.google.com/maps/place/Waterco+International+Pte+Ltd/data=!4m7!3m6!1s
 https://www.google.com/maps/place/PI+%28Physik+Instrumente%29+Southeast+Asia/data=!4m7!3m6!1s0x31da172f5fd14e77:0x7c066b40ad72fdbd!8m2!3d1.3595762!4d103.8337422!16s%2Fg%2F11c55v52z6!19sChIJd07RXy8X2jERvf1yrUBrBnw
 https://www.google.com/maps/place/IMH+Equipment+Pte+Ltd/data=!4m7!3m6!1s0x31da173adf0e10a1:0x1961e2538ac3b7a6!8m2!3d1.3537564!4d103.8361208!16s%2Fg%2F1ptzdspp7!19sChIJoRAO3zoX2jERprfDilPiYRk
 https://www.google.com/maps/place/Bosch+Rexroth+Regional+Training+Centre+%28BRRTC%29/data=!4m7!3m6!1s0x31da0fadc9c649dd:0x55ec146d70d26116!8m2!3d1.3475744!4d103.8412838!16s%2Fg%2F11s3q3496z!19sChIJ3UnGya0P2jERFmHScG0U7FU
+https://www.google.com/maps/place/Metco+Trading+Pte+Ltd/data=!4m7!3m6!1s0x31da1724d6489cfb:0xa790b201287fe4a0!8m2!3d1.3550309!4d103.8361707!16s%2Fg%2F1ptyx9bqx!19sChIJ-5xI1iQX2jERoOR_KAGykKc
+https://www.google.com/maps/place/SubZero+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da17e479dd5a5b:0xa0bb579e756851f8!8m2!3d1.358606!4d103.833566!16s%2Fg%2F11kj7ybb46!19sChIJW1rdeeQX2jER-FFodZ5Xu6A
+https://www.google.com/maps/place/Jia+Sin+Lighting+Supplier/data=!4m7!3m6!1s0x31da173dbe868c35:0x2044d8bdbae51d87!8m2!3d1.351413!4d103.8431648!16s%2Fg%2F11fx_2wnr0!19sChIJNYyGvj0X2jERhx3lur3YRCA
+https://www.google.com/maps/place/Soon+Lee+Fatt+Vegetable+Supplier+%28%E9%A1%BA%E5%88%A9%E5%8F%91%E8%94%AC%E8%8F%9C%E4%BE%9B%E5%BA%94%EF%BC%89/data=!4m7!3m6!1s0x31da3d0258270703:0xd5c209f9ef4bb6ee!8m2!3d1.3518942!4d103.8373039!16s%2Fg%2F11j1fbxb3t!19sChIJAwcnWAI92jER7rZL7_kJwtU
