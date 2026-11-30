@@ -20058,3 +20058,5 @@ https://www.google.com/maps/place/Zetta+Solution+Pte.+Ltd./data=!4m7!3m6!1s0x31d
 https://www.google.com/maps/place/Cyberland+International+Pte.+Ltd./data=!4m7!3m6!1s0x31da17aff8886bc9:0xe8001f870cf0cd9e!8m2!3d1.3704977!4d103.8630647!16s%2Fg%2F11cn3pvl4n!19sChIJyWuI-K8X2jERns3wDIcfAOg
 https://www.google.com/maps/place/Engineering+Corporate+Solutions+Pte.+Ltd./data=!4m7!3m6!1s0x31da171273fe526f:0x38499a71bb350a92!8m2!3d1.3484772!4d103.8560651!16s%2Fg%2F11c59w5qtk!19sChIJb1L-cxIX2jERkgo1u3GaSTg
 https://www.google.com/maps/place/iMin+Technology+Pte+Ltd/data=!4m7!3m6!1s0x31da19ecb2ee4647:0xf8d8ade5858801b8!8m2!3d1.3475866!4d103.8412963!16s%2Fg%2F11j4npyzk_!19sChIJR0busuwZ2jERuAGIheWt2Pg
+https://www.google.com/maps/place/Fixics+Solutions+%28S%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1bd7d069ad2d:0x5894e81f09206d68!8m2!3d1.3392632!4d103.7573987!16s%2Fg%2F1td3__pw!19sChIJLa1p0Ncb2jERaG0gCR_olFg
+https://www.google.com/maps/place/GlobalTix/data=!4m7!3m6!1s0x31da19cf922fc219:0x8e69e491b24a0d51!8m2!3d1.3475866!4d103.8412963!16s%2Fg%2F11f3zvt5gl!19sChIJGcIvks8Z2jERUQ1KspHkaY4
