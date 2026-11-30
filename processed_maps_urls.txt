@@ -20228,3 +20228,5 @@ https://www.google.com/maps/place/Eugene+Ho+-+Real+Estate/data=!4m7!3m6!1s0x4505
 https://www.google.com/maps/place/CPG+Facilities+Management+Pte+Ltd/data=!4m7!3m6!1s0x31da173e8da873b7:0xb7ca70de91c810b8!8m2!3d1.3489608!4d103.8412688!16s%2Fg%2F1pv5yjvxk!19sChIJt3OojT4X2jERuBDIkd5wyrc
 https://www.google.com/maps/place/Strata+AMC+Pte+Ltd/data=!4m7!3m6!1s0x31da173db8c57b93:0x88c03ac7dd0b7264!8m2!3d1.3513659!4d103.8430923!16s%2Fg%2F1tfk6jcw!19sChIJk3vFuD0X2jERZHIL3cc6wIg
 https://www.google.com/maps/place/Morning+Star+Consultancy+%26+Services+Pte+Ltd/data=!4m7!3m6!1s0x81136df1b63a3bbb:0x7bb31405a9b025ca!8m2!3d1.348939!4d103.8408832!16s%2Fg%2F11kk1rdpdy!19sChIJuzs6tvFtE4ERyiWwqQUUs3s
+https://www.google.com/maps/place/Singapore+Landed+Property/data=!4m7!3m6!1s0x31da17629115491b:0x681a40eb2dd0b62!8m2!3d1.3499753!4d103.8486296!16s%2Fg%2F11v3txy_n7!19sChIJG0kVkWIX2jERYgvdsg6kgQY
+https://www.google.com/maps/place/B%26E+Group+-+Licensed+Builder+%26+Registered+Contractor+in+Singapore/data=!4m7!3m6!1s0x31da16958e2e84eb:0x5e03961ed1e0c3b1!8m2!3d1.3484901!4d103.8407824!16s%2Fg%2F11d_8rb268!19sChIJ64QujpUW2jERscPg0R6WA14
