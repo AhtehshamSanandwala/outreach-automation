@@ -20762,3 +20762,5 @@ https://www.google.com/maps/place/Adventra+Pte+Ltd/data=!4m7!3m6!1s0x31da3d3a0d0
 https://www.google.com/maps/place/Hy-Ray+Pte+Ltd/data=!4m7!3m6!1s0x31da173e5ea71865:0x569375b4101052db!8m2!3d1.348475!4d103.842191!16s%2Fg%2F1wk49l3_!19sChIJZRinXj4X2jER21IQELR1k1Y
 https://www.google.com/maps/place/AMX+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da173e8fbf5ccf:0x805d37edfe104449!8m2!3d1.3494801!4d103.8415544!16s%2Fg%2F1tdcjgrk!19sChIJz1y_jz4X2jERSUQQ_u03XYA
 https://www.google.com/maps/place/Litepac+Electric+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da173c3539c2d3:0xdf55653db92daf9a!8m2!3d1.3510804!4d103.8418242!16s%2Fg%2F1tfjc1jp!19sChIJ08I5NTwX2jERmq8tuT1lVd8
+https://www.google.com/maps/place/IISA+Office+Furniture/data=!4m7!3m6!1s0x31da17e19351a635:0x9d613472d15dd4b1!8m2!3d1.3565887!4d103.8379444!16s%2Fg%2F11tp77fr1j!19sChIJNaZRk-EX2jERsdRd0XI0YZ0
+https://www.google.com/maps/place/MF.ASIA+-+Workwear,+Uniform+Laundry,+Uniform+Rental+%26+RFID+Services+for+Businesses/data=!4m7!3m6!1s0x31da196143f1291b:0x1a36147724908dea!8m2!3d1.3515303!4d103.8432288!16s%2Fg%2F11h00kww_2!19sChIJGynxQ2EZ2jER6o2QJHcUNho
