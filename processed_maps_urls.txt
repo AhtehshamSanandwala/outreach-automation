@@ -21173,3 +21173,7 @@ https://www.google.com/maps/place/Raffles+Medical+Bishan/data=!4m7!3m6!1s0x31da1
 https://www.google.com/maps/place/Edgedale+Medical+Clinic+%28Bishan%29/data=!4m7!3m6!1s0x31da17bffbf47a67:0xa74d2fd755db946f!8m2!3d1.356668!4d103.8480574!16s%2Fg%2F11sj705tqh!19sChIJZ3r0-78X2jERb5TbVdcvTac
 https://www.google.com/maps/place/Kids+Clinic+@+Bishan+by+SMG/data=!4m7!3m6!1s0x31da1714627275ff:0x89b38dbfb85cdb75!8m2!3d1.3473673!4d103.8494704!16s%2Fg%2F1tgfmmw9!19sChIJ_3VyYhQX2jERddtcuL-Ns4k
 https://www.google.com/maps/place/Aspen+Clinic/data=!4m7!3m6!1s0x31da1718aa1b4921:0x8d7950727db568b8!8m2!3d1.3589776!4d103.8447546!16s%2Fg%2F1tfrzlcp!19sChIJIUkbqhgX2jERuGi1fXJQeY0
+https://www.google.com/maps/place/Tan%27s+T+%26+T+Clinic+And+Surgery+-+Dr+Ivanna+Goh+%28Female+Doctor%29/data=!4m7!3m6!1s0x31da1712c8dccd51:0xfe58bd60f6cad033!8m2!3d1.3456663!4d103.8544424!16s%2Fg%2F1v6wlvf9!19sChIJUc3cyBIX2jERM9DK9mC9WP4
+https://www.google.com/maps/place/Lifeline+Bishan+Medical+Clinic/data=!4m7!3m6!1s0x31da171469c516cf:0x2262aa2f5dfe57b1!8m2!3d1.3482869!4d103.8494831!16s%2Fg%2F1tl1fd22!19sChIJzxbFaRQX2jERsVf-XS-qYiI
+https://www.google.com/maps/place/The+Bishan+Family+Doctors/data=!4m7!3m6!1s0x31da1722013a5167:0xf5e070e776da669d!8m2!3d1.358915!4d103.844828!16s%2Fg%2F1tk20fqz!19sChIJZ1E6ASIX2jERnWbadudw4PU
+https://www.google.com/maps/place/Kenneth+Loo+Family+Clinic/data=!4m7!3m6!1s0x31da1712c8dccd51:0x1d69baf607e764e4!8m2!3d1.3456086!4d103.8546572!16s%2Fg%2F1t_hwhpr!19sChIJUc3cyBIX2jER5GTnB_a6aR0
