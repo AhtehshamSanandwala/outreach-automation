@@ -20750,3 +20750,4 @@ https://www.google.com/maps/place/Innospectra+%28Asia%29+Pte+Ltd/data=!4m7!3m6!1
 https://www.google.com/maps/place/Premo+International+Pte+Ltd/data=!4m7!3m6!1s0x31da173e8369af71:0x6def1b246004de0d!8m2!3d1.3495757!4d103.8410234!16s%2Fg%2F1td563v6!19sChIJca9pgz4X2jERDd4EYCQb720
 https://www.google.com/maps/place/Tradz+International+Pte+Ltd/data=!4m7!3m6!1s0x31da1723991b1b69:0x41de35e8895d9923!8m2!3d1.3572947!4d103.8407264!16s%2Fg%2F11bx8qc69h!19sChIJaRsbmSMX2jERI5ldieg13kE
 https://www.google.com/maps/place/Waterco+International+Pte+Ltd/data=!4m7!3m6!1s0x31da1912cb58fe29:0x797f168db08b161c!8m2!3d1.3594885!4d103.833788!16s%2Fg%2F11c1wsyvsw!19sChIJKf5YyxIZ2jERHBaLsI0Wf3k
+https://www.google.com/maps/place/PI+%28Physik+Instrumente%29+Southeast+Asia/data=!4m7!3m6!1s0x31da172f5fd14e77:0x7c066b40ad72fdbd!8m2!3d1.3595762!4d103.8337422!16s%2Fg%2F11c55v52z6!19sChIJd07RXy8X2jERvf1yrUBrBnw
