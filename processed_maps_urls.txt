@@ -21144,3 +21144,5 @@ https://www.google.com/maps/place/Ah+Huat+Coffee+%28Home+Based%29/data=!4m7!3m6!
 https://www.google.com/maps/place/The+Cheese+Shop,+Upper+Thomson/data=!4m7!3m6!1s0x31da17415049cb3d:0x9ea374912acc751e!8m2!3d1.3548586!4d103.8308906!16s%2Fg%2F11q1t13rrs!19sChIJPctJUEEX2jERHnXMKpF0o54
 https://www.google.com/maps/place/ESC88+Fruits/data=!4m7!3m6!1s0x31da17220ad4ca01:0x8c6cb5e5b54b48c5!8m2!3d1.358014!4d103.8448039!16s%2Fg%2F11f_p9wgn8!19sChIJAcrUCiIX2jERxUhLteW1bIw
 https://www.google.com/maps/place/iJooz+-+Pure+Fruit+Juice+On+the+Go/data=!4m7!3m6!1s0x31da139757fefea1:0xc44012dd52ac9824!8m2!3d1.3484429!4d103.8408466!16s%2Fg%2F11jbbhh8m8!19sChIJof7-V5cT2jERJJisUt0SQMQ
+https://www.google.com/maps/place/Eastern+House+of+Seafood/data=!4m7!3m6!1s0x31da1996506efdd7:0xe878672b575eae54!8m2!3d1.3484315!4d103.8407755!16s%2Fg%2F11fmqcn314!19sChIJ1_1uUJYZ2jERVK5eVytneOg
+https://www.google.com/maps/place/Yakiniku+Like+%28Junction+8%29/data=!4m7!3m6!1s0x31da17181d4b0fad:0xe904ff89dfda9c0!8m2!3d1.350847!4d103.8487568!16s%2Fg%2F11qb5tfjzh!19sChIJrQ9LHRgX2jERwKn9nfhPkA4
