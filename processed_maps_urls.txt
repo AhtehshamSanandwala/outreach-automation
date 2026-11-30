@@ -21095,3 +21095,5 @@ https://www.google.com/maps/place/Crunchi+%28Singapore%29/data=!4m7!3m6!1s0x31da
 https://www.google.com/maps/place/AmigoSG/data=!4m7!3m6!1s0x31da17e42b3146b9:0x1af6bd24b6d7e957!8m2!3d1.3510818!4d103.8425524!16s%2Fg%2F11n5jz07ps!19sChIJuUYxK-QX2jERV-nXtiS99ho
 https://www.google.com/maps/place/Hee+Lai+Ton+Food+Trading/data=!4m7!3m6!1s0x31da17243b44b7c7:0x85e90f68a5ad2b09!8m2!3d1.358747!4d103.837157!16s%2Fg%2F11b6d6lns9!19sChIJx7dEOyQX2jERCSutpWgP6YU
 https://www.google.com/maps/place/Jeunesse+distribution/data=!4m7!3m6!1s0x31da17a1dcebb7a7:0x56f17be375f3360a!8m2!3d1.3503819!4d103.848618!16s%2Fg%2F11fqzd97t5!19sChIJp7fr3KEX2jERCjbzdeN78VY
+https://www.google.com/maps/place/%E5%B0%8F%E5%B7%B7%E9%A3%9F%E5%A0%82+The+Alley+Foods/data=!4m7!3m6!1s0x31da174c1176e01b:0xa36a5c2476fa2bbd!8m2!3d1.3584498!4d103.8336633!16s%2Fg%2F11ppc9kz4f!19sChIJG-B2EUwX2jERvSv6diRcaqM
+https://www.google.com/maps/place/Bishan+Vegetarian+Supply/data=!4m7!3m6!1s0x31da173e88bf6d69:0xe2f537a96ca08cfe!8m2!3d1.3493642!4d103.8415004!16s%2Fg%2F1tyct4rd!19sChIJaW2_iD4X2jER_oygbKk39eI
