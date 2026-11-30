@@ -21068,3 +21068,4 @@ https://www.google.com/maps/place/Block+232+HDB+Bishan/data=!4m7!3m6!1s0x31da171
 https://www.google.com/maps/place/Block+204+HDB+Bishan/data=!4m7!3m6!1s0x31da17182c0a36b3:0xa7aaed8c4c32e976!8m2!3d1.3549987!4d103.8474093!16s%2Fg%2F12hm9ljmh!19sChIJszYKLBgX2jERdukyTIztqqc
 https://www.google.com/maps/place/Block+245+HDB+Bishan/data=!4m7!3m6!1s0x31da1721e8ea44b5:0x3f010f8df65e44db!8m2!3d1.3605524!4d103.8439529!16s%2Fg%2F12hyww3b5!19sChIJtUTq6CEX2jER20Re9o0PAT8
 https://www.google.com/maps/place/Block+256+HDB+Bishan/data=!4m7!3m6!1s0x31da1721b1e1ad87:0xcfa07a43581d75e!8m2!3d1.3612866!4d103.842902!16s%2Fg%2F12jm07y97!19sChIJh63hsSEX2jERXteBNaQH-gw
+https://www.google.com/maps/place/Block+176+HDB+Bishan/data=!4m7!3m6!1s0x31da1712520d4d7b:0x8e7b9589e53c74a5!8m2!3d1.3484553!4d103.8538909!16s%2Fg%2F12h_jnkz3!19sChIJe00NUhIX2jERpXQ85YmVe44
