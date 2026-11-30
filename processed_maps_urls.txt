@@ -20030,3 +20030,6 @@ https://www.google.com/maps/place/Macro-Integration+Pte+Ltd/data=!4m7!3m6!1s0x31
 https://www.google.com/maps/place/OurCodeLab/data=!4m7!3m6!1s0x8a68753ef20fbd6f:0xa845b44cc0071eb3!8m2!3d1.314!4d103.84425!16s%2Fg%2F11rcsrn8qf!19sChIJb70P8j51aIoRsx4HwEy0Rag
 https://www.google.com/maps/place/TechTIQ+Solutions+-+App+Development+Agency/data=!4m7!3m6!1s0x31da1782c938ca91:0x8ad61fbf4dbf365a!8m2!3d1.3327926!4d103.9049583!16s%2Fg%2F11wwqf9sf7!19sChIJkco4yYIX2jERWja_Tb8f1oo
 https://www.google.com/maps/place/randr.agency/data=!4m7!3m6!1s0x31da174d119e6d9b:0xba6045a8bdaf42dd!8m2!3d1.352974!4d103.8352849!16s%2Fg%2F11ng691vl_!19sChIJm22eEU0X2jER3UKvvahFYLo
+https://www.google.com/maps/place/OZARK+SOLUTIONS/data=!4m7!3m6!1s0x31da173e9e6cc0a3:0xdcec73203409ff9e!8m2!3d1.3498452!4d103.8406927!16s%2Fg%2F11kpkcbkkv!19sChIJo8Bsnj4X2jERnv8JNCBz7Nw
+https://www.google.com/maps/place/Samuel+Marketing+Agency/data=!4m7!3m6!1s0x31da17392431897d:0x7d858710438ba03c!8m2!3d1.3479956!4d103.8380869!16s%2Fg%2F11c6w0ty_q!19sChIJfYkxJDkX2jERPKCLQxCHhX0
+https://www.google.com/maps/place/AGG+Marketing+Solutions/data=!4m7!3m6!1s0x31da17d31245ffe1:0x4489eb149bf4594e!8m2!3d1.3584677!4d103.8336641!16s%2Fg%2F11qpj9qt7m!19sChIJ4f9FEtMX2jERTln0mxTriUQ
