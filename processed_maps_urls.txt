@@ -20323,3 +20323,4 @@ https://www.google.com/maps/place/LSK+Engineering+%28S%29+Pte+Ltd/data=!4m7!3m6!
 https://www.google.com/maps/place/Leytron+Technology+Pte+Ltd/data=!4m7!3m6!1s0x31da173dac49abf9:0xa3cd3ab292cd1ba0!8m2!3d1.3489745!4d103.8408288!16s%2Fg%2F1tj502t3!19sChIJ-atJrD0X2jERoBvNkrI6zaM
 https://www.google.com/maps/place/Sm+Engineering+Pte.+Ltd./data=!4m7!3m6!1s0x31da173ee5861767:0x38ab1954f53c53e9!8m2!3d1.3482149!4d103.8409666!16s%2Fg%2F11j00scgp_!19sChIJZxeG5T4X2jER6VM89VQZqzg
 https://www.google.com/maps/place/Avenue+88/data=!4m7!3m6!1s0x31da1747cfccf013:0x3405354d82901174!8m2!3d1.3497916!4d103.8492158!16s%2Fg%2F11lf_5xwpd!19sChIJE_DMz0cX2jERdBGQgk01BTQ
+https://www.google.com/maps/place/Riyadh+Al-Solihin+%28Property+With+Riyadh%29/data=!4m7!3m6!1s0x31da19565ef34597:0xb582a1690dc5e403!8m2!3d1.3497916!4d103.8492158!16s%2Fg%2F11sb6y8gfm!19sChIJl0XzXlYZ2jERA-TFDWmhgrU
