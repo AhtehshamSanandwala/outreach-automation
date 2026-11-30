@@ -20324,3 +20324,4 @@ https://www.google.com/maps/place/Leytron+Technology+Pte+Ltd/data=!4m7!3m6!1s0x3
 https://www.google.com/maps/place/Sm+Engineering+Pte.+Ltd./data=!4m7!3m6!1s0x31da173ee5861767:0x38ab1954f53c53e9!8m2!3d1.3482149!4d103.8409666!16s%2Fg%2F11j00scgp_!19sChIJZxeG5T4X2jER6VM89VQZqzg
 https://www.google.com/maps/place/Avenue+88/data=!4m7!3m6!1s0x31da1747cfccf013:0x3405354d82901174!8m2!3d1.3497916!4d103.8492158!16s%2Fg%2F11lf_5xwpd!19sChIJE_DMz0cX2jERdBGQgk01BTQ
 https://www.google.com/maps/place/Riyadh+Al-Solihin+%28Property+With+Riyadh%29/data=!4m7!3m6!1s0x31da19565ef34597:0xb582a1690dc5e403!8m2!3d1.3497916!4d103.8492158!16s%2Fg%2F11sb6y8gfm!19sChIJl0XzXlYZ2jERA-TFDWmhgrU
+https://www.google.com/maps/place/P+Tan+Family+Medicine+Clinic/data=!4m7!3m6!1s0x31da17570dcb717d:0x35a5214ffa345ac9!8m2!3d1.3485807!4d103.8479726!16s%2Fg%2F11g4flpxsf!19sChIJfXHLDVcX2jERyVo0-k8hpTU
