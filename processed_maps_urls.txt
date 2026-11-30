@@ -20643,3 +20643,7 @@ https://www.google.com/maps/place/Kong+Beng+Industrial+Building/data=!4m7!3m6!1s
 https://www.google.com/maps/place/Print+Express+%28Home+Business%29/data=!4m7!3m6!1s0x31da17c520b8f853:0x5bdec24e0a86cda4!8m2!3d1.3630104!4d103.8340855!16s%2Fg%2F11vxw24qh3!19sChIJU_i4IMUX2jERpM2GCk7C3ls
 https://www.google.com/maps/place/AMX+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da173e8fbf5ccf:0x805d37edfe104449!8m2!3d1.3494801!4d103.8415544!16s%2Fg%2F1tdcjgrk!19sChIJz1y_jz4X2jERSUQQ_u03XYA
 https://www.google.com/maps/place/GT+Radial+Singapore/data=!4m7!3m6!1s0x31da173db709ec7f:0xfcae23391d74b071!8m2!3d1.3513!4d103.842522!16s%2Fg%2F1ptzlqhy9!19sChIJf-wJtz0X2jERcbB0HTkjrvw
+https://www.google.com/maps/place/MF.ASIA+-+Workwear,+Uniform+Laundry,+Uniform+Rental+%26+RFID+Services+for+Businesses/data=!4m7!3m6!1s0x31da196143f1291b:0x1a36147724908dea!8m2!3d1.3515303!4d103.8432288!16s%2Fg%2F11h00kww_2!19sChIJGynxQ2EZ2jER6o2QJHcUNho
+https://www.google.com/maps/place/Ciel+P%C3%A2tisserie/data=!4m7!3m6!1s0x31da17b99697896d:0xb6ee44b33e4353b0!8m2!3d1.3532036!4d103.8356195!16s%2Fg%2F1ptyp9nk1!19sChIJbYmXlrkX2jERsFNDPrNE7rY
+https://www.google.com/maps/place/EZ+Living+Pte+Ltd/data=!4m7!3m6!1s0x31da103fe1c3c8b9:0x317bf9c402bb0715!8m2!3d1.3512971!4d103.8432096!16s%2Fg%2F11c1ws3h4j!19sChIJucjD4T8Q2jERFQe7AsT5ezE
+https://www.google.com/maps/place/Low+Supply+%26+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da173dbe90be01:0x3c4a84da4e1d34b1!8m2!3d1.3513659!4d103.8430923!16s%2Fg%2F1tvdg9l0!19sChIJAb6Qvj0X2jERsTQdTtqESjw
