@@ -20127,3 +20127,6 @@ https://www.google.com/maps/place/Virsagi+Management+%28Singapore%29+Pte+Ltd/dat
 https://www.google.com/maps/place/Fidani+%26+Co+Pte+Ltd/data=!4m7!3m6!1s0x31da1742f7680ec1:0xd6d921ec9ea167a0!8m2!3d1.360392!4d103.833808!16s%2Fg%2F11v3fjvqlk!19sChIJwQ5o90IX2jERoGehnuwh2dY
 https://www.google.com/maps/place/MZ%E7%8E%84+Fengshui+Mastery/data=!4m7!3m6!1s0x31da170ae8612c95:0x692ed933a79d8624!8m2!3d1.3586404!4d103.8340972!16s%2Fg%2F11pvbcr3fr!19sChIJlSxh6AoX2jERJIadpzPZLmk
 https://www.google.com/maps/place/TYH+Consulting+Engineers/data=!4m7!3m6!1s0x100404405b68e201:0x78139364ea50c51c!8m2!3d1.3501963!4d103.8411354!16s%2Fg%2F11b73pswb5!19sChIJAeJoW0AEBBARHMVQ6mSTE3g
+https://www.google.com/maps/place/I-Works+Solutions+Pte.+Ltd./data=!4m7!3m6!1s0x31da173dd02d3947:0x41070a59d4049b71!8m2!3d1.3504903!4d103.8425488!16s%2Fg%2F1tfzt_vl!19sChIJRzkt0D0X2jERcZsE1FkKB0E
+https://www.google.com/maps/place/FengShui+Master+Liang+Consultancy/data=!4m7!3m6!1s0x31da157bc782bbff:0x4d823168efc9c1fb!8m2!3d1.3581502!4d103.8332378!16s%2Fg%2F11rvd1j0wy!19sChIJ_7uCx3sV2jER-8HJ72gxgk0
+https://www.google.com/maps/place/Gabkotech+Innovations+Pte+Ltd/data=!4m7!3m6!1s0x31da172607a3dad9:0xd7d9461fdbdeebdb!8m2!3d1.3589573!4d103.8340143!16s%2Fg%2F11fm4yhtvz!19sChIJ2dqjByYX2jER2-ve2x9G2dc
