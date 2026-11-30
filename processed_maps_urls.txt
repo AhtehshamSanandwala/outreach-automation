@@ -20940,3 +20940,4 @@ https://www.google.com/maps/place/Jan+Facade/data=!4m7!3m6!1s0x31da173c35403b7f:
 https://www.google.com/maps/place/BAN+LEE+HONG+M%26E+SERVICES/data=!4m7!3m6!1s0x31da174371935087:0xd1739a5c722dbd3c!8m2!3d1.3585277!4d103.8335552!16s%2Fg%2F11x7crbh35!19sChIJh1CTcUMX2jERPL0tclyac9E
 https://www.google.com/maps/place/One+Electrical+Pte+Ltd/data=!4m7!3m6!1s0x4152c028d5aa49c1:0xec4b0ecc2866508a!8m2!3d1.3580295!4d103.8334895!16s%2Fg%2F11l1fdmydx!19sChIJwUmq1SjAUkERilBmKMwOS-w
 https://www.google.com/maps/place/Meng+Yew+Aircon+and+Electrical+Engineering/data=!4m7!3m6!1s0x31da177ce3d6648b:0x14d491136f8b0951!8m2!3d1.3583687!4d103.8363649!16s%2Fg%2F11t749r_4s!19sChIJi2TW43wX2jERUQmLbxOR1BQ
+https://www.google.com/maps/place/Tat+Lee+E%26C+Pte+Ltd/data=!4m7!3m6!1s0x31da17ffc32710fb:0xe96b3776d1741f89!8m2!3d1.3572941!4d103.8362347!16s%2Fg%2F11vbl60tff!19sChIJ-xAnw_8X2jERiR900XY3a-k
