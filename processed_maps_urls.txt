@@ -20595,3 +20595,5 @@ https://www.google.com/maps/place/C+Melchers+GmbH+%26+Co./data=!4m7!3m6!1s0x31da
 https://www.google.com/maps/place/Artspaze+Pte.+Ltd./data=!4m7!3m6!1s0x31da17329c32ff0f:0x94fcaec2ba98c5b!8m2!3d1.3594885!4d103.833788!16s%2Fg%2F11fqsyk4bk!19sChIJD_8ynDIX2jERW4ypK-zKTwk
 https://www.google.com/maps/place/Pansar+Singapore+Pte.+Ltd./data=!4m7!3m6!1s0x31da173e5ea71865:0x82f485a27c9047c4!8m2!3d1.3489552!4d103.8420959!16s%2Fg%2F1txx_ty5!19sChIJZRinXj4X2jERxEeQfKKF9II
 https://www.google.com/maps/place/LAB+by+Timberlab+Pte+Ltd/data=!4m7!3m6!1s0x31da17b418e66389:0x96c48c4bbe44d715!8m2!3d1.3501963!4d103.8411354!16s%2Fg%2F11xh6q01sl!19sChIJiWPmGLQX2jERFddEvkuMxJY
+https://www.google.com/maps/place/KitchenBASE+@+Bishan/data=!4m7!3m6!1s0x31da178639935bc9:0xd56e61f97e93828a!8m2!3d1.3510818!4d103.8425524!16s%2Fg%2F11nnd7y6n8!19sChIJyVuTOYYX2jERioKTfvlhbtU
+https://www.google.com/maps/place/Hin+Fatt+%28Sin+Ming%29+Restaurant/data=!4m7!3m6!1s0x31da1724d633fa0f:0xc762b569f266268b!8m2!3d1.3551768!4d103.8363441!16s%2Fg%2F1pv5tk8x7!19sChIJD_oz1iQX2jERiyZm8mm1Ysc
