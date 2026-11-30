@@ -20279,3 +20279,5 @@ https://www.google.com/maps/place/Thomson+V+Two/data=!4m7!3m6!1s0x31da17862d2548
 https://www.google.com/maps/place/EdValue+Pte+Ltd/data=!4m7!3m6!1s0x31da1725f6b4c95b:0x58c964964b2f5ea2!8m2!3d1.3591409!4d103.8336338!16s%2Fg%2F11r8x60bv!19sChIJW8m09iUX2jERol4vS5ZkyVg
 https://www.google.com/maps/place/PRIMEX+CONSULTING+PTE+LTD/data=!4m7!3m6!1s0x31da1714d55f9ae7:0x31ccd2b6b89e738e!8m2!3d1.3577715!4d103.8338553!16s%2Fg%2F11h0v87hch!19sChIJ55pf1RQX2jERjnOeuLbSzDE
 https://www.google.com/maps/place/Hock+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da1725e4d414b7:0xe6fba0a02590eb66!8m2!3d1.3594755!4d103.8339683!16s%2Fg%2F11c1wt0r70!19sChIJtxTU5CUX2jERZuuQJaCg--Y
+https://www.google.com/maps/place/Acaxia+Pte+Ltd/data=!4m7!3m6!1s0x31da173c346af821:0x2f61fd105e790c23!8m2!3d1.3510804!4d103.8418242!16s%2Fg%2F1xcbm415!19sChIJIfhqNDwX2jERIwx5XhD9YS8
+https://www.google.com/maps/place/Extra+Space+Marymount+%28Self+Storage%29/data=!4m7!3m6!1s0x31da1723b0000001:0xcef253a98ed96de!8m2!3d1.3575022!4d103.840911!16s%2Fg%2F1tdr5ppl!19sChIJAQAAsCMX2jER3pbtmDol7ww
