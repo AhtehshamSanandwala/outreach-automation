@@ -20339,3 +20339,6 @@ https://www.google.com/maps/place/Case+Consultants/data=!4m7!3m6!1s0x31da1726110
 https://www.google.com/maps/place/Korodur+Engineering+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da17b4ec59266f:0x85df0a06b63aeb90!8m2!3d1.3510007!4d103.8425331!16s%2Fg%2F11bbych29j!19sChIJbyZZ7LQX2jERkOs6tgYK34U
 https://www.google.com/maps/place/Trinity+Casket+Pte+Ltd/data=!4m7!3m6!1s0x31da1726c48ac44b:0x15db75b8ab55ace9!8m2!3d1.361146!4d103.837985!16s%2Fg%2F1tkbvr4l!19sChIJS8SKxCYX2jER6axVq7h12xU
 https://www.google.com/maps/place/H.T+Engineering+%26+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da1724937c4721:0xc5172f7aefe53277!8m2!3d1.3561917!4d103.8376866!16s%2Fg%2F11c1wt2zzh!19sChIJIUd8kyQX2jERdzLl73ovF8U
+https://www.google.com/maps/place/Heng+Boon+Seng+Construction+Pte+Ltd/data=!4m7!3m6!1s0x31da173daa074e41:0x82bcb8d9c65a6dea!8m2!3d1.3523842!4d103.8423119!16s%2Fg%2F1vbnlxnd!19sChIJQU4Hqj0X2jER6m1axtm4vII
+https://www.google.com/maps/place/Office+of+the+Public+Guardian/data=!4m7!3m6!1s0x31da175c8639daf9:0x8251b1741d7ae121!8m2!3d1.349657!4d103.8491971!16s%2Fg%2F11cjhkz7kc!19sChIJ-do5hlwX2jERIeF6HXSxUYI
+https://www.google.com/maps/place/Valluva+HCM%28Cloud%29+Suite/data=!4m7!3m6!1s0x31da177c4acb52c7:0xa9d53eb926004b64!8m2!3d1.3586404!4d103.8340972!16s%2Fg%2F11j3xxgqpk!19sChIJx1LLSnwX2jERZEsAJrk-1ak
