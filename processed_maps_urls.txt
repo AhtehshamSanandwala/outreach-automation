@@ -21183,3 +21183,5 @@ https://www.google.com/maps/place/HMI+OneCare+Clinic+Bishan/data=!4m7!3m6!1s0x31
 https://www.google.com/maps/place/Singapore+Cancer+Society+Clinic+@+Bishan/data=!4m7!3m6!1s0x31da17169ba093dd:0xb897fa3d8dc0728f!8m2!3d1.3506808!4d103.8487631!16s%2Fg%2F11bycgfq1_!19sChIJ3ZOgmxYX2jERj3LAjT36l7g
 https://www.google.com/maps/place/The+Science+Clinic/data=!4m7!3m6!1s0x31da172ee07f1907:0x41853fc9acc7c56a!8m2!3d1.352457!4d103.8357242!16s%2Fg%2F11fk0qzvfm!19sChIJBxl_4C4X2jERasXHrMk_hUE
 https://www.google.com/maps/place/Eye+Care+Clinic+Bishan/data=!4m7!3m6!1s0x31da171fea03d325:0xb6d3e63dda77fc6b!8m2!3d1.348388!4d103.849097!16s%2Fg%2F11fk407zd8!19sChIJJdMD6h8X2jERa_x32j3m07Y
+https://www.google.com/maps/place/Tan+%26+Yik+Clinic+%26+Surgery/data=!4m7!3m6!1s0x31da17146185cff3:0x510fc46689a6997c!8m2!3d1.347648!4d103.8494606!16s%2Fg%2F1tjgm321!19sChIJ88-FYRQX2jERfJmmiWbED1E
+https://www.google.com/maps/place/O2+Lung+Centre+%28Mount+Alvernia%29/data=!4m7!3m6!1s0x31da176d2cc82b0b:0x3e6f042fbcc22cf6!8m2!3d1.3420964!4d103.8379293!16s%2Fg%2F11b6q3r4h9!19sChIJCyvILG0X2jER9izCvC8Ebz4
