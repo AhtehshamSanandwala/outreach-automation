@@ -20624,3 +20624,5 @@ https://www.google.com/maps/place/ElectronicsCrazy+Pte+Ltd/data=!4m7!3m6!1s0x31d
 https://www.google.com/maps/place/Glass+Bottles+of+Singapore/data=!4m7!3m6!1s0x31da173e5dc48b5d:0x9cee38cbc577dd67!8m2!3d1.3487115!4d103.8423324!16s%2Fg%2F11bx55wz13!19sChIJXYvEXT4X2jERZ913xcs47pw
 https://www.google.com/maps/place/Cryoviva+Singapore/data=!4m7!3m6!1s0x31da173e935747c3:0x8dd09421e0a04d14!8m2!3d1.3485048!4d103.8407595!16s%2Fg%2F11hbq8pcx1!19sChIJw0dXkz4X2jERFE2g4CGU0I0
 https://www.google.com/maps/place/Banshing+Industrial+Co+Pte+Ltd./data=!4m7!3m6!1s0x31da1658efe5c647:0x180cb50db5ec11f8!8m2!3d1.3759981!4d103.8701516!16s%2Fg%2F1tfz7pv7!19sChIJR8bl71gW2jER-BHstQ21DBg
+https://www.google.com/maps/place/Lip+Hing+Industrial+Building/data=!4m7!3m6!1s0x31da173d07300aeb:0xf7a30d1835c28b48!8m2!3d1.3522045!4d103.8424867!16s%2Fg%2F12hpj8t6j!19sChIJ6wowBz0X2jERSIvCNRgNo_c
+https://www.google.com/maps/place/Tuck+Lee+Ice+Pte+Ltd/data=!4m7!3m6!1s0x31da17c7e0e07139:0x86bafb9ef3702093!8m2!3d1.3565887!4d103.8379444!16s%2Fg%2F1hc7qmqzb!19sChIJOXHg4McX2jERkyBw8577uoY
