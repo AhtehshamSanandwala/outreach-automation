@@ -20954,3 +20954,4 @@ https://www.google.com/maps/place/Assemble+Concept/data=!4m7!3m6!1s0x31da193e071
 https://www.google.com/maps/place/Koomax+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da179abb7833f3:0xf92d8bc9fda3dc8f!8m2!3d1.3572297!4d103.8362454!16s%2Fg%2F11q2vkkq40!19sChIJ8zN4u5oX2jERj9yj_cmLLfk
 https://www.google.com/maps/place/JS+HANDYMAN+PTE.+LTD./data=!4m7!3m6!1s0x31da171acdc1ef7b:0x3b51fe83540707ad!8m2!3d1.360392!4d103.833808!16s%2Fg%2F11zbbr_dr4!19sChIJe-_BzRoX2jERrQcHVIP-UTs
 https://www.google.com/maps/place/Wee+Seng+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x4ab6ffe9643abf3b:0xe9b76e9cb2fc29c2!8m2!3d1.314!4d103.84425!16s%2Fg%2F11_0c96t0t!19sChIJO786ZOn_tkoRwin8spxut-k
+https://www.google.com/maps/place/Leun+Seng+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da17247493736d:0xe1e3d96fd56fe51!8m2!3d1.3577039!4d103.8382125!16s%2Fg%2F1tfggb26!19sChIJbXOTdCQX2jERUf5W_ZY9Hg4
