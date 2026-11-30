@@ -20342,3 +20342,7 @@ https://www.google.com/maps/place/H.T+Engineering+%26+Services+Pte+Ltd/data=!4m7
 https://www.google.com/maps/place/Heng+Boon+Seng+Construction+Pte+Ltd/data=!4m7!3m6!1s0x31da173daa074e41:0x82bcb8d9c65a6dea!8m2!3d1.3523842!4d103.8423119!16s%2Fg%2F1vbnlxnd!19sChIJQU4Hqj0X2jER6m1axtm4vII
 https://www.google.com/maps/place/Office+of+the+Public+Guardian/data=!4m7!3m6!1s0x31da175c8639daf9:0x8251b1741d7ae121!8m2!3d1.349657!4d103.8491971!16s%2Fg%2F11cjhkz7kc!19sChIJ-do5hlwX2jERIeF6HXSxUYI
 https://www.google.com/maps/place/Valluva+HCM%28Cloud%29+Suite/data=!4m7!3m6!1s0x31da177c4acb52c7:0xa9d53eb926004b64!8m2!3d1.3586404!4d103.8340972!16s%2Fg%2F11j3xxgqpk!19sChIJx1LLSnwX2jERZEsAJrk-1ak
+https://www.google.com/maps/place/K.S.+Wong+Consulting+Engineer/data=!4m7!3m6!1s0x31da173e0c4c61ad:0x100eaf4b6e9c8add!8m2!3d1.3496871!4d103.8436754!16s%2Fg%2F1ptx8lpdq!19sChIJrWFMDD4X2jER3YqcbkuvDhA
+https://www.google.com/maps/place/AN+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da1917e16dfcdb:0x3f5f650077d39ba8!8m2!3d1.3096942!4d103.8544569!16s%2Fg%2F11z0x2v_d9!19sChIJ2_xt4RcZ2jERqJvTdwBlXz8
+https://www.google.com/maps/place/Assure+Academy/data=!4m7!3m6!1s0x31da17258bbe04a7:0x13b5e8b43deb624e!8m2!3d1.3589967!4d103.8334753!16s%2Fg%2F11hz182ktw!19sChIJpwS-iyUX2jERTmLrPbTotRM
+https://www.google.com/maps/place/ENKON+INTERNATIONAL/data=!4m7!3m6!1s0x31da173dbe90be01:0xedf4e98aabdf99b9!8m2!3d1.3513659!4d103.8430923!16s%2Fg%2F1tm1mzpc!19sChIJAb6Qvj0X2jERuZnfq4rp9O0
