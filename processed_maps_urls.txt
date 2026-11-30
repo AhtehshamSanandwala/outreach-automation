@@ -20630,3 +20630,5 @@ https://www.google.com/maps/place/Helukabel+%28Singapore%29+Pte+Ltd/data=!4m7!3m
 https://www.google.com/maps/place/Tuffi-IMD+%28Leather+Factory%29/data=!4m7!3m6!1s0x31da17243cc341e5:0x5afc9266fc77307!8m2!3d1.3582157!4d103.8364729!16s%2Fg%2F1ptwf8bzz!19sChIJ5UHDPCQX2jERB3PHbybJrwU
 https://www.google.com/maps/place/Volarious/data=!4m7!3m6!1s0x31da1b6f0790c925:0x6eeb0a227c856f2d!8m2!3d1.3563787!4d103.8374764!16s%2Fg%2F11j7wyhp_v!19sChIJJcmQB28b2jERLW-FfCIK624
 https://www.google.com/maps/place/Meyer+Housewares+Singapore/data=!4m7!3m6!1s0x31da1077f39b073d:0x5ef448b67e174985!8m2!3d1.348939!4d103.8408832!16s%2Fg%2F1ptyvrly1!19sChIJPQeb83cQ2jERhUkXfrZI9F4
+https://www.google.com/maps/place/Premo+International+Pte+Ltd/data=!4m7!3m6!1s0x31da173e8369af71:0x6def1b246004de0d!8m2!3d1.3495757!4d103.8410234!16s%2Fg%2F1td563v6!19sChIJca9pgz4X2jERDd4EYCQb720
+https://www.google.com/maps/place/NC+Staflex+Singapore+Dynic+Japan+Group/data=!4m7!3m6!1s0x31da1727e63142d1:0x490b154c21e1ee34!8m2!3d1.3630834!4d103.834051!16s%2Fg%2F1ptx910l3!19sChIJ0UIx5icX2jERNO7hIUwVC0k
