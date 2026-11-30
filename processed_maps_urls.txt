@@ -21116,3 +21116,7 @@ https://www.google.com/maps/place/Opus+Verticals+Pte+Ltd/data=!4m7!3m6!1s0x31da1
 https://www.google.com/maps/place/Open+Sesame+Treasure+of+Health+Cafe/data=!4m7!3m6!1s0x31da170006deb11d:0xf01f1d555db8f97c!8m2!3d1.3483856!4d103.8407604!16s%2Fg%2F11xfdcjxj2!19sChIJHbHeBgAX2jERfPm4XVUdH_A
 https://www.google.com/maps/place/OosterBay/data=!4m7!3m6!1s0x31da19b1be729df3:0xd9f96b672dd085e1!8m2!3d1.3498845!4d103.8406953!16s%2Fg%2F11c2nh9bcv!19sChIJ851yvrEZ2jER4YXQLWdr-dk
 https://www.google.com/maps/place/Food+Junction+@+Junction+8/data=!4m7!3m6!1s0x31da1716982be16f:0x7d3e758e3dbb8694!8m2!3d1.3506801!4d103.8487551!16s%2Fg%2F1tdjz358!19sChIJb-ErmBYX2jERlIa7PY51Pn0
+https://www.google.com/maps/place/Sanho+Confectionery/data=!4m7!3m6!1s0x31da173dac49abf9:0xf69f572abc7f31a1!8m2!3d1.3518146!4d103.8421138!16s%2Fg%2F1tk20frc!19sChIJ-atJrD0X2jERoTF_vCpXn_Y
+https://www.google.com/maps/place/Nyonya+Curry+Puff+Cafe/data=!4m7!3m6!1s0x31da1bd5018840eb:0x63111afc3124fc4a!8m2!3d1.3553434!4d103.8364533!16s%2Fg%2F1pp2twr9f!19sChIJ60CIAdUb2jERSvwkMfwaEWM
+https://www.google.com/maps/place/Al+Dente+Food+Pte+Ltd/data=!4m7!3m6!1s0x31da173e9d564555:0xef6c651a99b930cd!8m2!3d1.3502217!4d103.8411117!16s%2Fg%2F1pv0tbbg1!19sChIJVUVWnT4X2jERzTC5mRplbO8
+https://www.google.com/maps/place/Sainhall+Nutrihealth+Pte+Ltd/data=!4m7!3m6!1s0x31da173db0ea4921:0x1b424005126223ea!8m2!3d1.3510818!4d103.8425524!16s%2Fg%2F1tj28j3t!19sChIJIUnqsD0X2jER6iNiEgVAQhs
