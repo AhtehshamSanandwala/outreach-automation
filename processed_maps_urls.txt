@@ -20752,3 +20752,4 @@ https://www.google.com/maps/place/Tradz+International+Pte+Ltd/data=!4m7!3m6!1s0x
 https://www.google.com/maps/place/Waterco+International+Pte+Ltd/data=!4m7!3m6!1s0x31da1912cb58fe29:0x797f168db08b161c!8m2!3d1.3594885!4d103.833788!16s%2Fg%2F11c1wsyvsw!19sChIJKf5YyxIZ2jERHBaLsI0Wf3k
 https://www.google.com/maps/place/PI+%28Physik+Instrumente%29+Southeast+Asia/data=!4m7!3m6!1s0x31da172f5fd14e77:0x7c066b40ad72fdbd!8m2!3d1.3595762!4d103.8337422!16s%2Fg%2F11c55v52z6!19sChIJd07RXy8X2jERvf1yrUBrBnw
 https://www.google.com/maps/place/IMH+Equipment+Pte+Ltd/data=!4m7!3m6!1s0x31da173adf0e10a1:0x1961e2538ac3b7a6!8m2!3d1.3537564!4d103.8361208!16s%2Fg%2F1ptzdspp7!19sChIJoRAO3zoX2jERprfDilPiYRk
+https://www.google.com/maps/place/Bosch+Rexroth+Regional+Training+Centre+%28BRRTC%29/data=!4m7!3m6!1s0x31da0fadc9c649dd:0x55ec146d70d26116!8m2!3d1.3475744!4d103.8412838!16s%2Fg%2F11s3q3496z!19sChIJ3UnGya0P2jERFmHScG0U7FU
