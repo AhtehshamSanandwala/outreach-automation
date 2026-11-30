@@ -20483,3 +20483,6 @@ https://www.google.com/maps/place/Geo+Technical+specialist/data=!4m7!3m6!1s0x31d
 https://www.google.com/maps/place/Lip+Hing+Industrial+Building/data=!4m7!3m6!1s0x31da173d07300aeb:0xf7a30d1835c28b48!8m2!3d1.3522045!4d103.8424867!16s%2Fg%2F12hpj8t6j!19sChIJ6wowBz0X2jERSIvCNRgNo_c
 https://www.google.com/maps/place/Tuck+Lee+Ice+Pte+Ltd/data=!4m7!3m6!1s0x31da17c7e0e07139:0x86bafb9ef3702093!8m2!3d1.3565887!4d103.8379444!16s%2Fg%2F1hc7qmqzb!19sChIJOXHg4McX2jERkyBw8577uoY
 https://www.google.com/maps/place/Ri+Lik+Mechanical+Engrg+Svcs+Pte+Ltd/data=!4m7!3m6!1s0x31da17001fd11891:0x20b0de7b9415d212!8m2!3d1.3599849!4d103.8341768!16s%2Fg%2F11z2tdqrsd!19sChIJkRjRHwAX2jEREtIVlHvesCA
+https://www.google.com/maps/place/AA+Engineering+Consultants/data=!4m7!3m6!1s0x31da16e1cf9acd73:0x74ef8b681f10b24a!8m2!3d1.3647!4d103.8483959!16s%2Fg%2F1tg137ly!19sChIJc82az-EW2jERSrIQH2iL73Q
+https://www.google.com/maps/place/Helukabel+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1724937c4721:0x33112089b96c764c!8m2!3d1.3563787!4d103.8374764!16s%2Fg%2F11btmqb7bh!19sChIJIUd8kyQX2jERTHZsuYkgETM
+https://www.google.com/maps/place/Case+Consultants/data=!4m7!3m6!1s0x31da17261109c787:0x99b94ffd6c6e88b5!8m2!3d1.3594885!4d103.833788!16s%2Fg%2F1ptzdsc_c!19sChIJh8cJESYX2jERtYhubP1PuZk
