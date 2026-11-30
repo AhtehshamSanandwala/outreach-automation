@@ -20880,3 +20880,5 @@ https://www.google.com/maps/place/General+United+Construction+%26+Merchandise+Co
 https://www.google.com/maps/place/Lee+Construction+Pte+Ltd/data=!4m7!3m6!1s0x31da183d45794c3d:0x70e189d15ab3db63!8m2!3d1.3489272!4d103.8408816!16s%2Fg%2F1tfzjv__!19sChIJPUx5RT0Y2jERY9uzWtGJ4XA
 https://www.google.com/maps/place/Zebra+Builders+Pte.+Ltd./data=!4m7!3m6!1s0x31da17eaafc65ec5:0x8632c10222b580f2!8m2!3d1.3504959!4d103.8425523!16s%2Fg%2F11ry3bkkbx!19sChIJxV7Gr-oX2jER8oC1IgLBMoY
 https://www.google.com/maps/place/Ping+Engineering+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da173e5ddc1fcd:0x55281ba0d11e712!8m2!3d1.3519508!4d103.8421892!16s%2Fg%2F1tdqx73w!19sChIJzR_cXT4X2jEREucRDbqBUgU
+https://www.google.com/maps/place/HARIYA+CONSTRUCTION+%26+ENGINEERING+PTE+LTD/data=!4m7!3m6!1s0x31da173e9e50e8d3:0x1642b4413d2237d6!8m2!3d1.349915!4d103.8407372!16s%2Fg%2F1tfn_zwy!19sChIJ0-hQnj4X2jER1jciPUG0QhY
+https://www.google.com/maps/place/Exponent+Pte.+Ltd./data=!4m7!3m6!1s0x31da17260dcc7e23:0xca3778c4527eda1c!8m2!3d1.3590081!4d103.8339108!16s%2Fg%2F11mr2_dn23!19sChIJI37MDSYX2jERHNp-UsR4N8o
