@@ -20601,3 +20601,4 @@ https://www.google.com/maps/place/Colourlock+Singapore/data=!4m7!3m6!1s0x31da175
 https://www.google.com/maps/place/Yangs+Design+Associates/data=!4m7!3m6!1s0x31da1776d95a1949:0x7dc62a55dce61993!8m2!3d1.3565887!4d103.8379444!16s%2Fg%2F11ycklyd6b!19sChIJSRla2XYX2jERkxnm3FUqxn0
 https://www.google.com/maps/place/Standard+Photo+Junction+8/data=!4m7!3m6!1s0x31da1711b93fb119:0xf7fa7cb21d45c29b!8m2!3d1.3506923!4d103.8487617!16s%2Fg%2F11h6pvpwz1!19sChIJGbE_uREX2jERm8JFHbJ8-vc
 https://www.google.com/maps/place/Crumbs+Interior+Pte+Ltd/data=!4m7!3m6!1s0x31da17b5305a760f:0x5dc480b5a42f8e2a!8m2!3d1.3586395!4d103.8333991!16s%2Fg%2F11stwpts60!19sChIJD3ZaMLUX2jERKo4vpLWAxF0
+https://www.google.com/maps/place/Tankformator+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1725f4375bf5:0x67649b10338e69d2!8m2!3d1.3572201!4d103.8460216!16s%2Fg%2F11cjj6_53g!19sChIJ9Vs39CUX2jER0mmOMxCbZGc
