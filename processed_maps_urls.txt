@@ -19968,3 +19968,4 @@ https://www.google.com/maps/place/Performance+Autowerks+Pte+Ltd/data=!4m7!3m6!1s
 https://www.google.com/maps/place/AWSGMEDIA/data=!4m7!3m6!1s0x31da17248069c367:0xb301e90b2e9d8b2e!8m2!3d1.3573559!4d103.8393464!16s%2Fg%2F11b5wlc227!19sChIJZ8NpgCQX2jERLoudLgvpAbM
 https://www.google.com/maps/place/Wesourze+Pte+Ltd/data=!4m7!3m6!1s0x31da1725f6b4c95b:0x9bd2b121bd1b62a7!8m2!3d1.358586!4d103.83358!16s%2Fg%2F1ptyrwrgn!19sChIJW8m09iUX2jERp2IbvSGx0ps
 https://www.google.com/maps/place/Pettycache/data=!4m7!3m6!1s0x31da190af72d5d17:0xddf82f1322dde973!8m2!3d1.3510954!4d103.8419983!16s%2Fg%2F1ygvst_yh!19sChIJF10t9woZ2jERc-ndIhMv-N0
+https://www.google.com/maps/place/FingerBooth/data=!4m7!3m6!1s0x31da173ae4145245:0x7c211f1b4226a681!8m2!3d1.358412!4d103.8336712!16s%2Fg%2F12hq51509!19sChIJRVIU5DoX2jERgaYmQhsfIXw
