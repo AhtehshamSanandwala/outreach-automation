@@ -20428,3 +20428,6 @@ https://www.google.com/maps/place/Jadescape/data=!4m7!3m6!1s0x31da17907a5f4413:0
 https://www.google.com/maps/place/Bishan+8/data=!4m7!3m6!1s0x31da1715c6aad52b:0x66b638dd6df1f1ff!8m2!3d1.3491779!4d103.8467621!16s%2Fg%2F1q62ms_pv!19sChIJK9WqxhUX2jER__Hxbd04tmY
 https://www.google.com/maps/place/Ivan+Insurance+Brokers+Pte+Ltd/data=!4m7!3m6!1s0x31da1725f6cb8d67:0x3a2f31a478c19b2b!8m2!3d1.3584691!4d103.8336621!16s%2Fg%2F1ptzxg_z1!19sChIJZ43L9iUX2jERK5vBeKQxLzo
 https://www.google.com/maps/place/The+Makers+Design+Studio/data=!4m7!3m6!1s0x31da1788044c0ad5:0xab3a865bf8aaa028!8m2!3d1.3558992!4d103.8372837!16s%2Fg%2F11f7q_h6ks!19sChIJ1QpMBIgX2jERKKCq-FuGOqs
+https://www.google.com/maps/place/Thomson+Grand/data=!4m7!3m6!1s0x31da16d64efd2987:0x442c440d108f8e4c!8m2!3d1.3654589!4d103.830151!16s%2Fg%2F11c2pn8s75!19sChIJhyn9TtYW2jERTI6PEA1ELEQ
+https://www.google.com/maps/place/EML+Architects/data=!4m7!3m6!1s0x31da19a1348881bd:0xac08fc1e6b3a6f4c!8m2!3d1.3594885!4d103.833788!16s%2Fg%2F1ptxn6_qz!19sChIJvYGINKEZ2jERTG86ax78CKw
+https://www.google.com/maps/place/Thomson+V+Two/data=!4m7!3m6!1s0x31da17862d2548a1:0x926c52909faf929b!8m2!3d1.353405!4d103.8357573!16s%2Fg%2F11h5rcmx63!19sChIJoUglLYYX2jERm5Kvn5BSbJI
