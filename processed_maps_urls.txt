@@ -20047,3 +20047,4 @@ https://www.google.com/maps/place/M.Y+World+@+Bishan/data=!4m7!3m6!1s0x31da1712e
 https://www.google.com/maps/place/Lite+Mobile+%28Bishan%29/data=!4m7!3m6!1s0x31da17fce673dfa1:0xf64d1ae4655cf02e!8m2!3d1.357997!4d103.8445725!16s%2Fg%2F11frflwj28!19sChIJod9z5vwX2jERLvBcZeQaTfY
 https://www.google.com/maps/place/Gabkotech+Innovations+Pte+Ltd/data=!4m7!3m6!1s0x31da172607a3dad9:0xd7d9461fdbdeebdb!8m2!3d1.3589573!4d103.8340143!16s%2Fg%2F11fm4yhtvz!19sChIJ2dqjByYX2jER2-ve2x9G2dc
 https://www.google.com/maps/place/Louken+Group/data=!4m7!3m6!1s0x31da1981ba7bf3d7:0xc0a31588599046ed!8m2!3d1.2967926!4d103.786762!16s%2Fg%2F12q4xqn2n!19sChIJ1_N7uoEZ2jER7UaQWYgVo8A
+https://www.google.com/maps/place/PIF+Capital+%28S%29+Pte+Ltd/data=!4m7!3m6!1s0x31da199e8efa490f:0x84440bda32929bc1!8m2!3d1.3581502!4d103.8332378!16s%2Fg%2F11f1583y_y!19sChIJD0n6jp4Z2jERwZuSMtoLRIQ
