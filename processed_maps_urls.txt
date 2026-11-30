@@ -21130,3 +21130,7 @@ https://www.google.com/maps/place/Ng+Kim+Way/data=!4m7!3m6!1s0x31da17242c01610f:
 https://www.google.com/maps/place/iJooz+-+Pure+Fruit+Juice+On+the+Go/data=!4m7!3m6!1s0x31da171bc3f9cef3:0x1bf90d17aa23c54a!8m2!3d1.3572435!4d103.8439047!16s%2Fg%2F11grvhj3ts!19sChIJ8875wxsX2jERSsUjqhcN-Rs
 https://www.google.com/maps/place/Beutea+%E8%8C%B6%E4%BB%99%E5%AD%90+@+Junction+8/data=!4m7!3m6!1s0x31da17a525f83421:0xb7fd8bbb456aa2c1!8m2!3d1.3501585!4d103.8483255!16s%2Fg%2F11mdp_hxnm!19sChIJITT4JaUX2jERwaJqRbuL_bc
 https://www.google.com/maps/place/ProXES+Asia+Pacific+Pte.+Ltd./data=!4m7!3m6!1s0x31da16b67d328137:0x7fbb3954c210a38a!8m2!3d1.3487629!4d103.8408113!16s%2Fg%2F1trsvjcy!19sChIJN4EyfbYW2jERiqMQwlQ5u38
+https://www.google.com/maps/place/New+Vision+International+Trading+Pte.+Ltd./data=!4m7!3m6!1s0x31da17258bbe04a7:0x315e6e11cec98506!8m2!3d1.3580295!4d103.8334895!16s%2Fg%2F11gh9q4vrt!19sChIJpwS-iyUX2jERBoXJzhFuXjE
+https://www.google.com/maps/place/Duncan+Baron+Zenith+%28FE%29+Pte+Ltd/data=!4m7!3m6!1s0x31da173e9d564555:0x916d8979160aea58!8m2!3d1.3502217!4d103.8411117!16s%2Fg%2F1ptzdlx4b!19sChIJVUVWnT4X2jERWOoKFnmJbZE
+https://www.google.com/maps/place/Kettle-Pi-Der/data=!4m7!3m6!1s0x31da1730286ab3f3:0x87a67764efbf1971!8m2!3d1.354637!4d103.830935!16s%2Fg%2F1ptxzkhqb!19sChIJ87NqKDAX2jERcRm_72R3poc
+https://www.google.com/maps/place/Shixiangge%E9%A3%9F%E9%A6%99%E9%98%81/data=!4m7!3m6!1s0x31da1716bc75e59f:0xfe0df8c78ca279f0!8m2!3d1.3507064!4d103.8495319!16s%2Fg%2F11csq8hd7w!19sChIJn-V1vBYX2jER8HmijMf4Df4
