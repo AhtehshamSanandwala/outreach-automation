@@ -21408,3 +21408,4 @@ https://www.google.com/maps/place/UTAC+USG2/data=!4m7!3m6!1s0x31da16f75a655cc1:0
 https://www.google.com/maps/place/BeeX+Autonomous+Systems/data=!4m7!3m6!1s0x31da1b5ef0b0f905:0xbb2dac162f38cb33!8m2!3d1.376194!4d103.866174!16s%2Fg%2F11fmwv8lc0!19sChIJBfmw8F4b2jERM8s4LxasLbs
 https://www.google.com/maps/place/SINGITSYS+PTE.LTD./data=!4m7!3m6!1s0x31da1b129d7fc9ab:0x51ca36d4f85cc8b9!8m2!3d1.3055213!4d103.7919194!16s%2Fg%2F11ngj76x0t!19sChIJq8l_nRIb2jERuchc-NQ2ylE
 https://www.google.com/maps/place/Tech+Harvest/data=!4m7!3m6!1s0x31da1700330d2037:0xfea264f6a526b352!8m2!3d1.353664!4d103.8788195!16s%2Fg%2F11md2t2y1t!19sChIJNyANMwAX2jERUrMmpfZkov4
+https://www.google.com/maps/place/ICS+Consulting+Pte+Ltd/data=!4m7!3m6!1s0x31da17ce593e90e5:0x9c28edeec297ce68!8m2!3d1.3862158!4d103.8449205!16s%2Fg%2F11xg5qvqhv!19sChIJ5ZA-Wc4X2jERaM6Xwu7tKJw
