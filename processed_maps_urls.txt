@@ -20232,3 +20232,7 @@ https://www.google.com/maps/place/Singapore+Landed+Property/data=!4m7!3m6!1s0x31
 https://www.google.com/maps/place/B%26E+Group+-+Licensed+Builder+%26+Registered+Contractor+in+Singapore/data=!4m7!3m6!1s0x31da16958e2e84eb:0x5e03961ed1e0c3b1!8m2!3d1.3484901!4d103.8407824!16s%2Fg%2F11d_8rb268!19sChIJ64QujpUW2jERscPg0R6WA14
 https://www.google.com/maps/place/Opus+One+Private+Limited/data=!4m7!3m6!1s0x31da1725f3ea3acf:0xe94071e8b0634af2!8m2!3d1.3584677!4d103.8336641!16s%2Fg%2F11lky5hfgb!19sChIJzzrq8yUX2jER8kpjsOhxQOk
 https://www.google.com/maps/place/JY+Employment+%28Bishan%29/data=!4m7!3m6!1s0x31da17415a1ea0cb:0x60bad788f9949904!8m2!3d1.3491165!4d103.8490029!16s%2Fg%2F11l2_t1yc6!19sChIJy6AeWkEX2jERBJmU-YjXumA
+https://www.google.com/maps/place/KGD+Huttons+Singapore/data=!4m7!3m6!1s0x31da179f38e19a23:0xf39bcf2d009bc61f!8m2!3d1.3498656!4d103.8492521!16s%2Fg%2F11fwnkwnz1!19sChIJI5rhOJ8X2jERH8abAC3Pm_M
+https://www.google.com/maps/place/BizBridge+Pte+Ltd+%7C+The+Best+Loan+Broker+%7C+Easy+Application/data=!4m7!3m6!1s0x31da172a8f9dbecb:0x59a7d457badbb84a!8m2!3d1.3585683!4d103.8335353!16s%2Fg%2F11jdgxjsh2!19sChIJy76djyoX2jERSrjbulfUp1k
+https://www.google.com/maps/place/SR-Knowledge+and+People+Consulting/data=!4m7!3m6!1s0x31da173b1866e611:0x3ce77f7104defee4!8m2!3d1.3535092!4d103.8367554!16s%2Fg%2F1ptzvn35q!19sChIJEeZmGDsX2jER5P7eBHF_5zw
+https://www.google.com/maps/place/Practical+Support+LLP/data=!4m7!3m6!1s0x31da1724f2a411d3:0xe3462f123f7b9afd!8m2!3d1.356473!4d103.837502!16s%2Fg%2F1ptzm0l6d!19sChIJ0xGk8iQX2jER_Zp7PxIvRuM
