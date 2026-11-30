@@ -20165,3 +20165,7 @@ https://www.google.com/maps/place/Richard+Tan/data=!4m7!3m6!1s0x31da173c559a9341
 https://www.google.com/maps/place/BusinessIT+Pte+Ltd/data=!4m7!3m6!1s0x31da17125ce41769:0x2022f862dc91a546!8m2!3d1.3520229!4d103.843028!16s%2Fg%2F11g0zpfzkx!19sChIJaRfkXBIX2jERRqWR3GL4IiA
 https://www.google.com/maps/place/BISHAN+%26+PARTNERS+ADVOCATES+%26+SOLICITORS/data=!4m7!3m6!1s0x31cdb324f55ad07f:0xf86250fed7eed4e6!8m2!3d3.0213177!4d101.5789557!16s%2Fg%2F11g8xhqr1_!19sChIJf9Ba9SSzzTER5tTu1_5QYvg
 https://www.google.com/maps/place/SyberTrust/data=!4m7!3m6!1s0x31da17227642ebbf:0x486dd8221ef528bb!8m2!3d1.3584677!4d103.8336641!16s%2Fg%2F11mv0v889b!19sChIJv-tCdiIX2jERuyj1HiLYbUg
+https://www.google.com/maps/place/Avenue+88/data=!4m7!3m6!1s0x31da1747cfccf013:0x3405354d82901174!8m2!3d1.3497916!4d103.8492158!16s%2Fg%2F11lf_5xwpd!19sChIJE_DMz0cX2jERdBGQgk01BTQ
+https://www.google.com/maps/place/Ai+Tech+Hub/data=!4m7!3m6!1s0x31da17a8668d41b1:0x79e066c09ae8d53e!8m2!3d1.358606!4d103.833566!16s%2Fg%2F11y44v_j_l!19sChIJsUGNZqgX2jERPtXomsBm4Hk
+https://www.google.com/maps/place/Ninopaix+Networks/data=!4m7!3m6!1s0x31da17cdc901939d:0x98de60b47a132224!8m2!3d1.3519508!4d103.8421892!16s%2Fg%2F11x2b5r6wh!19sChIJnZMByc0X2jERJCITerRg3pg
+https://www.google.com/maps/place/Riyadh+Al-Solihin+%28Property+With+Riyadh%29/data=!4m7!3m6!1s0x31da19565ef34597:0xb582a1690dc5e403!8m2!3d1.3497916!4d103.8492158!16s%2Fg%2F11sb6y8gfm!19sChIJl0XzXlYZ2jERA-TFDWmhgrU
