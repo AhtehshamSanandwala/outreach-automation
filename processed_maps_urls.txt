@@ -20548,3 +20548,7 @@ https://www.google.com/maps/place/F1+Recreation/data=!4m7!3m6!1s0x31da1828e6335f
 https://www.google.com/maps/place/Sim+Hock+Lim+%26+Co./data=!4m7!3m6!1s0x31da1725caecc521:0xa8669b2892453f51!8m2!3d1.3583687!4d103.8363649!16s%2Fg%2F1tdc2r0j!19sChIJIcXsyiUX2jERUT9FkiibZqg
 https://www.google.com/maps/place/Force+of+Nature+Singapore/data=!4m7!3m6!1s0x31da17ac8b8218eb:0x6062df50a3706570!8m2!3d1.3494771!4d103.8414653!16s%2Fg%2F11n0xvrd3c!19sChIJ6xiCi6wX2jERcGVwo1DfYmA
 https://www.google.com/maps/place/Eagle+International/data=!4m7!3m6!1s0x31da1724d6550b25:0x4c061d08b2d28cf0!8m2!3d1.3550309!4d103.8361707!16s%2Fg%2F1pv1l1bsy!19sChIJJQtV1iQX2jER8IzSsggdBkw
+https://www.google.com/maps/place/Three2Tango/data=!4m7!3m6!1s0x31da173aeb4f3b77:0x9a9d678ab92b4223!8m2!3d1.3532848!4d103.8348299!16s%2Fg%2F11b6dpqqjy!19sChIJdztP6zoX2jERI0IruYpnnZo
+https://www.google.com/maps/place/HRBF/data=!4m7!3m6!1s0x31da173a5af90ab1:0x1605581c1c74a8e!8m2!3d1.3520694!4d103.8351859!16s%2Fg%2F1pv608fnq!19sChIJsQr5WjoX2jERjkrHwYFVYAE
+https://www.google.com/maps/place/JOYA+Architects+Pte+Ltd/data=!4m7!3m6!1s0x8cce1806df7251cb:0xce39de2a801fe627!8m2!3d1.3565887!4d103.8379444!16s%2Fg%2F11msfsslps!19sChIJy1Fy3wYYzowRJ-YfgCreOc4
+https://www.google.com/maps/place/Grin+Affair/data=!4m7!3m6!1s0x31da196e814668d7:0x702c1ee2a7dfac45!8m2!3d1.3492906!4d103.8489586!16s%2Fg%2F1hc32thpf!19sChIJ12hGgW4Z2jERRazfp-IeLHA
