@@ -20582,3 +20582,14 @@ https://www.google.com/maps/place/Polariz+Singapore+Commercial+Refrigeration+Chi
 https://www.google.com/maps/place/LN+Living+Concepts/data=!4m7!3m6!1s0x31da176886cc1b07:0x1535338b2fe940be!8m2!3d1.350097!4d103.8412699!16s%2Fg%2F11njhltdsz!19sChIJBxvMhmgX2jERvkDpL4szNRU
 https://www.google.com/maps/place/ProfilePrint/data=!4m7!3m6!1s0x31da1b49f460d173:0x4107d860553b17e!8m2!3d1.348939!4d103.8408832!16s%2Fg%2F11jfjk72qs!19sChIJc9Fg9Ekb2jERfrFTBYZ9EAQ
 https://www.google.com/maps/place/36+Interior+Pte+Ltd/data=!4m7!3m6!1s0x31da1751b85087e7:0x361b86b3a1c9fd5f!8m2!3d1.3584677!4d103.8336641!16s%2Fg%2F11wff382rs!19sChIJ54dQuFEX2jERX_3JobOGGzY
+https://www.google.com/maps/place/Azimuth+Watch+Co.+Pte+Ltd/data=!4m7!3m6!1s0x31da17c0b251451d:0xb365e2d5cfc3b76f!8m2!3d1.3519089!4d103.8428151!16s%2Fg%2F11hfkkm49m!19sChIJHUVRssAX2jERb7fDz9XiZbM
+https://www.google.com/maps/place/Skai+Atelier/data=!4m7!3m6!1s0x31da17532ef72b75:0x94093efccedcd1a4!8m2!3d1.3585101!4d103.8340312!16s%2Fg%2F11x2w9znyd!19sChIJdSv3LlMX2jERpNHczvw-CZQ
+https://www.google.com/maps/place/Smart+Control+Technology+Pte+Ltd/data=!4m7!3m6!1s0x31da19d4c00925d1:0x75457219523e4774!8m2!3d1.3562166!4d103.8375806!16s%2Fg%2F11q1s7pkqg!19sChIJ0SUJwNQZ2jERdEc-UhlyRXU
+https://www.google.com/maps/place/Trolley+Singapore/data=!4m7!3m6!1s0x31da173e903f58c5:0x641ffc1f8a5f5f9c!8m2!3d1.3493347!4d103.8412553!16s%2Fg%2F11dx9tlzp0!19sChIJxVg_kD4X2jERnF9fih_8H2Q
+https://www.google.com/maps/place/OLIO+PTE+LTD/data=!4m7!3m6!1s0x31da176e83c66287:0xc797a72dadfbe3e8!8m2!3d1.3520229!4d103.843028!16s%2Fg%2F11js57_p6s!19sChIJh2LGg24X2jER6OP7rS2nl8c
+https://www.google.com/maps/place/Vision+Plan+Enterprise/data=!4m7!3m6!1s0x31da173a8fe0ba0b:0xe2c67b87f3889973!8m2!3d1.3529653!4d103.8339766!16s%2Fg%2F11c59xwqzf!19sChIJC7rgjzoX2jERc5mI84d7xuI
+https://www.google.com/maps/place/Mealfit/data=!4m7!3m6!1s0x31da17dffa9afb7b:0x29436a0ab69fb1c5!8m2!3d1.35232!4d103.8364347!16s%2Fg%2F11sjfv1b0w!19sChIJe_ua-t8X2jERxbGftgpqQyk
+https://www.google.com/maps/place/AVX%2FKyocera+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da173e9e57b85d:0xf019121e199635f4!8m2!3d1.349847!4d103.840684!16s%2Fg%2F1ptybb2jp!19sChIJXbhXnj4X2jER9DWWGR4SGfA
+https://www.google.com/maps/place/ATA+Architects+Pte+Ltd/data=!4m7!3m6!1s0x31da173a596aae7b:0xc609bf8f6e36e698!8m2!3d1.3521946!4d103.8350892!16s%2Fg%2F1ptyz30k7!19sChIJe65qWToX2jERmOY2bo-_CcY
+https://www.google.com/maps/place/C+Melchers+GmbH+%26+Co./data=!4m7!3m6!1s0x31da173e98c0bd51:0x546de73d84008b97!8m2!3d1.3498417!4d103.8409307!16s%2Fg%2F1ptzjdzg9!19sChIJUb3AmD4X2jERl4sAhD3nbVQ
+https://www.google.com/maps/place/Artspaze+Pte.+Ltd./data=!4m7!3m6!1s0x31da17329c32ff0f:0x94fcaec2ba98c5b!8m2!3d1.3594885!4d103.833788!16s%2Fg%2F11fqsyk4bk!19sChIJD_8ynDIX2jERW4ypK-zKTwk
