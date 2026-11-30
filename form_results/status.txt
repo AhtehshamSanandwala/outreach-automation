@@ -1,1 +1,1 @@
-[07:57:57 SGT] State: COOLDOWN | Batches Today: 0/3 | Sleeping until next business window (3m remaining)
+[07:58:27 SGT] State: COOLDOWN | Batches Today: 0/3 | Sleeping until next business window (2m remaining)
