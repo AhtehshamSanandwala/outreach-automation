@@ -20530,3 +20530,5 @@ https://www.google.com/maps/place/Zenitant+Pte+Ltd/data=!4m7!3m6!1s0x31da1a40c1b
 https://www.google.com/maps/place/Sure+Industrial+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da173e98c0bd51:0x3b13b2d5f7b139e4!8m2!3d1.3498475!4d103.8407312!16s%2Fg%2F1ptyqnpj5!19sChIJUb3AmD4X2jER5Dmx99WyEzs
 https://www.google.com/maps/place/NYK+Engineering+Consultant/data=!4m7!3m6!1s0x31da17023e228503:0xbf4d1e76179f555!8m2!3d1.3627776!4d103.861075!16s%2Fg%2F1ptwppj80!19sChIJA4UiPgIX2jERVfV5YefR9As
 https://www.google.com/maps/place/FlaktGroup+Singapore+Pte+Ltd+1834*/data=!4m7!3m6!1s0x31da1998721d154b:0xeb5f0235db2960e9!8m2!3d1.3586404!4d103.8340972!16s%2Fg%2F1td9b8jp!19sChIJSxUdcpgZ2jER6WAp2zUCX-s
+https://www.google.com/maps/place/Price+Engineering/data=!4m7!3m6!1s0x31da1725ab715ee9:0x3ba3469bf71157e7!8m2!3d1.3573849!4d103.8358299!16s%2Fg%2F1tdql4yk!19sChIJ6V5xqyUX2jER51cR95tGozs
+https://www.google.com/maps/place/Hostech+Pte+Ltd/data=!4m7!3m6!1s0x31da173dbe868c35:0x299458760aa57b8e!8m2!3d1.3513714!4d103.8430959!16s%2Fg%2F11hblxxb3k!19sChIJNYyGvj0X2jERjnulCnZYlCk
