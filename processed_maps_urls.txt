@@ -20309,3 +20309,5 @@ https://www.google.com/maps/place/Thomson+Imperial+Court/data=!4m7!3m6!1s0x31da1
 https://www.google.com/maps/place/Tresalveo/data=!4m7!3m6!1s0x31da17a083fc264b:0x4a7eb6f625e22cd7!8m2!3d1.3508835!4d103.8405319!16s%2Fg%2F11txhpssj6!19sChIJSyb8g6AX2jER1yziJfa2fko
 https://www.google.com/maps/place/United+Team+Lifestyle+Pte+Ltd/data=!4m7!3m6!1s0x31da173028064737:0x4f8e2ff3a4ade37b!8m2!3d1.3546805!4d103.8311737!16s%2Fg%2F1td0d051!19sChIJN0cGKDAX2jERe-OtpPMvjk8
 https://www.google.com/maps/place/Dwelling+Interior+Concepts+Pte+Ltd/data=!4m7!3m6!1s0x31da19cd31aeecf1:0x67439181e8eece9d!8m2!3d1.3579434!4d103.8361672!16s%2Fg%2F11b5pkfzr2!19sChIJ8eyuMc0Z2jERnc7u6IGRQ2c
+https://www.google.com/maps/place/i-Land+Industrial+Park+Holding+Pte+Ltd/data=!4m7!3m6!1s0x31da17258ca2a61d:0xd5ffe9edaa63a502!8m2!3d1.3513701!4d103.8432938!16s%2Fg%2F11ckvm193q!19sChIJHaaijCUX2jERAqVjqu3p_9U
+https://www.google.com/maps/place/Block+450+HDB+Sin+Ming/data=!4m7!3m6!1s0x31da172ede4851e7:0x55703962b55390ab!8m2!3d1.358333!4d103.8302665!16s%2Fg%2F12hn44g0l!19sChIJ51FI3i4X2jERq5BTtWI5cFU
