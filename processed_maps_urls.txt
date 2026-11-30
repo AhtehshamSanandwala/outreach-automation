@@ -21028,3 +21028,4 @@ https://www.google.com/maps/place/Management+Corpn+Strata+Title+No+598/data=!4m7
 https://www.google.com/maps/place/Block+221+HDB+Bishan/data=!4m7!3m6!1s0x31da171913fcca05:0x3f77cb5fa98ae62a!8m2!3d1.3580814!4d103.8487403!16s%2Fg%2F12hmzjp__!19sChIJBcr8ExkX2jERKuaKqV_Ldz8
 https://www.google.com/maps/place/Block+259+HDB+Bishan/data=!4m7!3m6!1s0x31da17219cc42c39:0xc5a68c7116eb434d!8m2!3d1.3597235!4d103.8422739!16s%2Fg%2F12hnmsmxq!19sChIJOSzEnCEX2jERTUPrFnGMpsU
 https://www.google.com/maps/place/Block+203+HDB+Bishan/data=!4m7!3m6!1s0x31da171829b77cdb:0xcf1a4f578c157f7a!8m2!3d1.3545979!4d103.8474322!16s%2Fg%2F12j1d9rp7!19sChIJ23y3KRgX2jERen8VjFdPGs8
+https://www.google.com/maps/place/Block+288+HDB+Bishan/data=!4m7!3m6!1s0x31da171880634add:0xdf015e1a192871b!8m2!3d1.3569514!4d103.8451829!16s%2Fg%2F12hk5j5qg!19sChIJ3UpjgBgX2jERG4eSoeEV8A0
