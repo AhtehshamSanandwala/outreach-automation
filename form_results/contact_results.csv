@@ -1067,3 +1067,315 @@ https://www.bosch.com.sg/contact/,Skipped,Page load timeout,Timeout,,,,,,,,,,
 https://idarts.com.sg/,Failed,No contact form detected,Loaded,0.5,Opened,Not found,,,,,,,
 https://www.pernod-ricard.com/en/locations,Partial,Submitted but missing: email  name,Loaded,1.9,Opened,Found,3,"phone,select:Change language,select:Change language","first_name,last_name,full_name,email,company,website,job_title,subject,message,budget,address",,Not present,Clicked: 'OK' (score=120),Success detected
 https://www.pernod-ricard.com/en/locations,Partial,Submitted but missing: email  name,Loaded,1.9,Opened,Found,3,"phone,select:Change language,select:Change language","first_name,last_name,full_name,email,company,website,job_title,subject,message,budget,address",,Not present,Clicked: 'OK' (score=120),Success detected
+https://theshortmedia.com/contact/,Failed,No contact form detected,Loaded,4.9,Opened,Not found,,,,,,,
+https://www.a65.ai/about,Failed,No contact form detected,Loaded,4.0,Opened,Not found,,,,,,,
+https://wowdigital.sg/,Skipped,"unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: chrome=158.0.8127.92)",NetworkError,,,,,,,,,,
+https://copyleft.sg/about-us/,Success,Verified thank-you / redirect,Loaded,9.5,Opened,Found,7,"first_name,phone,email,company,website,subject,message","last_name,full_name,job_title,budget,address",,Not present,Clicked: 'Submit' (score=120),Success detected
+https://heroesofdigital.com/,Success,Verified thank-you / redirect,Loaded,5.6,Opened,Found,8,"first_name,last_name,email,phone,company,website,select:Budget,message","full_name,job_title,subject,budget,address",,Not present,Clicked: 'Get a Proposal' (score=70),Success detected
+https://addlly.ai/about-us/,Failed,No contact form detected,Loaded,7.9,Opened,Not found,,,,,,,
+https://mediaco.marketing/contact/,Failed,Turnstile widget not solved at pre-submit,Loaded,2.4,Opened,Found,2,"email,message","first_name,last_name,full_name,phone,company,website,job_title,subject,budget,address",,Not solved at pre-submit: Turnstile widget,,
+https://2stallions.com/contact-us/,Success,Verified thank-you / redirect,Loaded,1.0,Opened,Found,6,"full_name,phone,email,company,select:I’m interested in… *,message","first_name,last_name,website,job_title,subject,budget,address",,Not present,Clicked: 'GET IN TOUCH' (score=115),Success detected
+https://www.kpimedia.co/resources/about,Failed,No contact form detected,Loaded,5.2,Opened,Not found,,,,,,,
+https://janiceongsg.com/digital-growth-consulting/,Failed,No contact form detected,Loaded,3.1,Opened,Not found,,,,,,,
+https://smedigitalmarketing.sg/about/,Failed,Submitted but no confirmation detected,Loaded,6.1,Opened,Found,5,"full_name,company,phone,email,message","first_name,last_name,website,job_title,subject,budget,address",,Auto-solved at post-submit: Image CAPTCHA,Clicked: 'SEND!' (score=110),No confirmation
+https://leads.sg/about-us/,Failed,Submitted but no confirmation detected,Loaded,2.2,Opened,Found,4,"full_name,email,subject,message","first_name,last_name,phone,company,website,job_title,budget,address",,Not present,Clicked: 'CONTACT US' (score=120),No confirmation
+https://www.topkee.com.sg/lead-generation-service,Failed,No contact form detected,Loaded,4.0,Opened,Not found,,,,,,,
+https://www.digitalsocialite.in/contact-us/,Failed,Submitted but no confirmation detected,Loaded,3.1,Opened,Found,5,"full_name,email,phone,select:selected_service,message","first_name,last_name,company,website,job_title,subject,budget,address",,Auto-solved at post-submit: reCAPTCHA v2,Clicked: 'Send Proposal' (score=110),No confirmation
+https://eminence-event.com/about-us/,Failed,Submitted but no confirmation detected,Loaded,4.9,Opened,Found,4,"full_name,email,phone,message","first_name,last_name,company,website,job_title,subject,budget,address",,Not present,Clicked: 'Submit' (score=120),No confirmation
+https://prudencepr.com/,Skipped,Page load timeout,Timeout,,,,,,,,,,
+https://equalstrategy.com/articles/marketing-consultancy/,Success,Verified thank-you / redirect,Loaded,1.4,Opened,Found,8,"company,first_name,last_name,email,phone,website,address,message","full_name,job_title,subject,budget",,Not present,Clicked: 'Submit' (score=115),Success detected
+https://www.grantthornton.sg/meet-our-people/,Failed,,Loaded,1.9,Opened,Found,6,"select:Select the primary service you are enquiring about,full_name,company,email,subject,message","first_name,last_name,phone,website,job_title,budget,address",,Image OCR failed at pre-submit,,
+https://heysara.sg/virtual-office-address/,Success,Verified thank-you / redirect,Loaded,7.3,Opened,Found,5,"full_name,email,phone,select:What do you need help with?,message","first_name,last_name,company,website,job_title,subject,budget,address",,Not present,Clicked: 'Send enquiry' (score=100),Success detected
+https://www.maxlewis.com.sg/,Failed,Submitted but no confirmation detected,Loaded,1.1,Opened,Found,7,"full_name,email,select:mobile-country-code,phone,select:office-country-code,subject,message","first_name,last_name,company,website,job_title,budget,address",,Not present,Clicked: 'SEND MESSAGE' (score=120),No confirmation
+https://acclime.com/,Success,Verified thank-you / redirect,Loaded,7.2,Opened,Found,7,"select:What are you writing to us about? *,company,message,first_name,last_name,email,phone","full_name,website,job_title,subject,budget,address",,Not present,Clicked: 'Send message' (score=105),Success detected
+https://www.tyteoh.com/about/,Success,Verified thank-you / redirect,Loaded,4.7,Opened,Found,6,"full_name,phone,email,company,message,subject","first_name,last_name,website,job_title,budget,address",,Not present,Clicked: 'Send A Message' (score=90),Success detected
+https://oneaccountingservicessingapore.sg/contact-us/,Success,Verified thank-you / redirect,Loaded,6.7,Opened,Found,4,"first_name,last_name,email,message","full_name,phone,company,website,job_title,subject,budget,address",,Auto-solved at pre-submit: reCAPTCHA v2,Clicked: 'Submit' (score=115),Success detected
+https://www.rsm.global/how-can-we-help,Failed,No contact form detected,Loaded,1.9,Opened,Not found,,,,,,,
+https://www.bakertilly.sg/services/tax/employee-consulting-services,Failed,No contact form detected,Loaded,2.0,Opened,Not found,,,,,,,
+https://chartsworth.sg/,Success,Verified thank-you / redirect,Loaded,10.4,Opened,Found,5,"full_name,email,phone,company,message","first_name,last_name,website,job_title,subject,budget,address",,Not present,Clicked: 'Submit' (score=100),Success detected
+https://www.fryday.com.sg/,Success,Verified thank-you / redirect,Loaded,4.0,Opened,Found,5,"first_name,last_name,email,phone,message","full_name,company,website,job_title,subject,budget,address",,Auto-solved at pre-submit: reCAPTCHA v2,Clicked: 'Submit' (score=115),Success detected
+https://www.paulhypepage.com/about-us/,Success,Verified thank-you / redirect,Loaded,1.9,Opened,Found,6,"full_name,company,email,select:Communication Preference*,phone,message","first_name,last_name,website,job_title,subject,budget,address",,Not present,Clicked: 'SEND ENQUIRY' (score=115),Success detected
+https://thinksme.sg/about-us/,Failed,No contact form detected,Loaded,3.2,Opened,Not found,,,,,,,
+https://mooresingapore.com/,Skipped,"unknown error: net::ERR_SSL_VERSION_OR_CIPHER_MISMATCH
+  (Session info: chrome=158.0.8127.92)",NetworkError,,,,,,,,,,
+https://www.fookontan.com/contact-us,Success,Verified thank-you / redirect,Loaded,1.9,Opened,Found,4,"full_name,email,subject,message","first_name,last_name,phone,company,website,job_title,budget,address",,Not present,Clicked: 'Send' (score=105),Success detected
+https://www.hlbatrede.com/about-us/,Failed,No contact form detected,Loaded,4.5,Opened,Not found,,,,,,,
+https://nexiasingapore.com/who-we-are/,Partial,Submitted but missing:  name,Loaded,2.5,Opened,Found,7,"last_name,job_title,company,email,phone,select:menu-677,message","first_name,full_name,website,subject,budget,address",,Not present,Clicked: 'Submit' (score=115),Success detected
+https://jyllp.com.sg/about-us/,Failed,No contact form detected,Loaded,11.1,Opened,Not found,,,,,,,
+https://www.bdgroup.eu/en/about,Failed,Submitted but no confirmation detected,Loaded,3.1,Opened,Found,5,"full_name,email,company,select:Target market *
+Select a country or territory
+Afghanistan
+Åland Islands
+Albania
+Algeria
+American Samoa
+Andorra
+Angola
+Anguilla
+Antarctica
+Antigua & Barbuda
+Argentina
+Armenia
+Aruba
+Australia
+Austria
+Azerbaijan
+Bahamas
+Bahrain
+Bangladesh
+Barbados
+Belarus
+Belgium
+Belize
+Benin
+Bermuda
+Bhutan
+Bolivia
+Bosnia & Herzegovina
+Botswana
+Bouvet Island
+Brazil
+British Indian Ocean Territory
+British Virgin Islands
+Brunei
+Bulgaria
+Burkina Faso
+Burundi
+Cambodia
+Cameroon
+Canada
+Cape Verde
+Caribbean Netherlands
+Cayman Islands
+Central African Republic
+Chad
+Chile
+China
+Christmas Island
+Cocos (Keeling) Islands
+Colombia
+Comoros
+Congo - Brazzaville
+Congo - Kinshasa
+Cook Islands
+Costa Rica
+Côte d’Ivoire
+Croatia
+Cuba
+Curaçao
+Cyprus
+Czechia
+Denmark
+Djibouti
+Dominica
+Dominican Republic
+Ecuador
+Egypt
+El Salvador
+Equatorial Guinea
+Eritrea
+Estonia
+Eswatini
+Ethiopia
+Falkland Islands
+Faroe Islands
+Fiji
+Finland
+France
+French Guiana
+French Polynesia
+French Southern Territories
+Gabon
+Gambia
+Georgia
+Germany
+Ghana
+Gibraltar
+Greece
+Greenland
+Grenada
+Guadeloupe
+Guam
+Guatemala
+Guernsey
+Guinea
+Guinea-Bissau
+Guyana
+Haiti
+Heard & McDonald Islands
+Honduras
+Hong Kong SAR China
+Hungary
+Iceland
+India
+Indonesia
+Iran
+Iraq
+Ireland
+Isle of Man
+Israel
+Italy
+Jamaica
+Japan
+Jersey
+Jordan
+Kazakhstan
+Kenya
+Kiribati
+Kosovo
+Kuwait
+Kyrgyzstan
+Laos
+Latvia
+Lebanon
+Lesotho
+Liberia
+Libya
+Liechtenstein
+Lithuania
+Luxembourg
+Macao SAR China
+Madagascar
+Malawi
+Malaysia
+Maldives
+Mali
+Malta
+Marshall Islands
+Martinique
+Mauritania
+Mauritius
+Mayotte
+Mexico
+Micronesia
+Moldova
+Monaco
+Mongolia
+Montenegro
+Montserrat
+Morocco
+Mozambique
+Myanmar (Burma)
+Namibia
+Nauru
+Nepal
+Netherlands
+New Caledonia
+New Zealand
+Nicaragua
+Niger
+Nigeria
+Niue
+Norfolk Island
+North Korea
+North Macedonia
+Northern Mariana Islands
+Norway
+Oman
+Pakistan
+Palau
+Palestinian Territories
+Panama
+Papua New Guinea
+Paraguay
+Peru
+Philippines
+Pitcairn Islands
+Poland
+Portugal
+Puerto Rico
+Qatar
+Réunion
+Romania
+Russia
+Rwanda
+Samoa
+San Marino
+São Tomé & Príncipe
+Sark
+Saudi Arabia
+Senegal
+Serbia
+Seychelles
+Sierra Leone
+Singapore
+Sint Maarten
+Slovakia
+Slovenia
+Solomon Islands
+Somalia
+South Africa
+South Georgia & South Sandwich Islands
+South Korea
+South Sudan
+Spain
+Sri Lanka
+St. Barthélemy
+St. Helena
+St. Kitts & Nevis
+St. Lucia
+St. Martin
+St. Pierre & Miquelon
+St. Vincent & Grenadines
+Sudan
+Suriname
+Svalbard & Jan Mayen
+Sweden
+Switzerland
+Syria
+Taiwan
+Tajikistan
+Tanzania
+Thailand
+Timor-Leste
+Togo
+Tokelau
+Tonga
+Trinidad & Tobago
+Tunisia
+Türkiye
+Turkmenistan
+Turks & Caicos Islands
+Tuvalu
+U.S. Outlying Islands
+U.S. Virgin Islands
+Uganda
+Ukraine
+United Arab Emirates
+United Kingdom
+United States
+Uruguay
+Uzbekistan
+Vanuatu
+Vatican City
+Venezuela
+Vietnam
+Wallis & Futuna
+Western Sahara
+Yemen
+Zambia
+Zimbabwe,select:Product category optional
+Select a category
+Food & beverages
+Non-food
+Both
+Other","first_name,last_name,phone,website,job_title,subject,message,budget,address",,Not present,Clicked: 'Continue' (score=60),No confirmation
+http://fuel.sinopec.com/,Skipped,Page load timeout,Timeout,,,,,,,,,,
+https://raginicommodities.com/about/,Skipped,Page load timeout,Timeout,,,,,,,,,,
+https://globalcitybullion.com/,Failed,No contact form detected,Loaded,4.7,Opened,Not found,,,,,,,
+http://www.fed.com.sg/,Skipped,"unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: chrome=158.0.8127.92)",NetworkError,,,,,,,,,,
+https://edftrading.com/,Failed,No contact form detected,Loaded,1.3,Opened,Not found,,,,,,,
+https://www.rwe.com/en/contact-services/,Failed,Submitted but no confirmation detected,Loaded,7.8,Opened,Found,1,last_name,"first_name,full_name,email,phone,company,website,job_title,subject,message,budget,address",,Not present,Clicked: 'Show more' (score=50),No confirmation
+https://pptet.com/contact/,Failed,No form fields detected,Loaded,4.0,Opened,Found,0,,,,,,
+https://apac-trade.com/about/,Success,Verified thank-you / redirect,Loaded,3.6,Opened,Found,3,"full_name,email,message","first_name,last_name,phone,company,website,job_title,subject,budget,address",,Not present,Clicked: 'Submit Now' (score=110),Success detected
+https://www.oanda.com/sg-en/trading/account-support/,Failed,No contact form detected,Loaded,7.7,Opened,Not found,,,,,,,
+https://gbrinternational.sg/,Success,Verified thank-you / redirect,Loaded,1.8,Opened,Found,4,"full_name,email,subject,message","first_name,last_name,phone,company,website,job_title,budget,address",,Not present,Clicked: 'Submit' (score=115),Success detected
+https://tradetogether.com/about/,Success,Verified thank-you / redirect,Loaded,3.6,Opened,Found,4,"first_name,last_name,email,message","full_name,phone,company,website,job_title,subject,budget,address",,Not present,Clicked: 'Submit' (score=120),Success detected
+https://singaporetradingcorp.com/about-us/,Failed,Submitted but no confirmation detected,Loaded,1.5,Opened,Found,4,"full_name,email,phone,message","first_name,last_name,company,website,job_title,subject,budget,address",,Not present,Clicked: 'Send' (score=120),No confirmation
+https://www.ig.com/en/help-and-support,Failed,No contact form detected,Loaded,7.1,Opened,Not found,,,,,,,
+https://www.straitstrading.com.sg/contact-information.html,Failed,No contact form detected,Loaded,2.0,Opened,Not found,,,,,,,
+https://eltftrading.com/,Failed,No contact form detected,Loaded,7.9,Opened,Not found,,,,,,,
+https://www.aptonline.com.sg/,Failed,No contact form detected,Loaded,0.8,Opened,Not found,,,,,,,
+https://www.aptonline.com.sg/,Failed,No contact form detected,Loaded,0.8,Opened,Not found,,,,,,,
