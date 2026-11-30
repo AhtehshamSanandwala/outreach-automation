@@ -20332,3 +20332,5 @@ https://www.google.com/maps/place/ATLANTIS+LEGAL+SERVICES/data=!4m7!3m6!1s0x31da
 https://www.google.com/maps/place/FindAHomeLoan+Pte+Ltd/data=!4m7!3m6!1s0x31da19a5154d6337:0xd60c205a00aae5a4!8m2!3d1.3499848!4d103.840627!16s%2Fg%2F1yfh_khpv!19sChIJN2NNFaUZ2jERpOWqAFogDNY
 https://www.google.com/maps/place/Geo+Technical+specialist/data=!4m7!3m6!1s0x31da1725f6b4c95b:0xe0ce30d381dd39cc!8m2!3d1.3585859!4d103.83358!16s%2Fg%2F12hlkbsh0!19sChIJW8m09iUX2jERzDndgdMwzuA
 https://www.google.com/maps/place/Ri+Lik+Mechanical+Engrg+Svcs+Pte+Ltd/data=!4m7!3m6!1s0x31da17001fd11891:0x20b0de7b9415d212!8m2!3d1.3599849!4d103.8341768!16s%2Fg%2F11z2tdqrsd!19sChIJkRjRHwAX2jEREtIVlHvesCA
+https://www.google.com/maps/place/Hastor+Training+Academy/data=!4m7!3m6!1s0x31da1766f1d50433:0xb3eba882b5755e65!8m2!3d1.3496965!4d103.8491588!16s%2Fg%2F11hzvc6vjg!19sChIJMwTV8WYX2jERZV51tYKo67M
+https://www.google.com/maps/place/AA+Engineering+Consultants/data=!4m7!3m6!1s0x31da16e1cf9acd73:0x74ef8b681f10b24a!8m2!3d1.3647!4d103.8483959!16s%2Fg%2F1tg137ly!19sChIJc82az-EW2jERSrIQH2iL73Q
