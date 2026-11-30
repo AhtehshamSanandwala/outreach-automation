@@ -21446,3 +21446,5 @@ https://www.google.com/maps/place/Ace+Advisory+Singapore+Pte.+Ltd/data=!4m7!3m6!
 https://www.google.com/maps/place/Crestalab/data=!4m7!3m6!1s0x31da170596a37e23:0x7a51f284ae5982d8!8m2!3d1.3554305!4d103.860345!16s%2Fg%2F11lgy3dq_j!19sChIJI36jlgUX2jER2IJZroTyUXo
 https://www.google.com/maps/place/I-PEC+Consulting+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da17a110bd12f7:0x4667b4f7f9c5662e!8m2!3d1.3482783!4d103.8716841!16s%2Fg%2F1ptyqnpjj!19sChIJ9xK9EKEX2jERLmbF-fe0Z0Y
 https://www.google.com/maps/place/Jyha+LLP+Architect/data=!4m7!3m6!1s0x31da17a64f2652a5:0xf5cff60c3cb16ad7!8m2!3d1.3529808!4d103.871461!16s%2Fg%2F1ptwv_tcv!19sChIJpVImT6YX2jER12qxPAz2z_U
+https://www.google.com/maps/place/Millium+Consulting+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da17093f6b36b9:0x52828a2feb4b8f99!8m2!3d1.3512612!4d103.8635846!16s%2Fg%2F1tf2v9mp!19sChIJuTZrPwkX2jERmY9L6y-KglI
+https://www.google.com/maps/place/TnZ+Group+%28S%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1656bc2599ff:0xced7564b85152e18!8m2!3d1.3695759!4d103.8726501!16s%2Fg%2F1ptwb8v8q!19sChIJ_5klvFYW2jERGC4VhUtW184
