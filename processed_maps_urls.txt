@@ -20071,3 +20071,5 @@ https://www.google.com/maps/place/I-OneiT+Pte+Ltd/data=!4m7!3m6!1s0x31da1725f685
 https://www.google.com/maps/place/Tinkercademy+%28Tinkertanker+Pte+Ltd%29/data=!4m7!3m6!1s0x31da1792302c537d:0x456b1d230157c5aa!8m2!3d1.3510818!4d103.8425524!16s%2Fg%2F11bymt7zj6!19sChIJfVMsMJIX2jERqsVXASMda0U
 https://www.google.com/maps/place/Syntellect+Telesystems+Pte+Ltd/data=!4m7!3m6!1s0x31da1a4ef53fbe29:0xb29665ed7a40684c!8m2!3d1.3519521!4d103.8429144!16s%2Fg%2F1tznjwl0!19sChIJKb4_9U4a2jERTGhAeu1llrI
 https://www.google.com/maps/place/Safiro+Systems/data=!4m7!3m6!1s0x31da19b6bb6bfeb5:0x9c946ccee6ede439!8m2!3d1.3588891!4d103.8340344!16s%2Fg%2F1ptwngs2_!19sChIJtf5ru7YZ2jEROeTt5s5slJw
+https://www.google.com/maps/place/CubeK+Technologies+Pte.+Ltd./data=!4m7!3m6!1s0x31da19b3966d4dbb:0x19309848570c4e79!8m2!3d1.3499112!4d103.8407657!16s%2Fg%2F11b6d01j0x!19sChIJu01tlrMZ2jEReU4MV0iYMBk
+https://www.google.com/maps/place/Otte+International+Pte+Ltd/data=!4m7!3m6!1s0x100410045b61fd71:0x423d32f15e6cb411!8m2!3d1.3519089!4d103.8428151!16s%2Fg%2F11b6zy13r7!19sChIJcf1hWwQQBBAREbRsXvEyPUI
