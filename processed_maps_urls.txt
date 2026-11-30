@@ -20472,3 +20472,7 @@ https://www.google.com/maps/place/TAG+Industrial+Pte+Ltd/data=!4m7!3m6!1s0x31da1
 https://www.google.com/maps/place/LSK+Engineering+%28S%29+Pte+Ltd/data=!4m7!3m6!1s0x31da19a625b956e9:0xe821049dd99e16ed!8m2!3d1.3563787!4d103.8374764!16s%2Fg%2F11cs5pkqtf!19sChIJ6Va5JaYZ2jER7Rae2Z0EIeg
 https://www.google.com/maps/place/Soon+Lain+Gloves+Manufacture+Pte+Ltd/data=!4m7!3m6!1s0x31da1724f2b0b82f:0xb07d7ee20018b287!8m2!3d1.3561919!4d103.8376866!16s%2Fg%2F1v_skr_s!19sChIJL7iw8iQX2jERh7IYAOJ-fbA
 https://www.google.com/maps/place/Crystal+of+the+Sea+Singapore/data=!4m7!3m6!1s0x31da176fdb0326e3:0x53640055bce11129!8m2!3d1.3504959!4d103.8425523!16s%2Fg%2F11swz82qvx!19sChIJ4yYD228X2jERKRHhvFUAZFM
+https://www.google.com/maps/place/Inter-photo+Co+Pte+Ltd/data=!4m7!3m6!1s0x31da173c264dca31:0xd0cca04d45923961!8m2!3d1.3502422!4d103.8411448!16s%2Fg%2F1tdjtjpx!19sChIJMcpNJjwX2jERYTmSRU2gzNA
+https://www.google.com/maps/place/Leytron+Technology+Pte+Ltd/data=!4m7!3m6!1s0x31da173dac49abf9:0xa3cd3ab292cd1ba0!8m2!3d1.3489745!4d103.8408288!16s%2Fg%2F1tj502t3!19sChIJ-atJrD0X2jERoBvNkrI6zaM
+https://www.google.com/maps/place/Peerless+Manufacturing+Co/data=!4m7!3m6!1s0x31da173e982fffff:0x530e7de120964fd1!8m2!3d1.3494398!4d103.8406014!16s%2Fg%2F11gg9dr0v7!19sChIJ__8vmD4X2jER0U-WIOF9DlM
+https://www.google.com/maps/place/ElectronicsCrazy+Pte+Ltd/data=!4m7!3m6!1s0x31da1957dd248f5b:0xf62f636f42aa0933!8m2!3d1.3498452!4d103.8406927!16s%2Fg%2F11f8lx7g0h!19sChIJW48k3VcZ2jERMwmqQm9jL_Y
