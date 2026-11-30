@@ -21142,3 +21142,5 @@ https://www.google.com/maps/place/Serene+SkinLab/data=!4m7!3m6!1s0x31da171a517c6
 https://www.google.com/maps/place/iJooz+-+Pure+Fruit+Juice+On+the+Go/data=!4m7!3m6!1s0x31da17bd4f633355:0x22480dede7e431d5!8m2!3d1.3602711!4d103.8356639!16s%2Fg%2F11krbpgm6j!19sChIJVTNjT70X2jER1THk5-0NSCI
 https://www.google.com/maps/place/Ah+Huat+Coffee+%28Home+Based%29/data=!4m7!3m6!1s0x31da177c9189ca5d:0xed831ea6f3172e1d!8m2!3d1.3551054!4d103.8379091!16s%2Fg%2F11xrk_n1kf!19sChIJXcqJkXwX2jERHS4X86Yeg-0
 https://www.google.com/maps/place/The+Cheese+Shop,+Upper+Thomson/data=!4m7!3m6!1s0x31da17415049cb3d:0x9ea374912acc751e!8m2!3d1.3548586!4d103.8308906!16s%2Fg%2F11q1t13rrs!19sChIJPctJUEEX2jERHnXMKpF0o54
+https://www.google.com/maps/place/ESC88+Fruits/data=!4m7!3m6!1s0x31da17220ad4ca01:0x8c6cb5e5b54b48c5!8m2!3d1.358014!4d103.8448039!16s%2Fg%2F11f_p9wgn8!19sChIJAcrUCiIX2jERxUhLteW1bIw
+https://www.google.com/maps/place/iJooz+-+Pure+Fruit+Juice+On+the+Go/data=!4m7!3m6!1s0x31da139757fefea1:0xc44012dd52ac9824!8m2!3d1.3484429!4d103.8408466!16s%2Fg%2F11jbbhh8m8!19sChIJof7-V5cT2jERJJisUt0SQMQ
