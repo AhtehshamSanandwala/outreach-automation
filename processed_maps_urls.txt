@@ -20065,3 +20065,5 @@ https://www.google.com/maps/place/BusinessIT+Pte+Ltd/data=!4m7!3m6!1s0x31da17125
 https://www.google.com/maps/place/CADIT+Consultants+Asia+Pte+Ltd/data=!4m7!3m6!1s0x31da17248d2521d1:0x7d44d4e6b8324876!8m2!3d1.3563787!4d103.8374764!16s%2Fg%2F1tksf9lb!19sChIJ0SEljSQX2jERdkgyuObURH0
 https://www.google.com/maps/place/SyberTrust/data=!4m7!3m6!1s0x31da17227642ebbf:0x486dd8221ef528bb!8m2!3d1.3584677!4d103.8336641!16s%2Fg%2F11mv0v889b!19sChIJv-tCdiIX2jERuyj1HiLYbUg
 https://www.google.com/maps/place/Ai+Tech+Hub/data=!4m7!3m6!1s0x31da17a8668d41b1:0x79e066c09ae8d53e!8m2!3d1.358606!4d103.833566!16s%2Fg%2F11y44v_j_l!19sChIJsUGNZqgX2jERPtXomsBm4Hk
+https://www.google.com/maps/place/Ninopaix+Networks/data=!4m7!3m6!1s0x31da17cdc901939d:0x98de60b47a132224!8m2!3d1.3519508!4d103.8421892!16s%2Fg%2F11x2b5r6wh!19sChIJnZMByc0X2jERJCITerRg3pg
+https://www.google.com/maps/place/DesignTech+Technologies+Singapore+PTE.+Ltd/data=!4m7!3m6!1s0x31da173c263cfd91:0x3cebf126203117!8m2!3d1.3501963!4d103.8411354!16s%2Fg%2F11j8h0rvpw!19sChIJkf08JjwX2jERFzEgJvHrPAA
