@@ -20853,3 +20853,5 @@ https://www.google.com/maps/place/VENZ+SG+PTE+LTD/data=!4m7!3m6!1s0x31da173d0694
 https://www.google.com/maps/place/Ocean+Power+Marine+Engrg+Pte.+Ltd./data=!4m7!3m6!1s0x31da172453d507ff:0x15bc2fc913ac3367!8m2!3d1.3577528!4d103.8358839!16s%2Fg%2F1th1rkmb!19sChIJ_wfVUyQX2jERZzOsE8kvvBU
 https://www.google.com/maps/place/TUFFI-IMD+PTE+LTD/data=!4m7!3m6!1s0x31da17243616c0a3:0xb5b6cb75143ccf88!8m2!3d1.3582157!4d103.8364729!16s%2Fg%2F1v5fpdsv!19sChIJo8AWNiQX2jERiM88FHXLtrU
 https://www.google.com/maps/place/Stewart+Engineering+Works+%28S%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1725b241c2c3:0x5032eedbda4079fe!8m2!3d1.3577434!4d103.8359678!16s%2Fg%2F11bbyjkpbp!19sChIJw8JBsiUX2jER_nlA2tvuMlA
+https://www.google.com/maps/place/AMS+Marine+Pte+Ltd/data=!4m7!3m6!1s0x31da0ff5ff660ee3:0x62271e0c6606e446!8m2!3d1.3339678!4d103.6972428!16s%2Fg%2F1tj7yh38!19sChIJ4w5m__UP2jERRuQGZgweJ2I
+https://www.google.com/maps/place/Hongrong+Engineering+Pte+Ltd./data=!4m7!3m6!1s0x31da173b05b0cb1d:0xc797ca664cc88df4!8m2!3d1.3525469!4d103.8368801!16s%2Fg%2F1tgyt6mt!19sChIJHcuwBTsX2jER9I3ITGbKl8c
