@@ -20801,3 +20801,4 @@ https://www.google.com/maps/place/Tankformator+%28Singapore%29+Pte+Ltd/data=!4m7
 https://www.google.com/maps/place/VENZ+SG+PTE+LTD/data=!4m7!3m6!1s0x31da173d06945a99:0x1b27cd61dd7ec824!8m2!3d1.3590081!4d103.8339108!16s%2Fg%2F1ptx8lpdn!19sChIJmVqUBj0X2jERJMh-3WHNJxs
 https://www.google.com/maps/place/Asia+Pacific+Centric+Pte+Ltd/data=!4m7!3m6!1s0x31da174933a6802b:0x93c90cf99b969bd0!8m2!3d1.3584677!4d103.8336641!16s%2Fg%2F11jmxb0hqs!19sChIJK4CmM0kX2jER0JuWm_kMyZM
 https://www.google.com/maps/place/Craftsforgreen+Workshops/data=!4m7!3m6!1s0x31da17bc5d17e425:0x856e987bbf2f0350!8m2!3d1.3497348!4d103.8419383!16s%2Fg%2F11fn0l3k20!19sChIJJeQXXbwX2jERUAMvv3uYboU
+https://www.google.com/maps/place/Ashui+Vending+Machine/data=!4m7!3m6!1s0x31da17f713c0f917:0x5ad8118be31e8161!8m2!3d1.3480621!4d103.8382408!16s%2Fg%2F11h3ddg2px!19sChIJF_nAE_cX2jERYYEe44sR2Fo
