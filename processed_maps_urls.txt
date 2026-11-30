@@ -20276,3 +20276,6 @@ https://www.google.com/maps/place/Thomson+Grand/data=!4m7!3m6!1s0x31da16d64efd29
 https://www.google.com/maps/place/HL+Investment+Management+Pte+Ltd/data=!4m7!3m6!1s0x31da173aeb4f3b77:0x13be722a851a47d8!8m2!3d1.3532848!4d103.8348299!16s%2Fg%2F1pty0f9t6!19sChIJdztP6zoX2jER2EcahSpyvhM
 https://www.google.com/maps/place/PRIMEVOICE+PTE+LTD/data=!4m7!3m6!1s0x31da1762adfcadd9:0xb4d60671a114f3e8!8m2!3d1.3499144!4d103.8418276!16s%2Fg%2F11qpk3bgfx!19sChIJ2a38rWIX2jER6PMUoXEG1rQ
 https://www.google.com/maps/place/Thomson+V+Two/data=!4m7!3m6!1s0x31da17862d2548a1:0x926c52909faf929b!8m2!3d1.353405!4d103.8357573!16s%2Fg%2F11h5rcmx63!19sChIJoUglLYYX2jERm5Kvn5BSbJI
+https://www.google.com/maps/place/EdValue+Pte+Ltd/data=!4m7!3m6!1s0x31da1725f6b4c95b:0x58c964964b2f5ea2!8m2!3d1.3591409!4d103.8336338!16s%2Fg%2F11r8x60bv!19sChIJW8m09iUX2jERol4vS5ZkyVg
+https://www.google.com/maps/place/PRIMEX+CONSULTING+PTE+LTD/data=!4m7!3m6!1s0x31da1714d55f9ae7:0x31ccd2b6b89e738e!8m2!3d1.3577715!4d103.8338553!16s%2Fg%2F11h0v87hch!19sChIJ55pf1RQX2jERjnOeuLbSzDE
+https://www.google.com/maps/place/Hock+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da1725e4d414b7:0xe6fba0a02590eb66!8m2!3d1.3594755!4d103.8339683!16s%2Fg%2F11c1wt0r70!19sChIJtxTU5CUX2jERZuuQJaCg--Y
