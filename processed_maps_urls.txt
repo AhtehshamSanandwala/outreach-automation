@@ -20628,3 +20628,4 @@ https://www.google.com/maps/place/Lip+Hing+Industrial+Building/data=!4m7!3m6!1s0
 https://www.google.com/maps/place/Tuck+Lee+Ice+Pte+Ltd/data=!4m7!3m6!1s0x31da17c7e0e07139:0x86bafb9ef3702093!8m2!3d1.3565887!4d103.8379444!16s%2Fg%2F1hc7qmqzb!19sChIJOXHg4McX2jERkyBw8577uoY
 https://www.google.com/maps/place/Helukabel+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1724937c4721:0x33112089b96c764c!8m2!3d1.3563787!4d103.8374764!16s%2Fg%2F11btmqb7bh!19sChIJIUd8kyQX2jERTHZsuYkgETM
 https://www.google.com/maps/place/Tuffi-IMD+%28Leather+Factory%29/data=!4m7!3m6!1s0x31da17243cc341e5:0x5afc9266fc77307!8m2!3d1.3582157!4d103.8364729!16s%2Fg%2F1ptwf8bzz!19sChIJ5UHDPCQX2jERB3PHbybJrwU
+https://www.google.com/maps/place/Volarious/data=!4m7!3m6!1s0x31da1b6f0790c925:0x6eeb0a227c856f2d!8m2!3d1.3563787!4d103.8374764!16s%2Fg%2F11j7wyhp_v!19sChIJJcmQB28b2jERLW-FfCIK624
