@@ -20656,3 +20656,4 @@ https://www.google.com/maps/place/E-Curtains+Trading/data=!4m7!3m6!1s0x31da171b3
 https://www.google.com/maps/place/Esfira+Pte.+Ltd./data=!4m7!3m6!1s0x31da173e5ea71865:0xeab0c80d80a65b03!8m2!3d1.3489608!4d103.8420992!16s%2Fg%2F1vyk00ff!19sChIJZRinXj4X2jERA1umgA3IsOo
 https://www.google.com/maps/place/Sure+Industrial+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da173e98c0bd51:0x3b13b2d5f7b139e4!8m2!3d1.3498475!4d103.8407312!16s%2Fg%2F1ptyqnpj5!19sChIJUb3AmD4X2jER5Dmx99WyEzs
 https://www.google.com/maps/place/FlaktGroup+Singapore+Pte+Ltd+1834*/data=!4m7!3m6!1s0x31da1998721d154b:0xeb5f0235db2960e9!8m2!3d1.3586404!4d103.8340972!16s%2Fg%2F1td9b8jp!19sChIJSxUdcpgZ2jER6WAp2zUCX-s
+https://www.google.com/maps/place/Nihon+Industrial+Products+Pte+Ltd/data=!4m7!3m6!1s0x31da1724ecc1b6e3:0x4ef41c6519889625!8m2!3d1.3584969!4d103.8335499!16s%2Fg%2F1tcvlsql!19sChIJ47bB7CQX2jERJZaIGWUc9E4
