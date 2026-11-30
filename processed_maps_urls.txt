@@ -20945,3 +20945,5 @@ https://www.google.com/maps/place/MS11+Pte+Ltd/data=!4m7!3m6!1s0x31da182fe7032f7
 https://www.google.com/maps/place/Rui+Shan+Engineering+%26+Trading+Pte.+Ltd./data=!4m7!3m6!1s0x31da17244ec5d5bd:0x87a6f3d6c75b0875!8m2!3d1.3581366!4d103.8366171!16s%2Fg%2F1v6p6chj!19sChIJvdXFTiQX2jERdQhbx9bzpoc
 https://www.google.com/maps/place/Novatech+Engineering+%26+Construction+Pte+Ltd/data=!4m7!3m6!1s0x31da17a42141bbe7:0x8409575e7031a48a!8m2!3d1.3519089!4d103.8428151!16s%2Fg%2F11mhgjv1h7!19sChIJ57tBIaQX2jERiqQxcF5XCYQ
 https://www.google.com/maps/place/Hema+Engineering+%26+Trading+Pte+Ltd/data=!4m7!3m6!1s0x31da17bb91f9354b:0x6234efcae30286ba!8m2!3d1.3570221!4d103.8391004!16s%2Fg%2F11vkjxmrjf!19sChIJSzX5kbsX2jERuoYC48rvNGI
+https://www.google.com/maps/place/Gen+Seng+Electrical+%26+Renovation+Contractor/data=!4m7!3m6!1s0x31da171b3947ba3f:0x9bec7048798bffa9!8m2!3d1.3577448!4d103.8550321!16s%2Fg%2F1ptyhn1z5!19sChIJP7pHORsX2jERqf-LeUhw7Js
+https://www.google.com/maps/place/Pfeiffer+Vacuum+Singapore+Pte.+Ltd./data=!4m7!3m6!1s0x31da173e9ccd4079:0xd12529da55699cdd!8m2!3d1.3506687!4d103.8414705!16s%2Fg%2F1hc0w11ck!19sChIJeUDNnD4X2jER3ZxpVdopJdE
