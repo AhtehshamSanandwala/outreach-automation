@@ -20703,3 +20703,4 @@ https://www.google.com/maps/place/Colourlock+Singapore/data=!4m7!3m6!1s0x31da175
 https://www.google.com/maps/place/Mealfit/data=!4m7!3m6!1s0x31da17dffa9afb7b:0x29436a0ab69fb1c5!8m2!3d1.35232!4d103.8364347!16s%2Fg%2F11sjfv1b0w!19sChIJe_ua-t8X2jERxbGftgpqQyk
 https://www.google.com/maps/place/KitchenBASE+@+Bishan/data=!4m7!3m6!1s0x31da178639935bc9:0xd56e61f97e93828a!8m2!3d1.3510818!4d103.8425524!16s%2Fg%2F11nnd7y6n8!19sChIJyVuTOYYX2jERioKTfvlhbtU
 https://www.google.com/maps/place/Pansar+Singapore+Pte.+Ltd./data=!4m7!3m6!1s0x31da173e5ea71865:0x82f485a27c9047c4!8m2!3d1.3489552!4d103.8420959!16s%2Fg%2F1txx_ty5!19sChIJZRinXj4X2jERxEeQfKKF9II
+https://www.google.com/maps/place/AVX%2FKyocera+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da173e9e57b85d:0xf019121e199635f4!8m2!3d1.349847!4d103.840684!16s%2Fg%2F1ptybb2jp!19sChIJXbhXnj4X2jER9DWWGR4SGfA
