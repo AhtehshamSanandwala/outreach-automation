@@ -21771,3 +21771,4 @@ https://www.google.com/maps/place/Award+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31
 https://www.google.com/maps/place/MILLE+GREEN+M%26E+PTE+LTD/data=!4m7!3m6!1s0x31da171f2c724c31:0x633f8372e9eade9b!8m2!3d1.3510823!4d103.8918342!16s%2Fg%2F11nqgdpgsl!19sChIJMUxyLB8X2jERm97q6XKDP2M
 https://www.google.com/maps/place/NEO+ELECTRICAL+PTE.+LTD/data=!4m7!3m6!1s0x31da174c44c2e155:0xe0884e7877e305f!8m2!3d1.3756361!4d103.8762494!16s%2Fg%2F11x257040d!19sChIJVeHCREwX2jERXzB-h-eECA4
 https://www.google.com/maps/place/C.T.Ang+Electrical+Engineering+Pte.+Ltd./data=!4m7!3m6!1s0x31da17ab242b24e7:0xff47e6eea44799a!8m2!3d1.348077!4d103.881406!16s%2Fg%2F1tg4tbyd!19sChIJ5yQrJKsX2jERmnlE6m5-9A8
+https://www.google.com/maps/place/MING+ELECTRICAL+ENGINEERING+SERANGOON/data=!4m7!3m6!1s0x31da172d565cf2bd:0x5d5cf7338893dad8!8m2!3d1.3470526!4d103.8668387!16s%2Fg%2F11v0786mt1!19sChIJvfJcVi0X2jER2NqTiDP3XF0
