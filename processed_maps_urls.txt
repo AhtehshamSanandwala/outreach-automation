@@ -21786,3 +21786,5 @@ https://www.google.com/maps/place/Suffix+Design/data=!4m7!3m6!1s0x45d6e243d46369
 https://www.google.com/maps/place/INSPIRE+90S+PTE.+LTD./data=!4m7!3m6!1s0x31da19991166642d:0x695134173aa82851!8m2!3d1.3903747!4d103.8593887!16s%2Fg%2F11htly5dtg!19sChIJLWRmEZkZ2jERUSioOhc0UWk
 https://www.google.com/maps/place/Studio+8+Interior/data=!4m7!3m6!1s0x31da1721de6ca5db:0x18ad96391371fbab!8m2!3d1.3769565!4d103.8748026!16s%2Fg%2F11vtblpkvb!19sChIJ26Vs3iEX2jERq_txEzmWrRg
 https://www.google.com/maps/place/Ideal+Concept/data=!4m7!3m6!1s0x31da19ccd490df2f:0xdb05d33a5c636bce!8m2!3d1.3539782!4d103.8786504!16s%2Fg%2F11h6278tn4!19sChIJL9-Q1MwZ2jERzmtjXDrTBds
+https://www.google.com/maps/place/WOW+Designers+%26+Builders/data=!4m7!3m6!1s0x31da172eaec492dd:0x10c34c15cf8cb265!8m2!3d1.3778722!4d103.8762031!16s%2Fg%2F11t5249gk4!19sChIJ3ZLEri4X2jERZbKMzxVMwxA
+https://www.google.com/maps/place/Idecor+Interior+Studio+Pte+Ltd/data=!4m7!3m6!1s0x31da17c133c2f4e5:0x5bb1e2216f629f64!8m2!3d1.3774325!4d103.865233!16s%2Fg%2F11w_rkxd37!19sChIJ5fTCM8EX2jERZJ9ibyHisVs
