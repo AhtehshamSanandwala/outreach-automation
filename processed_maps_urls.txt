@@ -21587,3 +21587,4 @@ https://www.google.com/maps/place/Amplus+Communication+Pte+Ltd/data=!4m7!3m6!1s0
 https://www.google.com/maps/place/STMicroelectronics+BHQ/data=!4m7!3m6!1s0x31da176769b91bbf:0x2bbd0aaba3842ad0!8m2!3d1.3748063!4d103.8679141!16s%2Fg%2F11p59ftz5p!19sChIJvxu5aWcX2jER0CqEo6sKvSs
 https://www.google.com/maps/place/Bettr+Barista+Pte+Ltd/data=!4m7!3m6!1s0x31da178e01094d15:0xa2bdfc1a281acc97!8m2!3d1.3515499!4d103.8618908!16s%2Fg%2F11b5pkghyp!19sChIJFU0JAY4X2jERl8waKBr8vaI
 https://www.google.com/maps/place/Standard+Engineering+Company/data=!4m7!3m6!1s0x31da16f6faaaaaad:0xb024ee532fb60de3!8m2!3d1.3759727!4d103.8650978!16s%2Fg%2F1tnqdhlf!19sChIJraqq-vYW2jER4w22L1PuJLA
+https://www.google.com/maps/place/3M+Technologies+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1778251230a3:0x6e7119c84a0aa391!8m2!3d1.389378!4d103.849222!16s%2Fg%2F11g0tnhkjw!19sChIJozASJXgX2jERkaMKSsgZcW4
