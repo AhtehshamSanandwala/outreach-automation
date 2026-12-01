@@ -21609,3 +21609,5 @@ https://www.google.com/maps/place/LITE-ON+Singapore+Pte.+Ltd./data=!4m7!3m6!1s0x
 https://www.google.com/maps/place/ESD+Manufacturing+%26+Supply+%28Pte%29+Ltd/data=!4m7!3m6!1s0x31da17c780bd12e1:0x5db758447cee382a!8m2!3d1.3780192!4d103.8686439!16s%2Fg%2F1ptvydvs_!19sChIJ4RK9gMcX2jERKjjufERYt10
 https://www.google.com/maps/place/NEC+Semiconductors/data=!4m7!3m6!1s0x31da16f64fa072c7:0xf0789ca25b27ff1d!8m2!3d1.3691149!4d103.8454342!16s%2Fg%2F1pv2q6l39!19sChIJx3KgT_YW2jERHf8nW6KcePA
 https://www.google.com/maps/place/S9+@+Serangoon+North/data=!4m7!3m6!1s0x31da1701859792db:0xbb9c73858384947f!8m2!3d1.3770239!4d103.874872!16s%2Fg%2F11mpc36ztn!19sChIJ25KXhQEX2jERf5SEg4VznLs
+https://www.google.com/maps/place/Vintat+Box+Manufacturing+Co/data=!4m7!3m6!1s0x31da16f5ffc3d079:0xc194b8e746277a19!8m2!3d1.3780289!4d103.8680954!16s%2Fg%2F1vljcvw4!19sChIJedDD__UW2jERGXonRue4lME
+https://www.google.com/maps/place/NanTong+Longao+Equipment+Company/data=!4m7!3m6!1s0x31da17a75baf81c7:0x5b6f53a2d572ac83!8m2!3d1.3506195!4d103.8685226!16s%2Fg%2F1ptx3w000!19sChIJx4GvW6cX2jERg6xy1aJTb1s
