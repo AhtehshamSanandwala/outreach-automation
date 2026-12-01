@@ -21559,3 +21559,4 @@ https://www.google.com/maps/place/Lin+Builders+Pte+Ltd/data=!4m7!3m6!1s0x31da132
 https://www.google.com/maps/place/Great+Oasis/data=!4m7!3m6!1s0x31da165be96aaadb:0x50bcc6f88c106713!8m2!3d1.3771293!4d103.8749571!16s%2Fg%2F11f4r25lk1!19sChIJ26pq6VsW2jERE2cQjPjGvFA
 https://www.google.com/maps/place/Armachi/data=!4m7!3m6!1s0x31da17a2a4ef588f:0x66a350ff33e80f30!8m2!3d1.3625469!4d103.88809!16s%2Fg%2F11h_4z3j1x!19sChIJj1jvpKIX2jERMA_oM_9Qo2Y
 https://www.google.com/maps/place/J+Y+Huang+Associates/data=!4m7!3m6!1s0x31da197285b2f165:0x4813e3cc72292b9f!8m2!3d1.3532436!4d103.8715401!16s%2Fg%2F1tdh1cy0!19sChIJZfGyhXIZ2jERnyspcszjE0g
+https://www.google.com/maps/place/KLA+Corporation/data=!4m7!3m6!1s0x31da1657fb97e745:0x78b3b89d2d4bbcad!8m2!3d1.3729257!4d103.8691635!16s%2Fg%2F1tddppwq!19sChIJReeX-1cW2jERrbxLLZ24s3g
