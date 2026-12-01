@@ -21804,3 +21804,5 @@ https://www.google.com/maps/place/Decobar+Pte+Ltd/data=!4m7!3m6!1s0x31da17c0c03a
 https://www.google.com/maps/place/Jesigns+Interior+Design+Pte+Ltd/data=!4m7!3m6!1s0x31da1729622f9a59:0xf85504f3ba6e4986!8m2!3d1.3792668!4d103.8878925!16s%2Fg%2F11my6t7p77!19sChIJWZovYikX2jERhkluuvMEVfg
 https://www.google.com/maps/place/Eureka+Design+House/data=!4m7!3m6!1s0x31da172bbc8b0127:0x7dd192d0c06e56a5!8m2!3d1.3705191!4d103.863007!16s%2Fg%2F11j0381bd_!19sChIJJwGLvCsX2jERpVZuwNCS0X0
 https://www.google.com/maps/place/MIDB+PTE+LTD/data=!4m7!3m6!1s0x31da177e51233d8b:0x39393ac6860d75eb!8m2!3d1.3777183!4d103.8674088!16s%2Fg%2F11ydg5q_yz!19sChIJiz0jUX4X2jER63UNhsY6OTk
+https://www.google.com/maps/place/PISTE/data=!4m7!3m6!1s0x31da175652cde447:0xe31d0a2ae551ab73!8m2!3d1.3537512!4d103.8774236!16s%2Fg%2F11vlk0wk6v!19sChIJR-TNUlYX2jERc6tR5SoKHeM
+https://www.google.com/maps/place/Laurus+Design+Pte+Ltd/data=!4m7!3m6!1s0x31da17f3074f2157:0xe4468178dcee8255!8m2!3d1.3781215!4d103.8678052!16s%2Fg%2F11c73pp8lq!19sChIJVyFPB_MX2jERVYLu3HiBRuQ
