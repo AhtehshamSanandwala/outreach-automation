@@ -21585,3 +21585,4 @@ https://www.google.com/maps/place/Dixson+Industrial+%28Singapore%29+Pte+Ltd/data
 https://www.google.com/maps/place/Utac+Singapore+plant/data=!4m7!3m6!1s0x31da16f7e46faab7:0x4de3b1ebc556b819!8m2!3d1.3739621!4d103.8679656!16s%2Fg%2F11b7741386!19sChIJt6pv5PcW2jERGbhWxeux400
 https://www.google.com/maps/place/Amplus+Communication+Pte+Ltd/data=!4m7!3m6!1s0x31da165bbcf0f72d:0x92a0141a53f612b0!8m2!3d1.3765547!4d103.8761603!16s%2Fg%2F1tj82ccp!19sChIJLffwvFsW2jERsBL2UxoUoJI
 https://www.google.com/maps/place/STMicroelectronics+BHQ/data=!4m7!3m6!1s0x31da176769b91bbf:0x2bbd0aaba3842ad0!8m2!3d1.3748063!4d103.8679141!16s%2Fg%2F11p59ftz5p!19sChIJvxu5aWcX2jER0CqEo6sKvSs
+https://www.google.com/maps/place/Bettr+Barista+Pte+Ltd/data=!4m7!3m6!1s0x31da178e01094d15:0xa2bdfc1a281acc97!8m2!3d1.3515499!4d103.8618908!16s%2Fg%2F11b5pkghyp!19sChIJFU0JAY4X2jERl8waKBr8vaI
