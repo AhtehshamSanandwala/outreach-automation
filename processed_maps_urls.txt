@@ -21594,3 +21594,4 @@ https://www.google.com/maps/place/Shallwin+Enterprises+Pte+Ltd/data=!4m7!3m6!1s0
 https://www.google.com/maps/place/6+Serangoon+North+Avenue+5/data=!4m7!3m6!1s0x31da170075b73a9b:0xa68018f5122ddcee!8m2!3d1.3647452!4d103.8721772!16s%2Fg%2F11ypy64pvh!19sChIJmzq3dQAX2jER7twtEvUYgKY
 https://www.google.com/maps/place/Tianluo+Chemicals+Company/data=!4m7!3m6!1s0x31da170f43de6f25:0xfa50e9267c591fe2!8m2!3d1.3537773!4d103.8609701!16s%2Fg%2F1ptzvndxg!19sChIJJW_eQw8X2jER4h9ZfCbpUPo
 https://www.google.com/maps/place/Wooson+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da16f09403fe1b:0x68a24cb21ea19711!8m2!3d1.3739691!4d103.8602051!16s%2Fg%2F1tdqdzyc!19sChIJG_4DlPAW2jEREZehHrJMomg
+https://www.google.com/maps/place/SCHOTT+Singapore+Pte.+Ltd./data=!4m7!3m6!1s0x31da170ee0883d89:0x935b39ac6e9d4389!8m2!3d1.3520311!4d103.8606544!16s%2Fg%2F1tgkds_j!19sChIJiT2I4A4X2jERiUOdbqw5W5M
