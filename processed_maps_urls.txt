@@ -21557,3 +21557,4 @@ https://www.google.com/maps/place/HYID/data=!4m7!3m6!1s0x31da17a86e01f081:0x4295
 https://www.google.com/maps/place/P+%26+A+Link+Pte+Ltd/data=!4m7!3m6!1s0x31da16f0ae475cd1:0x6f2152a35cedb277!8m2!3d1.3743588!4d103.8626315!16s%2Fg%2F1ptyfbv65!19sChIJ0VxHrvAW2jERd7LtXKNSIW8
 https://www.google.com/maps/place/Lin+Builders+Pte+Ltd/data=!4m7!3m6!1s0x31da1324ddb06d61:0x7e85b70643cb3748!8m2!3d1.3769565!4d103.8748026!16s%2Fg%2F11t3gqm3ns!19sChIJYW2w3SQT2jERSDfLQwa3hX4
 https://www.google.com/maps/place/Great+Oasis/data=!4m7!3m6!1s0x31da165be96aaadb:0x50bcc6f88c106713!8m2!3d1.3771293!4d103.8749571!16s%2Fg%2F11f4r25lk1!19sChIJ26pq6VsW2jERE2cQjPjGvFA
+https://www.google.com/maps/place/Armachi/data=!4m7!3m6!1s0x31da17a2a4ef588f:0x66a350ff33e80f30!8m2!3d1.3625469!4d103.88809!16s%2Fg%2F11h_4z3j1x!19sChIJj1jvpKIX2jERMA_oM_9Qo2Y
