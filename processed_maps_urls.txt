@@ -21582,3 +21582,6 @@ https://www.google.com/maps/place/ACM+Advanced+Technologies+Pte.+Ltd./data=!4m7!
 https://www.google.com/maps/place/Golden+Wheel+Industries+Pte+Ltd/data=!4m7!3m6!1s0x31da16f6f0963889:0xe260a04d5132a544!8m2!3d1.3722031!4d103.864109!16s%2Fg%2F1wzs_wz2!19sChIJiTiW8PYW2jERRKUyUU2gYOI
 https://www.google.com/maps/place/BM+SAFETY+SINGAPORE+PTE+LTD/data=!4m7!3m6!1s0x31da17ab8bb74483:0x93adc81c972cca0e!8m2!3d1.3780974!4d103.8689107!16s%2Fg%2F11h09psh2z!19sChIJg0S3i6sX2jERDsoslxzIrZM
 https://www.google.com/maps/place/Dixson+Industrial+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da16f6f0963889:0x38217a65a2248b55!8m2!3d1.3762909!4d103.8646526!16s%2Fg%2F1tfc43mm!19sChIJiTiW8PYW2jERVYskomV6ITg
+https://www.google.com/maps/place/Utac+Singapore+plant/data=!4m7!3m6!1s0x31da16f7e46faab7:0x4de3b1ebc556b819!8m2!3d1.3739621!4d103.8679656!16s%2Fg%2F11b7741386!19sChIJt6pv5PcW2jERGbhWxeux400
+https://www.google.com/maps/place/Amplus+Communication+Pte+Ltd/data=!4m7!3m6!1s0x31da165bbcf0f72d:0x92a0141a53f612b0!8m2!3d1.3765547!4d103.8761603!16s%2Fg%2F1tj82ccp!19sChIJLffwvFsW2jERsBL2UxoUoJI
+https://www.google.com/maps/place/STMicroelectronics+BHQ/data=!4m7!3m6!1s0x31da176769b91bbf:0x2bbd0aaba3842ad0!8m2!3d1.3748063!4d103.8679141!16s%2Fg%2F11p59ftz5p!19sChIJvxu5aWcX2jER0CqEo6sKvSs
