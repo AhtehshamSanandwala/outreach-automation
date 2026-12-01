@@ -21608,3 +21608,4 @@ https://www.google.com/maps/place/Biomark+Scientific+Singapore+Pte+Ltd/data=!4m7
 https://www.google.com/maps/place/LITE-ON+Singapore+Pte.+Ltd./data=!4m7!3m6!1s0x31da136b209a2a59:0xdb3b5cbf0b8bffb1!8m2!3d1.352319!4d103.8603874!16s%2Fg%2F1vn160xg!19sChIJWSqaIGsT2jERsf-LC79cO9s
 https://www.google.com/maps/place/ESD+Manufacturing+%26+Supply+%28Pte%29+Ltd/data=!4m7!3m6!1s0x31da17c780bd12e1:0x5db758447cee382a!8m2!3d1.3780192!4d103.8686439!16s%2Fg%2F1ptvydvs_!19sChIJ4RK9gMcX2jERKjjufERYt10
 https://www.google.com/maps/place/NEC+Semiconductors/data=!4m7!3m6!1s0x31da16f64fa072c7:0xf0789ca25b27ff1d!8m2!3d1.3691149!4d103.8454342!16s%2Fg%2F1pv2q6l39!19sChIJx3KgT_YW2jERHf8nW6KcePA
+https://www.google.com/maps/place/S9+@+Serangoon+North/data=!4m7!3m6!1s0x31da1701859792db:0xbb9c73858384947f!8m2!3d1.3770239!4d103.874872!16s%2Fg%2F11mpc36ztn!19sChIJ25KXhQEX2jERf5SEg4VznLs
