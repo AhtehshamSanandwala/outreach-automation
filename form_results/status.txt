@@ -1,1 +1,1 @@
-[10:29:25 SGT] State: RUNNING | Batches Today: 1/3 | 
+[10:29:31 SGT] State: COOLDOWN | Batches Today: 2/3 | Resting between batches (91m remaining)
