@@ -21561,3 +21561,4 @@ https://www.google.com/maps/place/Armachi/data=!4m7!3m6!1s0x31da17a2a4ef588f:0x6
 https://www.google.com/maps/place/J+Y+Huang+Associates/data=!4m7!3m6!1s0x31da197285b2f165:0x4813e3cc72292b9f!8m2!3d1.3532436!4d103.8715401!16s%2Fg%2F1tdh1cy0!19sChIJZfGyhXIZ2jERnyspcszjE0g
 https://www.google.com/maps/place/KLA+Corporation/data=!4m7!3m6!1s0x31da1657fb97e745:0x78b3b89d2d4bbcad!8m2!3d1.3729257!4d103.8691635!16s%2Fg%2F1tddppwq!19sChIJReeX-1cW2jERrbxLLZ24s3g
 https://www.google.com/maps/place/MARIAN+ASIA+PTE.+LTD./data=!4m7!3m6!1s0x31da17ed7d01459d:0xb9d45b8132ac72d9!8m2!3d1.3765233!4d103.8748077!16s%2Fg%2F1thq7d07!19sChIJnUUBfe0X2jER2XKsMoFb1Lk
+https://www.google.com/maps/place/Gaintech+Industries+Pte+Ltd/data=!4m7!3m6!1s0x31da17ed7d01459d:0xe3448cd521233e75!8m2!3d1.3769379!4d103.8749074!16s%2Fg%2F1t_tgtld!19sChIJnUUBfe0X2jERdT4jIdWMROM
