@@ -21581,3 +21581,4 @@ https://www.google.com/maps/place/Sakura+Tech+%28S%29+Pte+Ltd/data=!4m7!3m6!1s0x
 https://www.google.com/maps/place/ACM+Advanced+Technologies+Pte.+Ltd./data=!4m7!3m6!1s0x31da16f683793bb3:0x5b2a4a18c477e6c!8m2!3d1.3773213!4d103.8652057!16s%2Fg%2F11r2rt52xs!19sChIJszt5g_YW2jERbH5HjKGksgU
 https://www.google.com/maps/place/Golden+Wheel+Industries+Pte+Ltd/data=!4m7!3m6!1s0x31da16f6f0963889:0xe260a04d5132a544!8m2!3d1.3722031!4d103.864109!16s%2Fg%2F1wzs_wz2!19sChIJiTiW8PYW2jERRKUyUU2gYOI
 https://www.google.com/maps/place/BM+SAFETY+SINGAPORE+PTE+LTD/data=!4m7!3m6!1s0x31da17ab8bb74483:0x93adc81c972cca0e!8m2!3d1.3780974!4d103.8689107!16s%2Fg%2F11h09psh2z!19sChIJg0S3i6sX2jERDsoslxzIrZM
+https://www.google.com/maps/place/Dixson+Industrial+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da16f6f0963889:0x38217a65a2248b55!8m2!3d1.3762909!4d103.8646526!16s%2Fg%2F1tfc43mm!19sChIJiTiW8PYW2jERVYskomV6ITg
