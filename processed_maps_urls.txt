@@ -21595,3 +21595,5 @@ https://www.google.com/maps/place/6+Serangoon+North+Avenue+5/data=!4m7!3m6!1s0x3
 https://www.google.com/maps/place/Tianluo+Chemicals+Company/data=!4m7!3m6!1s0x31da170f43de6f25:0xfa50e9267c591fe2!8m2!3d1.3537773!4d103.8609701!16s%2Fg%2F1ptzvndxg!19sChIJJW_eQw8X2jER4h9ZfCbpUPo
 https://www.google.com/maps/place/Wooson+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da16f09403fe1b:0x68a24cb21ea19711!8m2!3d1.3739691!4d103.8602051!16s%2Fg%2F1tdqdzyc!19sChIJG_4DlPAW2jEREZehHrJMomg
 https://www.google.com/maps/place/SCHOTT+Singapore+Pte.+Ltd./data=!4m7!3m6!1s0x31da170ee0883d89:0x935b39ac6e9d4389!8m2!3d1.3520311!4d103.8606544!16s%2Fg%2F1tgkds_j!19sChIJiT2I4A4X2jERiUOdbqw5W5M
+https://www.google.com/maps/place/Mido+Textiles+Pte+Ltd/data=!4m7!3m6!1s0x31da17a80368e1af:0x87a861e90debeeef!8m2!3d1.3549765!4d103.8683014!16s%2Fg%2F11b6d2by0p!19sChIJr-FoA6gX2jER7-7rDelhqIc
+https://www.google.com/maps/place/Lenovo+Corporate+Office/data=!4m7!3m6!1s0x31da170ee0883d89:0x18a60d39c1716bb6!8m2!3d1.3513386!4d103.8616029!16s%2Fg%2F1tg7zztx!19sChIJiT2I4A4X2jERtmtxwTkNphg
