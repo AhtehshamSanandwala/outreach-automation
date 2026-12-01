@@ -21650,3 +21650,5 @@ https://www.google.com/maps/place/Veeco+Asia+Pte+Ltd/data=!4m7!3m6!1s0x31da1a43e
 https://www.google.com/maps/place/Bmm+International+Pte.+Ltd./data=!4m7!3m6!1s0x31da17044dc1e8bf:0x397cfc55ddf8e1f9!8m2!3d1.3570167!4d103.8599569!16s%2Fg%2F1v7thwf4!19sChIJv-jBTQQX2jER-eH43VX8fDk
 https://www.google.com/maps/place/ROTEC+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da15e40eabb869:0xffca30608d0061eb!8m2!3d1.3783035!4d103.8701735!16s%2Fg%2F11fhvff2mq!19sChIJabirDuQV2jER62EAjWAwyv8
 https://www.google.com/maps/place/Sunrise+Aluminium+%26+Glass+Construction+Pte+Ltd/data=!4m7!3m6!1s0x31da17a1cf6a8849:0x6b5b4e30db234319!8m2!3d1.345926!4d103.871549!16s%2Fg%2F1ptyvr96v!19sChIJSYhqz6EX2jERGUMj2zBOW2s
+https://www.google.com/maps/place/Singapore+Engineering+Services+Private+Limited/data=!4m7!3m6!1s0x31da173c28269697:0xe1601547b09b6076!8m2!3d1.3762909!4d103.8646526!16s%2Fg%2F1tdd7c0f!19sChIJl5YmKDwX2jERdmCbsEcVYOE
+https://www.google.com/maps/place/American+International+Industries+Pte+Ltd/data=!4m7!3m6!1s0x31da0569ee710ce9:0xfd25f2538ff8e9ba!8m2!3d1.3537358!4d103.8774297!16s%2Fg%2F1tdkp95n!19sChIJ6Qxx7mkF2jERuun4j1PyJf0
