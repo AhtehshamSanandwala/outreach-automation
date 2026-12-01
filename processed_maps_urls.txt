@@ -21578,3 +21578,4 @@ https://www.google.com/maps/place/Aik+Cheong+Manufacturing+Pte.+Ltd./data=!4m7!3
 https://www.google.com/maps/place/STMicroelectronics+Pte+Ltd/data=!4m7!3m6!1s0x31da16f70636c257:0x5e3f4e23a1141237!8m2!3d1.3753787!4d103.8648273!16s%2Fg%2F1vg6r7ly!19sChIJV8I2BvcW2jERNxIUoSNOP14
 https://www.google.com/maps/place/Hexagon+Manufacturing+Intelligence+division+%7C+Singapore/data=!4m7!3m6!1s0x31da1750494e0c67:0xae94d08f09e719cc!8m2!3d1.3525905!4d103.8601116!16s%2Fg%2F11k4sv0x3q!19sChIJZwxOSVAX2jERzBnnCY_QlK4
 https://www.google.com/maps/place/Sakura+Tech+%28S%29+Pte+Ltd/data=!4m7!3m6!1s0x31da16f68243a17d:0xcfb72d55eff53489!8m2!3d1.3778431!4d103.864747!16s%2Fg%2F1tdfw740!19sChIJfaFDgvYW2jERiTT171Utt88
+https://www.google.com/maps/place/ACM+Advanced+Technologies+Pte.+Ltd./data=!4m7!3m6!1s0x31da16f683793bb3:0x5b2a4a18c477e6c!8m2!3d1.3773213!4d103.8652057!16s%2Fg%2F11r2rt52xs!19sChIJszt5g_YW2jERbH5HjKGksgU
