@@ -1,11 +1,11 @@
 {
   "state": "cooldown",
   "pid": 4570,
-  "singapore_time": "10:02:50 SGT",
+  "singapore_time": "10:03:20 SGT",
   "date": "2026-12-01",
   "today_batches_completed": 1,
   "max_daily_batches": 3,
-  "last_updated": "2026-12-01T02:02:50.963Z",
-  "message": "Resting between batches (6m remaining)",
+  "last_updated": "2026-12-01T02:03:20.974Z",
+  "message": "Resting between batches (5m remaining)",
   "next_wake_sgt": "10:08:15 AM"
 }
