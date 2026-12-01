@@ -1,11 +1,10 @@
 {
   "state": "running",
   "pid": 4570,
-  "singapore_time": "08:00:11 SGT",
+  "singapore_time": "08:27:09 SGT",
   "date": "2026-12-01",
   "today_batches_completed": 0,
   "max_daily_batches": 3,
-  "last_updated": "2026-12-01T00:00:11.073Z",
-  "message": "Batch in progress (Attempt #1)",
-  "inhibiting_shutdown": true
+  "last_updated": "2026-12-01T00:27:09.604Z",
+  "inhibiting_shutdown": false
 }
