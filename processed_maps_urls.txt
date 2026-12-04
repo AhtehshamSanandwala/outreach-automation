@@ -21880,3 +21880,5 @@ https://www.google.com/maps/place/Block+323+HDB+Serangoon/data=!4m7!3m6!1s0x31da
 https://www.google.com/maps/place/Block+237+HDB+Serangoon/data=!4m7!3m6!1s0x31da17a7da3fef1d:0xf3a883a5be17692f!8m2!3d1.3542802!4d103.8702239!16s%2Fg%2F12hvnf5gp!19sChIJHe8_2qcX2jERL2kXvqWDqPM
 https://www.google.com/maps/place/Management+Corpn+Strata+Title+No+1489/data=!4m7!3m6!1s0x31da1707d756bbf3:0x52fd49cfe453fc1f!8m2!3d1.3548553!4d103.8656266!16s%2Fg%2F1tdd7c07!19sChIJ87tW1wcX2jERH_xT5M9J_VI
 https://www.google.com/maps/place/Urban+Property+Management+Pte+Ltd/data=!4m7!3m6!1s0x31da1748ec3407a5:0xb28d69529062b793!8m2!3d1.3769584!4d103.874806!16s%2Fg%2F11m_j89ynv!19sChIJpQc07EgX2jERk7dikFJpjbI
+https://www.google.com/maps/place/Geyi+Precision+Engineering/data=!4m7!3m6!1s0x31da1658ab583559:0x823248680d37f19c!8m2!3d1.3780289!4d103.8680954!16s%2Fg%2F11b5pjbwhl!19sChIJWTVYq1gW2jERnPE3DWhIMoI
+https://www.google.com/maps/place/M+%26+D+Precision+Technology+Pte+Ltd/data=!4m7!3m6!1s0x31da16f67ca4ac95:0x2ce850bc3ccdbb3e!8m2!3d1.3769281!4d103.8644386!16s%2Fg%2F11dyqqh8r4!19sChIJlaykfPYW2jERPrvNPLxQ6Cw
