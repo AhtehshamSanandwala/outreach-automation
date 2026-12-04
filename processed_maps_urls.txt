@@ -21855,3 +21855,4 @@ https://www.google.com/maps/place/Seletar+Park+Residence/data=!4m7!3m6!1s0x31da1
 https://www.google.com/maps/place/Pacific+Property+Management+Pte.+Ltd./data=!4m7!3m6!1s0x31da1810be189439:0xf5eae3b35034bb94!8m2!3d1.3334555!4d103.8943567!16s%2Fg%2F1tgg7gyb!19sChIJOZQYvhAY2jERlLs0ULPj6vU
 https://www.google.com/maps/place/Singapore+city/data=!4m7!3m6!1s0x31da1736e295b88f:0x39f34501ba5cb123!8m2!3d1.3567947!4d103.8669707!16s%2Fg%2F11k415fgct!19sChIJj7iV4jYX2jERI7FcugFF8zk
 https://www.google.com/maps/place/The+Springbloom/data=!4m7!3m6!1s0x31da17096a593cfd:0xd56f81f427e7d7fc!8m2!3d1.3510603!4d103.8635409!16s%2Fg%2F11bx0jw7vc!19sChIJ_TxZagkX2jER_NfnJ_SBb9U
+https://www.google.com/maps/place/256+Serangoon+Central+Drive/data=!4m7!3m6!1s0x31da17a88f58759f:0x8a478b4c855fe1fd!8m2!3d1.3550577!4d103.8713788!16s%2Fg%2F12hkm3p83!19sChIJn3VYj6gX2jER_eFfhUyLR4o
