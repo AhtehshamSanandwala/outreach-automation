@@ -22173,3 +22173,4 @@ https://www.google.com/maps/place/SUPRA+MEDIA+PTE+LTD/data=!4m7!3m6!1s0x31da136a
 https://www.google.com/maps/place/Otaku/data=!4m7!3m6!1s0x31da191257491bbb:0x71091ea8a4732346!8m2!3d1.442306!4d103.8184676!16s%2Fg%2F11c59xr306!19sChIJuxtJVxIZ2jERRiNzpKgeCXE
 https://www.google.com/maps/place/Otaku+Pte.+Ltd./data=!4m7!3m6!1s0x31da19bb496406ed:0x3f26057d46271651!8m2!3d1.442306!4d103.8184676!16s%2Fg%2F1ptxlt6tw!19sChIJ7QZkSbsZ2jERURYnRn0FJj8
 https://www.google.com/maps/place/inPixelHaus/data=!4m7!3m6!1s0x31da3cfed141afe1:0xaa360f6a7a14d888!8m2!3d1.4486613!4d103.827388!16s%2Fg%2F11b6dd7wym!19sChIJ4a9B0f482jERiNgUemoPNqo
+https://www.google.com/maps/place/Clarity+Studio/data=!4m7!3m6!1s0xa22c52d94b152421:0xe19b15f9cb6aeb4e!8m2!3d1.4254493!4d103.85069!16s%2Fg%2F11vs22qcxn!19sChIJISQVS9lSLKIRTutqy_kVm-E
