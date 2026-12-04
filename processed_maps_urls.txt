@@ -21875,3 +21875,5 @@ https://www.google.com/maps/place/Block+216+HDB+Serangoon/data=!4m7!3m6!1s0x31da
 https://www.google.com/maps/place/Block+335+HDB+Serangoon/data=!4m7!3m6!1s0x31da17a0d6048d1b:0xaa25eca60d1c9e87!8m2!3d1.3494902!4d103.8711562!16s%2Fg%2F12hp533xx!19sChIJG40E1qAX2jERh54cDabsJao
 https://www.google.com/maps/place/Management+Corporation+Strata+Title+Plan+No+2303/data=!4m7!3m6!1s0x31da17a0702f6a95:0x1856204adbc46bce!8m2!3d1.3467141!4d103.8686842!16s%2Fg%2F1thfbz56!19sChIJlWovcKAX2jERzmvE20ogVhg
 https://www.google.com/maps/place/Block+418+HDB+Serangoon/data=!4m7!3m6!1s0x31da17a3f525db39:0xd0deadbbcd5acbd8!8m2!3d1.349754!4d103.875395!16s%2Fg%2F12hw6r3dq!19sChIJOdsl9aMX2jER2Mtazbut3tA
+https://www.google.com/maps/place/Barringham+International+Property+Management+Pte.+Ltd./data=!4m7!3m6!1s0x31da103fe1c3c8b9:0xab76adaa6b9aa62a!8m2!3d1.3098598!4d103.9023006!16s%2Fg%2F11cs5p6ykr!19sChIJucjD4T8Q2jERKqaaa6qtdqs
+https://www.google.com/maps/place/Block+323+HDB+Serangoon/data=!4m7!3m6!1s0x31da171fe4314293:0x14f6028e90e6984d!8m2!3d1.3515443!4d103.8691369!16s%2Fg%2F11jyzxvxvb!19sChIJk0Ix5B8X2jERTZjmkI4C9hQ
