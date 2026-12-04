@@ -21844,3 +21844,4 @@ https://www.google.com/maps/place/The+Garden+Residences/data=!4m7!3m6!1s0x31da17
 https://www.google.com/maps/place/Red+Realty+%26+Management/data=!4m7!3m6!1s0x31da17a614d106d5:0x50de9b3546588850!8m2!3d1.3533443!4d103.8725679!16s%2Fg%2F11c1wt4hdp!19sChIJ1QbRFKYX2jERUIhYRjWb3lA
 https://www.google.com/maps/place/Casa+Cambio/data=!4m7!3m6!1s0x31da17a5811e35f5:0x19ea6fcb2e57d6a7!8m2!3d1.3539255!4d103.876323!16s%2Fg%2F1ptymr93r!19sChIJ9TUegaUX2jERp9ZXLstv6hk
 https://www.google.com/maps/place/Space@Kovan/data=!4m7!3m6!1s0x31da17a57fac272b:0x876ff7771bb59f8a!8m2!3d1.3544879!4d103.8770477!16s%2Fg%2F11c3v6zpg0!19sChIJKyesf6UX2jERip-1G3f3b4c
+https://www.google.com/maps/place/Block+212+HDB+Serangoon/data=!4m7!3m6!1s0x31da17a8d86bf90f:0x3fd21f175071d489!8m2!3d1.3567861!4d103.873032!16s%2Fg%2F12hkxg3zd!19sChIJD_lr2KgX2jERidRxUBcf0j8
