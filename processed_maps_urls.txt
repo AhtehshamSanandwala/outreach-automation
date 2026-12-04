@@ -21927,3 +21927,4 @@ https://www.google.com/maps/place/Inter+Tech+Pte+Ltd/data=!4m7!3m6!1s0x31da179be
 https://www.google.com/maps/place/StorHub+-+Serangoon/data=!4m7!3m6!1s0x31da179d6f9fbfa5:0x89bf59a352b32c00!8m2!3d1.3760416!4d103.8696342!16s%2Fg%2F11rr7dm4zn!19sChIJpb-fb50X2jERACyzUqNZv4k
 https://www.google.com/maps/place/Cold+Storage/data=!4m7!3m6!1s0x31da17b3f9b9dfb9:0x35f7ab5a232a12e5!8m2!3d1.3593297!4d103.8850134!16s%2Fg%2F1tt0nn60!19sChIJud-5-bMX2jER5RIqI1qr9zU
 https://www.google.com/maps/place/Helium+Gas+Tank+Balloons+@+Cold+Storage/data=!4m7!3m6!1s0x31da17767c02264f:0x23563bcfed6b9d4e!8m2!3d1.3508194!4d103.872546!16s%2Fg%2F11xmx9nys_!19sChIJTyYCfHYX2jERTp1r7c87ViM
+https://www.google.com/maps/place/CS+Fresh/data=!4m7!3m6!1s0x31da1661f9c8f599:0x47905557d4ffbd8c!8m2!3d1.387715!4d103.8692804!16s%2Fg%2F1tzvt1t4!19sChIJmfXI-WEW2jERjL3_1FdVkEc
