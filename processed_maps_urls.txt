@@ -21909,3 +21909,6 @@ https://www.google.com/maps/place/Tmx+Precision+Tooling+Pte+Ltd/data=!4m7!3m6!1s
 https://www.google.com/maps/place/Song+Tat+Precision+Pte+Ltd/data=!4m7!3m6!1s0x31da170343f00001:0x502b38b4d28bcd0!8m2!3d1.360125!4d103.857253!16s%2Fg%2F11fmvk_2hj!19sChIJAQDwQwMX2jER0LwoTYuzAgU
 https://www.google.com/maps/place/Partnership+Air-Con+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da17b7c222c815:0xb1177279fa38ce6c!8m2!3d1.3761292!4d103.8598102!16s%2Fg%2F11h03dn23b!19sChIJFcgiwrcX2jERbM44-nlyF7E
 https://www.google.com/maps/place/GRAND+TEAM+TECHNOLOGIES+LIMITED/data=!4m7!3m6!1s0x31da17722666987b:0x56fe689285a6d421!8m2!3d1.3772463!4d103.8651259!16s%2Fg%2F1wg5vhy0!19sChIJe5hmJnIX2jERIdSmhZJo_lY
+https://www.google.com/maps/place/Sai+Precision+%28S%29/data=!4m7!3m6!1s0x31da164aa20fffff:0x4aa0689d727ad262!8m2!3d1.3648919!4d103.8907921!16s%2Fg%2F11r2rtcjv4!19sChIJ__8PokoW2jERYtJ6cp1ooEo
+https://www.google.com/maps/place/Eratech+Pte+Ltd/data=!4m7!3m6!1s0x31da16f690e60eb9:0x941f48e308755682!8m2!3d1.3771646!4d103.8642999!16s%2Fg%2F1vfp5qtd!19sChIJuQ7mkPYW2jERglZ1CONIH5Q
+https://www.google.com/maps/place/Silkmac+Precision+Engrg/data=!4m7!3m6!1s0x31da165f54f80891:0xf106e292a7eba4df!8m2!3d1.378029!4d103.8680953!16s%2Fg%2F1tgx43b7!19sChIJkQj4VF8W2jER36Trp5LiBvE
