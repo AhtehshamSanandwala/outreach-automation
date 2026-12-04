@@ -21958,3 +21958,6 @@ https://www.google.com/maps/place/Mindo+Foods+%7C+Plant+Based+%7C+Halal+%7C+Past
 https://www.google.com/maps/place/The+Village+@+301+Serangoon/data=!4m7!3m6!1s0x31da17be8d04519d:0x4c22baea9dd9ad95!8m2!3d1.3532356!4d103.8678688!16s%2Fg%2F11s0x3m9tf!19sChIJnVEEjb4X2jERla3Zneq6Ikw
 https://www.google.com/maps/place/iJooz+-+Pure+Fruit+Juice+On+the+Go/data=!4m7!3m6!1s0x31da1748d5623573:0xb8d69ff7df43ed90!8m2!3d1.3584549!4d103.8711586!16s%2Fg%2F11z46y5gs3!19sChIJczVi1UgX2jERkO1D3_ef1rg
 https://www.google.com/maps/place/iJooz+-+Pure+Fruit+Juice+On+the+Go/data=!4m7!3m6!1s0x31da17ffbd5a1a77:0x635d5ca487e68ee0!8m2!3d1.3665602!4d103.8702594!16s%2Fg%2F11v5x1pn7m!19sChIJdxpavf8X2jER4I7mh6RcXWM
+https://www.google.com/maps/place/Fortune+Supermarket/data=!4m7!3m6!1s0x31da17a74f43ffff:0x797b0bd97a186f8!8m2!3d1.3504392!4d103.8690759!16s%2Fg%2F11f_ltf6jp!19sChIJ__9DT6cX2jER-Iahl72wlwc
+https://www.google.com/maps/place/The+Hungry+Bear/data=!4m7!3m6!1s0x31da1756a7f13f35:0x7f58b1dd521bd91f!8m2!3d1.3531119!4d103.8678682!16s%2Fg%2F11zjzz3rfd!19sChIJNT_xp1YX2jERH9kbUt2xWH8
+https://www.google.com/maps/place/CandyCrunch+Sg/data=!4m7!3m6!1s0x21624dcc3850f541:0xc3ccd1e93293a9c0!8m2!3d1.314!4d103.84425!16s%2Fg%2F11rqg4hzmf!19sChIJQfVQOMxNYiERwKmTMunRzMM
