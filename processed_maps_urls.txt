@@ -21995,3 +21995,5 @@ https://www.google.com/maps/place/Jen+Seng+Medical+Hall/data=!4m7!3m6!1s0x31da17
 https://www.google.com/maps/place/Lilian+Snacks+Pte.+Ltd./data=!4m7!3m6!1s0x31da17a622b0ecc1:0x3ef8a69cf25dc1ad!8m2!3d1.3539372!4d103.872293!16s%2Fg%2F11fslrqs62!19sChIJweywIqYX2jERrcFd8pym-D4
 https://www.google.com/maps/place/Nest+Trend+Pte+Ltd/data=!4m7!3m6!1s0x31da17c975e1119d:0x702b32bd07583d1f!8m2!3d1.3545734!4d103.876991!16s%2Fg%2F11tb38rqsw!19sChIJnRHhdckX2jERHz1YB70yK3A
 https://www.google.com/maps/place/GoClinic+Serangoon/data=!4m7!3m6!1s0x31da179a2cf464b3:0x6782362283ff6a64!8m2!3d1.3532356!4d103.8678688!16s%2Fg%2F11k4t_s4rw!19sChIJs2T0LJoX2jERZGr_gyI2gmc
+https://www.google.com/maps/place/W+P+Sim+Family+Clinic+%26+Surgery/data=!4m7!3m6!1s0x31da1656ea10b1f3:0xa6f29d291451cfa7!8m2!3d1.3699333!4d103.8718387!16s%2Fg%2F1tjhv52k!19sChIJ87EQ6lYW2jERp89RFCmd8qY
+https://www.google.com/maps/place/Tsi+%26+Partners+Family+Clinic/data=!4m7!3m6!1s0x31da1656b254787f:0x29bc8f0b6614b71b!8m2!3d1.3695973!4d103.8742136!16s%2Fg%2F11f3cbyjg8!19sChIJf3hUslYW2jERG7cUZguPvCk
