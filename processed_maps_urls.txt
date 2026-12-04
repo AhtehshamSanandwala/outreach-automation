@@ -21966,3 +21966,5 @@ https://www.google.com/maps/place/Three+Leaves+%28Singapore%29+Trading+Enterpris
 https://www.google.com/maps/place/House+of+Dessert+Pte+Ltd/data=!4m7!3m6!1s0x31da16553c9f70ed:0x9148745068464880!8m2!3d1.364553!4d103.8700954!16s%2Fg%2F1pty6bjf_!19sChIJ7XCfPFUW2jERgEhGaFB0SJE
 https://www.google.com/maps/place/skq.gpt/data=!4m7!3m6!1s0x31da17d64269f105:0x799a79944d5a6413!8m2!3d1.3642461!4d103.8664206!16s%2Fg%2F11vprx6dgs!19sChIJBfFpQtYX2jERE2RaTZR5mnk
 https://www.google.com/maps/place/The+Mommy+Baker/data=!4m7!3m6!1s0x31da17e869fd3e9f:0x520868fc86b17f7d!8m2!3d1.3475139!4d103.8662078!16s%2Fg%2F11y_2lsgz9!19sChIJnz79aegX2jERfX-xhvxoCFI
+https://www.google.com/maps/place/Srisun+Express+Serangoon+Garden/data=!4m7!3m6!1s0x31da16ffcfd8034d:0xc4e5adf953f5980a!8m2!3d1.3644579!4d103.8656597!16s%2Fg%2F11c3_bnt1j!19sChIJTQPYz_8W2jERCpj1U_mt5cQ
+https://www.google.com/maps/place/H+W+Holdings+Pte+Ltd/data=!4m7!3m6!1s0x31da16f9a1e440d7:0xba94716d7450f51e!8m2!3d1.3712!4d103.8637!16s%2Fg%2F1tctj8zn!19sChIJ10DkofkW2jERHvVQdG1xlLo
