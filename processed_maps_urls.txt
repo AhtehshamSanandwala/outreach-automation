@@ -22013,3 +22013,6 @@ https://www.google.com/maps/place/Kensington+Family+Clinic/data=!4m7!3m6!1s0x31d
 https://www.google.com/maps/place/Kings+Medical+Clinic/data=!4m7!3m6!1s0x31da17002fae2575:0x1e04e36dc70bf4cb!8m2!3d1.3633752!4d103.8657442!16s%2Fg%2F1thbt52d!19sChIJdSWuLwAX2jERy_QLx23jBB4
 https://www.google.com/maps/place/International+Medical+Clinic+-+Serangoon+Garden/data=!4m7!3m6!1s0x31da1700625da65d:0x4ead4a003687b308!8m2!3d1.3638511!4d103.8651152!16s%2Fg%2F11w87b3bp0!19sChIJXaZdYgAX2jERCLOHNgBKrU4
 https://www.google.com/maps/place/Pillay+Family+Clinic+%28Serangoon+Gardens%29/data=!4m7!3m6!1s0x31da171d364c303d:0x83c6587cdc912714!8m2!3d1.3653548!4d103.8657624!16s%2Fg%2F11nbj08jd0!19sChIJPTBMNh0X2jERFCeR3HxYxoM
+https://www.google.com/maps/place/Affinity+Medical+Clinic/data=!4m7!3m6!1s0x31da1741c6a3eb4b:0xa4682ff7955cef82!8m2!3d1.3544137!4d103.8706953!16s%2Fg%2F11h79rf07l!19sChIJS-ujxkEX2jERgu9clfcvaKQ
+https://www.google.com/maps/place/TH+Chia+Medical+Practice/data=!4m7!3m6!1s0x31da16514c5d15cd:0x1d217634c38c919d!8m2!3d1.3690474!4d103.8739795!16s%2Fg%2F1wb8r67c!19sChIJzRVdTFEW2jERnZGMwzR2IR0
+https://www.google.com/maps/place/Garden+Clinic/data=!4m7!3m6!1s0x31da17081cbdc1cd:0x330e02f0375ea149!8m2!3d1.3536112!4d103.8677413!16s%2Fg%2F11b5pjdjv8!19sChIJzcG9HAgX2jERSaFeN_ACDjM
