@@ -22283,3 +22283,5 @@ https://www.google.com/maps/place/DV9+International+Pte+Ltd/data=!4m7!3m6!1s0x31
 https://www.google.com/maps/place/Broadcom+Inc./data=!4m7!3m6!1s0x31da148a41ce93b1:0xb071c0265c468700!8m2!3d1.4407432!4d103.8400497!16s%2Fg%2F1tfpm64j!19sChIJsZPOQYoU2jERAIdGXCbAcbA
 https://www.google.com/maps/place/Software+Outsourcing/data=!4m7!3m6!1s0x31da1469945c92d9:0x13a63ec63ece3d40!8m2!3d1.4259964!4d103.8431455!16s%2Fg%2F11hz1820v1!19sChIJ2ZJclGkU2jERQD3OPsY-phM
 https://www.google.com/maps/place/Verity+Pte+Ltd/data=!4m7!3m6!1s0x31da1314becc0a3d:0x9b82c7937a35810a!8m2!3d1.436958!4d103.8421412!16s%2Fg%2F1ptyp9nj0!19sChIJPQrMvhQT2jERCoE1epPHgps
+https://www.google.com/maps/place/Solid+Edge+%7C+3D+CAD+Software+with+Synchronous+%26+Generative+Technology/data=!4m7!3m6!1s0x31da139c05155555:0x23f86e3ee74f7084!8m2!3d1.4351696!4d103.8048721!16s%2Fg%2F11g7_fmnys!19sChIJVVUVBZwT2jERhHBP5z5u-CM
+https://www.google.com/maps/place/Ovaspace/data=!4m7!3m6!1s0x31da130010d92feb:0x3e1a9b2d1529347!8m2!3d1.445122!4d103.8201527!16s%2Fg%2F11p0z5w8jp!19sChIJ6y_ZEAAT2jERR5NS0bKp4QM
