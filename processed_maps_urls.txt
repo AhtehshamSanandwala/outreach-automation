@@ -22325,3 +22325,6 @@ https://www.google.com/maps/place/Ucom+Technologies+Pte+Ltd/data=!4m7!3m6!1s0x31
 https://www.google.com/maps/place/I-Tek+Pte+Ltd/data=!4m7!3m6!1s0x31da152c18fd335b:0x5d1b5ff15377e51b!8m2!3d1.4361283!4d103.8427251!16s%2Fg%2F1tls0bw4!19sChIJWzP9GCwV2jERG-V3U_FfG10
 https://www.google.com/maps/place/Analyst+Computer+Solutions/data=!4m7!3m6!1s0x31da1470492a1aad:0x1a86cfeb57566d19!8m2!3d1.4281463!4d103.8312719!16s%2Fg%2F1vppq0v3!19sChIJrRoqSXAU2jERGW1WV-vPhho
 https://www.google.com/maps/place/Growuild/data=!4m7!3m6!1s0x8431efaede80cb17:0x85cffd2f18509040!8m2!3d1.314!4d103.84425!16s%2Fg%2F11yz_fxtr5!19sChIJF8uA3q7vMYQRQJBQGC_9z4U
+https://www.google.com/maps/place/Riya+Infotech+Solutions/data=!4m7!3m6!1s0x31da115480ab2cb5:0xc69ad1a4768783bf!8m2!3d1.3972702!4d103.8187732!16s%2Fg%2F1tgyz2nx!19sChIJtSyrgFQR2jERv4OHdqTRmsY
+https://www.google.com/maps/place/PinnTech+Pte+Ltd/data=!4m7!3m6!1s0x31da13f3f32fc345:0x23189768a76be56a!8m2!3d1.452961!4d103.8064569!16s%2Fg%2F11r3tzl3p3!19sChIJRcMv8_MT2jERauVrp2iXGCM
+https://www.google.com/maps/place/Sys-Mac+Automation+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da136ec7160fd1:0xa9e7408d657862ce!8m2!3d1.4541359!4d103.8081776!16s%2Fg%2F1tkb_mks!19sChIJ0Q8Wx24T2jERzmJ4ZY1A56k
