@@ -21878,3 +21878,5 @@ https://www.google.com/maps/place/Block+418+HDB+Serangoon/data=!4m7!3m6!1s0x31da
 https://www.google.com/maps/place/Barringham+International+Property+Management+Pte.+Ltd./data=!4m7!3m6!1s0x31da103fe1c3c8b9:0xab76adaa6b9aa62a!8m2!3d1.3098598!4d103.9023006!16s%2Fg%2F11cs5p6ykr!19sChIJucjD4T8Q2jERKqaaa6qtdqs
 https://www.google.com/maps/place/Block+323+HDB+Serangoon/data=!4m7!3m6!1s0x31da171fe4314293:0x14f6028e90e6984d!8m2!3d1.3515443!4d103.8691369!16s%2Fg%2F11jyzxvxvb!19sChIJk0Ix5B8X2jERTZjmkI4C9hQ
 https://www.google.com/maps/place/Block+237+HDB+Serangoon/data=!4m7!3m6!1s0x31da17a7da3fef1d:0xf3a883a5be17692f!8m2!3d1.3542802!4d103.8702239!16s%2Fg%2F12hvnf5gp!19sChIJHe8_2qcX2jERL2kXvqWDqPM
+https://www.google.com/maps/place/Management+Corpn+Strata+Title+No+1489/data=!4m7!3m6!1s0x31da1707d756bbf3:0x52fd49cfe453fc1f!8m2!3d1.3548553!4d103.8656266!16s%2Fg%2F1tdd7c07!19sChIJ87tW1wcX2jERH_xT5M9J_VI
+https://www.google.com/maps/place/Urban+Property+Management+Pte+Ltd/data=!4m7!3m6!1s0x31da1748ec3407a5:0xb28d69529062b793!8m2!3d1.3769584!4d103.874806!16s%2Fg%2F11m_j89ynv!19sChIJpQc07EgX2jERk7dikFJpjbI
