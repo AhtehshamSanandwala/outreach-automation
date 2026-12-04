@@ -21833,3 +21833,4 @@ https://www.google.com/maps/place/NA%2BDA+PTE+LTD/data=!4m7!3m6!1s0x31da199bbcfe
 https://www.google.com/maps/place/Chope+A+Home+%7C+Eliza+Tan+Singapore+Landed+Agent/data=!4m7!3m6!1s0x60fdb4a9defec381:0x820e49e62e73b584!8m2!3d1.3756361!4d103.8762494!16s%2Fg%2F11zf5vv12q!19sChIJgcP-3qm0_WARhLVzLuZJDoI
 https://www.google.com/maps/place/Forest+Woods/data=!4m7!3m6!1s0x31da17a486e81651:0xfcf608d0a7f4f19f!8m2!3d1.3512726!4d103.8764993!16s%2Fg%2F11dfj9wkqj!19sChIJURbohqQX2jERn_H0p9AI9vw
 https://www.google.com/maps/place/Bartley+Residences/data=!4m7!3m6!1s0x31da1797ec1e03cf:0xf2fbdeca203ff683!8m2!3d1.3431916!4d103.8814834!16s%2Fg%2F11bw7b2z40!19sChIJzwMe7JcX2jERg_Y_IMre-_I
+https://www.google.com/maps/place/Jade+Residences/data=!4m7!3m6!1s0x31da170d1d12797d:0x77eaa1cfd9a004cc!8m2!3d1.3493318!4d103.8780069!16s%2Fg%2F11tf603_kx!19sChIJfXkSHQ0X2jERzASg2c-h6nc
