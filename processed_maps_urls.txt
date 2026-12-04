@@ -22309,3 +22309,4 @@ https://www.google.com/maps/place/Metropolitan+Wireless+International/data=!4m7!
 https://www.google.com/maps/place/Alltitude+Advisory/data=!4m7!3m6!1s0x31da1942629fc1a9:0x96d48c383e3bbe41!8m2!3d1.3872639!4d103.8291693!16s%2Fg%2F11ry4f8pv8!19sChIJqcGfYkIZ2jERQb47PjiM1JY
 https://www.google.com/maps/place/VinuDesign/data=!4m7!3m6!1s0x31da147ce61049d3:0x5d8fb351349c33d6!8m2!3d1.4362855!4d103.8315285!16s%2Fg%2F11b6xys4pv!19sChIJ00kQ5nwU2jER1jOcNFGzj10
 https://www.google.com/maps/place/Cerexio+Singapore+%7C+MES+Software+%7C+Predictive+Maintenance+%7C+Analytics+%7C+Industry+4/data=!4m7!3m6!1s0x31da137566f3e585:0x6792693822b237d4!8m2!3d1.4351696!4d103.8048721!16s%2Fg%2F11jhzwys1v!19sChIJheXzZnUT2jER1DeyIjhpkmc
+https://www.google.com/maps/place/ST+Engineering+Robotics+Pte.+Ltd./data=!4m7!3m6!1s0x31da1737743bd735:0xae1a9a439c4271ac!8m2!3d1.390022!4d103.8478027!16s%2Fg%2F11_1tfpl3h!19sChIJNdc7dDcX2jERrHFCnEOaGq4
