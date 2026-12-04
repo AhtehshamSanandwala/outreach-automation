@@ -22030,3 +22030,5 @@ https://www.google.com/maps/place/Raffles+Medical/data=!4m7!3m6!1s0x31da17a6afff
 https://www.google.com/maps/place/Kee+%26+Partners+Family+Clinic/data=!4m7!3m6!1s0x31da16514c5d15cd:0xa305e8b57dd19c30!8m2!3d1.3693318!4d103.8737114!16s%2Fg%2F1tfpg9wr!19sChIJzRVdTFEW2jERMJzRfbXoBaM
 https://www.google.com/maps/place/NHG+Serangoon+Polyclinic/data=!4m7!3m6!1s0x31da17006e4460af:0x2bf6b8f13047bd38!8m2!3d1.3506729!4d103.8739028!16s%2Fg%2F11x5gqf49p!19sChIJr2BEbgAX2jEROL1HMPG49is
 https://www.google.com/maps/place/ToofDoctor+Dental+Surgeons+%28Serangoon%29/data=!4m7!3m6!1s0x31da17a623d9ab19:0x5d65bbc283f17bc1!8m2!3d1.3536061!4d103.8718389!16s%2Fg%2F1tpf4nnz!19sChIJGavZI6YX2jERwXvxg8K7ZV0
+https://www.google.com/maps/place/326+Avenue+3+Clinic/data=!4m7!3m6!1s0x31da17a74f68a867:0x4576379abe7e14c5!8m2!3d1.3504356!4d103.8690276!16s%2Fg%2F1tgjz49v!19sChIJZ6hoT6cX2jERxRR-vpo3dkU
+https://www.google.com/maps/place/CuraMed+Medical+and+Aesthetic+Clinic+-+Serangoon%28NEX%29/data=!4m7!3m6!1s0x31da1636e65631c9:0x214ec883889864ad!8m2!3d1.3506853!4d103.8719911!16s%2Fg%2F11g6myym3v!19sChIJyTFW5jYW2jERrWSYiIPITiE
