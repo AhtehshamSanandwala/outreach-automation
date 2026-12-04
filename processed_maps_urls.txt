@@ -22306,3 +22306,5 @@ https://www.google.com/maps/place/ICPM+SERVICES+PTE+LTD/data=!4m7!3m6!1s0x31da13
 https://www.google.com/maps/place/IT+Works+Interactive+Pte+Ltd/data=!4m7!3m6!1s0x31da146d5393b6eb:0x70d20200d6ca72a8!8m2!3d1.420599!4d103.83364!16s%2Fg%2F11bw2_d1q5!19sChIJ67aTU20U2jERqHLK1gAC0nA
 https://www.google.com/maps/place/ST+Engineering+Training+%26+Simulation+Systems+Pte+Ltd/data=!4m7!3m6!1s0x31da16975d3f3fe9:0x9d875a2257bf5e1e!8m2!3d1.3908935!4d103.8493519!16s%2Fg%2F11j00sjvdy!19sChIJ6T8_XZcW2jERHl6_VyJah50
 https://www.google.com/maps/place/Metropolitan+Wireless+International/data=!4m7!3m6!1s0x31da170670651489:0xe49a711d6b3dd60c!8m2!3d1.3844278!4d103.8271453!16s%2Fg%2F11k02jk7k1!19sChIJiRRlcAYX2jERDNY9ax1xmuQ
+https://www.google.com/maps/place/Alltitude+Advisory/data=!4m7!3m6!1s0x31da1942629fc1a9:0x96d48c383e3bbe41!8m2!3d1.3872639!4d103.8291693!16s%2Fg%2F11ry4f8pv8!19sChIJqcGfYkIZ2jERQb47PjiM1JY
+https://www.google.com/maps/place/VinuDesign/data=!4m7!3m6!1s0x31da147ce61049d3:0x5d8fb351349c33d6!8m2!3d1.4362855!4d103.8315285!16s%2Fg%2F11b6xys4pv!19sChIJ00kQ5nwU2jER1jOcNFGzj10
