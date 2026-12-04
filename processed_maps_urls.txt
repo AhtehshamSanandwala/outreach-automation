@@ -21886,3 +21886,5 @@ https://www.google.com/maps/place/Ding+Feng+Precision+Engineering+Pte+Ltd/data=!
 https://www.google.com/maps/place/Wei+Kiong+Precision+Engineering/data=!4m7!3m6!1s0x31da1658dc234a69:0xd31acb64a6c92765!8m2!3d1.3772074!4d103.8707227!16s%2Fg%2F1tdq3j6d!19sChIJaUoj3FgW2jERZSfJpmTLGtM
 https://www.google.com/maps/place/Aim+Precision+Engineering/data=!4m7!3m6!1s0x31da16f10442fc19:0x242841dafcd40a60!8m2!3d1.3760267!4d103.8597967!16s%2Fg%2F1ptyxmqq9!19sChIJGfxCBPEW2jERYArU_NpBKCQ
 https://www.google.com/maps/place/Ace-Tech+Precision+Engineering/data=!4m7!3m6!1s0x31da1658ac0699c9:0x2ebc9f5fd08db3c4!8m2!3d1.3780743!4d103.868818!16s%2Fg%2F1tdy1_4f!19sChIJyZkGrFgW2jERxLON0F-fvC4
+https://www.google.com/maps/place/Unite+Precision+Engrg+Pte.+Ltd./data=!4m7!3m6!1s0x31da16f5d8f80949:0xc3fc6b676e9ce786!8m2!3d1.3780673!4d103.8660132!16s%2Fg%2F11c1wt13hh!19sChIJSQn42PUW2jERhuecbmdr_MM
+https://www.google.com/maps/place/K+%26+P+Precision+Engineering/data=!4m7!3m6!1s0x31da16f12141a791:0xa0763305dff5a239!8m2!3d1.375823!4d103.8609227!16s%2Fg%2F1tct66zb!19sChIJkadBIfEW2jEROaL13wUzdqA
