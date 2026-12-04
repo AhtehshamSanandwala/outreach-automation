@@ -22108,3 +22108,6 @@ https://www.google.com/maps/place/Smile+Link+Dental+Pte+Ltd/data=!4m7!3m6!1s0x31
 https://www.google.com/maps/place/Nuffield+Dental+Kovan/data=!4m7!3m6!1s0x31da17b37bcb43cb:0xf50377c54f8fbd34!8m2!3d1.36194!4d103.884927!16s%2Fg%2F11b5qt16m5!19sChIJy0PLe7MX2jERNL2PT8V3A_U
 https://www.google.com/maps/place/Crown+Dental+Clinic/data=!4m7!3m6!1s0x31da17b148265629:0xde2d7698d880f34b!8m2!3d1.3581182!4d103.8844493!16s%2Fg%2F1tggl4gp!19sChIJKVYmSLEX2jERS_OA2Jh2Ld4
 https://www.google.com/maps/place/Q+%26+M+Dental+Surgery+%28Kovan%29+Pte+Ltd/data=!4m7!3m6!1s0x31da17a13ed24217:0x7c4ef1b23766879e!8m2!3d1.3585868!4d103.8843112!16s%2Fg%2F11fmy08bh9!19sChIJF0LSPqEX2jERnodmN7LxTnw
+https://www.google.com/maps/place/Noble+Dental+Surgery+@+Ang+Mo+Kio/data=!4m7!3m6!1s0x31da17b54b756a3b:0x23f3cfa6bdc92bcf!8m2!3d1.368902!4d103.85612!16s%2Fg%2F11p6q70mjp!19sChIJO2p1S7UX2jERzyvJvabP8yM
+https://www.google.com/maps/place/Dental+Clinic+-+15+Serangoon+Avenue/data=!4m7!3m6!1s0x31da17a0992815e7:0xfa460583bb40796!8m2!3d1.348506!4d103.868407!16s%2Fg%2F1pv0tp04x!19sChIJ5xUomaAX2jERlge0O1hgpA8
+https://www.google.com/maps/place/Lee+Dental+Surgery/data=!4m7!3m6!1s0x31da164fb9d15c21:0xf151cb2d8351804a!8m2!3d1.3714932!4d103.8812609!16s%2Fg%2F1tfbqd6y!19sChIJIVzRuU8W2jERSoBRgy3LUfE
