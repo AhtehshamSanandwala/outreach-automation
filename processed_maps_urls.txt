@@ -21972,3 +21972,5 @@ https://www.google.com/maps/place/Foodies%27+Clan%C2%AE+@+NTP%2B/data=!4m7!3m6!1
 https://www.google.com/maps/place/iJooz+-+Fresh+Orange+Juice+Vending+Machine/data=!4m7!3m6!1s0x31da1787ec9c6329:0x8c89d6ce8b8c4aa7!8m2!3d1.3539873!4d103.8708133!16s%2Fg%2F11g0ds24bz!19sChIJKWOc7IcX2jERp0qMi87WiYw
 https://www.google.com/maps/place/Picard+Enterprise+Co+Pte+Ltd/data=!4m7!3m6!1s0x31da17b01bf4cf57:0x17bf1dd046b1fe57!8m2!3d1.3552838!4d103.8800147!16s%2Fg%2F1wk49l54!19sChIJV8_0G7AX2jERV_6xRtAdvxc
 https://www.google.com/maps/place/WTF+Vending+Machine+Services+%28Main+Office%29+-+24hr+Drinks+%26+Food/data=!4m7!3m6!1s0x31da17dcaca332d5:0xbfc9eab04613db6c!8m2!3d1.3769565!4d103.8748026!16s%2Fg%2F11j2v4zz0k!19sChIJ1TKjrNwX2jERbNsTRrDqyb8
+https://www.google.com/maps/place/96Super+Grade+Pte+Ltd/data=!4m7!3m6!1s0x31da17a61825d001:0x3a97aa6c371d3a7f!8m2!3d1.3532442!4d103.8721674!16s%2Fg%2F11g72mn87y!19sChIJAdAlGKYX2jERfzodN2yqlzo
+https://www.google.com/maps/place/Sandhon+Trading+Pte+Ltd/data=!4m7!3m6!1s0x31da17a57769c21d:0x209acc36a5f467c3!8m2!3d1.3540439!4d103.8774858!16s%2Fg%2F1pv5_1_3s!19sChIJHcJpd6UX2jERw2f0pTbMmiA
