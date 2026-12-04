@@ -22322,3 +22322,6 @@ https://www.google.com/maps/place/Business+Connectivity+Pte+Ltd/data=!4m7!3m6!1s
 https://www.google.com/maps/place/Pyxis+Singapore/data=!4m7!3m6!1s0x31da151f2b62523b:0x27cbf5bf818ec04e!8m2!3d1.4258672!4d103.8325227!16s%2Fg%2F11j2y0d9fp!19sChIJO1JiKx8V2jERTsCOgb_1yyc
 https://www.google.com/maps/place/Skandage/data=!4m7!3m6!1s0xe12928d506285bd:0x874738c82f3f1baa!8m2!3d1.314!4d103.84425!16s%2Fg%2F11z0zw6g92!19sChIJvYViUI2SEg4Rqhs_L8g4R4c
 https://www.google.com/maps/place/Ucom+Technologies+Pte+Ltd/data=!4m7!3m6!1s0x31da1443b0839283:0x3531f288ddde9a1d!8m2!3d1.4269415!4d103.8484033!16s%2Fg%2F1vyst18b!19sChIJg5KDsEMU2jERHZre3YjyMTU
+https://www.google.com/maps/place/I-Tek+Pte+Ltd/data=!4m7!3m6!1s0x31da152c18fd335b:0x5d1b5ff15377e51b!8m2!3d1.4361283!4d103.8427251!16s%2Fg%2F1tls0bw4!19sChIJWzP9GCwV2jERG-V3U_FfG10
+https://www.google.com/maps/place/Analyst+Computer+Solutions/data=!4m7!3m6!1s0x31da1470492a1aad:0x1a86cfeb57566d19!8m2!3d1.4281463!4d103.8312719!16s%2Fg%2F1vppq0v3!19sChIJrRoqSXAU2jERGW1WV-vPhho
+https://www.google.com/maps/place/Growuild/data=!4m7!3m6!1s0x8431efaede80cb17:0x85cffd2f18509040!8m2!3d1.314!4d103.84425!16s%2Fg%2F11yz_fxtr5!19sChIJF8uA3q7vMYQRQJBQGC_9z4U
