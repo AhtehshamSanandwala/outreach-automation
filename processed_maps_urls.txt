@@ -21846,3 +21846,4 @@ https://www.google.com/maps/place/Casa+Cambio/data=!4m7!3m6!1s0x31da17a5811e35f5
 https://www.google.com/maps/place/Space@Kovan/data=!4m7!3m6!1s0x31da17a57fac272b:0x876ff7771bb59f8a!8m2!3d1.3544879!4d103.8770477!16s%2Fg%2F11c3v6zpg0!19sChIJKyesf6UX2jERip-1G3f3b4c
 https://www.google.com/maps/place/Block+212+HDB+Serangoon/data=!4m7!3m6!1s0x31da17a8d86bf90f:0x3fd21f175071d489!8m2!3d1.3567861!4d103.873032!16s%2Fg%2F12hkxg3zd!19sChIJD_lr2KgX2jERidRxUBcf0j8
 https://www.google.com/maps/place/Block+221+HDB+Serangoon/data=!4m7!3m6!1s0x31da17abd87b0023:0x34a07d30df60f8c9!8m2!3d1.3591392!4d103.8718583!16s%2Fg%2F12hrk326s!19sChIJIwB72KsX2jERyfhg3zB9oDQ
+https://www.google.com/maps/place/Cheng+Xiang+Building+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da17a64f2652a5:0xd4df44cba7e47240!8m2!3d1.3529808!4d103.871461!16s%2Fg%2F1ptybgzsb!19sChIJpVImT6YX2jERQHLkp8tE39Q
