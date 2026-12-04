@@ -22177,3 +22177,5 @@ https://www.google.com/maps/place/Clarity+Studio/data=!4m7!3m6!1s0xa22c52d94b152
 https://www.google.com/maps/place/MindChamps+PreSchool+@+Yishun/data=!4m7!3m6!1s0x31da14608a5cad71:0xcfd22d6bfb3e6382!8m2!3d1.436676!4d103.84359!16s%2Fg%2F11bw46v638!19sChIJca1cimAU2jERgmM--2st0s8
 https://www.google.com/maps/place/Barangbaik/data=!4m7!3m6!1s0x31da167ad8fd521b:0x840e68dd9039d270!8m2!3d1.436958!4d103.8421412!16s%2Fg%2F1pzpkwkcp!19sChIJG1L92HoW2jERcNI5kN1oDoQ
 https://www.google.com/maps/place/Innovative+3000/data=!4m7!3m6!1s0x31da14606fef611d:0xd337ff1c687e4216!8m2!3d1.4377134!4d103.8451422!16s%2Fg%2F11fy05n8y4!19sChIJHWHvb2AU2jERFkJ-aBz_N9M
+https://www.google.com/maps/place/Upsize+Media/data=!4m7!3m6!1s0x31da1702adb17ffd:0xe01b03f34079ca48!8m2!3d1.442306!4d103.8184676!16s%2Fg%2F11vpzcnp96!19sChIJ_X-xrQIX2jERSMp5QPMDG-A
+https://www.google.com/maps/place/Gazelle+Connect/data=!4m7!3m6!1s0x31da1585bb741943:0x1c06516929a89295!8m2!3d1.418423!4d103.842!16s%2Fg%2F11h7v8rsgz!19sChIJQxl0u4UV2jERlZKoKWlRBhw
