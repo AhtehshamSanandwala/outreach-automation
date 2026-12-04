@@ -21895,3 +21895,4 @@ https://www.google.com/maps/place/Emlyn+Precision+Engineering/data=!4m7!3m6!1s0x
 https://www.google.com/maps/place/Hyii+Precision+Engineering/data=!4m7!3m6!1s0x31da1658ab583559:0x24e31ad41b9776c7!8m2!3d1.3780289!4d103.8680954!16s%2Fg%2F11b5pjdf3h!19sChIJWTVYq1gW2jERx3aXG9Qa4yQ
 https://www.google.com/maps/place/Lkp+Precision+Engineering/data=!4m7!3m6!1s0x31da16f6f0bfffff:0xc09e297d67b2aeb6!8m2!3d1.3762909!4d103.8646526!16s%2Fg%2F11mv_4gw72!19sChIJ__-_8PYW2jERtq6yZ30pnsA
 https://www.google.com/maps/place/Prominent+Precision+Engineering/data=!4m7!3m6!1s0x31da16f68243a17d:0xa98b6b70af65735a!8m2!3d1.3777574!4d103.8644714!16s%2Fg%2F1v62f4zv!19sChIJfaFDgvYW2jERWnNlr3Bri6k
+https://www.google.com/maps/place/Jing+Da+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da16f09403fe1b:0x790b1b68b0ed3db3!8m2!3d1.3738999!4d103.8600006!16s%2Fg%2F1td1ghnh!19sChIJG_4DlPAW2jERsz3tsGgbC3k
