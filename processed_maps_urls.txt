@@ -21862,3 +21862,4 @@ https://www.google.com/maps/place/Block+412+HDB+Serangoon/data=!4m7!3m6!1s0x31da
 https://www.google.com/maps/place/Verdana+Villas/data=!4m7!3m6!1s0x31da17a9eff3f98b:0x5c356db81957e66!8m2!3d1.358556!4d103.8687535!16s%2Fg%2F1ptxb4fc9!19sChIJi_nz76kX2jERZn6VgdtWwwU
 https://www.google.com/maps/place/Management+Corpn+Strata+Title+No+1558/data=!4m7!3m6!1s0x31da1798909f438f:0x863ddd32a5520b65!8m2!3d1.3447662!4d103.8751332!16s%2Fg%2F1tfmf9yc!19sChIJj0OfkJgX2jERZQtSpTLdPYY
 https://www.google.com/maps/place/Presto+@+Upper+Serangoon/data=!4m7!3m6!1s0x31da17a1cf0c9481:0x891cc2f40214bc23!8m2!3d1.3456956!4d103.8714509!16s%2Fg%2F1ptxchs0q!19sChIJgZQMz6EX2jERI7wUAvTCHIk
+https://www.google.com/maps/place/Block+211+HDB+Serangoon/data=!4m7!3m6!1s0x31da17a8d0f0773b:0x3797470ef5d42ebb!8m2!3d1.35642!4d103.873213!16s%2Fg%2F12hs83gmk!19sChIJO3fw0KgX2jERuy7U9Q5Hlzc
