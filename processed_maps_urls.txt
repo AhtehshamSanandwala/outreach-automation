@@ -22290,3 +22290,6 @@ https://www.google.com/maps/place/Techonologies+%26+System+Research+Pte+Ltd/data
 https://www.google.com/maps/place/ASMPT+Singapore+Pte.+Ltd./data=!4m7!3m6!1s0x31da148bc4bf2df7:0x4fa514274d051862!8m2!3d1.442271!4d103.8397403!16s%2Fg%2F1ttpddck!19sChIJ9y2_xIsU2jERYhgFTScUpU8
 https://www.google.com/maps/place/Difynet+Technologie+Pte+Ltd/data=!4m7!3m6!1s0x31da14603246fc31:0x8ed94e88afebea8!8m2!3d1.4380003!4d103.8416883!16s%2Fg%2F11hzvb_ljh!19sChIJMfxGMmAU2jERqL7-iuiU7Qg
 https://www.google.com/maps/place/Sysquest+Technology+Pte+Ltd/data=!4m7!3m6!1s0x31da171cb3cec49b:0xcf88cc1ff22620e3!8m2!3d1.436958!4d103.842141!16s%2Fg%2F1tfl756y!19sChIJm8TOsxwX2jER4yAm8h_MiM8
+https://www.google.com/maps/place/Ses+Systems+Pte+Ltd/data=!4m7!3m6!1s0x31da169766086cc5:0x126b7056533b87f0!8m2!3d1.3915616!4d103.8489664!16s%2Fg%2F1tfb422d!19sChIJxWwIZpcW2jER8Ic7U1ZwaxI
+https://www.google.com/maps/place/AE+Computer+Systems+Pte+Ltd/data=!4m7!3m6!1s0x31da14605351fdc5:0x1463f16be569e8b1!8m2!3d1.4370986!4d103.8419452!16s%2Fg%2F1pw3ycytn!19sChIJxf1RU2AU2jERsehp5WvxYxQ
+https://www.google.com/maps/place/Comtrol+Solutions+%28S%29+Pte+Ltd/data=!4m7!3m6!1s0x31da16958baaaaab:0x8d3ee9fcb4dd3a64!8m2!3d1.4349781!4d103.8046845!16s%2Fg%2F11lgy3bnxq!19sChIJq6qqi5UW2jERZDrdtPzpPo0
