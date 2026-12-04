@@ -21896,3 +21896,5 @@ https://www.google.com/maps/place/Hyii+Precision+Engineering/data=!4m7!3m6!1s0x3
 https://www.google.com/maps/place/Lkp+Precision+Engineering/data=!4m7!3m6!1s0x31da16f6f0bfffff:0xc09e297d67b2aeb6!8m2!3d1.3762909!4d103.8646526!16s%2Fg%2F11mv_4gw72!19sChIJ__-_8PYW2jERtq6yZ30pnsA
 https://www.google.com/maps/place/Prominent+Precision+Engineering/data=!4m7!3m6!1s0x31da16f68243a17d:0xa98b6b70af65735a!8m2!3d1.3777574!4d103.8644714!16s%2Fg%2F1v62f4zv!19sChIJfaFDgvYW2jERWnNlr3Bri6k
 https://www.google.com/maps/place/Jing+Da+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da16f09403fe1b:0x790b1b68b0ed3db3!8m2!3d1.3738999!4d103.8600006!16s%2Fg%2F1td1ghnh!19sChIJG_4DlPAW2jERsz3tsGgbC3k
+https://www.google.com/maps/place/Illuminate+Precision+Engrg+Pte+Ltd/data=!4m7!3m6!1s0x31da165f2d423393:0x6952670ced9b4da6!8m2!3d1.3780079!4d103.870243!16s%2Fg%2F1ptwxcrqf!19sChIJkzNCLV8W2jERpk2b7QxnUmk
+https://www.google.com/maps/place/Pointech+Precision+Engineering/data=!4m7!3m6!1s0x31da16f6f0a4f31b:0xe7c98e6afc239c7c!8m2!3d1.3762909!4d103.8646526!16s%2Fg%2F1ths6w32!19sChIJG_Ok8PYW2jERfJwj_GqOyec
