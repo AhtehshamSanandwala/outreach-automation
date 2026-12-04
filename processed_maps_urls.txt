@@ -22008,3 +22008,6 @@ https://www.google.com/maps/place/S+G+Clinic+Family+Practice/data=!4m7!3m6!1s0x3
 https://www.google.com/maps/place/Sterling+Clinic+%26+Surgery/data=!4m7!3m6!1s0x31da17a464712cc3:0x463d7fb22beff4de!8m2!3d1.3504553!4d103.8761236!16s%2Fg%2F1tk6mvk0!19sChIJwyxxZKQX2jER3vTvK7J_PUY
 https://www.google.com/maps/place/I-Health+Medical+Clinic+%28Serangoon+North%29+-+child+friendly,+open+everyday+last+reg+930pm/data=!4m7!3m6!1s0x31da172b2bfceb19:0x3f8ef2a57fc1258a!8m2!3d1.3693318!4d103.8726854!16s%2Fg%2F11sjcghb0t!19sChIJGev8KysX2jERiiXBf6Xyjj8
 https://www.google.com/maps/place/Parkway+Shenton+Medical+Clinic,+Serangoon+Central/data=!4m7!3m6!1s0x31da17081cbdc1cd:0xdd65967934c122f6!8m2!3d1.3539899!4d103.8719599!16s%2Fg%2F1tf6zg5z!19sChIJzcG9HAgX2jER9iLBNHmWZd0
+https://www.google.com/maps/place/Tay+Family+Clinic/data=!4m7!3m6!1s0x31da17a74f68a867:0xbf4d859114c653e5!8m2!3d1.3501995!4d103.868916!16s%2Fg%2F1tw1bbn3!19sChIJZ6hoT6cX2jER5VPGFJGFTb8
+https://www.google.com/maps/place/Kensington+Family+Clinic/data=!4m7!3m6!1s0x31da16ffbbe46b4b:0x9fcc4164cd46c27e!8m2!3d1.365357!4d103.8660883!16s%2Fg%2F1vtzdr4f!19sChIJS2vku_8W2jERfsJGzWRBzJ8
+https://www.google.com/maps/place/Kings+Medical+Clinic/data=!4m7!3m6!1s0x31da17002fae2575:0x1e04e36dc70bf4cb!8m2!3d1.3633752!4d103.8657442!16s%2Fg%2F1thbt52d!19sChIJdSWuLwAX2jERy_QLx23jBB4
