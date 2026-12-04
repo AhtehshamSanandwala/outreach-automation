@@ -22321,3 +22321,4 @@ https://www.google.com/maps/place/Grove+Spring+@+Yishun/data=!4m7!3m6!1s0x31da15
 https://www.google.com/maps/place/Business+Connectivity+Pte+Ltd/data=!4m7!3m6!1s0x31da178692aaaaab:0xd724d9e5214099d8!8m2!3d1.4351696!4d103.8048721!16s%2Fg%2F12hkn5k54!19sChIJq6qqkoYX2jER2JlAIeXZJNc
 https://www.google.com/maps/place/Pyxis+Singapore/data=!4m7!3m6!1s0x31da151f2b62523b:0x27cbf5bf818ec04e!8m2!3d1.4258672!4d103.8325227!16s%2Fg%2F11j2y0d9fp!19sChIJO1JiKx8V2jERTsCOgb_1yyc
 https://www.google.com/maps/place/Skandage/data=!4m7!3m6!1s0xe12928d506285bd:0x874738c82f3f1baa!8m2!3d1.314!4d103.84425!16s%2Fg%2F11z0zw6g92!19sChIJvYViUI2SEg4Rqhs_L8g4R4c
+https://www.google.com/maps/place/Ucom+Technologies+Pte+Ltd/data=!4m7!3m6!1s0x31da1443b0839283:0x3531f288ddde9a1d!8m2!3d1.4269415!4d103.8484033!16s%2Fg%2F1vyst18b!19sChIJg5KDsEMU2jERHZre3YjyMTU
