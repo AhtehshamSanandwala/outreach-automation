@@ -22011,3 +22011,5 @@ https://www.google.com/maps/place/Parkway+Shenton+Medical+Clinic,+Serangoon+Cent
 https://www.google.com/maps/place/Tay+Family+Clinic/data=!4m7!3m6!1s0x31da17a74f68a867:0xbf4d859114c653e5!8m2!3d1.3501995!4d103.868916!16s%2Fg%2F1tw1bbn3!19sChIJZ6hoT6cX2jER5VPGFJGFTb8
 https://www.google.com/maps/place/Kensington+Family+Clinic/data=!4m7!3m6!1s0x31da16ffbbe46b4b:0x9fcc4164cd46c27e!8m2!3d1.365357!4d103.8660883!16s%2Fg%2F1vtzdr4f!19sChIJS2vku_8W2jERfsJGzWRBzJ8
 https://www.google.com/maps/place/Kings+Medical+Clinic/data=!4m7!3m6!1s0x31da17002fae2575:0x1e04e36dc70bf4cb!8m2!3d1.3633752!4d103.8657442!16s%2Fg%2F1thbt52d!19sChIJdSWuLwAX2jERy_QLx23jBB4
+https://www.google.com/maps/place/International+Medical+Clinic+-+Serangoon+Garden/data=!4m7!3m6!1s0x31da1700625da65d:0x4ead4a003687b308!8m2!3d1.3638511!4d103.8651152!16s%2Fg%2F11w87b3bp0!19sChIJXaZdYgAX2jERCLOHNgBKrU4
+https://www.google.com/maps/place/Pillay+Family+Clinic+%28Serangoon+Gardens%29/data=!4m7!3m6!1s0x31da171d364c303d:0x83c6587cdc912714!8m2!3d1.3653548!4d103.8657624!16s%2Fg%2F11nbj08jd0!19sChIJPTBMNh0X2jERFCeR3HxYxoM
