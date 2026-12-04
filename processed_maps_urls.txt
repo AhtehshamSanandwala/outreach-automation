@@ -22049,3 +22049,5 @@ https://www.google.com/maps/place/CSK+Laser+Aesthetic+Clinic+%28Kovan%29/data=!4
 https://www.google.com/maps/place/Shang+Dental/data=!4m7!3m6!1s0x31da1656cf8852b1:0x3423131038087874!8m2!3d1.3706834!4d103.8724844!16s%2Fg%2F11c1q4g67y!19sChIJsVKIz1YW2jERdHgIOBATIzQ
 https://www.google.com/maps/place/DoctorXiao.com+%28TCM+Ophthalmology+Clinic%EF%BC%89/data=!4m7!3m6!1s0x31da170058b9ca39:0x9afb1159905552cc!8m2!3d1.349583!4d103.8710966!16s%2Fg%2F11x2vl_v5p!19sChIJOcq5WAAX2jERzFJVkFkR-5o
 https://www.google.com/maps/place/The+Physio+Circle+@+Serangoon/data=!4m7!3m6!1s0x31da173740748beb:0x11e9fbfa18a84b4b!8m2!3d1.3445637!4d103.8711246!16s%2Fg%2F11lgl_8wk9!19sChIJ64t0QDcX2jERS0uoGPr76RE
+https://www.google.com/maps/place/DTAP+Clinic+@+Kovan/data=!4m7!3m6!1s0x31da1760e75d74fb:0x713c615240b45136!8m2!3d1.361031!4d103.8875167!16s%2Fg%2F11jcgn89x1!19sChIJ-3Rd52AX2jERNlG0QFJhPHE
+https://www.google.com/maps/place/PKWY+Dental+Specialists+@+Kovan/data=!4m7!3m6!1s0x31da1785a28fdce9:0xadc5dcbdd82d9856!8m2!3d1.3617063!4d103.8873118!16s%2Fg%2F11rd42f92q!19sChIJ6dyPooUX2jERVpgt2L3cxa0
