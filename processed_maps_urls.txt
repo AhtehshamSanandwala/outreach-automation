@@ -22204,3 +22204,6 @@ https://www.google.com/maps/place/Milan+Design/data=!4m7!3m6!1s0x31da1470a100503
 https://www.google.com/maps/place/The+Caterpillar+Clubhouse/data=!4m7!3m6!1s0x31da151d8b04ee9b:0x6969bcc68c7cb8d4!8m2!3d1.4384261!4d103.8308777!16s%2Fg%2F11jrh48k5w!19sChIJm-4Eix0V2jER1Lh8jMa8aWk
 https://www.google.com/maps/place/Memory+Lane/data=!4m7!3m6!1s0x31da1b5da2586035:0x287f278b56e1e318!8m2!3d1.442205!4d103.835093!16s%2Fg%2F11w1zg38lz!19sChIJNWBYol0b2jERGOPhVosnfyg
 https://www.google.com/maps/place/IFastConnect/data=!4m7!3m6!1s0x31da14618e81374f:0x845715d452fd4fc6!8m2!3d1.4376674!4d103.8396264!16s%2Fg%2F1ptwpp6jw!19sChIJTzeBjmEU2jERxk_9UtQVV4Q
+https://www.google.com/maps/place/Runningkids+Yishun+Student+Care+%26+Learning+Hub/data=!4m7!3m6!1s0x31da1591587aab81:0x9b7f0f9609585236!8m2!3d1.4357788!4d103.8367835!16s%2Fg%2F11j5knwvkz!19sChIJgat6WJEV2jERNlJYCZYPf5s
+https://www.google.com/maps/place/Small+Wonder+Preschool+Chong+Pang/data=!4m7!3m6!1s0x31da1500322c44c7:0x41c05a489f91b18d!8m2!3d1.4299906!4d103.8279153!16s%2Fg%2F11vz3q17d9!19sChIJx0QsMgAV2jERjbGRn0hawEE
+https://www.google.com/maps/place/Lumiere+Photography+Pte.+Ltd./data=!4m7!3m6!1s0x31da1460534e0227:0x6f5ed3e9a94b051e!8m2!3d1.436958!4d103.8421412!16s%2Fg%2F1ptz3r_g5!19sChIJJwJOU2AU2jERHgVLqenTXm8
