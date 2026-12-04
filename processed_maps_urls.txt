@@ -21859,3 +21859,6 @@ https://www.google.com/maps/place/256+Serangoon+Central+Drive/data=!4m7!3m6!1s0x
 https://www.google.com/maps/place/Management+Corpn+Strata+Title+No+1988/data=!4m7!3m6!1s0x31da17a3515829a5:0x523d09195b17f1b3!8m2!3d1.349385!4d103.8792!16s%2Fg%2F1tjclzth!19sChIJpSlYUaMX2jERs_EXWxkJPVI
 https://www.google.com/maps/place/Botanique+at+Bartley/data=!4m7!3m6!1s0x31da178f006b67d7:0xcc2dc0f47a877cf2!8m2!3d1.3428674!4d103.8825552!16s%2Fg%2F11h6sf4j3g!19sChIJ12drAI8X2jER8nyHevTALcw
 https://www.google.com/maps/place/Block+412+HDB+Serangoon/data=!4m7!3m6!1s0x31da17a16643fe6f:0xb3f803467f52013d!8m2!3d1.3483511!4d103.8731864!16s%2Fg%2F12hm0ryr5!19sChIJb_5DZqEX2jERPQFSf0YD-LM
+https://www.google.com/maps/place/Verdana+Villas/data=!4m7!3m6!1s0x31da17a9eff3f98b:0x5c356db81957e66!8m2!3d1.358556!4d103.8687535!16s%2Fg%2F1ptxb4fc9!19sChIJi_nz76kX2jERZn6VgdtWwwU
+https://www.google.com/maps/place/Management+Corpn+Strata+Title+No+1558/data=!4m7!3m6!1s0x31da1798909f438f:0x863ddd32a5520b65!8m2!3d1.3447662!4d103.8751332!16s%2Fg%2F1tfmf9yc!19sChIJj0OfkJgX2jERZQtSpTLdPYY
+https://www.google.com/maps/place/Presto+@+Upper+Serangoon/data=!4m7!3m6!1s0x31da17a1cf0c9481:0x891cc2f40214bc23!8m2!3d1.3456956!4d103.8714509!16s%2Fg%2F1ptxchs0q!19sChIJgZQMz6EX2jERI7wUAvTCHIk
