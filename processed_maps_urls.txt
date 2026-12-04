@@ -21882,3 +21882,7 @@ https://www.google.com/maps/place/Management+Corpn+Strata+Title+No+1489/data=!4m
 https://www.google.com/maps/place/Urban+Property+Management+Pte+Ltd/data=!4m7!3m6!1s0x31da1748ec3407a5:0xb28d69529062b793!8m2!3d1.3769584!4d103.874806!16s%2Fg%2F11m_j89ynv!19sChIJpQc07EgX2jERk7dikFJpjbI
 https://www.google.com/maps/place/Geyi+Precision+Engineering/data=!4m7!3m6!1s0x31da1658ab583559:0x823248680d37f19c!8m2!3d1.3780289!4d103.8680954!16s%2Fg%2F11b5pjbwhl!19sChIJWTVYq1gW2jERnPE3DWhIMoI
 https://www.google.com/maps/place/M+%26+D+Precision+Technology+Pte+Ltd/data=!4m7!3m6!1s0x31da16f67ca4ac95:0x2ce850bc3ccdbb3e!8m2!3d1.3769281!4d103.8644386!16s%2Fg%2F11dyqqh8r4!19sChIJlaykfPYW2jERPrvNPLxQ6Cw
+https://www.google.com/maps/place/Ding+Feng+Precision+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da16f6970d89bd:0xbbd444298feb3064!8m2!3d1.3773557!4d103.8639745!16s%2Fg%2F11ggw76lx6!19sChIJvYkNl_YW2jERZDDrjylE1Ls
+https://www.google.com/maps/place/Wei+Kiong+Precision+Engineering/data=!4m7!3m6!1s0x31da1658dc234a69:0xd31acb64a6c92765!8m2!3d1.3772074!4d103.8707227!16s%2Fg%2F1tdq3j6d!19sChIJaUoj3FgW2jERZSfJpmTLGtM
+https://www.google.com/maps/place/Aim+Precision+Engineering/data=!4m7!3m6!1s0x31da16f10442fc19:0x242841dafcd40a60!8m2!3d1.3760267!4d103.8597967!16s%2Fg%2F1ptyxmqq9!19sChIJGfxCBPEW2jERYArU_NpBKCQ
+https://www.google.com/maps/place/Ace-Tech+Precision+Engineering/data=!4m7!3m6!1s0x31da1658ac0699c9:0x2ebc9f5fd08db3c4!8m2!3d1.3780743!4d103.868818!16s%2Fg%2F1tdy1_4f!19sChIJyZkGrFgW2jERxLON0F-fvC4
