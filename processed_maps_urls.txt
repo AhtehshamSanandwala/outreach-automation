@@ -21936,3 +21936,5 @@ https://www.google.com/maps/place/Der+Beginn+Seafood/data=!4m7!3m6!1s0x31da17f50
 https://www.google.com/maps/place/Ig%E2%80%99s+Heaven/data=!4m7!3m6!1s0x31da17ce0fa54e4d:0xa3e43c885fc7e2bb!8m2!3d1.347412!4d103.880132!16s%2Fg%2F11w7x29wn1!19sChIJTU6lD84X2jERu-LHX4g85KM
 https://www.google.com/maps/place/Serangoon+Garden+Market/data=!4m7!3m6!1s0x31da170019b99c7b:0x7e6bf3da09c557a3!8m2!3d1.363257!4d103.8665724!16s%2Fg%2F11bvcvvlwj!19sChIJe5y5GQAX2jERo1fFCdrza34
 https://www.google.com/maps/place/Peter+Seafood+Supplier/data=!4m7!3m6!1s0x31da191343eb5b27:0x59f3ffb573cdbd6c!8m2!3d1.3647291!4d103.8701165!16s%2Fg%2F1td3j3dv!19sChIJJ1vrQxMZ2jERbL3Nc7X_81k
+https://www.google.com/maps/place/Shifa+Vegetables+and+fruits+Supplier%E5%AF%A6%E7%99%BC%E8%94%AC%E8%8F%9C%E6%B0%B4%E6%9E%9C%E4%BE%9B%E5%BA%94%E5%95%86/data=!4m7!3m6!1s0x31da17bdcab226a1:0x828fb87e2f6915c2!8m2!3d1.3532442!4d103.8721674!16s%2Fg%2F11ry8xmb_s!19sChIJoSayyr0X2jERwhVpL364j4I
+https://www.google.com/maps/place/Hock+Chuan+Hiang+Nam+Kee/data=!4m7!3m6!1s0x31da1787523fed65:0x3eeeae6b74ee6f11!8m2!3d1.3587937!4d103.856635!16s%2Fg%2F11llk1c6r3!19sChIJZe0_UocX2jEREW_udGuu7j4
