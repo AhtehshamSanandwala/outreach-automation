@@ -22176,3 +22176,4 @@ https://www.google.com/maps/place/inPixelHaus/data=!4m7!3m6!1s0x31da3cfed141afe1
 https://www.google.com/maps/place/Clarity+Studio/data=!4m7!3m6!1s0xa22c52d94b152421:0xe19b15f9cb6aeb4e!8m2!3d1.4254493!4d103.85069!16s%2Fg%2F11vs22qcxn!19sChIJISQVS9lSLKIRTutqy_kVm-E
 https://www.google.com/maps/place/MindChamps+PreSchool+@+Yishun/data=!4m7!3m6!1s0x31da14608a5cad71:0xcfd22d6bfb3e6382!8m2!3d1.436676!4d103.84359!16s%2Fg%2F11bw46v638!19sChIJca1cimAU2jERgmM--2st0s8
 https://www.google.com/maps/place/Barangbaik/data=!4m7!3m6!1s0x31da167ad8fd521b:0x840e68dd9039d270!8m2!3d1.436958!4d103.8421412!16s%2Fg%2F1pzpkwkcp!19sChIJG1L92HoW2jERcNI5kN1oDoQ
+https://www.google.com/maps/place/Innovative+3000/data=!4m7!3m6!1s0x31da14606fef611d:0xd337ff1c687e4216!8m2!3d1.4377134!4d103.8451422!16s%2Fg%2F11fy05n8y4!19sChIJHWHvb2AU2jERFkJ-aBz_N9M
