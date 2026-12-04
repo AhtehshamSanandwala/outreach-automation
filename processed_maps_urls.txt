@@ -22281,3 +22281,5 @@ https://www.google.com/maps/place/dtest1/data=!4m7!3m6!1s0x31da15aed213f265:0xae
 https://www.google.com/maps/place/Solution+Technology+Enterprise+Pte.+Ltd./data=!4m7!3m6!1s0x31da146042424735:0xf5083dda423d5fed!8m2!3d1.4361844!4d103.8430282!16s%2Fg%2F11j00s39sl!19sChIJNUdCQmAU2jER7V89Qto9CPU
 https://www.google.com/maps/place/DV9+International+Pte+Ltd/data=!4m7!3m6!1s0x31da13fe38d0bbf3:0x48425377c5d2b154!8m2!3d1.4028451!4d103.8175999!16s%2Fg%2F1ptvt2lzv!19sChIJ87vQOP4T2jERVLHSxXdTQkg
 https://www.google.com/maps/place/Broadcom+Inc./data=!4m7!3m6!1s0x31da148a41ce93b1:0xb071c0265c468700!8m2!3d1.4407432!4d103.8400497!16s%2Fg%2F1tfpm64j!19sChIJsZPOQYoU2jERAIdGXCbAcbA
+https://www.google.com/maps/place/Software+Outsourcing/data=!4m7!3m6!1s0x31da1469945c92d9:0x13a63ec63ece3d40!8m2!3d1.4259964!4d103.8431455!16s%2Fg%2F11hz1820v1!19sChIJ2ZJclGkU2jERQD3OPsY-phM
+https://www.google.com/maps/place/Verity+Pte+Ltd/data=!4m7!3m6!1s0x31da1314becc0a3d:0x9b82c7937a35810a!8m2!3d1.436958!4d103.8421412!16s%2Fg%2F1ptyp9nj0!19sChIJPQrMvhQT2jERCoE1epPHgps
