@@ -21835,3 +21835,6 @@ https://www.google.com/maps/place/Forest+Woods/data=!4m7!3m6!1s0x31da17a486e8165
 https://www.google.com/maps/place/Bartley+Residences/data=!4m7!3m6!1s0x31da1797ec1e03cf:0xf2fbdeca203ff683!8m2!3d1.3431916!4d103.8814834!16s%2Fg%2F11bw7b2z40!19sChIJzwMe7JcX2jERg_Y_IMre-_I
 https://www.google.com/maps/place/Jade+Residences/data=!4m7!3m6!1s0x31da170d1d12797d:0x77eaa1cfd9a004cc!8m2!3d1.3493318!4d103.8780069!16s%2Fg%2F11tf603_kx!19sChIJfXkSHQ0X2jERzASg2c-h6nc
 https://www.google.com/maps/place/Goldenhill+Park+Condominium/data=!4m7!3m6!1s0x31da1708cd14edf5:0x14497af3b84c0ee7!8m2!3d1.3531537!4d103.8627132!16s%2Fg%2F1pv5_zp3n!19sChIJ9e0UzQgX2jER5w5MuPN6SRQ
+https://www.google.com/maps/place/JJH+Serviced+Apartments/data=!4m7!3m6!1s0x31da17a1b66207ad:0x96db663d7edaa60f!8m2!3d1.3464417!4d103.8713384!16s%2Fg%2F11c1xfs0t_!19sChIJrQditqEX2jERD6bafj1m25Y
+https://www.google.com/maps/place/Amaranda+Gardens/data=!4m7!3m6!1s0x31da170a1bb628ef:0x36415ae44e3e0ef0!8m2!3d1.3496051!4d103.8665382!16s%2Fg%2F1pv2l7mmt!19sChIJ7yi2GwoX2jER8A4-TuRaQTY
+https://www.google.com/maps/place/Meiban+Investment+Pte+Ltd/data=!4m7!3m6!1s0x31da16f63a3de7fd:0x6968b06ad80c6273!8m2!3d1.3762057!4d103.8670149!16s%2Fg%2F11c5gbw2x9!19sChIJ_ec9OvYW2jERc2IM2GqwaGk
