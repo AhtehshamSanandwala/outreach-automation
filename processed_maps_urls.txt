@@ -21962,3 +21962,6 @@ https://www.google.com/maps/place/Fortune+Supermarket/data=!4m7!3m6!1s0x31da17a7
 https://www.google.com/maps/place/The+Hungry+Bear/data=!4m7!3m6!1s0x31da1756a7f13f35:0x7f58b1dd521bd91f!8m2!3d1.3531119!4d103.8678682!16s%2Fg%2F11zjzz3rfd!19sChIJNT_xp1YX2jERH9kbUt2xWH8
 https://www.google.com/maps/place/CandyCrunch+Sg/data=!4m7!3m6!1s0x21624dcc3850f541:0xc3ccd1e93293a9c0!8m2!3d1.314!4d103.84425!16s%2Fg%2F11rqg4hzmf!19sChIJQfVQOMxNYiERwKmTMunRzMM
 https://www.google.com/maps/place/iJooz+-+Pure+Fruit+Juice+On+the+Go/data=!4m7!3m6!1s0x31da17d68d94ebd9:0x6ab06af872e9128!8m2!3d1.3512868!4d103.8688506!16s%2Fg%2F11z46yb6w9!19sChIJ2euUjdYX2jERKJEuh68GqwY
+https://www.google.com/maps/place/Three+Leaves+%28Singapore%29+Trading+Enterprise/data=!4m7!3m6!1s0x31da165c757e7203:0xbebd8917df129cf8!8m2!3d1.3779842!4d103.8753721!16s%2Fg%2F1ptwmqz9c!19sChIJA3J-dVwW2jER-JwS3xeJvb4
+https://www.google.com/maps/place/House+of+Dessert+Pte+Ltd/data=!4m7!3m6!1s0x31da16553c9f70ed:0x9148745068464880!8m2!3d1.364553!4d103.8700954!16s%2Fg%2F1pty6bjf_!19sChIJ7XCfPFUW2jERgEhGaFB0SJE
+https://www.google.com/maps/place/skq.gpt/data=!4m7!3m6!1s0x31da17d64269f105:0x799a79944d5a6413!8m2!3d1.3642461!4d103.8664206!16s%2Fg%2F11vprx6dgs!19sChIJBfFpQtYX2jERE2RaTZR5mnk
