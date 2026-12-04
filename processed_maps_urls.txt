@@ -22232,3 +22232,4 @@ https://www.google.com/maps/place/RecognizeStart/data=!4m7!3m6!1s0x31da1583cad56
 https://www.google.com/maps/place/Dokj.a+Studio/data=!4m7!3m6!1s0x31da159e1cd23bbb:0xdb8d66ef510869e9!8m2!3d1.413655!4d103.836814!16s%2Fg%2F11yjkkz1br!19sChIJuzvSHJ4V2jER6WkIUe9mjds
 https://www.google.com/maps/place/SME+Media+Solutions/data=!4m7!3m6!1s0x31da140d6d033a1d:0xfb022c4456a3d938!8m2!3d1.418776!4d103.831909!16s%2Fg%2F11c2pfkpmp!19sChIJHToDbQ0U2jERONmjVkQsAvs
 https://www.google.com/maps/place/Studio+Five+Corp/data=!4m7!3m6!1s0x31da14605d349153:0xa7b4ffc1aece19fa!8m2!3d1.442425!4d103.8171394!16s%2Fg%2F11bvvzzck5!19sChIJU5E0XWAU2jER-hnOrsH_tKc
+https://www.google.com/maps/place/Networks+Assoc%27n+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da14606fef6043:0xa0239f2a23d695bc!8m2!3d1.4374835!4d103.8442115!16s%2Fg%2F11fxw2yq_2!19sChIJQ2Dvb2AU2jERvJXWIyqfI6A
