@@ -21853,3 +21853,5 @@ https://www.google.com/maps/place/Haus+@+Serangoon/data=!4m7!3m6!1s0x31da16fdc6b
 https://www.google.com/maps/place/KingsGrove+Condo/data=!4m7!3m6!1s0x31da17056ef40075:0x59ebe1ce9d856043!8m2!3d1.3554708!4d103.8588467!16s%2Fg%2F119vp4dx3!19sChIJdQD0bgUX2jERQ2CFnc7h61k
 https://www.google.com/maps/place/Seletar+Park+Residence/data=!4m7!3m6!1s0x31da1661e5a79b31:0xc5166e4694a0a4f1!8m2!3d1.3866052!4d103.8688462!16s%2Fg%2F1pt_bbr3c!19sChIJMZun5WEW2jER8aSglEZuFsU
 https://www.google.com/maps/place/Pacific+Property+Management+Pte.+Ltd./data=!4m7!3m6!1s0x31da1810be189439:0xf5eae3b35034bb94!8m2!3d1.3334555!4d103.8943567!16s%2Fg%2F1tgg7gyb!19sChIJOZQYvhAY2jERlLs0ULPj6vU
+https://www.google.com/maps/place/Singapore+city/data=!4m7!3m6!1s0x31da1736e295b88f:0x39f34501ba5cb123!8m2!3d1.3567947!4d103.8669707!16s%2Fg%2F11k415fgct!19sChIJj7iV4jYX2jERI7FcugFF8zk
+https://www.google.com/maps/place/The+Springbloom/data=!4m7!3m6!1s0x31da17096a593cfd:0xd56f81f427e7d7fc!8m2!3d1.3510603!4d103.8635409!16s%2Fg%2F11bx0jw7vc!19sChIJ_TxZagkX2jER_NfnJ_SBb9U
