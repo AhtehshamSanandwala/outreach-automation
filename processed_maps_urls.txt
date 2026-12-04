@@ -22172,3 +22172,4 @@ https://www.google.com/maps/place/Goldleaf+Media+Pte.+Ltd./data=!4m7!3m6!1s0x40c
 https://www.google.com/maps/place/SUPRA+MEDIA+PTE+LTD/data=!4m7!3m6!1s0x31da136a2a1041bd:0x520541702ccbfb82!8m2!3d1.4448482!4d103.812604!16s%2Fg%2F11x0dkgll_!19sChIJvUEQKmoT2jERgvvLLHBBBVI
 https://www.google.com/maps/place/Otaku/data=!4m7!3m6!1s0x31da191257491bbb:0x71091ea8a4732346!8m2!3d1.442306!4d103.8184676!16s%2Fg%2F11c59xr306!19sChIJuxtJVxIZ2jERRiNzpKgeCXE
 https://www.google.com/maps/place/Otaku+Pte.+Ltd./data=!4m7!3m6!1s0x31da19bb496406ed:0x3f26057d46271651!8m2!3d1.442306!4d103.8184676!16s%2Fg%2F1ptxlt6tw!19sChIJ7QZkSbsZ2jERURYnRn0FJj8
+https://www.google.com/maps/place/inPixelHaus/data=!4m7!3m6!1s0x31da3cfed141afe1:0xaa360f6a7a14d888!8m2!3d1.4486613!4d103.827388!16s%2Fg%2F11b6dd7wym!19sChIJ4a9B0f482jERiNgUemoPNqo
