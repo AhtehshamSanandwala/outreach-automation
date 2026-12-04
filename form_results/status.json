@@ -1,11 +1,10 @@
 {
-  "state": "cooldown",
-  "pid": 4570,
-  "singapore_time": "10:29:31 SGT",
-  "date": "2026-12-01",
-  "today_batches_completed": 2,
+  "state": "stopped",
+  "pid": 5055,
+  "singapore_time": "05:47:20 SGT",
+  "date": "2026-12-05",
+  "today_batches_completed": 0,
   "max_daily_batches": 3,
-  "last_updated": "2026-12-01T02:29:31.504Z",
-  "message": "Resting between batches (91m remaining)",
-  "next_wake_sgt": "12:00:31 PM"
+  "last_updated": "2026-12-04T21:47:20.501Z",
+  "message": "Orchestrator stopped cleanly"
 }
