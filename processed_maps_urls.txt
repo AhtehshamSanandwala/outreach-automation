@@ -21892,3 +21892,5 @@ https://www.google.com/maps/place/Yong+Chang+Mould+Engineering/data=!4m7!3m6!1s0
 https://www.google.com/maps/place/Ka+Shin+Technologies+%28S%29+Pte+Ltd/data=!4m7!3m6!1s0x31da3c3774685227:0x5709f6e3b9c981f7!8m2!3d1.3764215!4d103.8759476!16s%2Fg%2F1v3dpnc8!19sChIJJ1JodDc82jER94HJueP2CVc
 https://www.google.com/maps/place/Ace+United+Precision+Engrg/data=!4m7!3m6!1s0x31da1658af42eedb:0x5ad489a36fca168b!8m2!3d1.3780743!4d103.868818!16s%2Fg%2F1tfg0lky!19sChIJ2-5Cr1gW2jERixbKb6OJ1Fo
 https://www.google.com/maps/place/Emlyn+Precision+Engineering/data=!4m7!3m6!1s0x31da16f117d0078f:0x852535c135ea0f59!8m2!3d1.3763929!4d103.8607025!16s%2Fg%2F11c59x5bvk!19sChIJjwfQF_EW2jERWQ_qNcE1JYU
+https://www.google.com/maps/place/Hyii+Precision+Engineering/data=!4m7!3m6!1s0x31da1658ab583559:0x24e31ad41b9776c7!8m2!3d1.3780289!4d103.8680954!16s%2Fg%2F11b5pjdf3h!19sChIJWTVYq1gW2jERx3aXG9Qa4yQ
+https://www.google.com/maps/place/Lkp+Precision+Engineering/data=!4m7!3m6!1s0x31da16f6f0bfffff:0xc09e297d67b2aeb6!8m2!3d1.3762909!4d103.8646526!16s%2Fg%2F11mv_4gw72!19sChIJ__-_8PYW2jERtq6yZ30pnsA
