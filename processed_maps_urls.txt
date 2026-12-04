@@ -22299,3 +22299,5 @@ https://www.google.com/maps/place/Goodtech/data=!4m7!3m6!1s0x31da146054500001:0x
 https://www.google.com/maps/place/EDMI+Limited/data=!4m7!3m6!1s0x31da148894759039:0xf088e3042b98490f!8m2!3d1.4425447!4d103.8343211!16s%2Fg%2F1tcv8djb!19sChIJOZB1lIgU2jERD0mYKwTjiPA
 https://www.google.com/maps/place/Agile+Labs+-+Enterprise+software+and+AI+systems/data=!4m7!3m6!1s0x31da1a5020bbf25b:0x46dcecf8e1c56d5d!8m2!3d1.4353442!4d103.7846018!16s%2Fg%2F11dyqyjj64!19sChIJW_K7IFAa2jERXW3F4fjs3EY
 https://www.google.com/maps/place/Warely+-+Singapore%27s+Best+POS+solutions/data=!4m7!3m6!1s0x31da1768b97f174b:0xe56451a02f80ea33!8m2!3d1.4365555!4d103.8060065!16s%2Fg%2F11p737rx6n!19sChIJSxd_uWgX2jERM-qAL6BRZOU
+https://www.google.com/maps/place/RoboAct+Pte+Ltd/data=!4m7!3m6!1s0x31da17005e84407d:0x6cf26d19e703b5ba!8m2!3d1.3861541!4d103.8449946!16s%2Fg%2F11x95d43_g!19sChIJfUCEXgAX2jERurUD5xlt8mw
+https://www.google.com/maps/place/Bizcomptech+Pte+Ltd/data=!4m7!3m6!1s0x31da174c3d24a12f:0x692a20f903bf0b92!8m2!3d1.436958!4d103.8421412!16s%2Fg%2F11llkhmlwl!19sChIJL6EkPUwX2jERkgu_A_kgKmk
