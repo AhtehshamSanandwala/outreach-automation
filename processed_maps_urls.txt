@@ -22270,3 +22270,4 @@ https://www.google.com/maps/place/The+Wallet+Shop/data=!4m7!3m6!1s0x31da146f8125
 https://www.google.com/maps/place/innostudio/data=!4m7!3m6!1s0x31da146fcd9671c3:0x87b0a00a6f25b0b6!8m2!3d1.427632!4d103.834027!16s%2Fg%2F1q5bv00cv!19sChIJw3GWzW8U2jERtrAlbwqgsIc
 https://www.google.com/maps/place/Singapore+Ecommerce+App+Pte.+Ltd/data=!4m7!3m6!1s0x31da1460528ba201:0xa65640263707736a!8m2!3d1.436958!4d103.8421412!16s%2Fg%2F11g6n89cmc!19sChIJAaKLUmAU2jERanMHNyZAVqY
 https://www.google.com/maps/place/Hyge+Software+%28Singapore%29/data=!4m7!3m6!1s0x31da1575f63e4b85:0x47d443e21aafc7fc!8m2!3d1.4362285!4d103.8428764!16s%2Fg%2F11kptp_gyb!19sChIJhUs-9nUV2jER_MevGuJD1Ec
+https://www.google.com/maps/place/Hubble+Web+Pte+Ltd/data=!4m7!3m6!1s0x31da1507e67d6df3:0xf253c9a59a09908a!8m2!3d1.422128!4d103.844128!16s%2Fg%2F11s6cg3mqk!19sChIJ82195gcV2jERipAJmqXJU_I
