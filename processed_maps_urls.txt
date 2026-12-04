@@ -21868,3 +21868,5 @@ https://www.google.com/maps/place/Block+333+HDB+Serangoon/data=!4m7!3m6!1s0x31da
 https://www.google.com/maps/place/Block+408+HDB+Serangoon/data=!4m7!3m6!1s0x31da17a183e86949:0x8777eeb91275b101!8m2!3d1.3471988!4d103.873486!16s%2Fg%2F12hlffnk6!19sChIJSWnog6EX2jERAbF1Ernud4c
 https://www.google.com/maps/place/Block+232+HDB+Serangoon/data=!4m7!3m6!1s0x31da17a80677c563:0xfc36d4d32a7f0009!8m2!3d1.3546959!4d103.8685936!16s%2Fg%2F12hm4ffhh!19sChIJY8V3BqgX2jERCQB_KtPUNvw
 https://www.google.com/maps/place/Block+234A+HDB+Serangoon/data=!4m7!3m6!1s0x31da1704f6d4b557:0x669f1729170f221a!8m2!3d1.3544688!4d103.8690679!16s%2Fg%2F11t1jc51mf!19sChIJV7XU9gQX2jERGiIPFykXn2Y
+https://www.google.com/maps/place/Block+240+HDB+Serangoon/data=!4m7!3m6!1s0x31da17a79523a6ed:0x44f02b8a1348f2ce!8m2!3d1.3532869!4d103.8694778!16s%2Fg%2F12hkt8j1t!19sChIJ7aYjlacX2jERzvJIE4or8EQ
+https://www.google.com/maps/place/Block+242+HDB+Serangoon/data=!4m7!3m6!1s0x31da17a7a2f2866f:0x6c294647faa777f!8m2!3d1.352613!4d103.8696835!16s%2Fg%2F12hkzkl74!19sChIJb4byoqcX2jERf3eqf2SUwgY
