@@ -21847,3 +21847,5 @@ https://www.google.com/maps/place/Space@Kovan/data=!4m7!3m6!1s0x31da17a57fac272b
 https://www.google.com/maps/place/Block+212+HDB+Serangoon/data=!4m7!3m6!1s0x31da17a8d86bf90f:0x3fd21f175071d489!8m2!3d1.3567861!4d103.873032!16s%2Fg%2F12hkxg3zd!19sChIJD_lr2KgX2jERidRxUBcf0j8
 https://www.google.com/maps/place/Block+221+HDB+Serangoon/data=!4m7!3m6!1s0x31da17abd87b0023:0x34a07d30df60f8c9!8m2!3d1.3591392!4d103.8718583!16s%2Fg%2F12hrk326s!19sChIJIwB72KsX2jERyfhg3zB9oDQ
 https://www.google.com/maps/place/Cheng+Xiang+Building+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da17a64f2652a5:0xd4df44cba7e47240!8m2!3d1.3529808!4d103.871461!16s%2Fg%2F1ptybgzsb!19sChIJpVImT6YX2jERQHLkp8tE39Q
+https://www.google.com/maps/place/Blk240+%28%2305-73%29+Serangoon+Ave+2/data=!4m7!3m6!1s0x31da17007c57353f:0xe15619147898c86e!8m2!3d1.3533121!4d103.8695928!16s%2Fg%2F11z3__4dvc!19sChIJPzVXfAAX2jERbsiYeBQZVuE
+https://www.google.com/maps/place/Block+301+HDB+Serangoon/data=!4m7!3m6!1s0x31da17082103837f:0x52e6c049971629be!8m2!3d1.3532045!4d103.8679168!16s%2Fg%2F12hkd7n3_!19sChIJf4MDIQgX2jERvikWl0nA5lI
