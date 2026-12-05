@@ -23799,3 +23799,4 @@ https://www.google.com/maps/place/WIZ.AI+Singapore/data=!4m7!3m6!1s0x31da1b79856
 https://www.google.com/maps/place/M.SaaS+Solutions+Pte+Ltd/data=!4m7!3m6!1s0x31da107567e322fb:0xe53e083b7d33eb1a!8m2!3d1.3282129!4d103.7536721!16s%2Fg%2F1tdkd483!19sChIJ-yLjZ3UQ2jERGuszfTsIPuU
 https://www.google.com/maps/place/Fusionova+Technologies+Pte.+Ltd./data=!4m7!3m6!1s0x31da106e3c955555:0xb5acb0124d950ffe!8m2!3d1.3370878!4d103.7598525!16s%2Fg%2F11gfbbhkwt!19sChIJVVWVPG4Q2jER_g-VTRKwrLU
 https://www.google.com/maps/place/Nirvasoft+Pte.+Ltd./data=!4m7!3m6!1s0x31da11c79977363f:0xd3dace774fc4c3f4!8m2!3d1.328382!4d103.752966!16s%2Fg%2F11m5gphj8s!19sChIJPzZ3mccR2jER9MPET3fO2tM
+https://www.google.com/maps/place/Nautarex+Systems+Pte+Ltd/data=!4m7!3m6!1s0x31da10756763ec1b:0x504f8d3c78b95773!8m2!3d1.3274228!4d103.7536269!16s%2Fg%2F1ptw1j_82!19sChIJG-xjZ3UQ2jERc1e5eDyNT1A
