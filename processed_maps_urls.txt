@@ -23232,3 +23232,6 @@ https://www.google.com/maps/place/Prime+Precision+Components+And+Trading/data=!4
 https://www.google.com/maps/place/Disk+Precision/data=!4m7!3m6!1s0x31da136f166713b1:0x9b9b27e23c5557a5!8m2!3d1.4525789!4d103.8077545!16s%2Fg%2F1ptyzwrg9!19sChIJsRNnFm8T2jERpVdVPOInm5s
 https://www.google.com/maps/place/Precision+Products+Singapore+Pte+Ltd.+%28Getech+Division%29/data=!4m7!3m6!1s0x31da13d3e22f5069:0x25dccbfa773a95e4!8m2!3d1.4545269!4d103.8091527!16s%2Fg%2F11h03fyfn7!19sChIJaVAv4tMT2jER5JU6d_rL3CU
 https://www.google.com/maps/place/Etools+Technology/data=!4m7!3m6!1s0x31da146016588e89:0xde6ad818f037b44!8m2!3d1.4382659!4d103.8434398!16s%2Fg%2F11qnk7pl8z!19sChIJiY5YFmAU2jERRHsDj4Gt5g0
+https://www.google.com/maps/place/Sainsbury+Services+%26+Supply/data=!4m7!3m6!1s0x31da1658c92a4e47:0xd6759f2441470506!8m2!3d1.4506204!4d103.8109395!16s%2Fg%2F1w2ywz0t!19sChIJR04qyVgW2jERBgVHQSSfddY
+https://www.google.com/maps/place/SYNCHRONOUS+ENGINEERING+SOLUTIONS/data=!4m7!3m6!1s0x31da13ce83c46f91:0xb7d673a20a4b4344!8m2!3d1.4526694!4d103.8120263!16s%2Fg%2F11kf__9_7k!19sChIJkW_Eg84T2jERRENLCqJz1rc
+https://www.google.com/maps/place/Tl+precision+pte.ltd./data=!4m7!3m6!1s0x31da131c33ac6b33:0x37cd386a78ac33d2!8m2!3d1.4506204!4d103.8109395!16s%2Fg%2F11v66ngwxq!19sChIJM2usMxwT2jER0jOseGo4zTc
