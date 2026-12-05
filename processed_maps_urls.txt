@@ -22715,3 +22715,6 @@ https://www.google.com/maps/place/Born+in+Colour+-+Yishun+Warehouse+Outlet/data=
 https://www.google.com/maps/place/The+Signmakers+International+Pte+Ltd/data=!4m7!3m6!1s0x31da1461d9c41ed1:0x6f11cfcf265fab68!8m2!3d1.435675!4d103.84331!16s%2Fg%2F1vfn44l9!19sChIJ0R7E2WEU2jERaKtfJs_PEW8
 https://www.google.com/maps/place/SKP/data=!4m7!3m6!1s0x31da14624a8f1999:0xa397cb8f00151173!8m2!3d1.4359642!4d103.8381782!16s%2Fg%2F1thc_9rf!19sChIJmRmPSmIU2jERcxEVAI_Ll6M
 https://www.google.com/maps/place/Taste+Asia+Vending+Machine+@+317C+Yishun/data=!4m7!3m6!1s0x31da154e367f0dff:0xd5c9d63954c15dba!8m2!3d1.4337396!4d103.8429652!16s%2Fg%2F11zyx8t1n7!19sChIJ_w1_Nk4V2jERul3BVDnWydU
+https://www.google.com/maps/place/Taste+Asia+Vending+Machine+@+383C+Yishun/data=!4m7!3m6!1s0x31da1505dd69943d:0x924e6ce332a1d0a6!8m2!3d1.4302259!4d103.8480202!16s%2Fg%2F11zyx8pgpy!19sChIJPZRp3QUV2jERptChMuNsTpI
+https://www.google.com/maps/place/Taste+Asia+Vending+Machine+@+334C+Yishun/data=!4m7!3m6!1s0x31da1522d5de044b:0xca5ff6c5da200f00!8m2!3d1.4325696!4d103.8461927!16s%2Fg%2F11zyx9wjz8!19sChIJSwTe1SIV2jERAA8g2sX2X8o
+https://www.google.com/maps/place/Taste+Asia+Vending+Machine+@+269B+Yishun/data=!4m7!3m6!1s0x31da15cbbd92d4d1:0xd046cd072e1a1d26!8m2!3d1.4364805!4d103.8412291!16s%2Fg%2F11zxrwzp4p!19sChIJ0dSSvcsV2jERJh0aLgfNRtA
