@@ -23214,3 +23214,5 @@ https://www.google.com/maps/place/Klas+Industries/data=!4m7!3m6!1s0x31da17c77cc5
 https://www.google.com/maps/place/Woo+%26+Woo+Precision+Industries+Pte+Ltd/data=!4m7!3m6!1s0x31da136eb2ea577d:0x146290993dd8d0aa!8m2!3d1.4530408!4d103.8047637!16s%2Fg%2F1ptwqgjxt!19sChIJfVfqsm4T2jERqtDYPZmQYhQ
 https://www.google.com/maps/place/Magna+Precision+Engineering+%28S%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1703440f4057:0xe11275f5ee9919be!8m2!3d1.4525266!4d103.8120483!16s%2Fg%2F1v3_05jh!19sChIJV0APRAMX2jERvhmZ7vV1EuE
 https://www.google.com/maps/place/Chin+Sin+Precision+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da136f84bc47af:0x2c6427093b27461c!8m2!3d1.4507269!4d103.8093853!16s%2Fg%2F1ptvy3d1g!19sChIJr0e8hG8T2jERHEYnOwknZCw
+https://www.google.com/maps/place/STK+Precision+Pte+Ltd/data=!4m7!3m6!1s0x31da13827af84f9f:0xe10699dc37b5b47e!8m2!3d1.4576123!4d103.8111677!16s%2Fg%2F11n7w91f16!19sChIJn0_4eoIT2jERfrS1N9yZBuE
+https://www.google.com/maps/place/Ho+Hong+Engineering+Works/data=!4m7!3m6!1s0x31da1461b619a9bd:0x37407406074f1052!8m2!3d1.4380349!4d103.8413797!16s%2Fg%2F11b5pjrncc!19sChIJvakZtmEU2jERUhBPBwZ0QDc
