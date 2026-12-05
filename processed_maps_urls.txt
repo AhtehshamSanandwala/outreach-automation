@@ -24030,3 +24030,6 @@ https://www.google.com/maps/place/MG+Global+Pte.+Ltd./data=!4m7!3m6!1s0x31da103f
 https://www.google.com/maps/place/Ki+Residences/data=!4m7!3m6!1s0x31da15aa627c9909:0xe15be951ce31824f!8m2!3d1.3305699!4d103.7685188!16s%2Fg%2F11kv82cbkz!19sChIJCZl8YqoV2jERT4IxzlHpW-E
 https://www.google.com/maps/place/Clementi+Peaks/data=!4m7!3m6!1s0x31da1a8cc1742633:0x1e4c252a2d4e5ffc!8m2!3d1.3112658!4d103.7685678!16s%2Fg%2F11dymr3ry8!19sChIJMyZ0wYwa2jER_F9OLSolTB4
 https://www.google.com/maps/place/West+Bay+Condominium/data=!4m7!3m6!1s0x31da1af075f85a77:0x610514c970521a9d!8m2!3d1.2991307!4d103.7659674!16s%2Fg%2F1pt_gxy11!19sChIJd1r4dfAa2jERnRpScMkUBWE
+https://www.google.com/maps/place/Clementi+Park+Condo/data=!4m7!3m6!1s0x31da1078561770a1:0x633d38ceee551150!8m2!3d1.3310844!4d103.7655476!16s%2Fg%2F11b6d6n51n!19sChIJoXAXVngQ2jERUBFV7s44PWM
+https://www.google.com/maps/place/The+Trilinq/data=!4m7!3m6!1s0x31da1a9a9fcd5483:0x25a9c4635d70ede!8m2!3d1.3187273!4d103.7616745!16s%2Fg%2F11c30qkgf8!19sChIJg1TNn5oa2jER3g7XNUacWgI
+https://www.google.com/maps/place/Progressive+Builders+Pte+Ltd/data=!4m7!3m6!1s0x31da107567e322fb:0x2e2a37813b32a030!8m2!3d1.328382!4d103.752966!16s%2Fg%2F1tjs2ft5!19sChIJ-yLjZ3UQ2jERMKAyO4E3Ki4
