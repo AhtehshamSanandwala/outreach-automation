@@ -23745,3 +23745,8 @@ https://www.google.com/maps/place/Chan%27s+Marketing+%26+Advertising+Pte+Ltd/dat
 https://www.google.com/maps/place/K+Digital+Media/data=!4m7!3m6!1s0x31da1b39fef9a519:0xe7c419869b0972c7!8m2!3d1.3105271!4d103.7511828!16s%2Fg%2F11ny4f90nr!19sChIJGaX5_jkb2jERx3IJm4YZxOc
 https://www.google.com/maps/place/BT+Global/data=!4m7!3m6!1s0x31da183bc6fd1917:0xce71672539396a3f!8m2!3d1.3370537!4d103.7520558!16s%2Fg%2F1v_0g8r9!19sChIJFxn9xjsY2jERP2o5OSVncc4
 https://www.google.com/maps/place/Pharaoh+Entertainment+LLP/data=!4m7!3m6!1s0x31da106db374c7ab:0xfa19f495f6fe9153!8m2!3d1.3369149!4d103.7597715!16s%2Fg%2F11bxg2__b_!19sChIJq8d0s20Q2jERU5H-9pX0Gfo
+https://www.google.com/maps/place/Foremac+Pte.+Ltd./data=!4m7!3m6!1s0x31da1af1ece7e83b:0x6607ec10a69df479!8m2!3d1.3028055!4d103.7650277!16s%2Fg%2F11f1wf47y3!19sChIJO-jn7PEa2jERefSdphDsB2Y
+https://www.google.com/maps/place/Fiwe+Digital/data=!4m7!3m6!1s0xe9b359d91cd5179:0x708292b7fb1864fb!8m2!3d1.314!4d103.84425!16s%2Fg%2F11s58gjvgv!19sChIJeVHNkZ01mw4R-2QY-7eSgnA
+https://www.google.com/maps/place/Bastion+Technology/data=!4m7!3m6!1s0x31da1a91ece2bdd3:0xae9d5d1181966ed7!8m2!3d1.3133742!4d103.7622598!16s%2Fg%2F1ptx5rfrc!19sChIJ073i7JEa2jER126WgRFdna4
+https://www.google.com/maps/place/X3+Digital+by+X3+Growth+Systems/data=!4m7!3m6!1s0x617cca5399443ad7:0x558d36bc52459534!8m2!3d1.314!4d103.84425!16s%2Fg%2F11n4qlfcmz!19sChIJ1zpEmVPKfGERNJVFUrw2jVU
+https://www.google.com/maps/place/Ambient+%2833+Technologies+Pte+Ltd%29/data=!4m7!3m6!1s0x31da1abfcdaaaaaf:0x221c9787d62e5594!8m2!3d1.310527!4d103.751183!16s%2Fg%2F11gf60tz5n!19sChIJr6qqzb8a2jERlFUu1oeXHCI
