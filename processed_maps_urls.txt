@@ -23220,3 +23220,5 @@ https://www.google.com/maps/place/Akai+Precision+Engineering+Pte+Ltd/data=!4m7!3
 https://www.google.com/maps/place/Ken+Precision+Pte.+Ltd/data=!4m7!3m6!1s0x31da1300756da57f:0xd982775492d72541!8m2!3d1.4509823!4d103.8093969!16s%2Fg%2F11x2qnf9vf!19sChIJf6VtdQAT2jERQSXXklR3gtk
 https://www.google.com/maps/place/Wah+Son+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da3c380d482f37:0x6c4c7baed67fe3f9!8m2!3d1.4054937!4d103.8652329!16s%2Fg%2F1tyt2wvy!19sChIJNy9IDTg82jER-eN_1q57TGw
 https://www.google.com/maps/place/Sanwa+Sayama+Precision+Engineering+Pte+Ltd./data=!4m7!3m6!1s0x31da13e6a25f5dc7:0x3abb162fafd70057!8m2!3d1.4490395!4d103.8110608!16s%2Fg%2F11sl483rt9!19sChIJx11fouYT2jERVwDXry8Wuzo
+https://www.google.com/maps/place/Lami+Precision+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da16b6a0bd4dad:0x562cae70d6a68bb5!8m2!3d1.3863402!4d103.827488!16s%2Fg%2F1tdntdk9!19sChIJrU29oLYW2jERtYum1nCuLFY
+https://www.google.com/maps/place/Field+International+Technologies+PTE.+Ltd./data=!4m7!3m6!1s0x31da05e9446581e5:0x64bbc602ddd862fa!8m2!3d1.4043894!4d103.8601434!16s%2Fg%2F11h7s47hm6!19sChIJ5YFlROkF2jER-mLY3QLGu2Q
