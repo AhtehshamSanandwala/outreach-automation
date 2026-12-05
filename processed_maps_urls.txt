@@ -24134,3 +24134,5 @@ https://www.google.com/maps/place/Hydro+Dynamic+Engineering+Pte+Ltd/data=!4m7!3m
 https://www.google.com/maps/place/A+%26+D+Automation+%26+Electrical+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da106d49c43c0d:0xc18d1791841807db!8m2!3d1.336575!4d103.7544323!16s%2Fg%2F11bwdl3dyb!19sChIJDTzESW0Q2jER2wcYhJEXjcE
 https://www.google.com/maps/place/San+Hup+Seng+Engineering+Contractor/data=!4m7!3m6!1s0x31da1a92ca9f87a9:0x63db9af74941975!8m2!3d1.3083358!4d103.7621135!16s%2Fg%2F11c59wmfrw!19sChIJqYefypIa2jERdRmUdK-5PQY
 https://www.google.com/maps/place/Wen+Hong+Engineering+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da10364483e87d:0xc0308cdafe6f967f!8m2!3d1.3365508!4d103.7537887!16s%2Fg%2F1ptw9j35y!19sChIJfeiDRDYQ2jERf5Zv_tqMMMA
+https://www.google.com/maps/place/Kequip+Global+Lab+Solutions+Pvt+Ltd/data=!4m7!3m6!1s0x31da1a94fca34aab:0x749ce8dd9ef79579!8m2!3d1.3101244!4d103.7553016!16s%2Fg%2F11ky96f0wq!19sChIJq0qj_JQa2jEReZX3nt3onHQ
+https://www.google.com/maps/place/Fairway+Engineering+Works+Pte+Ltd/data=!4m7!3m6!1s0x31da106d64b7e557:0x3b8573228b551bce!8m2!3d1.3367898!4d103.7542183!16s%2Fg%2F11f0kxh1fg!19sChIJV-W3ZG0Q2jERzhtViyJzhTs
