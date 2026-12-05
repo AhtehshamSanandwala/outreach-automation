@@ -22851,3 +22851,5 @@ https://www.google.com/maps/place/Lonsing+Packaging+Industries+Pte+Ltd/data=!4m7
 https://www.google.com/maps/place/Junction+Nine/data=!4m7!3m6!1s0x31da152c707e6869:0xc38f145d6ace744a!8m2!3d1.433148!4d103.8417427!16s%2Fg%2F11fv1js3r_!19sChIJaWh-cCwV2jERSnTOal0Uj8M
 https://www.google.com/maps/place/Yishun+industrial+street+1/data=!4m7!3m6!1s0x31da13006462d785:0x2ac211e369596dc3!8m2!3d1.4380788!4d103.8070612!16s%2Fg%2F11vzxq7snb!19sChIJhddiZAAT2jERw21ZaeMRwio
 https://www.google.com/maps/place/ACNCSG+Aircon+Service+and+repair/data=!4m7!3m6!1s0x31da15f9a94218f9:0xfddffe10f3b5753b!8m2!3d1.430677!4d103.8373405!16s%2Fg%2F11txzq2ls9!19sChIJ-RhCqfkV2jERO3W18xD-3_0
+https://www.google.com/maps/place/Challenger/data=!4m7!3m6!1s0x31da14657d750b35:0xe27a72b57fca7630!8m2!3d1.4296967!4d103.8356064!16s%2Fg%2F1ptxyp3kl!19sChIJNQt1fWUU2jERMHbKf7VyeuI
+https://www.google.com/maps/place/EX+Style+Northpoint+City/data=!4m7!3m6!1s0x31da15465aa0f021:0xde64e124032daeda!8m2!3d1.4293702!4d103.8350761!16s%2Fg%2F11g0ll4g9_!19sChIJIfCgWkYV2jER2q4tAyThZN4
