@@ -22677,3 +22677,4 @@ https://www.google.com/maps/place/Agilent+Technologies+Singapore/data=!4m7!3m6!1
 https://www.google.com/maps/place/Murata+Electronics+Singapore+%28Pte%29+Ltd+-+North+Building/data=!4m7!3m6!1s0x31da14888fc732b9:0xc63a493b9a75b15c!8m2!3d1.4415409!4d103.8342132!16s%2Fg%2F11b5pj25k4!19sChIJuTLHj4gU2jERXLF1mjtJOsY
 https://www.google.com/maps/place/Eng+Leong+Medallic+Industries+Pte+Ltd+%28ELM%29/data=!4m7!3m6!1s0x31da14891d75f205:0xaff40b80267e68c7!8m2!3d1.4420907!4d103.8360222!16s%2Fg%2F1wj_3kjf!19sChIJBfJ1HYkU2jERx2h-JoAL9K8
 https://www.google.com/maps/place/Oregano+Trading+Private+Limited/data=!4m7!3m6!1s0x31da05361b47d991:0x454b4cd96bf23899!8m2!3d1.4376203!4d103.8442666!16s%2Fg%2F11b87br50j!19sChIJkdlHGzYF2jERmTjya9lMS0U
+https://www.google.com/maps/place/I-PEX+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da148860a4db0d:0x3e588f4e9ee4716e!8m2!3d1.441256!4d103.8348083!16s%2Fg%2F11b6gqzzb1!19sChIJDdukYIgU2jERbnHknk6PWD4
