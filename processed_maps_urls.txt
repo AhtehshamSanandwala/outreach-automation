@@ -24482,3 +24482,5 @@ https://www.google.com/maps/place/Ang+Kiat+Construction/data=!4m7!3m6!1s0x31da1a
 https://www.google.com/maps/place/Kyo+Ei+Denko+Pte+Ltd/data=!4m7!3m6!1s0x31da10729bcc90e7:0xfe87dbc1e65282b9!8m2!3d1.3365508!4d103.7537887!16s%2Fg%2F1td7ktnd!19sChIJ55DMm3IQ2jERuYJS5sHbh_4
 https://www.google.com/maps/place/Shining+Force+Pte+Ltd/data=!4m7!3m6!1s0x31da1b0041f9d079:0x3ec3238814537805!8m2!3d1.3218768!4d103.7698766!16s%2Fg%2F11mlwqx842!19sChIJedD5QQAb2jERBXhTFIgjwz4
 https://www.google.com/maps/place/KSM+Construction+and+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da1a973a1d3be3:0x9acb529111c19e30!8m2!3d1.316457!4d103.7571899!16s%2Fg%2F11gg9cp4kr!19sChIJ4zsdOpca2jERMJ7BEZFSy5o
+https://www.google.com/maps/place/CNC+General+Contractors+%28Pte.%29+Ltd./data=!4m7!3m6!1s0x31da10753a07cea3:0xb6c21246c9680731!8m2!3d1.3284247!4d103.7529875!16s%2Fg%2F1tf6zgf4!19sChIJo84HOnUQ2jERMQdoyUYSwrY
+https://www.google.com/maps/place/Brilliant+General+Building+Construction+Pte+Ltd/data=!4m7!3m6!1s0x31da1072af543827:0xcbff9045b30a4052!8m2!3d1.3354471!4d103.7579612!16s%2Fg%2F1v96j8_z!19sChIJJzhUr3IQ2jERUkAKs0WQ_8s
