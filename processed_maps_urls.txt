@@ -22873,3 +22873,5 @@ https://www.google.com/maps/place/Ay+Enterprises/data=!4m7!3m6!1s0x31da1443363c0
 https://www.google.com/maps/place/Sheng+Siong+Supermarket/data=!4m7!3m6!1s0x31da1466e7d54851:0x7b4168e61a14b2ce!8m2!3d1.4332086!4d103.8419101!16s%2Fg%2F11c1qw7h08!19sChIJUUjV52YU2jERzrIUGuZoQXs
 https://www.google.com/maps/place/Yls+Engrg+Pte+Ltd/data=!4m7!3m6!1s0x31da147a1314b6d9:0x935df290ff412167!8m2!3d1.4312995!4d103.8287789!16s%2Fg%2F1thkzc6v!19sChIJ2bYUE3oU2jERZyFB_5DyXZM
 https://www.google.com/maps/place/Value+Chain+Asia/data=!4m7!3m6!1s0x31da199c05e8406d:0xf7c58e2ebc88d042!8m2!3d1.2996614!4d103.8558629!16s%2Fg%2F11y3tzd0mp!19sChIJbUDoBZwZ2jERQtCIvC6Oxfc
+https://www.google.com/maps/place/IGravity/data=!4m7!3m6!1s0x31da1519a702b3a1:0x4767a2ddec6343d3!8m2!3d1.4292174!4d103.8363675!16s%2Fg%2F11nx0v6hmj!19sChIJobMCpxkV2jER00Nj7N2iZ0c
+https://www.google.com/maps/place/slow+bakes/data=!4m7!3m6!1s0x31da15ca418b5679:0x7e3db6894be6e332!8m2!3d1.4263793!4d103.8383611!16s%2Fg%2F11hhr21dhp!19sChIJeVaLQcoV2jERMuPmS4m2PX4
