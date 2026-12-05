@@ -23638,3 +23638,6 @@ https://www.google.com/maps/place/LCentral+English+%28Punggol%29+-+Premier+Engli
 https://www.google.com/maps/place/Punggol+Coast+Community+Vending+Care+@+678B/data=!4m7!3m6!1s0x31da150044b56f45:0xc4fa727c695a899f!8m2!3d1.4058959!4d103.9093026!16s%2Fg%2F11nq0wrdtj!19sChIJRW-1RAAV2jERn4laaXxy-sQ
 https://www.google.com/maps/place/iJooz+-+Pure+Fruit+Juice+On+the+Go/data=!4m7!3m6!1s0x31da1565a84c6d47:0xce9d1d3e6aff7ba1!8m2!3d1.4103327!4d103.9062652!16s%2Fg%2F11v5x0xm04!19sChIJR21MqGUV2jERoXv_aj4dnc4
 https://www.google.com/maps/place/iJooz+-+Pure+Fruit+Juice+On+the+Go/data=!4m7!3m6!1s0x31da1503bfecbf1f:0xc7e606300fa99c4f!8m2!3d1.4151279!4d103.8989145!16s%2Fg%2F11v5x1k6nc!19sChIJH7_svwMV2jERT5ypDzAG5sc
+https://www.google.com/maps/place/Medina%27s+Kitchen/data=!4m7!3m6!1s0x31da15279887c4fb:0x9b6a81d0f9b70f15!8m2!3d1.4193139!4d103.9046122!16s%2Fg%2F11ltqgvxrs!19sChIJ-8SHmCcV2jERFQ-3-dCBaps
+https://www.google.com/maps/place/Moki+Marine+Engineering/data=!4m7!3m6!1s0x31da15ee9c574eb9:0x8af51e44c6d54136!8m2!3d1.415119!4d103.898972!16s%2Fg%2F1ptwtz77m!19sChIJuU5XnO4V2jERNkHVxkQe9Yo
+https://www.google.com/maps/place/Mister+Minit+%28Waterway+Point%29/data=!4m7!3m6!1s0x31da15e4ad78b33d:0x13e1f3e79e9154f8!8m2!3d1.4064526!4d103.9026354!16s%2Fg%2F11fxcgbz4g!19sChIJPbN4reQV2jER-FSRnufz4RM
