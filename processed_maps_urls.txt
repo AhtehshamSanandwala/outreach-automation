@@ -22579,3 +22579,4 @@ https://www.google.com/maps/place/Rusavi+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x3
 https://www.google.com/maps/place/AL-Tech+Instrumentation+%26+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da1367d0ca503f:0x2fb1710895f47c82!8m2!3d1.4562468!4d103.8103526!16s%2Fg%2F1tgd8xxk!19sChIJP1DK0GcT2jERgnz0lQhxsS8
 https://www.google.com/maps/place/Aeromac+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da1461b619a9bd:0x7c8ce6013416dd0!8m2!3d1.4366774!4d103.8435075!16s%2Fg%2F1ptxvfny9!19sChIJvakZtmEU2jER0G1BE2DOyAc
 https://www.google.com/maps/place/YITAC+%28S%29+PTE+LTD/data=!4m7!3m6!1s0x31da136ec7911043:0x68e442381cc9eca5!8m2!3d1.452757!4d103.805833!16s%2Fg%2F11cnxl3pnk!19sChIJQxCRx24T2jERpezJHDhC5Gg
+https://www.google.com/maps/place/Starlight+Electrical+Pte+Ltd/data=!4m7!3m6!1s0x31da146300000001:0x3378d7761b770f19!8m2!3d1.4361466!4d103.8428799!16s%2Fg%2F11jmv9mfnj!19sChIJAQAAAGMU2jERGQ93G3bXeDM
