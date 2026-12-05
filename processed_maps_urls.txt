@@ -23478,3 +23478,4 @@ https://www.google.com/maps/place/Singapore+Institute+of+Technology/data=!4m7!3m
 https://www.google.com/maps/place/Punggol+Northshore+District/data=!4m7!3m6!1s0x31da15ed79266fe5:0x87b970535c2c0f47!8m2!3d1.4176954!4d103.9028111!16s%2Fg%2F11bccly8x7!19sChIJ5W8mee0V2jERRw8sXFNwuYc
 https://www.google.com/maps/place/I+love+PDD/data=!4m7!3m6!1s0x31da150076b7dbfd:0x7ca452dbbe8a1121!8m2!3d1.4144842!4d103.9142285!16s%2Fg%2F11zz68zb69!19sChIJ_du3dgAV2jERIRGKvttSpHw
 https://www.google.com/maps/place/Harvey+Norman+Punggol+Coast+Mall/data=!4m7!3m6!1s0x31da15003f5deb1d:0xc7623f0cda22e30e!8m2!3d1.4155822!4d103.9104767!16s%2Fg%2F11xmqthkfn!19sChIJHetdPwAV2jERDuMi2gw_Ysc
+https://www.google.com/maps/place/Wanxiang+Blockchain/data=!4m7!3m6!1s0x31da150017a4183f:0x6d08d80875786eed!8m2!3d1.4140562!4d103.908991!16s%2Fg%2F11wfqdmm_1!19sChIJPxikFwAV2jER7W54dQjYCG0
