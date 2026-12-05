@@ -23953,3 +23953,7 @@ https://www.google.com/maps/place/The+Clement+Canopy/data=!4m7!3m6!1s0x31da17bc8
 https://www.google.com/maps/place/Specialty+Solutions+Provider+Pte+Ltd/data=!4m7!3m6!1s0x31da107567e322fb:0x5d4b40fdbee8bdfb!8m2!3d1.3283597!4d103.7531535!16s%2Fg%2F1tfrzl7d!19sChIJ-yLjZ3UQ2jER-73ovv1AS10
 https://www.google.com/maps/place/CKL+Consultants/data=!4m7!3m6!1s0x31da1a8f34baaaab:0xb5ce815576f3aa99!8m2!3d1.3161763!4d103.7694555!16s%2Fg%2F1ptx2zmw8!19sChIJq6q6NI8a2jERmarzdlWBzrU
 https://www.google.com/maps/place/B.W.C.G+Pte+Ltd/data=!4m7!3m6!1s0x31da112c616d2403:0xe935747333998bb8!8m2!3d1.3284142!4d103.7529445!16s%2Fg%2F11qgkgnlxy!19sChIJAyRtYSwR2jERuIuZM3N0Nek
+https://www.google.com/maps/place/Nxgen+Communications+Pte+Ltd/data=!4m7!3m6!1s0x31da1aeed730b2fd:0x77e43503ea13b5a9!8m2!3d1.301525!4d103.758492!16s%2Fg%2F1ptwjd4d1!19sChIJ_bIw1-4a2jERqbUT6gM15Hc
+https://www.google.com/maps/place/Ed-Sell+Consulting+Associates/data=!4m7!3m6!1s0x31da1a9139f02fd1:0xfc2f9f82af3383aa!8m2!3d1.314403!4d103.75866!16s%2Fg%2F1ptw4ymyl!19sChIJ0S_wOZEa2jERqoMzr4KfL_w
+https://www.google.com/maps/place/Dishes+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da1afa5e574d29:0x9293aa5dd573bed4!8m2!3d1.29758!4d103.766795!16s%2Fg%2F1ptx_4r5b!19sChIJKU1XXvoa2jER1L5z1V2qk5I
+https://www.google.com/maps/place/Neo+Consultants/data=!4m7!3m6!1s0x31da1a973040cfdd:0x92c1c95d1ac1b06c!8m2!3d1.3160722!4d103.7573805!16s%2Fg%2F1ptvzhn5j!19sChIJ3c9AMJca2jERbLDBGl3JwZI
