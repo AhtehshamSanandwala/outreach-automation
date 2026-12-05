@@ -24136,3 +24136,6 @@ https://www.google.com/maps/place/San+Hup+Seng+Engineering+Contractor/data=!4m7!
 https://www.google.com/maps/place/Wen+Hong+Engineering+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da10364483e87d:0xc0308cdafe6f967f!8m2!3d1.3365508!4d103.7537887!16s%2Fg%2F1ptw9j35y!19sChIJfeiDRDYQ2jERf5Zv_tqMMMA
 https://www.google.com/maps/place/Kequip+Global+Lab+Solutions+Pvt+Ltd/data=!4m7!3m6!1s0x31da1a94fca34aab:0x749ce8dd9ef79579!8m2!3d1.3101244!4d103.7553016!16s%2Fg%2F11ky96f0wq!19sChIJq0qj_JQa2jEReZX3nt3onHQ
 https://www.google.com/maps/place/Fairway+Engineering+Works+Pte+Ltd/data=!4m7!3m6!1s0x31da106d64b7e557:0x3b8573228b551bce!8m2!3d1.3367898!4d103.7542183!16s%2Fg%2F11f0kxh1fg!19sChIJV-W3ZG0Q2jERzhtViyJzhTs
+https://www.google.com/maps/place/Aegis+Engineering+%26+Consultancy+Pte.+Ltd./data=!4m7!3m6!1s0x31da1a8a988b9c47:0x2e3bd8319e712476!8m2!3d1.3096211!4d103.7745904!16s%2Fg%2F11cs5n7s52!19sChIJR5yLmIoa2jERdiRxnjHYOy4
+https://www.google.com/maps/place/NEWTECH+ENGINEERING+PTE+LTD/data=!4m7!3m6!1s0x31da1197a89c92a5:0x601030c5c3518c22!8m2!3d1.3284321!4d103.753307!16s%2Fg%2F11l6c6b5gb!19sChIJpZKcqJcR2jERIoxRw8UwEGA
+https://www.google.com/maps/place/Shimi+Designs+and+Consulting+Engineers+Private+Limited/data=!4m7!3m6!1s0x31da1075154ce94d:0xbccd3e859aafe316!8m2!3d1.3281917!4d103.75359!16s%2Fg%2F1ptxkr0zq!19sChIJTelMFXUQ2jERFuOvmoU-zbw
