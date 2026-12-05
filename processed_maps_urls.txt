@@ -23868,3 +23868,4 @@ https://www.google.com/maps/place/Planet+Tech+Pte.+Ltd./data=!4m7!3m6!1s0xc78267
 https://www.google.com/maps/place/NUS+Hackerspace/data=!4m7!3m6!1s0x31da1af8bf53d763:0x6a4ab17751b7e6fd!8m2!3d1.2948884!4d103.7739959!16s%2Fg%2F1ptwg6kyd!19sChIJY9dTv_ga2jER_ea3UXexSmo
 https://www.google.com/maps/place/Cohesion+Network+Technologies/data=!4m7!3m6!1s0x31da106e7b5ca8fb:0xe0fe279cdde1c5da!8m2!3d1.3371546!4d103.7598848!16s%2Fg%2F11b808d2lm!19sChIJ-6hce24Q2jER2sXh3Zwn_uA
 https://www.google.com/maps/place/Brightsight+by+SGS+-+Singapore+-+Singapore/data=!4m7!3m6!1s0x31da1a4ede1fe377:0x78e61ad08329b592!8m2!3d1.3290445!4d103.7504612!16s%2Fg%2F1tfskj0f!19sChIJd-Mf3k4a2jERkrUpg9Aa5ng
+https://www.google.com/maps/place/SiS+Technologies+Pte.+Ltd./data=!4m7!3m6!1s0x31da17ecfbeb4c2d:0x8c50ced0d5398e99!8m2!3d1.2938457!4d103.7934252!16s%2Fg%2F11c59wnx28!19sChIJLUzr--wX2jERmY451dDOUIw
