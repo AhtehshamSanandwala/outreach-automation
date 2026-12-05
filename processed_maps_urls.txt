@@ -24646,3 +24646,7 @@ https://www.google.com/maps/place/GRITLINE+Pte+Ltd/data=!4m7!3m6!1s0x31da116bcef
 https://www.google.com/maps/place/ZenithNova+Design/data=!4m7!3m6!1s0x31da1979aadc4ab3:0xe20240d237be7a9c!8m2!3d1.316788!4d103.7709067!16s%2Fg%2F11t_zbmq6_!19sChIJs0rcqnkZ2jERnHq-N9JAAuI
 https://www.google.com/maps/place/Home+Concepts+Interior+%26Design+Pte+Ltd/data=!4m7!3m6!1s0x31da107567e322fb:0xc308c65705991b39!8m2!3d1.327701!4d103.7528953!16s%2Fg%2F1td3cjqd!19sChIJ-yLjZ3UQ2jERORuZBVfGCMM
 https://www.google.com/maps/place/Penta+Design+%26+Contracts+Pte+Ltd/data=!4m7!3m6!1s0x31da10753a00d039:0x18d66b8b69d5928a!8m2!3d1.3285289!4d103.75249!16s%2Fg%2F1tcx4j8c!19sChIJOdAAOnUQ2jERipLVaYtr1hg
+https://www.google.com/maps/place/Qiyee+Interior+Deco+Pte+Ltd/data=!4m7!3m6!1s0x31da1a8154c7dced:0xbddc2561905683a!8m2!3d1.3219114!4d103.7698854!16s%2Fg%2F1tmph0yp!19sChIJ7dzHVIEa2jEROmgFGVbC3Qs
+https://www.google.com/maps/place/Compare+Plus+-+Singapore+Interior+Design+%7C+Quote+Comparison+Platform/data=!4m7!3m6!1s0x31da1146e956c085:0x8bba210a402213ca!8m2!3d1.328412!4d103.7530525!16s%2Fg%2F11rdg42491!19sChIJhcBW6UYR2jERyhMiQAohuos
+https://www.google.com/maps/place/HomeSavv/data=!4m7!3m6!1s0x31da117983b6bcc1:0x2454ecca4a12fd57!8m2!3d1.3284512!4d103.7529734!16s%2Fg%2F11f8clb80k!19sChIJwby2g3kR2jERV_0SSsrsVCQ
+https://www.google.com/maps/place/Mod+Abode+Studio/data=!4m7!3m6!1s0x31da111e3dc829bd:0x94279e718bc96189!8m2!3d1.3290595!4d103.7519877!16s%2Fg%2F11q418yt87!19sChIJvSnIPR4R2jERiWHJi3GeJ5Q
