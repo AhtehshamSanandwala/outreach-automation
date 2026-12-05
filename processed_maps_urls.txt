@@ -24574,3 +24574,7 @@ https://www.google.com/maps/place/Sanko+Electrical+Engineering+Co/data=!4m7!3m6!
 https://www.google.com/maps/place/Sintech+Mechanical+%26+Electrical+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da106c656761db:0x701b8311bbe5d11!8m2!3d1.3425495!4d103.7524702!16s%2Fg%2F11cs5p6y22!19sChIJ22FnZWwQ2jEREV2-GzG4AQc
 https://www.google.com/maps/place/WI+ELECTRICAL+PTE.+LTD.+%7C+LEW+Singapore+-+Electrical+License+Renewal+-+LEW+Services/data=!4m7!3m6!1s0x31da11e5a0dac7bf:0x2614aea3ab0515cb!8m2!3d1.3386674!4d103.7592296!16s%2Fg%2F11pr1kx4pw!19sChIJv8faoOUR2jERyxUFq6OuFCY
 https://www.google.com/maps/place/APP+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da116c2ad08d91:0xf50962d31b08ba50!8m2!3d1.3377854!4d103.7522097!16s%2Fg%2F11fsm7l50z!19sChIJkY3QKmwR2jERULoIG9NiCfU
+https://www.google.com/maps/place/BESTVOLT+CONTRACTORS+PTE.+LTD./data=!4m7!3m6!1s0x31da1bddfe99f461:0x57c0c78a82c88a94!8m2!3d1.3188299!4d103.7492419!16s%2Fg%2F11z68ygqt3!19sChIJYfSZ_t0b2jERlIrIgorHwFc
+https://www.google.com/maps/place/Enwin+Engineering+Pte.+Ltd./data=!4m7!3m6!1s0x31da1a944ccb84db:0xd4b4aaa23c08090d!8m2!3d1.3114958!4d103.7550695!16s%2Fg%2F11hcj1_l4s!19sChIJ24TLTJQa2jERDQkIPKKqtNQ
+https://www.google.com/maps/place/RMW+Electrical+Pte+Ltd/data=!4m7!3m6!1s0x31da11bccfee3e19:0x4eb023401eb2a689!8m2!3d1.3369281!4d103.7559609!16s%2Fg%2F11t4hj08cz!19sChIJGT7uz7wR2jERiaayHkAjsE4
+https://www.google.com/maps/place/Eng+Heng+Electrical+%26+Air-Conditioning+Service/data=!4m7!3m6!1s0x31da1a8154c7dced:0x1d1146e50c874785!8m2!3d1.3219114!4d103.7698854!16s%2Fg%2F1tjkc9hy!19sChIJ7dzHVIEa2jERhUeHDOVGER0
