@@ -23866,3 +23866,4 @@ https://www.google.com/maps/place/SECOM+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s
 https://www.google.com/maps/place/Aetos+Security+%28West+Coast%29/data=!4m7!3m6!1s0x31da1af0143bd0ad:0x433ba4e9be7911a7!8m2!3d1.3000764!4d103.7652537!16s%2Fg%2F1q69zbd29!19sChIJrdA7FPAa2jERpxF5vumkO0M
 https://www.google.com/maps/place/Planet+Tech+Pte.+Ltd./data=!4m7!3m6!1s0xc78267e21b042b7:0xf6e78f8871e3ebe0!8m2!3d1.3337038!4d103.7885277!16s%2Fg%2F11tp9vhhqh!19sChIJt0KwIX4meAwR4OvjcYiP5_Y
 https://www.google.com/maps/place/NUS+Hackerspace/data=!4m7!3m6!1s0x31da1af8bf53d763:0x6a4ab17751b7e6fd!8m2!3d1.2948884!4d103.7739959!16s%2Fg%2F1ptwg6kyd!19sChIJY9dTv_ga2jER_ea3UXexSmo
+https://www.google.com/maps/place/Cohesion+Network+Technologies/data=!4m7!3m6!1s0x31da106e7b5ca8fb:0xe0fe279cdde1c5da!8m2!3d1.3371546!4d103.7598848!16s%2Fg%2F11b808d2lm!19sChIJ-6hce24Q2jER2sXh3Zwn_uA
