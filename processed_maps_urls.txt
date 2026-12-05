@@ -23781,3 +23781,5 @@ https://www.google.com/maps/place/Futurex+Technologies+Pte+Ltd/data=!4m7!3m6!1s0
 https://www.google.com/maps/place/SYNNOVE+Systems+-+SAP+S%2F4HANA+Experts+%7C+SAP+Gold+Partner+%7C+MyX+Solution/data=!4m7!3m6!1s0x31da100a79955555:0x7679ece4bd5adb4c!8m2!3d1.3273051!4d103.7485578!16s%2Fg%2F11hz1841hp!19sChIJVVWVeQoQ2jERTNtaveTseXY
 https://www.google.com/maps/place/SIGMADESIGN+%28Sigma+Design+%26+Engineering+Pte+Ltd%29/data=!4m7!3m6!1s0x31da106d7716c7e1:0x7b106cc389f3312e!8m2!3d1.3368924!4d103.754221!16s%2Fg%2F1ptx9cdj4!19sChIJ4ccWd20Q2jERLjHzicNsEHs
 https://www.google.com/maps/place/Sigma2k+Technology+Pte+Ltd/data=!4m7!3m6!1s0x31da118c0ca53891:0x302af74309d70e72!8m2!3d1.3370592!4d103.7595759!16s%2Fg%2F11f649_2kl!19sChIJkTilDIwR2jERcg7XCUP3KjA
+https://www.google.com/maps/place/ACAD+Pte+Ltd/data=!4m7!3m6!1s0x31da106dd00bfd77:0xde4f2befa4afb291!8m2!3d1.3374225!4d103.7574349!16s%2Fg%2F1ptw49t0_!19sChIJd_0L0G0Q2jERkbKvpO8rT94
+https://www.google.com/maps/place/Applied+Digital+System+Pte+Ltd/data=!4m7!3m6!1s0x31da1a4e03ca2927:0x59f407f12c532960!8m2!3d1.3250952!4d103.7634955!16s%2Fg%2F1td4gn79!19sChIJJynKA04a2jERYClTLPEH9Fk
