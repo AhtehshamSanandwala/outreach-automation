@@ -23819,3 +23819,5 @@ https://www.google.com/maps/place/Analys+Innovation+Services/data=!4m7!3m6!1s0x3
 https://www.google.com/maps/place/Tridentec+Group+Pte+Ltd/data=!4m7!3m6!1s0x31da131166640cbd:0x809080fca2bc1f21!8m2!3d1.3361893!4d103.7541631!16s%2Fg%2F1q6n2gwx3!19sChIJvQxkZhET2jERIR-8ovyAkIA
 https://www.google.com/maps/place/Clavon+Engineering+Pte.+Ltd./data=!4m7!3m6!1s0x31da107283540663:0x96baff10e1646f01!8m2!3d1.3362695!4d103.7538678!16s%2Fg%2F1tfz7ps5!19sChIJYwZUg3IQ2jERAW9k4RD_upY
 https://www.google.com/maps/place/InTech+Design+Pte+Ltd/data=!4m7!3m6!1s0x31da106e22d62d01:0x8670478190e3b2c6!8m2!3d1.3369546!4d103.7595088!16s%2Fg%2F11vr562y5x!19sChIJAS3WIm4Q2jERxrLjkIFHcIY
+https://www.google.com/maps/place/Structure+Development+Trading/data=!4m7!3m6!1s0x31da1abfcc8e0721:0xea9218c24445539a!8m2!3d1.310563!4d103.751069!16s%2Fg%2F1ptw8rq8g!19sChIJIQeOzL8a2jERmlNFRMIYkuo
+https://www.google.com/maps/place/Cristal+Technology+Corporation+Pte+Ltd/data=!4m7!3m6!1s0x31da1a95013d9b21:0x57094f29fe9f1975!8m2!3d1.3105117!4d103.7546257!16s%2Fg%2F1tj8_1f8!19sChIJIZs9AZUa2jERdRmf_ilPCVc
