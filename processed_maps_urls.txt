@@ -23415,3 +23415,5 @@ https://www.google.com/maps/place/CC+Tang+Dental+Surgery+Pte+Ltd/data=!4m7!3m6!1
 https://www.google.com/maps/place/Royce+Dental+Surgery-+Woodgrove/data=!4m7!3m6!1s0x31da1373c1454079:0x79f4b0b20b126139!8m2!3d1.4291794!4d103.7810782!16s%2Fg%2F11fjscqgsp!19sChIJeUBFwXMT2jEROWESC7Kw9Hk
 https://www.google.com/maps/place/The+Parisian+Clinic/data=!4m7!3m6!1s0x31da14154bda7b87:0x699355fc5b9fbd7a!8m2!3d1.4200641!4d103.8435926!16s%2Fg%2F11l7lbxypz!19sChIJh3vaSxUU2jERer2fW_xVk2k
 https://www.google.com/maps/place/Family+Dental+Centre+Crest+Dental/data=!4m7!3m6!1s0x31da137353ce0af7:0xf89a5def28b01766!8m2!3d1.4447213!4d103.7986893!16s%2Fg%2F1tf6zg3g!19sChIJ9wrOU3MT2jERZhewKO9dmvg
+https://www.google.com/maps/place/FairCare+Family+Clinic+%28Yishun%29-%E7%A6%8F%E5%BA%B7%E8%AF%8A%E6%89%80/data=!4m7!3m6!1s0x31da151b3f974a61:0xdf71c88af0409a5e!8m2!3d1.4315241!4d103.829399!16s%2Fg%2F11qbkn5dr3!19sChIJYUqXPxsV2jERXppA8IrIcd8
+https://www.google.com/maps/place/Dental+Werks+@+Sembawang/data=!4m7!3m6!1s0x31da13632097bb45:0xf6539b8b5e06ff44!8m2!3d1.4497452!4d103.8185669!16s%2Fg%2F1tfg0lj_!19sChIJRbuXIGMT2jERRP8GXoubU_Y
