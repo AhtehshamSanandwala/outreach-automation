@@ -24681,3 +24681,5 @@ https://www.google.com/maps/place/Jurong-Clementi-Bukit+Batok+Town+Council+%28Bu
 https://www.google.com/maps/place/Isabel+Redrup+Agency/data=!4m7!3m6!1s0x31da196ef9f577bb:0x3c8328a00aba499!8m2!3d1.3285301!4d103.7650866!16s%2Fg%2F1txc4jzw!19sChIJu3f1-W4Z2jERmaSrAIoyyAM
 https://www.google.com/maps/place/Management+Corporation+Strata+Title+No+2192/data=!4m7!3m6!1s0x31da1a9a8190678b:0x85bc978f946162af!8m2!3d1.3177495!4d103.7610863!16s%2Fg%2F1vp71954!19sChIJi2eQgZoa2jERr2JhlI-XvIU
 https://www.google.com/maps/place/Regent+Park/data=!4m7!3m6!1s0x31da1a90709a5775:0x6f2a8614311d96cf!8m2!3d1.3177133!4d103.7613227!16s%2Fg%2F11b5pjhn4h!19sChIJdVeacJAa2jERz5YdMRSGKm8
+https://www.google.com/maps/place/Top+View+Properties+Pte.+Ltd./data=!4m7!3m6!1s0x31da1a8f899db717:0x5b59ccb3a48aff70!8m2!3d1.31716!4d103.7655055!16s%2Fg%2F11cs5p40kg!19sChIJF7ediY8a2jERcP-KpLPMWVs
+https://www.google.com/maps/place/The+Stellar/data=!4m7!3m6!1s0x31da1afc65efb399:0xe941b120833ab57!8m2!3d1.2936601!4d103.7678261!16s%2Fg%2F1ptz9qr1y!19sChIJmbPvZfwa2jERV6szCBIblA4
