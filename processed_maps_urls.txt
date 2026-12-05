@@ -22337,3 +22337,4 @@ https://www.google.com/maps/place/MediaOnline+International+Pte.+Ltd./data=!4m7!
 https://www.google.com/maps/place/Brainhut+Cloud+Services/data=!4m7!3m6!1s0x31da14404a27783f:0x37d6462536453715!8m2!3d1.422404!4d103.8464892!16s%2Fg%2F1hm6g9m79!19sChIJP3gnSkAU2jERFTdFNiVG1jc
 https://www.google.com/maps/place/Syspro+Group/data=!4m7!3m6!1s0x31da1461accaeef5:0xd75a251a3df9c060!8m2!3d1.4377888!4d103.8442699!16s%2Fg%2F11bvt4mt28!19sChIJ9e7KrGEU2jERYMD5PRolWtc
 https://www.google.com/maps/place/PROWLER+INTERNATIONAL/data=!4m7!3m6!1s0x31da17ed68e67107:0x9f555087fc6fbfd0!8m2!3d1.436229!4d103.842876!16s%2Fg%2F1yh805kyj!19sChIJB3HmaO0X2jER0L9v_IdQVZ8
+https://www.google.com/maps/place/Techcom+Engineering+Pte.+Ltd./data=!4m7!3m6!1s0x31da16c135e6fcdd:0x38b1d72da7252b62!8m2!3d1.4362285!4d103.8428764!16s%2Fg%2F11cs5p_g6n!19sChIJ3fzmNcEW2jERYislpy3XsTg
