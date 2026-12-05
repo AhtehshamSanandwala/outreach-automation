@@ -22779,3 +22779,6 @@ https://www.google.com/maps/place/Taste+Asia+Vending+Machine+@+482+Yishun/data=!
 https://www.google.com/maps/place/JeiKei+Trading/data=!4m7!3m6!1s0x31da1554c2676b3d:0xea3a1da4b3d67bf!8m2!3d1.4340797!4d103.8355871!16s%2Fg%2F11vwt8q0y1!19sChIJPWtnwlQV2jERv2c9S9qhow4
 https://www.google.com/maps/place/T-Luck+Trading+%26+Services/data=!4m7!3m6!1s0x31da15d6d5ee09f9:0xc8e8971df05c40de!8m2!3d1.420093!4d103.8435275!16s%2Fg%2F11g49tc46f!19sChIJ-Qnu1dYV2jER3kBc8B2X6Mg
 https://www.google.com/maps/place/Taste+Asia+Vending+Machine+@+671+Yishun/data=!4m7!3m6!1s0x31da15727b41d057:0x638956e46289c1a6!8m2!3d1.419242!4d103.8414669!16s%2Fg%2F11zyx88vx0!19sChIJV9BBe3IV2jERpsGJYuRWiWM
+https://www.google.com/maps/place/Taste+Asia+Vending+Machine+@+30+Yishun/data=!4m7!3m6!1s0x31da156298c07a2b:0x21d6ea64f30c9181!8m2!3d1.4149934!4d103.8348043!16s%2Fg%2F11zxrx9_h_!19sChIJK3rAmGIV2jERgZEM82Tq1iE
+https://www.google.com/maps/place/Taste+Asia+Vending+Machine+@+462A+Yishun/data=!4m7!3m6!1s0x31da1551ad6a6901:0x1f7f3df4be3491ad!8m2!3d1.4276578!4d103.8500606!16s%2Fg%2F11zyxb4kwf!19sChIJAWlqrVEV2jERrZE0vvQ9fx8
+https://www.google.com/maps/place/Taste+Asia+Vending+Machine+@+440+Yishun/data=!4m7!3m6!1s0x31da15f203cf55ed:0x6839b4a46a9d034!8m2!3d1.422404!4d103.8464892!16s%2Fg%2F11zxrwwv7_!19sChIJ7VXPA_IV2jERNNCpRkqbgwY
