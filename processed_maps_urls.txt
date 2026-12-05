@@ -23846,3 +23846,4 @@ https://www.google.com/maps/place/Xjera+Labs+-+ICON@IBP/data=!4m7!3m6!1s0x31da1b
 https://www.google.com/maps/place/Parc+Clematis/data=!4m7!3m6!1s0x31da1b29f31f364b:0xf9f5b0f3f09e6dfb!8m2!3d1.3172449!4d103.7597394!16s%2Fg%2F11sx2d1d7b!19sChIJSzYf8ykb2jER-22e8POw9fk
 https://www.google.com/maps/place/SIM+Global+Education/data=!4m7!3m6!1s0x31da1080893304bd:0xc889e76f4e447e42!8m2!3d1.3294012!4d103.7761745!16zL20vMDZkYnA5!19sChIJvQQziYAQ2jERQn5ETm_nicg
 https://www.google.com/maps/place/NDZ+PTE+LTD/data=!4m7!3m6!1s0x31da11197b38d82d:0x1fd1f7ae26389deb!8m2!3d1.3300416!4d103.7448728!16s%2Fg%2F11lh1pmw33!19sChIJLdg4exkR2jER6504Jq730R8
+https://www.google.com/maps/place/TCK+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da10753fe7ec5f:0x802e2316f665da8a!8m2!3d1.328424!4d103.7532933!16s%2Fg%2F1ptzdlx38!19sChIJX-znP3UQ2jERitpl9hYjLoA
