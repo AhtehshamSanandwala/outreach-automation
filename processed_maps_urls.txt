@@ -24228,3 +24228,6 @@ https://www.google.com/maps/place/Link+2+Link+Asia+Pacific+Pte+Ltd/data=!4m7!3m6
 https://www.google.com/maps/place/Nandya/data=!4m7!3m6!1s0x31da1a91d5c360c9:0xe53b85209f852cec!8m2!3d1.3145665!4d103.7636192!16s%2Fg%2F1ptzf2gdc!19sChIJyWDD1ZEa2jER7CyFnyCFO-U
 https://www.google.com/maps/place/iJooz+-+Pure+Fruit+Juice+On+the+Go/data=!4m7!3m6!1s0x31da1b3e21b554e3:0xa1a0d951c22bbaf3!8m2!3d1.3149509!4d103.7649703!16s%2Fg%2F11gw2qny2y!19sChIJ41S1IT4b2jER87orwlHZoKE
 https://www.google.com/maps/place/SKP/data=!4m7!3m6!1s0x31da1af1e2ebd191:0xd8baf74da3e0941f!8m2!3d1.3030121!4d103.7639963!16s%2Fg%2F1tj5592b!19sChIJkdHr4vEa2jERH5Tgo033utg
+https://www.google.com/maps/place/Singapore+Guru+Groceries/data=!4m7!3m6!1s0x31da1aecdaefffff:0x54c1b97205d8720a!8m2!3d1.3075861!4d103.7601899!16s%2Fg%2F1ptzbnbd1!19sChIJ___v2uwa2jERCnLYBXK5wVQ
+https://www.google.com/maps/place/SWORKE+Singapore/data=!4m7!3m6!1s0x31da1aec6746b033:0x7fa7423e2801cc17!8m2!3d1.305599!4d103.759259!16s%2Fg%2F1pty_t0_n!19sChIJM7BGZ-wa2jERF8wBKD5Cp38
+https://www.google.com/maps/place/PCS+Pte.+Ltd./data=!4m7!3m6!1s0x31da04c7795615bf:0xf5abfa1d8468ffc7!8m2!3d1.2730838!4d103.7138911!16s%2Fg%2F1tds46bv!19sChIJvxVWeccE2jERx_9ohB36q_U
