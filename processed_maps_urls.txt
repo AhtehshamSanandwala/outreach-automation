@@ -23512,3 +23512,4 @@ https://www.google.com/maps/place/CodeMoly/data=!4m7!3m6!1s0x31da17368c1f5447:0x
 https://www.google.com/maps/place/InfoKarma+Communications/data=!4m7!3m6!1s0x31da160652ae1517:0x1a194c9d966593bc!8m2!3d1.3988179!4d103.905014!16s%2Fg%2F1ptvwwdpj!19sChIJFxWuUgYW2jERvJNllp1MGRo
 https://www.google.com/maps/place/Primora/data=!4m7!3m6!1s0x31da192e42f63027:0xa9ef413de3c79127!8m2!3d1.314!4d103.84425!16s%2Fg%2F11y3m7l2yc!19sChIJJzD2Qi4Z2jERJ5HH4z1B76k
 https://www.google.com/maps/place/CallThree/data=!4m7!3m6!1s0x31da16085cd0655f:0x51edc08e2b605883!8m2!3d1.3994161!4d103.901131!16s%2Fg%2F11vy0r48s8!19sChIJX2XQXAgW2jERg1hgK47A7VE
+https://www.google.com/maps/place/CalerieOnline/data=!4m7!3m6!1s0x31da15381c7dfd31:0x3083f2073ddc78cb!8m2!3d1.4050646!4d103.900035!16s%2Fg%2F11vzryn_t0!19sChIJMf19HDgV2jERy3jcPQfygzA
