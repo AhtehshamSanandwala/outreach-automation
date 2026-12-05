@@ -24513,3 +24513,7 @@ https://www.google.com/maps/place/BIGGS+Corporation+%28S%29+Pte.+Ltd./data=!4m7!
 https://www.google.com/maps/place/Tongterway+Construction+%26+Trading+Co/data=!4m7!3m6!1s0x31da1a814b521589:0x7b2e827e48e962ba!8m2!3d1.3222898!4d103.7705952!16s%2Fg%2F11b6d1l4xs!19sChIJiRVSS4Ea2jERumLpSH6CLns
 https://www.google.com/maps/place/MH-25+%28Guan+Joo%29/data=!4m7!3m6!1s0x31da1b001f936171:0x572f6b3da80cb9da!8m2!3d1.305398!4d103.75992!16s%2Fg%2F11ltxxh45d!19sChIJcWGTHwAb2jER2rkMqD1rL1c
 https://www.google.com/maps/place/Eclat+Interior+%26+Construction/data=!4m7!3m6!1s0x31da1a9d32aaaaab:0x5834efa5d5f8b46e!8m2!3d1.3250973!4d103.7634942!16s%2Fg%2F1tcwchw9!19sChIJq6qqMp0a2jERbrT41aXvNFg
+https://www.google.com/maps/place/MH-27+%28Guan+Joo%29/data=!4m7!3m6!1s0x31da1b001274754b:0x5470ba5e0bf6aedd!8m2!3d1.3038599!4d103.7609439!16s%2Fg%2F11vm6dwl1k!19sChIJS3V0EgAb2jER3a72C166cFQ
+https://www.google.com/maps/place/Jack+Enterprise+Pte+Ltd/data=!4m7!3m6!1s0x31da1a9500000001:0xb67e98f9b7dfafbb!8m2!3d1.3105271!4d103.7511828!16s%2Fg%2F11mqbh3mll!19sChIJAQAAAJUa2jERu6_ft_mYfrY
+https://www.google.com/maps/place/Pream+Construction+Pte+Ltd/data=!4m7!3m6!1s0x31da10750e1e693f:0x5ef2e567dc5787fa!8m2!3d1.3285068!4d103.754106!16s%2Fg%2F1ptxwz5rh!19sChIJP2keDnUQ2jER-odX3Gfl8l4
+https://www.google.com/maps/place/Lift+C/data=!4m7!3m6!1s0x31da1be701fde70f:0xa55bd872a53eeb35!8m2!3d1.3139753!4d103.7621348!16s%2Fg%2F11sh0b6nft!19sChIJD-f9Aecb2jERNes-pXLYW6U
