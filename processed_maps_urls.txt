@@ -24309,3 +24309,5 @@ https://www.google.com/maps/place/PK+Industrial+Supply+Pte+Ltd/data=!4m7!3m6!1s0
 https://www.google.com/maps/place/Flytech+%28Singapore%29+Private+Limited/data=!4m7!3m6!1s0x31da11d2fa680b7f:0xc3a8d13346ca86a9!8m2!3d1.328624!4d103.7523609!16s%2Fg%2F11gm8hkbww!19sChIJfwto-tIR2jERqYbKRjPRqMM
 https://www.google.com/maps/place/Ejra+International/data=!4m7!3m6!1s0x31da1a89106bd6a7:0xdb6f579b4d0da768!8m2!3d1.3142461!4d103.7709322!16s%2Fg%2F1ptw5vmnl!19sChIJp9ZrEIka2jERaKcNTZtXb9s
 https://www.google.com/maps/place/Unique+Industry+Supply+Limited/data=!4m7!3m6!1s0x31da106d4b42398f:0x95ea3983f9910e4c!8m2!3d1.3373678!4d103.7521706!16s%2Fg%2F11c1wrj192!19sChIJjzlCS20Q2jERTA6R-YM56pU
+https://www.google.com/maps/place/Samroc+Gas+Supply/data=!4m7!3m6!1s0x31da1a891addc239:0x56d2dc3ca96103c9!8m2!3d1.3141438!4d103.7704113!16s%2Fg%2F1tdd2sqj!19sChIJOcLdGoka2jERyQNhqTzc0lY
+https://www.google.com/maps/place/Alpha+Industrial+Building/data=!4m7!3m6!1s0x31da1012ac28e85f:0xe8fe66e4be97b619!8m2!3d1.3371067!4d103.7516359!16s%2Fg%2F11ggs29bnb!19sChIJX-gorBIQ2jERGbaXvuRm_ug
