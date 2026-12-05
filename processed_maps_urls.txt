@@ -23235,3 +23235,5 @@ https://www.google.com/maps/place/Etools+Technology/data=!4m7!3m6!1s0x31da146016
 https://www.google.com/maps/place/Sainsbury+Services+%26+Supply/data=!4m7!3m6!1s0x31da1658c92a4e47:0xd6759f2441470506!8m2!3d1.4506204!4d103.8109395!16s%2Fg%2F1w2ywz0t!19sChIJR04qyVgW2jERBgVHQSSfddY
 https://www.google.com/maps/place/SYNCHRONOUS+ENGINEERING+SOLUTIONS/data=!4m7!3m6!1s0x31da13ce83c46f91:0xb7d673a20a4b4344!8m2!3d1.4526694!4d103.8120263!16s%2Fg%2F11kf__9_7k!19sChIJkW_Eg84T2jERRENLCqJz1rc
 https://www.google.com/maps/place/Tl+precision+pte.ltd./data=!4m7!3m6!1s0x31da131c33ac6b33:0x37cd386a78ac33d2!8m2!3d1.4506204!4d103.8109395!16s%2Fg%2F11v66ngwxq!19sChIJM2usMxwT2jER0jOseGo4zTc
+https://www.google.com/maps/place/CNC+Expert+Machine+Tools+Pte+Ltd/data=!4m7!3m6!1s0x31da1367f9105275:0x8cef90e631949201!8m2!3d1.4576566!4d103.8106773!16s%2Fg%2F11g87b7791!19sChIJdVIQ-WcT2jERAZKUMeaQ74w
+https://www.google.com/maps/place/Max+Precision+Tooling/data=!4m7!3m6!1s0x31da1658b1ede10b:0xd8abdd2ec78a88e9!8m2!3d1.444887!4d103.8128722!16s%2Fg%2F11c59xlbxz!19sChIJC-HtsVgW2jER6YiKxy7dq9g
