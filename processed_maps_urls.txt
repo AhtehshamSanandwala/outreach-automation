@@ -23648,3 +23648,5 @@ https://www.google.com/maps/place/Punggol+ParcVista/data=!4m7!3m6!1s0x31da15e567
 https://www.google.com/maps/place/Gd+Marine+Engineering+%26+Trading+Pte.+Ltd./data=!4m7!3m6!1s0x31da1670f11f7201:0x8312bcbd575ac1!8m2!3d1.3946606!4d103.881581!16s%2Fg%2F11j1hxbzbd!19sChIJAXIf8XAW2jERwVpXvbwSgwA
 https://www.google.com/maps/place/P105+Punggol+Site+Office/data=!4m7!3m6!1s0x31da1533273a4f37:0xccc1afd155099a53!8m2!3d1.4067073!4d103.9039152!16s%2Fg%2F11sw4qpr5p!19sChIJN086JzMV2jERU5oJVdGvwcw
 https://www.google.com/maps/place/YMS+GENERAL+CONTRACTOR/data=!4m7!3m6!1s0x31da1778885aaaab:0xdb87a72515faa714!8m2!3d1.4171213!4d103.9009134!16s%2Fg%2F11gfj5byky!19sChIJq6paiHgX2jERFKf6FSWnh9s
+https://www.google.com/maps/place/HSL+CONSTRUCTOR+PTE+LTD+-+PUNGGOL+BARAT+C3+PROJECT/data=!4m7!3m6!1s0x31da151b23e85231:0xbc00d07f6e0350cb!8m2!3d1.4266607!4d103.8699516!16s%2Fg%2F11rmtxs7x7!19sChIJMVLoIxsV2jERy1ADbn_QALw
+https://www.google.com/maps/place/PNAC2+SITE+OFFICE/data=!4m7!3m6!1s0x31da15002f618f31:0xffcacae6f50b9a8c!8m2!3d1.4086114!4d103.9090404!16s%2Fg%2F11vm1jmrmh!19sChIJMY9hLwAV2jERjJoL9ebKyv8
