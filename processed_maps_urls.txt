@@ -23441,3 +23441,4 @@ https://www.google.com/maps/place/Punggol+Digital+District/data=!4m7!3m6!1s0x31d
 https://www.google.com/maps/place/Marqqee+Digital/data=!4m7!3m6!1s0x31da19b2544fff31:0xaa310150e9628af7!8m2!3d1.4034301!4d103.9006014!16s%2Fg%2F11hg9615hs!19sChIJMf9PVLIZ2jER94pi6VABMao
 https://www.google.com/maps/place/That+Digital+Lab/data=!4m7!3m6!1s0x31da1565a1078da3:0xaa1a7a4f366cb9b4!8m2!3d1.404867!4d103.9139039!16s%2Fg%2F11wj5q_fn6!19sChIJo40HoWUV2jERtLlsNk96Gqo
 https://www.google.com/maps/place/Punggol+Coast+Mall/data=!4m7!3m6!1s0x31da150003e65535:0x70c49b30b7a7721f!8m2!3d1.4151093!4d103.9105515!16s%2Fg%2F11wtgx60sx!19sChIJNVXmAwAV2jERH3KntzCbxHA
+https://www.google.com/maps/place/Woh+Hup+Digital+Hub/data=!4m7!3m6!1s0x31da1575980c259d:0xcbec258637737c6d!8m2!3d1.4127017!4d103.9113159!16s%2Fg%2F11j7dsl15t!19sChIJnSUMmHUV2jERbXxzN4Yl7Ms
