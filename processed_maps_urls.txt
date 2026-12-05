@@ -23571,3 +23571,5 @@ https://www.google.com/maps/place/NEST+Management+Consultancy/data=!4m7!3m6!1s0x
 https://www.google.com/maps/place/DNC+Management+Pte+Ltd/data=!4m7!3m6!1s0x31da19bad7687d05:0x2d3154a36595f708!8m2!3d1.3963872!4d103.8794633!16s%2Fg%2F12334tc6s!19sChIJBX1o17oZ2jERCPeVZaNUMS0
 https://www.google.com/maps/place/Tax+Strategy+Consultancy+Services/data=!4m7!3m6!1s0x31da3d3100f54f77:0x9fddf275e9ea5261!8m2!3d1.3328898!4d103.9461974!16s%2Fg%2F1td2j_p0!19sChIJd0_1ADE92jERYVLq6XXy3Z8
 https://www.google.com/maps/place/Waterway+Point/data=!4m7!3m6!1s0x31da15e4a68f302d:0x31aca96bff05c660!8m2!3d1.4059352!4d103.9016667!16s%2Fm%2F0w663ft!19sChIJLTCPpuQV2jERYMYF_2uprDE
+https://www.google.com/maps/place/The+Fractionals/data=!4m7!3m6!1s0x31da17b5f69b5b17:0x8a52388a07f04411!8m2!3d1.398276!4d103.9065679!16s%2Fg%2F11y698bhjz!19sChIJF1ub9rUX2jEREUTwB4o4Uoo
+https://www.google.com/maps/place/Daisy+Consultants+Pte+Ltd/data=!4m7!3m6!1s0x203467dbea617abb:0x39143aca4c7deb21!8m2!3d1.314!4d103.84425!16s%2Fg%2F11rv1gmsqm!19sChIJu3ph6ttnNCARIet9TMo6FDk
