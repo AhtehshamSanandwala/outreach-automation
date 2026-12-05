@@ -22645,3 +22645,6 @@ https://www.google.com/maps/place/Perle/data=!4m7!3m6!1s0x31da176a0df75f7b:0x1d9
 https://www.google.com/maps/place/Colossal+Atelier/data=!4m7!3m6!1s0x31da196221d5acbd:0x2dc9da658ecb9710!8m2!3d1.4412981!4d103.8197468!16s%2Fg%2F11svy_41lg!19sChIJvazVIWIZ2jEREJfLjmXayS0
 https://www.google.com/maps/place/7+Sense+Studio+Pte+Ltd./data=!4m7!3m6!1s0x31da136272ffa50b:0x2bd183302515fa19!8m2!3d1.4421741!4d103.8182772!16s%2Fg%2F11vwt_qcdc!19sChIJC6X_cmIT2jERGfoVJTCD0Ss
 https://www.google.com/maps/place/MODA+Interior+Design+@+Gambas/data=!4m7!3m6!1s0x31da13d00c66312f:0x800262ddb8bcbe4e!8m2!3d1.4445728!4d103.8123144!16s%2Fg%2F11f780lfvn!19sChIJLzFmDNAT2jERTr68uN1iAoA
+https://www.google.com/maps/place/Renovamp/data=!4m7!3m6!1s0x31da13cb2b923229:0x7b7cd17d37cb6546!8m2!3d1.4457796!4d103.8205138!16s%2Fg%2F11swc6fkg6!19sChIJKTKSK8sT2jERRmXLN33RfHs
+https://www.google.com/maps/place/Whiteboard+Associates/data=!4m7!3m6!1s0x31da137cf8cdf969:0xfa8026bf0d3ccd54!8m2!3d1.4412281!4d103.8196997!16s%2Fg%2F11sgqvjv0b!19sChIJafnN-HwT2jERVM08Db8mgPo
+https://www.google.com/maps/place/Corestruct+Pte+Ltd/data=!4m7!3m6!1s0xabb9fb8178ae7e7f:0xec6c1513cfe2b9eb!8m2!3d1.314!4d103.84425!16s%2Fg%2F11z_w6r03v!19sChIJf36ueIH7uasR67nizxMVbOw
