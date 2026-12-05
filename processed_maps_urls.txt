@@ -23407,3 +23407,6 @@ https://www.google.com/maps/place/Royce+Dental+Surgery+-+Woodlands/data=!4m7!3m6
 https://www.google.com/maps/place/Q+%26+M+Dental+Surgery+%28Woodlands+Drive+16%29/data=!4m7!3m6!1s0x31da13ef9d1603b3:0xeb9dce7d26b5a938!8m2!3d1.4311165!4d103.7984587!16s%2Fg%2F11g0hsn66m!19sChIJswMWne8T2jEROKm1Jn3Ones
 https://www.google.com/maps/place/FamFirst+Medical+Clinic+Pte+Ltd/data=!4m7!3m6!1s0x31da1566dafaa651:0xa62125363979439d!8m2!3d1.4160618!4d103.8440032!16s%2Fg%2F11h7kvv903!19sChIJUab62mYV2jERnUN5OTYlIaY
 https://www.google.com/maps/place/Minmed+Clinic+%28Yishun%29/data=!4m7!3m6!1s0x31da14657d0b5ceb:0xc6275809662cf38a!8m2!3d1.4285532!4d103.8362475!16s%2Fg%2F11gh1llv8j!19sChIJ61wLfWUU2jERivMsZglYJ8Y
+https://www.google.com/maps/place/United+Health+Family+Clinic+%26+Surgery/data=!4m7!3m6!1s0x31da1413af7214ef:0x6799dea6a47a378a!8m2!3d1.4176218!4d103.836797!16s%2Fg%2F1tp_3xw4!19sChIJ7xRyrxMU2jERijd6pKbemWc
+https://www.google.com/maps/place/Heartland+Family+Clinic/data=!4m7!3m6!1s0x31da145d7138da29:0xbd79ebe0cd157770!8m2!3d1.431751!4d103.845616!16s%2Fg%2F11c3k6f072!19sChIJKdo4cV0U2jERcHcVzeDreb0
+https://www.google.com/maps/place/Casa+Dental+%28Admiralty%29:+Dental+Implant+and+Invisalign+Centre/data=!4m7!3m6!1s0x31da1388d3c508cf:0x9e0ddd79abb1c298!8m2!3d1.43803!4d103.8036189!16s%2Fg%2F11fl94j2xh!19sChIJzwjF04gT2jERmMKxq3ndDZ4
