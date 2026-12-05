@@ -23429,3 +23429,7 @@ https://www.google.com/maps/place/FAITH+Clinic+%28Yishun%29/data=!4m7!3m6!1s0x31
 https://www.google.com/maps/place/HMI+OneCare+Clinic+Junction+9/data=!4m7!3m6!1s0x31da158d20ebccb1:0xcf7f4b9137a7bd0b!8m2!3d1.4326628!4d103.8415579!16s%2Fg%2F11t0wm373c!19sChIJsczrII0V2jERC72nN5FLf88
 https://www.google.com/maps/place/Lifeline+Yishun+Ring+Medical+Clinic/data=!4m7!3m6!1s0x31da147bef94b121:0xb3e4682a50bd32df!8m2!3d1.417311!4d103.8346708!16s%2Fg%2F1td62tzr!19sChIJIbGU73sU2jER3zK9UCpo5LM
 https://www.google.com/maps/place/Specialist+Women%27s+Medical+Centre/data=!4m7!3m6!1s0x31da157d390b2609:0xf336e90c2f7b3340!8m2!3d1.4317429!4d103.8292505!16s%2Fg%2F11j8hkfd54!19sChIJCSYLOX0V2jERQDN7LwzpNvM
+https://www.google.com/maps/place/Health+For+Life+Clinic/data=!4m7!3m6!1s0x31da146c0da0bcf7:0xa8c33c7263daff1d!8m2!3d1.424414!4d103.8391646!16s%2Fg%2F1ptx5rfm3!19sChIJ97ygDWwU2jERHf_aY3I8w6g
+https://www.google.com/maps/place/Vista+Dental+Surgery/data=!4m7!3m6!1s0x31da13a34220b35b:0xf7a930d54fd794f2!8m2!3d1.4312081!4d103.7937422!16s%2Fg%2F1tgc70y6!19sChIJW7MgQqMT2jER8pTXT9Uwqfc
+https://www.google.com/maps/place/Luminous+Singapore/data=!4m7!3m6!1s0x31da159ff7aab94d:0x35ea0770b680f769!8m2!3d1.4287823!4d103.8361546!16s%2Fg%2F11hdjg4wcq!19sChIJTbmq958V2jERafeAtnAH6jU
+https://www.google.com/maps/place/Bethesda+Medical+@+Yishun/data=!4m7!3m6!1s0x31da151f49759e4d:0xd788178404bc4488!8m2!3d1.4363967!4d103.8379745!16s%2Fg%2F11kk50nbx1!19sChIJTZ51SR8V2jERiES8BIQXiNc
