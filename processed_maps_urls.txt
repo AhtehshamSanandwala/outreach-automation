@@ -22623,3 +22623,4 @@ https://www.google.com/maps/place/IM+Space/data=!4m7!3m6!1s0x31da19c82766854f:0x
 https://www.google.com/maps/place/RenoTender/data=!4m7!3m6!1s0x31da13781bf1141d:0x84d779399e41c15b!8m2!3d1.4412918!4d103.8197348!16s%2Fg%2F11lp86c0gs!19sChIJHRTxG3gT2jERW8FBnjl514Q
 https://www.google.com/maps/place/SLK+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da1488bb716c2b:0x7c6f57d1869201df!8m2!3d1.436958!4d103.8421412!16s%2Fg%2F11fj1tkz44!19sChIJK2xxu4gU2jER3wGShtFXb3w
 https://www.google.com/maps/place/Alric+Projects+Pte+Ltd/data=!4m7!3m6!1s0x31da148909485f43:0x2513c812dccdae27!8m2!3d1.4419881!4d103.8371076!16s%2Fg%2F11hz186lhk!19sChIJQ19ICYkU2jERJ67N3BLIEyU
+https://www.google.com/maps/place/Alexis+Interior+Pte+Ltd/data=!4m7!3m6!1s0x31da13c49d0fb351:0xcd66150139b94b7d!8m2!3d1.444108!4d103.8140024!16s%2Fg%2F11j68lfd44!19sChIJUbMPncQT2jERfUu5OQEVZs0
