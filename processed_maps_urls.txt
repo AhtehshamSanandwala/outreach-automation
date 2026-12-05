@@ -22659,3 +22659,7 @@ https://www.google.com/maps/place/Dezign+Origin+Haus/data=!4m7!3m6!1s0x31da13da1
 https://www.google.com/maps/place/Valley+Spring+@+Yishun/data=!4m7!3m6!1s0x31da151cbf65e673:0x63d5ca9d609c3bfb!8m2!3d1.4291296!4d103.8513827!16s%2Fg%2F11h762zrpz!19sChIJc-ZlvxwV2jER-zucYJ3K1WM
 https://www.google.com/maps/place/Desimage/data=!4m7!3m6!1s0x31da17260ddaf64d:0x77df19fca5293b5!8m2!3d1.438693!4d103.841368!16s%2Fg%2F11dymfwqrv!19sChIJTfbaDSYX2jERtZNSyp_xfQc
 https://www.google.com/maps/place/HEART+SCAPING+PTE+LTD/data=!4m7!3m6!1s0x31da15eb3390446d:0x91e9bbcc2ee17927!8m2!3d1.314!4d103.84425!16s%2Fg%2F11qzyytm0w!19sChIJbUSQM-sV2jERJ3nhLsy76ZE
+https://www.google.com/maps/place/9.18+Studio/data=!4m7!3m6!1s0x27b378bbdc801781:0x513451b79feecc07!8m2!3d1.314!4d103.84425!16s%2Fg%2F11w81_yzg6!19sChIJgReA3Lt4sycRB8zun7dRNFE
+https://www.google.com/maps/place/Concepcion+Interiors+Pte+Ltd/data=!4m7!3m6!1s0x31da136c971e67ed:0x945aada7b33068aa!8m2!3d1.4378735!4d103.8067738!16s%2Fg%2F1v7pvzwr!19sChIJ7Wcel2wT2jERqmgws6etWpQ
+https://www.google.com/maps/place/Fen+Da+Construction+Pte+Ltd/data=!4m7!3m6!1s0x31da15f4b110ece1:0xf6f706ea5b3b0643!8m2!3d1.4383328!4d103.8435412!16s%2Fg%2F11kbcxy_mc!19sChIJ4ewQsfQV2jERQwY7W-oG9_Y
+https://www.google.com/maps/place/Tzu+Chi+Humanistic+Youth+Centre+%28HYC%29/data=!4m7!3m6!1s0x31da159013b301fb:0xbc42d1cd4392154e!8m2!3d1.4266341!4d103.8382025!16s%2Fg%2F11h_10wwbm!19sChIJ-wGzE5AV2jERThWSQ83RQrw
