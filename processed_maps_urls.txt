@@ -24039,3 +24039,4 @@ https://www.google.com/maps/place/Parc+Riviera/data=!4m7!3m6!1s0x31da1a9890713bc
 https://www.google.com/maps/place/Lucror+Property+Pte+Ltd/data=!4m7!3m6!1s0x31da107566d108d7:0xa94fe8179b3833d8!8m2!3d1.3273735!4d103.7537501!16s%2Fg%2F11c2nk18vk!19sChIJ1wjRZnUQ2jER2DM4mxfoT6k
 https://www.google.com/maps/place/Botannia/data=!4m7!3m6!1s0x31da1a9822752035:0xb04fe153998b2960!8m2!3d1.3189513!4d103.7536957!16s%2Fg%2F11gbzc9hhf!19sChIJNSB1Ipga2jERYCmLmVPhT7A
 https://www.google.com/maps/place/The+Clementi+Mall/data=!4m7!3m6!1s0x31da1a8e2606c5ab:0x985ee23240622ad3!8m2!3d1.314918!4d103.7643089!16s%2Fm%2F0gtv3gk!19sChIJq8UGJo4a2jER0ypiQDLiXpg
+https://www.google.com/maps/place/Helena+Choo+%E7%BE%8E%E7%87%95/data=!4m7!3m6!1s0x31da1b850fd40205:0xa56c094ea08232b5!8m2!3d1.3206636!4d103.7789561!16s%2Fg%2F11v10hxwgv!19sChIJBQLUD4Ub2jERtTKCoE4JbKU
