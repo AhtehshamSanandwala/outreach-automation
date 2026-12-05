@@ -23750,3 +23750,4 @@ https://www.google.com/maps/place/Fiwe+Digital/data=!4m7!3m6!1s0xe9b359d91cd5179
 https://www.google.com/maps/place/Bastion+Technology/data=!4m7!3m6!1s0x31da1a91ece2bdd3:0xae9d5d1181966ed7!8m2!3d1.3133742!4d103.7622598!16s%2Fg%2F1ptx5rfrc!19sChIJ073i7JEa2jER126WgRFdna4
 https://www.google.com/maps/place/X3+Digital+by+X3+Growth+Systems/data=!4m7!3m6!1s0x617cca5399443ad7:0x558d36bc52459534!8m2!3d1.314!4d103.84425!16s%2Fg%2F11n4qlfcmz!19sChIJ1zpEmVPKfGERNJVFUrw2jVU
 https://www.google.com/maps/place/Ambient+%2833+Technologies+Pte+Ltd%29/data=!4m7!3m6!1s0x31da1abfcdaaaaaf:0x221c9787d62e5594!8m2!3d1.310527!4d103.751183!16s%2Fg%2F11gf60tz5n!19sChIJr6qqzb8a2jERlFUu1oeXHCI
+https://www.google.com/maps/place/MaxMobiMedia/data=!4m7!3m6!1s0x31da106db9baa11b:0xcf332b66ee5f0fff!8m2!3d1.3380685!4d103.7562046!16s%2Fg%2F11h4djjnmw!19sChIJG6G6uW0Q2jER_w9f7mYrM88
