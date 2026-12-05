@@ -24369,3 +24369,5 @@ https://www.google.com/maps/place/Jason+Marine+Group+Ltd/data=!4m7!3m6!1s0x31da1
 https://www.google.com/maps/place/Weldtech+Marine+%26+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da10729dced85b:0x5d43a6282fce6005!8m2!3d1.3363239!4d103.7539602!16s%2Fg%2F1ptyrvv2y!19sChIJW9jOnXIQ2jERBWDOLyimQ10
 https://www.google.com/maps/place/Victory+Marine+Safety+Pte+Ltd/data=!4m7!3m6!1s0x31da11e1cd39ac2f:0x8138624db7a837f0!8m2!3d1.3281349!4d103.7548255!16s%2Fg%2F11mvglnsyj!19sChIJL6w5zeER2jER8Deot01iOIE
 https://www.google.com/maps/place/IN+C2+Solutions+Pte.+Ltd./data=!4m7!3m6!1s0x31da1abdfc955555:0x7219992d5f07d1b6!8m2!3d1.3133819!4d103.7518351!16s%2Fg%2F11qpkddtfb!19sChIJVVWV_L0a2jERttEHXy2ZGXI
+https://www.google.com/maps/place/JJ+Marine+Engineering+Pte.+Ltd./data=!4m7!3m6!1s0x31da106db3c01547:0xf70a8a4e9b24200f!8m2!3d1.3384751!4d103.7556642!16s%2Fg%2F11c59xkq6m!19sChIJRxXAs20Q2jERDyAkm06KCvc
+https://www.google.com/maps/place/Sea+Forrest+Technologies+%28S%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1725f3ea3acf:0xfe57abaa2ff084aa!8m2!3d1.308486!4d103.7378083!16s%2Fg%2F11hz17_lq2!19sChIJzzrq8yUX2jERqoTwL6qrV_4
