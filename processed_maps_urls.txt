@@ -24385,3 +24385,6 @@ https://www.google.com/maps/place/W-Rig+Energy+Equipment+Pte+Ltd./data=!4m7!3m6!
 https://www.google.com/maps/place/Cathodic+Marine+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da108a7d09f801:0x4a245e3ce8bd1103!8m2!3d1.3430981!4d103.7760029!16s%2Fg%2F11b5phmlqv!19sChIJAfgJfYoQ2jERAxG96DxeJEo
 https://www.google.com/maps/place/Red+Offshore+Industries+Pte+Ltd/data=!4m7!3m6!1s0x69498a5ec69c58bd:0x92e4c858d4725fa!8m2!3d1.3275387!4d103.753397!16s%2Fg%2F11vdldp1k4!19sChIJvVicxl6KSWkR-iVHjYVMLgk
 https://www.google.com/maps/place/Centre+for+Maritime+Studies/data=!4m7!3m6!1s0x31da1a55dc8f037b:0x70e629f68964a80a!8m2!3d1.293426!4d103.7767566!16s%2Fg%2F1ptwzxb1n!19sChIJewOP3FUa2jERCqhkifYp5nA
+https://www.google.com/maps/place/Tech-Growth+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da110025429463:0xce98bd8c84d23d5a!8m2!3d1.328296!4d103.7531194!16s%2Fg%2F11xz4jtp9t!19sChIJY5RCJQAR2jERWj3ShIy9mM4
+https://www.google.com/maps/place/Netline+Marine+Engineering/data=!4m7!3m6!1s0x31da106e891dd007:0x1f875e7c6ec0fe39!8m2!3d1.3386674!4d103.7592296!16s%2Fg%2F1ptyxgvgs!19sChIJB9AdiW4Q2jEROf7Abnxehx8
+https://www.google.com/maps/place/Beng+Kuang+Marine+Pte+Ltd/data=!4m7!3m6!1s0x31da050a590e79c7:0x6aeca671644ed25a!8m2!3d1.330109!4d103.744756!16s%2Fg%2F1tmy2kpl!19sChIJx3kOWQoF2jERWtJOZHGm7Go
