@@ -22727,3 +22727,5 @@ https://www.google.com/maps/place/I-VISION+OPTICS/data=!4m7!3m6!1s0x31da146fe7dc
 https://www.google.com/maps/place/Fookyo+Lifu+Trading/data=!4m7!3m6!1s0x31da14657d750b35:0x63b35d065003f06c!8m2!3d1.42959!4d103.8357694!16s%2Fg%2F1ptwqgjxz!19sChIJNQt1fWUU2jERbPADUAZds2M
 https://www.google.com/maps/place/Taste+Asia+Vending+Machine+@+162+Yishun/data=!4m7!3m6!1s0x31da15e33b1c407f:0x78b9a314f0d26595!8m2!3d1.4330003!4d103.8324267!16s%2Fg%2F11zyx9gymy!19sChIJf0AcO-MV2jERlWXS8BSjuXg
 https://www.google.com/maps/place/SKP/data=!4m7!3m6!1s0x31da147a30aa1d6f:0x83aef6f59865d080!8m2!3d1.4318903!4d103.8291778!16s%2Fg%2F1ptyqnphk!19sChIJbx2qMHoU2jERgNBlmPX2roM
+https://www.google.com/maps/place/KH+Air-conditioning+Services/data=!4m7!3m6!1s0x31da1460f1c500f3:0xcaf4ccf018557756!8m2!3d1.436406!4d103.8429194!16s%2Fg%2F11kmc7ct6l!19sChIJ8wDF8WAU2jERVndVGPDM9Mo
+https://www.google.com/maps/place/Taste+Asia+Vending+Machine+@+736+Yishun/data=!4m7!3m6!1s0x31da1581c2566e17:0x69dd756bacce47b8!8m2!3d1.4286023!4d103.8316237!16s%2Fg%2F11nw5hp7qh!19sChIJF25WwoEV2jERuEfOrGt13Wk
