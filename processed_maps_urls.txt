@@ -22435,3 +22435,5 @@ https://www.google.com/maps/place/Yishun+Emerald/data=!4m7!3m6!1s0x31da15bcbce04
 https://www.google.com/maps/place/Block+716+HDB+Yishun/data=!4m7!3m6!1s0x31da14714b2eb9b1:0x3aeac0941ccf1e50!8m2!3d1.4263727!4d103.8277623!16s%2Fg%2F12hlsjl0w!19sChIJsbkuS3EU2jERUB7PHJTA6jo
 https://www.google.com/maps/place/Block+846+HDB+Yishun/data=!4m7!3m6!1s0x31da141213643c2f:0x4c3e5667cdfa69f7!8m2!3d1.4166913!4d103.8346691!16s%2Fg%2F12hqcwp5l!19sChIJLzxkExIU2jER92n6zWdWPkw
 https://www.google.com/maps/place/Kruegar+Contract+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da1461dff0fe2d:0x549616cea3869f1f!8m2!3d1.4384371!4d103.8414092!16s%2Fg%2F1td4xc96!19sChIJLf7w32EU2jERH5-Go84WllQ
+https://www.google.com/maps/place/North+Spring+BizHub/data=!4m7!3m6!1s0x31da15274a121c97:0xa5a5819479d6e56!8m2!3d1.4383768!4d103.8433687!16s%2Fg%2F11kk4lvh4s!19sChIJlxwSSicV2jERVm6dRxlYWgo
+https://www.google.com/maps/place/Ka+Ais+Con/data=!4m7!3m6!1s0x31da15ceb0eec0d5:0x9b9d29565a8e7ad9!8m2!3d1.4320911!4d103.8414025!16s%2Fg%2F11k9s4yny8!19sChIJ1cDusM4V2jER2XqOWlYpnZs
