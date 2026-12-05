@@ -24366,3 +24366,5 @@ https://www.google.com/maps/place/P+R+Marine+Engineering+Services/data=!4m7!3m6!
 https://www.google.com/maps/place/Centre+of+Excellence+in+Maritime+Safety+%28CEMS%29/data=!4m7!3m6!1s0x31da1bb383cfc66d:0xa3a647928112881b!8m2!3d1.3092402!4d103.7800999!16s%2Fg%2F11sgmysy7y!19sChIJbcbPg7Mb2jERG4gSgZJHpqM
 https://www.google.com/maps/place/Benco+Maritime+Pte+Ltd/data=!4m7!3m6!1s0x31da1a9fd7264e8b:0xa2860f4edaddc5d9!8m2!3d1.3274418!4d103.753684!16s%2Fg%2F11fnwhn6jr!19sChIJi04m158a2jER2cXd2k4PhqI
 https://www.google.com/maps/place/Jason+Marine+Group+Ltd/data=!4m7!3m6!1s0x31da1b4f25e6e38f:0xb6f3344d9eff8062!8m2!3d1.310338!4d103.752013!16s%2Fg%2F11mx5wcywd!19sChIJj-PmJU8b2jERYoD_nk0087Y
+https://www.google.com/maps/place/Weldtech+Marine+%26+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da10729dced85b:0x5d43a6282fce6005!8m2!3d1.3363239!4d103.7539602!16s%2Fg%2F1ptyrvv2y!19sChIJW9jOnXIQ2jERBWDOLyimQ10
+https://www.google.com/maps/place/Victory+Marine+Safety+Pte+Ltd/data=!4m7!3m6!1s0x31da11e1cd39ac2f:0x8138624db7a837f0!8m2!3d1.3281349!4d103.7548255!16s%2Fg%2F11mvglnsyj!19sChIJL6w5zeER2jER8Deot01iOIE
