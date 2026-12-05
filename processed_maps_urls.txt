@@ -22970,3 +22970,5 @@ https://www.google.com/maps/place/Piperman+Sg/data=!4m7!3m6!1s0x31da1559e8fbdda7
 https://www.google.com/maps/place/Santarli+Building/data=!4m7!3m6!1s0x31da150035c1870b:0xadc36f38eea9457d!8m2!3d1.4443623!4d103.8358809!16s%2Fg%2F11yg5mp7j7!19sChIJC4fBNQAV2jERfUWp7jhvw60
 https://www.google.com/maps/place/Chng+Poh+Guan+Renovation+Construction/data=!4m7!3m6!1s0x31da146f2203326f:0xb352878bbbd374b2!8m2!3d1.4276666!4d103.8377028!16s%2Fg%2F1tf5h4jr!19sChIJbzIDIm8U2jERsnTTu4uHUrM
 https://www.google.com/maps/place/Summit+builder+%26+design/data=!4m7!3m6!1s0x31da15092f333739:0xd4f6647f75f4ac32!8m2!3d1.4387234!4d103.8413518!16s%2Fg%2F11z67ks5tk!19sChIJOTczLwkV2jERMqz0dX9k9tQ
+https://www.google.com/maps/place/Tay+Heng+Long+Renovation+Construction/data=!4m7!3m6!1s0x31da146f1f7e4b65:0xb3bd6b32d3490c4d!8m2!3d1.4275841!4d103.8370696!16s%2Fg%2F1ptvtfljs!19sChIJZUt-H28U2jERTQxJ0zJrvbM
+https://www.google.com/maps/place/BSB+Studio+Pte+Ltd/data=!4m7!3m6!1s0x4659db424d229c31:0x2bd030c403ddb1f8!8m2!3d1.4375648!4d103.8428015!16s%2Fg%2F11szb6ybc0!19sChIJMZwiTULbWUYR-LHdA8Qw0Cs
