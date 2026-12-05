@@ -24194,3 +24194,5 @@ https://www.google.com/maps/place/Emway+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da
 https://www.google.com/maps/place/Huber%27s+Office+%26+Factory+-+Pandan+Loop/data=!4m7!3m6!1s0x31da1a95c53b26b5:0x3353d6c119cf8541!8m2!3d1.3123548!4d103.7542796!16s%2Fg%2F1pt_6_mkn!19sChIJtSY7xZUa2jERQYXPGcHWUzM
 https://www.google.com/maps/place/Taste+Asia+Vending+Machine+@+429+Clementi/data=!4m7!3m6!1s0x31da1b6bed1f23c1:0x851df94a8bdbae3d!8m2!3d1.312934!4d103.762813!16s%2Fg%2F11zyx8tvqx!19sChIJwSMf7Wsb2jERPa7bi0r5HYU
 https://www.google.com/maps/place/Taste+Asia+Vending+Machine+@+367+Clementi/data=!4m7!3m6!1s0x31da1b9e037761fb:0xff49f02790a04819!8m2!3d1.312944!4d103.7716781!16s%2Fg%2F11nw5h0h8b!19sChIJ-2F3A54b2jERGUigkCfwSf8
+https://www.google.com/maps/place/That+Fits+Me/data=!4m7!3m6!1s0x31da1a8de187e751:0x42e60ac75c550d4d!8m2!3d1.3128934!4d103.7647856!16s%2Fg%2F1ptyvlf2m!19sChIJUeeH4Y0a2jERTQ1VXMcK5kI
+https://www.google.com/maps/place/Research+Instruments+Pte+Ltd/data=!4m7!3m6!1s0x31da1a4ede1fe377:0x35f6f6258d86fb8c!8m2!3d1.3252696!4d103.7636169!16s%2Fg%2F1tdyygl0!19sChIJd-Mf3k4a2jERjPuGjSX29jU
