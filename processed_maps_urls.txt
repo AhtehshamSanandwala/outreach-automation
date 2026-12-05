@@ -22764,3 +22764,5 @@ https://www.google.com/maps/place/Amos+Industries+Pte.+Ltd./data=!4m7!3m6!1s0x31
 https://www.google.com/maps/place/Nbes+Trading/data=!4m7!3m6!1s0x31da146b329b7d31:0xfae0ed4e9ac77243!8m2!3d1.4200952!4d103.8406792!16s%2Fg%2F1ptx3wmjj!19sChIJMX2bMmsU2jERQ3LHmk7t4Po
 https://www.google.com/maps/place/JW+Supplies+%26+Works+Pte.+Ltd./data=!4m7!3m6!1s0x31da13407a1d13e1:0xac1187165749aaca!8m2!3d1.4381435!4d103.8428599!16s%2Fg%2F11p56n3vfl!19sChIJ4RMdekAT2jERyqpJVxaHEaw
 https://www.google.com/maps/place/1Yishun+industrial+s768160/data=!4m7!3m6!1s0x31da1500689b9799:0x97f75e0be582253e!8m2!3d1.4372971!4d103.843203!16s%2Fg%2F11y0y50pkb!19sChIJmZebaAAV2jERPiWC5Qte95c
+https://www.google.com/maps/place/Fupizat+Trading+Co/data=!4m7!3m6!1s0x31da147a05555555:0x2ff2aa9071a04df3!8m2!3d1.4312163!4d103.8278137!16s%2Fg%2F1tcybzsw!19sChIJVVVVBXoU2jER802gcZCq8i8
+https://www.google.com/maps/place/The+Vanroyce+Industrial+%26+Commerical+Supplies/data=!4m7!3m6!1s0x31da1666f25ce4fd:0xa7e179da51ea184f!8m2!3d1.4253809!4d103.8364728!16s%2Fg%2F1ptwy0hsm!19sChIJ_eRc8mYW2jERTxjqUdp54ac
