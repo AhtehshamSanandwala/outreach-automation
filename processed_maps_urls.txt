@@ -23796,3 +23796,4 @@ https://www.google.com/maps/place/Biqmind/data=!4m7!3m6!1s0x31da1bd2f50729e3:0x8
 https://www.google.com/maps/place/NovaGlobal+Pte+Ltd/data=!4m7!3m6!1s0x31da107515581441:0x4bf1750fbe1463c8!8m2!3d1.328367!4d103.7533486!16s%2Fg%2F1ptz3ltb_!19sChIJQRRYFXUQ2jERyGMUvg918Us
 https://www.google.com/maps/place/Robothink/data=!4m7!3m6!1s0x31da1b48bb627ce1:0xf8cf5159f9d0e5a0!8m2!3d1.3037119!4d103.766029!16s%2Fg%2F11rj5jb16k!19sChIJ4Xxiu0gb2jERoOXQ-VlRz_g
 https://www.google.com/maps/place/WIZ.AI+Singapore/data=!4m7!3m6!1s0x31da1b7985692817:0xddf31535be2dc93!8m2!3d1.2967926!4d103.786762!16s%2Fg%2F11q_27rngf!19sChIJFyhphXkb2jERk9ziW1Mx3w0
+https://www.google.com/maps/place/M.SaaS+Solutions+Pte+Ltd/data=!4m7!3m6!1s0x31da107567e322fb:0xe53e083b7d33eb1a!8m2!3d1.3282129!4d103.7536721!16s%2Fg%2F1tdkd483!19sChIJ-yLjZ3UQ2jERGuszfTsIPuU
