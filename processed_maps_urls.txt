@@ -24317,3 +24317,4 @@ https://www.google.com/maps/place/Thelma+Industries+Pte+Ltd/data=!4m7!3m6!1s0x31
 https://www.google.com/maps/place/Engen+Singapore/data=!4m7!3m6!1s0x31da1aeeb076271f:0x568a3b065dcc29da!8m2!3d1.302924!4d103.758605!16s%2Fg%2F1ptyjwfv2!19sChIJHyd2sO4a2jER2inMXQY7ilY
 https://www.google.com/maps/place/A-Ok+Tools+Supply/data=!4m7!3m6!1s0x31da1a86a94a7379:0x20dd0b8969451193!8m2!3d1.3219114!4d103.7698854!16s%2Fg%2F1tdc2r8n!19sChIJeXNKqYYa2jERkxFFaYkL3SA
 https://www.google.com/maps/place/Emerson/data=!4m7!3m6!1s0x31da1aee5c6f9d17:0x9cc6ebc50dee0513!8m2!3d1.301771!4d103.761419!16s%2Fg%2F1q66xsj7z!19sChIJF51vXO4a2jEREwXuDcXrxpw
+https://www.google.com/maps/place/Alloy+Technology+Pte+Ltd/data=!4m7!3m6!1s0x31da1a86a96f71cf:0x38f2bd38919f8d3f!8m2!3d1.3219826!4d103.7697182!16s%2Fg%2F1ptzvtxv2!19sChIJz3FvqYYa2jERP42fkTi98jg
