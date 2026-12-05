@@ -24627,3 +24627,6 @@ https://www.google.com/maps/place/Astrol+Design+Pte+Ltd/data=!4m7!3m6!1s0x31da10
 https://www.google.com/maps/place/SG+INTERIOR+CONCEPT/data=!4m7!3m6!1s0x31da171ae8caf29b:0x974874162a2f5a51!8m2!3d1.3378133!4d103.7587379!16s%2Fg%2F11y672v41d!19sChIJm_LK6BoX2jERUVovKhZ0SJc
 https://www.google.com/maps/place/Kitzig+Design+Studio+Pte+Ltd/data=!4m7!3m6!1s0x31da104fd18bd48f:0x2b8e222ab548e40b!8m2!3d1.3570307!4d103.763132!16s%2Fg%2F1ttp_mf7!19sChIJj9SL0U8Q2jERC-RItSoijis
 https://www.google.com/maps/place/interplay+design/data=!4m7!3m6!1s0x31da1be313b868b5:0x7544066b6cb82aa9!8m2!3d1.317236!4d103.769868!16s%2Fg%2F11kq2dlgsd!19sChIJtWi4E-Mb2jERqSq4bGsGRHU
+https://www.google.com/maps/place/Masbe+Interior+Design+and+Decoration/data=!4m7!3m6!1s0x31da1af1eaae82e9:0x6706dd9b9b143048!8m2!3d1.302532!4d103.7637589!16s%2Fg%2F1tgcjtp9!19sChIJ6YKu6vEa2jERSDAUm5vdBmc
+https://www.google.com/maps/place/Metadesign+Interior+Pte+Ltd/data=!4m7!3m6!1s0x31da117ceb0862ef:0xf9311338d5520da2!8m2!3d1.328382!4d103.752966!16s%2Fg%2F11l6l02mwm!19sChIJ72II63wR2jERog1S1TgTMfk
+https://www.google.com/maps/place/Craftsmen+Atelier+Pte+Ltd/data=!4m7!3m6!1s0x31da11fe4fdb902b:0xc4b3d455541ec807!8m2!3d1.3276105!4d103.7547717!16s%2Fg%2F11g1pp054g!19sChIJK5DbT_4R2jERB8geVFXUs8Q
