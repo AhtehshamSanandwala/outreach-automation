@@ -24022,3 +24022,5 @@ https://www.google.com/maps/place/KMAC+CLEANING+SG/data=!4m7!3m6!1s0x31da1128066
 https://www.google.com/maps/place/HDB+Clementi+Branch/data=!4m7!3m6!1s0x31da1a8dc8e3845f:0xa36904a258c9b664!8m2!3d1.311944!4d103.7660743!16s%2Fg%2F1tj_2s5s!19sChIJX4TjyI0a2jERZLbJWKIEaaM
 https://www.google.com/maps/place/Sunpro+Singapore/data=!4m7!3m6!1s0x31da10741fcb9f7d:0x4f5f35f8258aa59c!8m2!3d1.3306923!4d103.7581141!16s%2Fg%2F1v8w_pmy!19sChIJfZ_LH3QQ2jERnKWKJfg1X08
 https://www.google.com/maps/place/Clementi+Cascadia/data=!4m7!3m6!1s0x31da1a8e33b61919:0x94b460c0967c6732!8m2!3d1.3162396!4d103.7635765!16s%2Fg%2F11fnwh82dq!19sChIJGRm2M44a2jERMmd8lsBgtJQ
+https://www.google.com/maps/place/Stephanie+Peng+%7C+Real+Estate+Agent+Singapore/data=!4m7!3m6!1s0x4d43fb8786e97477:0x24cfd2975866c259!8m2!3d1.314!4d103.84425!16s%2Fg%2F11vrl1kf_4!19sChIJd3Tphof7Q00RWcJmWJfSzyQ
+https://www.google.com/maps/place/SeaHill/data=!4m7!3m6!1s0x31da1afaa7ccf30b:0xf134a6f428f5320d!8m2!3d1.299047!4d103.7644121!16s%2Fg%2F11c1n5kggj!19sChIJC_PMp_oa2jERDTL1KPSmNPE
