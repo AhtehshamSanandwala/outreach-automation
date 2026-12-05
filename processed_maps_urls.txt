@@ -23601,3 +23601,4 @@ https://www.google.com/maps/place/Architects+Project+Group/data=!4m7!3m6!1s0x31d
 https://www.google.com/maps/place/Punggol+Point+Cove+-+Phase+1/data=!4m7!3m6!1s0x31da15b06b0be7d5:0xc789a0268d3c3df6!8m2!3d1.4166058!4d103.9120371!16s%2Fg%2F11f9yy4qc1!19sChIJ1ecLa7AV2jER9j08jSagicc
 https://www.google.com/maps/place/YWA+Studio/data=!4m7!3m6!1s0x31da195eb3d62479:0x843e7b66a46a9edd!8m2!3d1.3005243!4d103.8521508!16s%2Fg%2F11l98t9p8x!19sChIJeSTWs14Z2jER3Z5qpGZ7PoQ
 https://www.google.com/maps/place/Sumspace+Pte+Ltd/data=!4m7!3m6!1s0x31da110a6d8b2cfb:0x3e76eb5190171b1b!8m2!3d1.3115151!4d103.8630373!16s%2Fg%2F11rscsr02p!19sChIJ-yyLbQoR2jERGxsXkFHrdj4
+https://www.google.com/maps/place/Swing+Architects/data=!4m7!3m6!1s0x31da1924175d7e6b:0xd67bb036c806cfa3!8m2!3d1.3071116!4d103.8285773!16s%2Fg%2F11hzmr_7qd!19sChIJa35dFyQZ2jERo88GyDawe9Y
