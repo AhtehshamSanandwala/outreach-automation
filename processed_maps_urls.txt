@@ -23926,3 +23926,7 @@ https://www.google.com/maps/place/London+Weight+Management+-+The+Clementi+Mall+%
 https://www.google.com/maps/place/Jackson+Chen+Property/data=!4m7!3m6!1s0x59a2763b0084cb3:0xca64db313a6cfea9!8m2!3d1.316181!4d103.764938!16s%2Fg%2F11t7z1y2xc!19sChIJs0wIsGMnmgURqf5sOjHbZMo
 https://www.google.com/maps/place/ZLH/data=!4m7!3m6!1s0x31da1b1d51ad3e29:0xdff0f3ec68a0f074!8m2!3d1.3155212!4d103.7630618!16s%2Fg%2F11nbbmzwsw!19sChIJKT6tUR0b2jERdPCgaOzz8N8
 https://www.google.com/maps/place/PROADVISORY+PTE+LTD/data=!4m7!3m6!1s0x45093fd938a8aac9:0xb3285ca670947dec!8m2!3d1.3105856!4d103.7511519!16s%2Fg%2F11t8p0wbh2!19sChIJyaqoONk_CUUR7H2UcKZcKLM
+https://www.google.com/maps/place/Advantedge+Consultancy+%26+Solutions/data=!4m7!3m6!1s0x31da1bfd4b33f361:0x9026463a1e4976dd!8m2!3d1.3220833!4d103.7638219!16s%2Fg%2F11vq552tyv!19sChIJYfMzS_0b2jER3XZJHjpGJpA
+https://www.google.com/maps/place/Everest+Management+Services+Pte.+Ltd./data=!4m7!3m6!1s0x31da117d2f1abd13:0x46b868ef9c5f5d7b!8m2!3d1.3283764!4d103.7529882!16s%2Fg%2F11px7nk8gs!19sChIJE70aL30R2jERe11fnO9ouEY
+https://www.google.com/maps/place/Advill+Consultancy/data=!4m7!3m6!1s0x31da1a998b4d75db:0xdf6f250f8ec33464!8m2!3d1.318638!4d103.75749!16s%2Fg%2F1td6prmp!19sChIJ23VNi5ka2jERZDTDjg8lb98
+https://www.google.com/maps/place/Mainaksh/data=!4m7!3m6!1s0x31da1a922cdaaaab:0x40b7a81b4eac0321!8m2!3d1.3125589!4d103.7608236!16s%2Fg%2F11hzvbtw8r!19sChIJq6raLJIa2jERIQOsThuot0A
