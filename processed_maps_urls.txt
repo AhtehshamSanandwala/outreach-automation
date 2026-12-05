@@ -22649,3 +22649,4 @@ https://www.google.com/maps/place/Renovamp/data=!4m7!3m6!1s0x31da13cb2b923229:0x
 https://www.google.com/maps/place/Whiteboard+Associates/data=!4m7!3m6!1s0x31da137cf8cdf969:0xfa8026bf0d3ccd54!8m2!3d1.4412281!4d103.8196997!16s%2Fg%2F11sgqvjv0b!19sChIJafnN-HwT2jERVM08Db8mgPo
 https://www.google.com/maps/place/Corestruct+Pte+Ltd/data=!4m7!3m6!1s0xabb9fb8178ae7e7f:0xec6c1513cfe2b9eb!8m2!3d1.314!4d103.84425!16s%2Fg%2F11z_w6r03v!19sChIJf36ueIH7uasR67nizxMVbOw
 https://www.google.com/maps/place/Reno+Reno+Pte+Ltd/data=!4m7!3m6!1s0x31da17470ef76a35:0x17a9589fa67b2efc!8m2!3d1.4373009!4d103.8068931!16s%2Fg%2F11sbty4rwz!19sChIJNWr3DkcX2jER_C57pp9YqRc
+https://www.google.com/maps/place/Lot+Interior+Studio+Pte+Ltd/data=!4m7!3m6!1s0x31da171ec84c89bf:0xb00454cd0164c147!8m2!3d1.4378735!4d103.8067738!16s%2Fg%2F11nnnkxp3v!19sChIJv4lMyB4X2jERR8FkAc1UBLA
