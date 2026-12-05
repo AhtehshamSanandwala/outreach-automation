@@ -23792,3 +23792,5 @@ https://www.google.com/maps/place/APP+Systems+Services+Pte+Ltd/data=!4m7!3m6!1s0
 https://www.google.com/maps/place/Tunity+Technologies+Pte+Ltd/data=!4m7!3m6!1s0x31da1a4e8d1b7285:0x99db0e82aefff75d!8m2!3d1.328382!4d103.752966!16s%2Fg%2F1tl0tw7g!19sChIJhXIbjU4a2jERXff_roIO25k
 https://www.google.com/maps/place/Vertisis+Technology+Pte+Ltd/data=!4m7!3m6!1s0x31da106d34fae35f:0x5694960e707942fe!8m2!3d1.337784!4d103.752232!16s%2Fg%2F11h4dhxms1!19sChIJX-P6NG0Q2jER_kJ5cA6WlFY
 https://www.google.com/maps/place/Line8+Pte+Ltd+%28Line8+Power+Track+System%29+%28R%26D+%26+Production+Facility%29/data=!4m7!3m6!1s0x31da115fd03784c3:0xcc5261ec2a8ba739!8m2!3d1.3364842!4d103.7528771!16s%2Fg%2F11ghn49lkt!19sChIJw4Q30F8R2jEROaeLKuxhUsw
+https://www.google.com/maps/place/Biqmind/data=!4m7!3m6!1s0x31da1bd2f50729e3:0x8a3aaebc240d708!8m2!3d1.3361313!4d103.7527981!16s%2Fg%2F11sfphqk5g!19sChIJ4ykH9dIb2jERCNdAwuuqowg
+https://www.google.com/maps/place/NovaGlobal+Pte+Ltd/data=!4m7!3m6!1s0x31da107515581441:0x4bf1750fbe1463c8!8m2!3d1.328367!4d103.7533486!16s%2Fg%2F1ptz3ltb_!19sChIJQRRYFXUQ2jERyGMUvg918Us
