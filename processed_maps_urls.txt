@@ -23218,3 +23218,4 @@ https://www.google.com/maps/place/STK+Precision+Pte+Ltd/data=!4m7!3m6!1s0x31da13
 https://www.google.com/maps/place/Ho+Hong+Engineering+Works/data=!4m7!3m6!1s0x31da1461b619a9bd:0x37407406074f1052!8m2!3d1.4380349!4d103.8413797!16s%2Fg%2F11b5pjrncc!19sChIJvakZtmEU2jERUhBPBwZ0QDc
 https://www.google.com/maps/place/Akai+Precision+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da13666d8dafad:0x2a0a9c95b9ce6bd8!8m2!3d1.4551247!4d103.8086788!16s%2Fg%2F1tfprsk3!19sChIJra-NbWYT2jER2GvOuZWcCio
 https://www.google.com/maps/place/Ken+Precision+Pte.+Ltd/data=!4m7!3m6!1s0x31da1300756da57f:0xd982775492d72541!8m2!3d1.4509823!4d103.8093969!16s%2Fg%2F11x2qnf9vf!19sChIJf6VtdQAT2jERQSXXklR3gtk
+https://www.google.com/maps/place/Wah+Son+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da3c380d482f37:0x6c4c7baed67fe3f9!8m2!3d1.4054937!4d103.8652329!16s%2Fg%2F1tyt2wvy!19sChIJNy9IDTg82jER-eN_1q57TGw
