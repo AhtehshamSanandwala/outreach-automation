@@ -24695,3 +24695,5 @@ https://www.google.com/maps/place/Precision+Industries+Pte+Ltd/data=!4m7!3m6!1s0
 https://www.google.com/maps/place/Lc+Precision+Engrg/data=!4m7!3m6!1s0x31da106b239d21f7:0x65c888273191d60!8m2!3d1.3429151!4d103.7529707!16s%2Fg%2F1tmkhgv5!19sChIJ9yGdI2sQ2jERYB0Zc4KIXAY
 https://www.google.com/maps/place/Kefth+Precision+Engineering+%28S%29+Pte.+Ltd./data=!4m7!3m6!1s0x31da107575060683:0x4a1063c1559aab56!8m2!3d1.3280986!4d103.7548101!16s%2Fg%2F11c1ws57dd!19sChIJgwYGdXUQ2jERVquaVcFjEEo
 https://www.google.com/maps/place/Raymond+Precision+Engineering+Pte.+Ltd./data=!4m7!3m6!1s0x31da1a94fbf68249:0x33e40420bd41a841!8m2!3d1.310303!4d103.75536!16s%2Fg%2F11g9k1pyqg!19sChIJSYL2-5Qa2jERQahBvSAE5DM
+https://www.google.com/maps/place/Crc+Precision+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da1014c8c40f03:0x4b9de76df58833e!8m2!3d1.342615!4d103.751484!16s%2Fg%2F1v4pqhry!19sChIJAw_EyBQQ2jERPoNY33beuQQ
+https://www.google.com/maps/place/2M+Precision+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da106dc51050e1:0xb92b766afc133e28!8m2!3d1.3378722!4d103.7570691!16s%2Fg%2F11b5pjfkb6!19sChIJ4VAQxW0Q2jERKD4T_Gp2K7k
