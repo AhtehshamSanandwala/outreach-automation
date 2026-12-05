@@ -23818,3 +23818,4 @@ https://www.google.com/maps/place/T2+Web/data=!4m7!3m6!1s0x31da190dc08d018f:0xb1
 https://www.google.com/maps/place/Analys+Innovation+Services/data=!4m7!3m6!1s0x31da1af209f80c3d:0x77dc4d831270db35!8m2!3d1.304455!4d103.763716!16s%2Fg%2F1ptwj1sgg!19sChIJPQz4CfIa2jERNdtwEoNN3Hc
 https://www.google.com/maps/place/Tridentec+Group+Pte+Ltd/data=!4m7!3m6!1s0x31da131166640cbd:0x809080fca2bc1f21!8m2!3d1.3361893!4d103.7541631!16s%2Fg%2F1q6n2gwx3!19sChIJvQxkZhET2jERIR-8ovyAkIA
 https://www.google.com/maps/place/Clavon+Engineering+Pte.+Ltd./data=!4m7!3m6!1s0x31da107283540663:0x96baff10e1646f01!8m2!3d1.3362695!4d103.7538678!16s%2Fg%2F1tfz7ps5!19sChIJYwZUg3IQ2jERAW9k4RD_upY
+https://www.google.com/maps/place/InTech+Design+Pte+Ltd/data=!4m7!3m6!1s0x31da106e22d62d01:0x8670478190e3b2c6!8m2!3d1.3369546!4d103.7595088!16s%2Fg%2F11vr562y5x!19sChIJAS3WIm4Q2jERxrLjkIFHcIY
