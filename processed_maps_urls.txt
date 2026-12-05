@@ -24496,3 +24496,7 @@ https://www.google.com/maps/place/JAI+ULTRATECH+ENGINEERING+PTE+LTD/data=!4m7!3m
 https://www.google.com/maps/place/SM+Iron+Works+Pte+Ltd/data=!4m7!3m6!1s0x31da17efe66a754f:0x22e22a7928757e32!8m2!3d1.3381209!4d103.7541337!16s%2Fg%2F11b6sy439k!19sChIJT3Vq5u8X2jERMn51KHkq4iI
 https://www.google.com/maps/place/SBV+Construction+Services/data=!4m7!3m6!1s0x31da106d7716c7e1:0x70adda9e643b5868!8m2!3d1.3367807!4d103.7543319!16s%2Fg%2F1ptzdlx35!19sChIJ4ccWd20Q2jERaFg7ZJ7arXA
 https://www.google.com/maps/place/Einser+Engineering+Pte.+Ltd./data=!4m7!3m6!1s0x31da165900000001:0x3b8c45a341a90012!8m2!3d1.3360073!4d103.7539264!16s%2Fg%2F11csbmyvc5!19sChIJAQAAAFkW2jEREgCpQaNFjDs
+https://www.google.com/maps/place/All+Seas+Technology+and+Construction+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1a96e399c7df:0x2597b8ba6487fa7c!8m2!3d1.31516!4d103.755839!16s%2Fg%2F1tgz7wj4!19sChIJ38eZ45Ya2jERfPqHZLq4lyU
+https://www.google.com/maps/place/Pek%27s+Engineering+%26+Construction+Pte+Ltd/data=!4m7!3m6!1s0x31da1a93909456d1:0xf6a5f9db826490db!8m2!3d1.311289!4d103.758457!16s%2Fg%2F1tctv23l!19sChIJ0VaUkJMa2jER25Bkgtv5pfY
+https://www.google.com/maps/place/SINCERE+WORLD+CONSTRUCTION+PTE+LTD/data=!4m7!3m6!1s0x31da05190cac9d1d:0x44b7236b0a7ff465!8m2!3d1.3031709!4d103.7580626!16s%2Fg%2F11n5vf0z_q!19sChIJHZ2sDBkF2jERZfR_Cmsjt0Q
+https://www.google.com/maps/place/Talco+Construction+Pte+Ltd/data=!4m7!3m6!1s0x31da1075676aaaab:0x4da87e11add0a6a8!8m2!3d1.3274228!4d103.7536269!16s%2Fg%2F11fmvl4x8y!19sChIJq6pqZ3UQ2jERqKbQrRF-qE0
