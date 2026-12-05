@@ -24188,3 +24188,6 @@ https://www.google.com/maps/place/Koryo+Trading+Pte+Ltd/data=!4m7!3m6!1s0x31da10
 https://www.google.com/maps/place/Taste+Asia+Vending+Machine+@+319+Clementi/data=!4m7!3m6!1s0x31da1b334fd147d9:0xeb97978cd6c5cf38!8m2!3d1.3174048!4d103.7648059!16s%2Fg%2F11nw5hmgb4!19sChIJ2UfRTzMb2jEROM_F1oyXl-s
 https://www.google.com/maps/place/www.Sewing.Sg+@+Clementi+%28by+Ban+Soon%29/data=!4m7!3m6!1s0x31da1a91e12116a9:0x1fb68ba25354e1dc!8m2!3d1.3133674!4d103.7625635!16s%2Fg%2F1tcypc15!19sChIJqRYh4ZEa2jER3OFUU6KLth8
 https://www.google.com/maps/place/Alltek+Technology+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da16f69cc315cf:0xa6f4d5202a07937a!8m2!3d1.3274724!4d103.7535463!16s%2Fg%2F11btv654wh!19sChIJzxXDnPYW2jERepMHKiDV9KY
+https://www.google.com/maps/place/Taste+Asia+Vending+Machine+@+113+Clementi/data=!4m7!3m6!1s0x31da1b46990d082b:0x2b7d127372077bfe!8m2!3d1.3236913!4d103.7701489!16s%2Fg%2F11zyx9gqlj!19sChIJKwgNmUYb2jER_nsHcnMSfSs
+https://www.google.com/maps/place/Taste+Asia+Vending+Machine+@+344+Clementi/data=!4m7!3m6!1s0x31da1b63368aa86b:0x22d730c367bae50a!8m2!3d1.3180754!4d103.7690618!16s%2Fg%2F11nw5j88_8!19sChIJa6iKNmMb2jERCuW6Z8Mw1yI
+https://www.google.com/maps/place/Emway+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da1ab340454b95:0xfebfe2cd55199489!8m2!3d1.3281572!4d103.7635581!16s%2Fg%2F1ptwzrfst!19sChIJlUtFQLMa2jERiZQZVc3iv_4
