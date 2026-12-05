@@ -23473,3 +23473,5 @@ https://www.google.com/maps/place/Xiaomi+Authorized+Store+Punggol+Coast+Mall/dat
 https://www.google.com/maps/place/ServiceSG+Centre+One+Punggol/data=!4m7!3m6!1s0x31da15ea57bae4dd:0x9462905514b99bee!8m2!3d1.4082333!4d103.9051866!16s%2Fg%2F11tcvgml2h!19sChIJ3eS6V-oV2jER7pu5FFWQYpQ
 https://www.google.com/maps/place/DigiPen+Institute+of+Technology+Singapore/data=!4m7!3m6!1s0x31da1a4454640dbd:0x534613a2c0ac8f6!8m2!3d1.4136304!4d103.9122511!16s%2Fg%2F1wzs_x5z!19sChIJvQ1kVEQa2jER9sgKLDphNAU
 https://www.google.com/maps/place/Singtel+Exclusive+Retailer+Punggol+Coast+Mall+%28G-Force+Network%29/data=!4m7!3m6!1s0x31da15e5ffe7b1f5:0x168733629e0b5f27!8m2!3d1.4144185!4d103.9079508!16s%2Fg%2F11m6hv0qrn!19sChIJ9bHn_-UV2jERJ18LnmIzhxY
+https://www.google.com/maps/place/UGC+content+creator+Singapore/data=!4m7!3m6!1s0x31da17c612c6d8b3:0x2fada50d1092caaf!8m2!3d1.3958103!4d103.912083!16s%2Fg%2F11y27bgy26!19sChIJs9jGEsYX2jERr8qSEA2lrS8
+https://www.google.com/maps/place/Singapore+Institute+of+Technology/data=!4m7!3m6!1s0x31da19a0ba4217fb:0x5213c91433e6d4e9!8m2!3d1.4141661!4d103.912298!16s%2Fm%2F0bwhkf6!19sChIJ-xdCuqAZ2jER6dTmMxTJE1I
