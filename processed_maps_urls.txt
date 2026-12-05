@@ -22496,3 +22496,6 @@ https://www.google.com/maps/place/Taccuino+Interior+Studio/data=!4m7!3m6!1s0x827
 https://www.google.com/maps/place/Singapore+Furniture+Rental+Pte+Ltd/data=!4m7!3m6!1s0x31da191343eb5b27:0x9a2b4d148a27a358!8m2!3d1.4377316!4d103.8425887!16s%2Fg%2F1q5bm57w5!19sChIJJ1vrQxMZ2jERWKMnihRNK5o
 https://www.google.com/maps/place/Yishun+Gardens/data=!4m7!3m6!1s0x31da14648e5567ad:0x134382283787fc46!8m2!3d1.4334419!4d103.8353506!16s%2Fg%2F12624302c!19sChIJrWdVjmQU2jERRvyHNyiCQxM
 https://www.google.com/maps/place/Airple/data=!4m7!3m6!1s0x31da154048a39233:0xe3adf53152f57f6f!8m2!3d1.4378215!4d103.8442761!16s%2Fg%2F11y6p1hwg5!19sChIJM5KjSEAV2jERb3_1UjH1reM
+https://www.google.com/maps/place/Handybug+Pte+Ltd/data=!4m7!3m6!1s0x31da170ab16a6afd:0x68fb6184a87fa4fd!8m2!3d1.4373932!4d103.8419863!16s%2Fg%2F11k9lf53k0!19sChIJ_WpqsQoX2jER_aR_qIRh-2g
+https://www.google.com/maps/place/Jason+Hew+Property+@SRI+PTE+LTD/data=!4m7!3m6!1s0x860de2a72cf61b73:0x6458639b569da9fc!8m2!3d1.314!4d103.84425!16s%2Fg%2F11y3kq2pdj!19sChIJcxv2LKfiDYYR_KmdVptjWGQ
+https://www.google.com/maps/place/Troy+Wee+Propnex+Singapore/data=!4m7!3m6!1s0x260fd5af68ad0857:0x2db100401646c889!8m2!3d1.3102989!4d103.813983!16s%2Fg%2F11swfb1q48!19sChIJVwitaK_VDyYRichGFkAAsS0
