@@ -24372,3 +24372,5 @@ https://www.google.com/maps/place/IN+C2+Solutions+Pte.+Ltd./data=!4m7!3m6!1s0x31
 https://www.google.com/maps/place/JJ+Marine+Engineering+Pte.+Ltd./data=!4m7!3m6!1s0x31da106db3c01547:0xf70a8a4e9b24200f!8m2!3d1.3384751!4d103.7556642!16s%2Fg%2F11c59xkq6m!19sChIJRxXAs20Q2jERDyAkm06KCvc
 https://www.google.com/maps/place/Sea+Forrest+Technologies+%28S%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1725f3ea3acf:0xfe57abaa2ff084aa!8m2!3d1.308486!4d103.7378083!16s%2Fg%2F11hz17_lq2!19sChIJzzrq8yUX2jERqoTwL6qrV_4
 https://www.google.com/maps/place/Sunair+Marine+Engineering+Pte.+Ltd./data=!4m7!3m6!1s0x31da1a94fb0885e3:0xebda19daac269f3!8m2!3d1.3101737!4d103.7554826!16s%2Fg%2F1tfkn83x!19sChIJ44UI-5Qa2jER82nCqp2hvQ4
+https://www.google.com/maps/place/Strength+Marine+%26+Offshore+Engineering/data=!4m7!3m6!1s0x31da1ab49a85c8a3:0x3a001f9ecf0477c8!8m2!3d1.312573!4d103.730935!16s%2Fg%2F11c59xnd3x!19sChIJo8iFmrQa2jERyHcEz54fADo
+https://www.google.com/maps/place/Glory+Marine+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da106dcdeba743:0xab4480a34b4d8897!8m2!3d1.3385198!4d103.7570868!16s%2Fg%2F1ptzn3p71!19sChIJQ6frzW0Q2jERl4hNS6OARKs
