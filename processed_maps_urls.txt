@@ -24075,3 +24075,4 @@ https://www.google.com/maps/place/Vivo+Asia+Engineering+%26+Trading+Pte+Ltd/data
 https://www.google.com/maps/place/CKM+Consultants+Pte+Ltd/data=!4m7!3m6!1s0x31da1bac67226f0d:0xa0403110e339f220!8m2!3d1.331459!4d103.7587115!16s%2Fg%2F11f2wprhl8!19sChIJDW8iZ6wb2jERIPI54xAxQKA
 https://www.google.com/maps/place/Azuri+Engineers+Pte+Ltd/data=!4m7!3m6!1s0x31da106d64b7e557:0xff279a2d4b0559e7!8m2!3d1.3368057!4d103.7542267!16s%2Fg%2F11g71tc59l!19sChIJV-W3ZG0Q2jER51kFSy2aJ_8
 https://www.google.com/maps/place/Techgems+Engineering+%26+Construction+Pte+Ltd/data=!4m7!3m6!1s0x31da106c244f3a5f:0x6cdf95245d863570!8m2!3d1.3354943!4d103.7581076!16s%2Fg%2F1ptzsnyn2!19sChIJXzpPJGwQ2jERcDWGXSSV32w
+https://www.google.com/maps/place/Altair+Engineering+Inspections+Pte+Ltd/data=!4m7!3m6!1s0x31da107539acbec1:0x18566a9ff36ce34c!8m2!3d1.3284006!4d103.7533147!16s%2Fg%2F11mr2_l5xh!19sChIJwb6sOXUQ2jERTONs859qVhg
