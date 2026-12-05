@@ -24501,3 +24501,5 @@ https://www.google.com/maps/place/Pek%27s+Engineering+%26+Construction+Pte+Ltd/d
 https://www.google.com/maps/place/SINCERE+WORLD+CONSTRUCTION+PTE+LTD/data=!4m7!3m6!1s0x31da05190cac9d1d:0x44b7236b0a7ff465!8m2!3d1.3031709!4d103.7580626!16s%2Fg%2F11n5vf0z_q!19sChIJHZ2sDBkF2jERZfR_Cmsjt0Q
 https://www.google.com/maps/place/Talco+Construction+Pte+Ltd/data=!4m7!3m6!1s0x31da1075676aaaab:0x4da87e11add0a6a8!8m2!3d1.3274228!4d103.7536269!16s%2Fg%2F11fmvl4x8y!19sChIJq6pqZ3UQ2jERqKbQrRF-qE0
 https://www.google.com/maps/place/Bilcon+Industries+%28Pte%29+Ltd/data=!4m7!3m6!1s0x31da1bb2418fa411:0x536d8abf10cc66cf!8m2!3d1.3250952!4d103.7634955!16s%2Fg%2F11sh0587qq!19sChIJEaSPQbIb2jERz2bMEL-KbVM
+https://www.google.com/maps/place/Colossus+Trading+Pte+Ltd/data=!4m7!3m6!1s0x31da103dba8b12c7:0xb2a8e1e10a5adc05!8m2!3d1.3274729!4d103.7535743!16s%2Fg%2F1tf33gkr!19sChIJxxKLuj0Q2jERBdxaCuHhqLI
+https://www.google.com/maps/place/ASG+CONSTRUCTION+%26+ENGINEERING+PTE+LTD./data=!4m7!3m6!1s0x31da114dfa4c70e1:0x7ad9bef07e803770!8m2!3d1.336195!4d103.757222!16s%2Fg%2F11s34wt6yw!19sChIJ4XBM-k0R2jERcDeAfvC-2Xo
