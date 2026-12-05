@@ -24249,3 +24249,5 @@ https://www.google.com/maps/place/iJooz+-+Pure+Fruit+Juice+On+the+Go/data=!4m7!3
 https://www.google.com/maps/place/Kuraray/data=!4m7!3m6!1s0x31da04989d8fa76b:0x3f3de292d50b87a1!8m2!3d1.258931!4d103.7058272!16s%2Fg%2F1tkskwgx!19sChIJa6ePnZgE2jERoYcL1ZLiPT8
 https://www.google.com/maps/place/GMORS+Singapore+Pte.+Ltd./data=!4m7!3m6!1s0x31da1abfcc8bdb13:0xfcbabbaf635c3389!8m2!3d1.3105271!4d103.7511828!16s%2Fg%2F1xcbm49k!19sChIJE9uLzL8a2jERiTNcY6-7uvw
 https://www.google.com/maps/place/All+Kurma+Singapore/data=!4m7!3m6!1s0x31da190b93bfdd55:0x8db7a7c15760fd52!8m2!3d1.3133321!4d103.751439!16s%2Fg%2F11h4dhxmqy!19sChIJVd2_kwsZ2jERUv1gV8Gnt40
+https://www.google.com/maps/place/Mustang+King/data=!4m7!3m6!1s0x31da1b0052344377:0xdf04ee6cd7d953e5!8m2!3d1.3141306!4d103.7649894!16s%2Fg%2F11mypy7lk7!19sChIJd0M0UgAb2jER5VPZ12zuBN8
+https://www.google.com/maps/place/TANG+SAFETY+SINGAPORE+PTE+LTD/data=!4m7!3m6!1s0x31da233f9a1d6429:0xd8f1f47cb1d8045f!8m2!3d1.3087528!4d103.7559572!16s%2Fg%2F11vxh5gbr_!19sChIJKWQdmj8j2jERXwTYsXz08dg
