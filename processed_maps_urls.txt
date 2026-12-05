@@ -24123,3 +24123,5 @@ https://www.google.com/maps/place/Giantech+Engineering+Pte+Ltd/data=!4m7!3m6!1s0
 https://www.google.com/maps/place/Siew+Heng+Engineering+Construction+Pte+Ltd/data=!4m7!3m6!1s0x31da106d7716c7e1:0x81f045c8225477c3!8m2!3d1.3368071!4d103.7543265!16s%2Fg%2F1ptx5f1j8!19sChIJ4ccWd20Q2jERw3dUIshF8IE
 https://www.google.com/maps/place/Demaco+Consultants/data=!4m7!3m6!1s0x31da053e682825bd:0x96491b1780c9211b!8m2!3d1.337688!4d103.7589416!16s%2Fg%2F11hymk_1f8!19sChIJvSUoaD4F2jERGyHJgBcbSZY
 https://www.google.com/maps/place/Sinotcc+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da0f981a743bf5:0xf3fde5f035280272!8m2!3d1.328382!4d103.752966!16s%2Fg%2F11hzsvxncq!19sChIJ9Tt0GpgP2jERcgIoNfDl_fM
+https://www.google.com/maps/place/Gimi+International+Pte.+Ltd./data=!4m7!3m6!1s0x31da19b6bb5ba721:0xc17e6bcf82a994a1!8m2!3d1.3367898!4d103.7542183!16s%2Fg%2F1tkp2hny!19sChIJIadbu7YZ2jERoZSpgs9rfsE
+https://www.google.com/maps/place/Bossard+Pte+Ltd/data=!4m7!3m6!1s0x31da1aec6736f563:0xde7cf57792d0f2d3!8m2!3d1.3049977!4d103.7585152!16s%2Fg%2F1vfw9by0!19sChIJY_U2Z-wa2jER0_LQknf1fN4
