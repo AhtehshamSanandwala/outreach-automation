@@ -22580,3 +22580,6 @@ https://www.google.com/maps/place/AL-Tech+Instrumentation+%26+Engineering+Pte+Lt
 https://www.google.com/maps/place/Aeromac+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da1461b619a9bd:0x7c8ce6013416dd0!8m2!3d1.4366774!4d103.8435075!16s%2Fg%2F1ptxvfny9!19sChIJvakZtmEU2jER0G1BE2DOyAc
 https://www.google.com/maps/place/YITAC+%28S%29+PTE+LTD/data=!4m7!3m6!1s0x31da136ec7911043:0x68e442381cc9eca5!8m2!3d1.452757!4d103.805833!16s%2Fg%2F11cnxl3pnk!19sChIJQxCRx24T2jERpezJHDhC5Gg
 https://www.google.com/maps/place/Starlight+Electrical+Pte+Ltd/data=!4m7!3m6!1s0x31da146300000001:0x3378d7761b770f19!8m2!3d1.4361466!4d103.8428799!16s%2Fg%2F11jmv9mfnj!19sChIJAQAAAGMU2jERGQ93G3bXeDM
+https://www.google.com/maps/place/Precision+Survey+Consultants/data=!4m7!3m6!1s0x31da137a356aaaab:0x46c77a36a1b1b92b!8m2!3d1.4451027!4d103.8128413!16s%2Fg%2F11r2rtxfcc!19sChIJq6pqNXoT2jERK7mxoTZ6x0Y
+https://www.google.com/maps/place/Tuan+Engineering+%28S%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1463a40fffff:0x997a4f6a8802fa3e!8m2!3d1.4359653!4d103.8365253!16s%2Fg%2F11r2rtm_77!19sChIJ__8PpGMU2jERPvoCiGpPepk
+https://www.google.com/maps/place/Yanlee+Engineering+Enterprise/data=!4m7!3m6!1s0x31da14864af94515:0xc1201771ba164780!8m2!3d1.4417135!4d103.8316856!16s%2Fg%2F11cs5nh0n_!19sChIJFUX5SoYU2jERgEcWunEXIME
