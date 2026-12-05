@@ -22710,3 +22710,5 @@ https://www.google.com/maps/place/KuForge/data=!4m7!3m6!1s0x31da15f2bac3ca43:0xd
 https://www.google.com/maps/place/Singapore+Glass+Contractor+-+Glass+Shower+Screen,+Glass+Panels+and+More/data=!4m7!3m6!1s0x31da13181511436b:0xba48c57751b6fa54!8m2!3d1.4380678!4d103.8432542!16s%2Fg%2F11qb8mgb42!19sChIJa0MRFRgT2jERVPq2UXfFSLo
 https://www.google.com/maps/place/Singapore+Generator+Pte+Ltd/data=!4m7!3m6!1s0x31da1461b619a9bd:0x25dab6e3dc1b2783!8m2!3d1.4380349!4d103.8413797!16s%2Fg%2F11b5phmtkr!19sChIJvakZtmEU2jERgycb3OO22iU
 https://www.google.com/maps/place/Chop+Wan+Ying/data=!4m7!3m6!1s0x31da146527a598d9:0x1baf1a0af702e596!8m2!3d1.4319433!4d103.8342609!16s%2Fg%2F1ptyz30jc!19sChIJ2ZilJ2UU2jERluUC9woarxs
+https://www.google.com/maps/place/Star+Asia+Far+East+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da14633d628b3f:0x288cab92ec712a1b!8m2!3d1.4361479!4d103.8346548!16s%2Fg%2F1ptvzh0hd!19sChIJP4tiPWMU2jERGypx7JKrjCg
+https://www.google.com/maps/place/Born+in+Colour+-+Yishun+Warehouse+Outlet/data=!4m7!3m6!1s0x31da1488c9b881cf:0xc88960f10c2a5d24!8m2!3d1.4434719!4d103.8347593!16s%2Fg%2F11b5qt9vpl!19sChIJz4G4yYgU2jERJF0qDPFgicg
