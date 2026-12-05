@@ -22478,3 +22478,5 @@ https://www.google.com/maps/place/Alvin+%26+Hazel+Properties/data=!4m7!3m6!1s0x3
 https://www.google.com/maps/place/Clemence+Boey/data=!4m7!3m6!1s0x83444d32ec796b1d:0x750fc40dc5356fe0!8m2!3d1.314!4d103.84425!16s%2Fg%2F11rv0l0fmy!19sChIJHWt57DJNRIMR4G81xQ3ED3U
 https://www.google.com/maps/place/Mr+Designer+Gallery/data=!4m7!3m6!1s0x31da1548a3cb9435:0xe584a26ae3172c40!8m2!3d1.4357634!4d103.8434048!16s%2Fg%2F11l34vh5b3!19sChIJNZTLo0gV2jERQCwX42qihOU
 https://www.google.com/maps/place/Royal+Master+Pte.+Ltd./data=!4m7!3m6!1s0x31da153d7740511b:0x7319809f14f43a5c!8m2!3d1.4376419!4d103.8431863!16s%2Fg%2F11s43bznk8!19sChIJG1FAdz0V2jERXDr0FJ-AGXM
+https://www.google.com/maps/place/Ciel+Interior/data=!4m7!3m6!1s0x31da15d858502e51:0x1715bb267a85bd89!8m2!3d1.4362285!4d103.8428764!16s%2Fg%2F11yb65_yxb!19sChIJUS5QWNgV2jERib2Feia7FRc
+https://www.google.com/maps/place/SFR+Logistics/data=!4m7!3m6!1s0x31da15c4a0a09041:0x311e19b1f5867bf5!8m2!3d1.4376465!4d103.8427157!16s%2Fg%2F11vjf3_rbt!19sChIJQZCgoMQV2jER9XuG9bEZHjE
