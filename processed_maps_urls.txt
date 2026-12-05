@@ -23992,3 +23992,7 @@ https://www.google.com/maps/place/Alpha+8+Pte+Ltd+%7C+No.1+%26+1st+Licensed+Mone
 https://www.google.com/maps/place/Cheryl+Peh+%26+Associates+Pte.+Ltd./data=!4m7!3m6!1s0x31da1af158cdefcf:0x5c080ee6e7ba82d3!8m2!3d1.303445!4d103.768402!16s%2Fg%2F11c1wsxtbl!19sChIJz-_NWPEa2jER04K65-YOCFw
 https://www.google.com/maps/place/National+University+of+Singapore+Faculty+of+Law/data=!4m7!3m6!1s0x31da1a03725d277f:0xac3fdd322b162de8!8m2!3d1.3073748!4d103.7726211!16s%2Fm%2F025sr_m!19sChIJfyddcgMa2jER6C0WKzLdP6w
 https://www.google.com/maps/place/Gomino/data=!4m7!3m6!1s0x62f5302d3226d935:0x70af8683db121f96!8m2!3d1.328382!4d103.752966!16s%2Fg%2F11kjtjj4sz!19sChIJNdkmMi0w9WIRlh8S24OGr3A
+https://www.google.com/maps/place/Clavon/data=!4m7!3m6!1s0x31da1b27e367a68d:0x8208ea0cc75764f0!8m2!3d1.3088852!4d103.7670399!16s%2Fg%2F11qlgqqjsz!19sChIJjaZn4ycb2jER8GRXxwzqCII
+https://www.google.com/maps/place/GS+Credit+%7C+Licensed+Money+Lender+in+Clementi+Singapore/data=!4m7!3m6!1s0x31da100fea6a7de3:0x4e640e459468e01c!8m2!3d1.3141459!4d103.7645694!16s%2Fg%2F11c5bk7v4m!19sChIJ431q6g8Q2jERHOBolEUOZE4
+https://www.google.com/maps/place/Kim%27s+Dental+Clinic+%28Clementi%29/data=!4m7!3m6!1s0x31da1b30ed2cf5fd:0x6300ea64b45c6235!8m2!3d1.316908!4d103.7653119!16s%2Fg%2F11whg4fs_w!19sChIJ_fUs7TAb2jERNWJctGTqAGM
+https://www.google.com/maps/place/Poh+Heng+Jewellery+%28The+Clementi+Mall%29/data=!4m7!3m6!1s0x31da171da49ef6ed:0xe6268d272d1bddc7!8m2!3d1.3149177!4d103.7642457!16s%2Fg%2F1vyn1cqh!19sChIJ7faepB0X2jERx90bLSeNJuY
