@@ -23670,3 +23670,5 @@ https://www.google.com/maps/place/SL+Aesthetic+Clinic+%28Waterway+Point%29/data=
 https://www.google.com/maps/place/Astra+Women%27s+Specialists+%28Punggol+-+Dr+James+Lee%29+-+Gynae+%28Gynaecologist%29,+Obstetrician/data=!4m7!3m6!1s0x31da15959183f44f:0x7afd5e4decdc0997!8m2!3d1.4031154!4d103.9132209!16s%2Fg%2F11gy4w6qjg!19sChIJT_SDkZUV2jERlwnc7E1e_Xo
 https://www.google.com/maps/place/Kenneth+Tan+Medical+Clinic/data=!4m7!3m6!1s0x31da3d860a15b583:0xd17512921c914ad6!8m2!3d1.4002916!4d103.9191308!16s%2Fg%2F11g0rf0_w3!19sChIJg7UVCoY92jER1kqRHJISddE
 https://www.google.com/maps/place/Unihealth+Medical+Imaging+%28Punggol%29/data=!4m7!3m6!1s0x31da15f6554b0f43:0xb3be17c76ef23629!8m2!3d1.4155822!4d103.9104767!16s%2Fg%2F11ym7311ps!19sChIJQw9LVfYV2jERKTbybscXvrM
+https://www.google.com/maps/place/Minmed+Clinic+%28Punggol+Coast%29/data=!4m7!3m6!1s0x31da15bf8496a86d:0xc2e8b28f8c6b6429!8m2!3d1.4146082!4d103.9090035!16s%2Fg%2F11md4_pp3m!19sChIJbaiWhL8V2jERKWRrjI-y6MI
+https://www.google.com/maps/place/Northshore+Family+Clinic/data=!4m7!3m6!1s0x31da15baac8e4ce5:0xf184bf39a68e3e7f!8m2!3d1.4190858!4d103.9051911!16s%2Fg%2F11s8zf9394!19sChIJ5UyOrLoV2jERfz6Opjm_hPE
