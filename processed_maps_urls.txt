@@ -24618,3 +24618,7 @@ https://www.google.com/maps/place/JAS+Interior+Design+Pte+Ltd/data=!4m7!3m6!1s0x
 https://www.google.com/maps/place/Space%27N+Design+pte+ltd/data=!4m7!3m6!1s0x31da11f804e34ae3:0x74e8aaada7f27ad2!8m2!3d1.3285961!4d103.7521315!16s%2Fg%2F11rd3f2lmh!19sChIJ40rjBPgR2jER0nryp62q6HQ
 https://www.google.com/maps/place/Nexa+Infinity+Design+Studio/data=!4m7!3m6!1s0x31da11841a9831b9:0x197cd97716eaa7c8!8m2!3d1.3349575!4d103.7468492!16s%2Fg%2F11wp_89bd2!19sChIJuTGYGoQR2jERyKfqFnfZfBk
 https://www.google.com/maps/place/Okaeri+Studio+Pte+Ltd/data=!4m7!3m6!1s0x31da11203fc17781:0xdb4f6a8066840516!8m2!3d1.3371117!4d103.7597177!16s%2Fg%2F11ts3n14cq!19sChIJgXfBPyAR2jERFgWEZoBqT9s
+https://www.google.com/maps/place/Space+Change+%E7%A9%BA%E9%97%B4%E5%8F%98%E5%8C%96/data=!4m7!3m6!1s0x31da11247602ef93:0xb63eb892b5104a0b!8m2!3d1.3386674!4d103.7592394!16s%2Fg%2F11krpw3j3h!19sChIJk-8CdiQR2jERC0oQtZK4PrY
+https://www.google.com/maps/place/Home+And+Me+Pte+Ltd/data=!4m7!3m6!1s0x31da111f0cb91143:0xd4428502e45838d2!8m2!3d1.3376372!4d103.7546949!16s%2Fg%2F11x5t1cgpt!19sChIJQxG5DB8R2jER0jhY5AKFQtQ
+https://www.google.com/maps/place/KURO+%2B+KAGI+Pte+Ltd/data=!4m7!3m6!1s0x31da110c679a6c27:0x6ac8867e5260938a!8m2!3d1.3430713!4d103.7760424!16s%2Fg%2F11fr3mt0xk!19sChIJJ2yaZwwR2jERipNgUn6GyGo
+https://www.google.com/maps/place/Liventa+Interiors+Pte+Ltd/data=!4m7!3m6!1s0x31da130a8c40ac7d:0x7b5da97f8b193de!8m2!3d1.3378138!4d103.7587347!16s%2Fg%2F11x5p4rkyv!19sChIJfaxAjAoT2jER3pOx-JfatQc
