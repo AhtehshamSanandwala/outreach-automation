@@ -24049,3 +24049,6 @@ https://www.google.com/maps/place/LogisHub+@+Clementi/data=!4m7!3m6!1s0x31da1a9d
 https://www.google.com/maps/place/Multi+Attributes+Pte+Ltd/data=!4m7!3m6!1s0x31da18734ad7cfed:0xa9b911b5412aa669!8m2!3d1.3218768!4d103.7698766!16s%2Fg%2F1wn315l_!19sChIJ7c_XSnMY2jERaaYqQbURuak
 https://www.google.com/maps/place/Jacky+Teo+-+Associate+Group+Director/data=!4m7!3m6!1s0x31da177229aff897:0x578d705d351fdfc6!8m2!3d1.314!4d103.84425!16s%2Fg%2F11t7283_h0!19sChIJl_ivKXIX2jERxt8fNV1wjVc
 https://www.google.com/maps/place/BP+Tan+Registered+Surveyor/data=!4m7!3m6!1s0x31da10050b5e8771:0x308645b1de7df922!8m2!3d1.328657!4d103.7515961!16s%2Fg%2F11xgkxqlm!19sChIJcYdeCwUQ2jERIvl93rFFhjA
+https://www.google.com/maps/place/Blk+449+Clementi+Ave+3/data=!4m7!3m6!1s0x31da1a8e0dacf2dd:0x41b89fb6bbf2626d!8m2!3d1.3134143!4d103.7648974!16s%2Fg%2F12hkfv97s!19sChIJ3fKsDY4a2jERbWLyu7afuEE
+https://www.google.com/maps/place/We+Share+Spaces+@+Bukit+Batok/data=!4m7!3m6!1s0x31da112d1d8c3da5:0x92caf7742231a961!8m2!3d1.3371506!4d103.7597014!16s%2Fg%2F11jb3ychqs!19sChIJpT2MHS0R2jERYakxInT3ypI
+https://www.google.com/maps/place/MCC+Land+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da106db42bd561:0x295aab641ea4c4e!8m2!3d1.3373071!4d103.7595908!16s%2Fg%2F1ptwb86tk!19sChIJYdUrtG0Q2jERTkzqQbaqlQI
