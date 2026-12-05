@@ -22382,3 +22382,4 @@ https://www.google.com/maps/place/SAFRA+Yishun/data=!4m7!3m6!1s0x31da146be774be5
 https://www.google.com/maps/place/Door+Access/data=!4m7!3m6!1s0x31da15c99bc6266f:0xe80bdf27eec56035!8m2!3d1.4362285!4d103.8428764!16s%2Fg%2F11qqhsjrt0!19sChIJbybGm8kV2jERNWDF7iffC-g
 https://www.google.com/maps/place/Seg+It+Services+Pte.+Ltd./data=!4m7!3m6!1s0x31da1696bb5fd6bd:0xf1e952bb32ae567d!8m2!3d1.3881051!4d103.8495335!16s%2Fg%2F1ptxgrj8k!19sChIJvdZfu5YW2jERfVauMrtS6fE
 https://www.google.com/maps/place/ODES+%28On-Demand+Enterprise+Solutions%29/data=!4m7!3m6!1s0x31da175afba5a9ed:0x3993cfcf2586daeb!8m2!3d1.3861541!4d103.8449946!16s%2Fg%2F11lgnk5sc8!19sChIJ7aml-1oX2jER69qGJc_Pkzk
+https://www.google.com/maps/place/Dynamics+Solutions+Pte+Ltd/data=!4m7!3m6!1s0x31da1188f7d93d6b:0x176839ca64024efb!8m2!3d1.4348901!4d103.7846904!16s%2Fg%2F11f9xv4x60!19sChIJaz3Z94gR2jER-04CZMo5aBc
