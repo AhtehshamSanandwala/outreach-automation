@@ -23964,3 +23964,7 @@ https://www.google.com/maps/place/ZwickRoell+Pte+Ltd+%26+Xperience+Center/data=!
 https://www.google.com/maps/place/Wisely+Gobal+Solutions+Pte.+Ltd./data=!4m7!3m6!1s0x31da1abdfc69dad5:0xa7724b74f94002b9!8m2!3d1.3133094!4d103.7513575!16s%2Fg%2F11c59xxv0n!19sChIJ1dpp_L0a2jERuQJA-XRLcqc
 https://www.google.com/maps/place/VEGAA+MARINE+SERVICES+PTE.+LTD/data=!4m7!3m6!1s0x31da107539acbec1:0x1cfe0b0e7528a6a9!8m2!3d1.3277594!4d103.7531107!16s%2Fg%2F11ld2v3l2b!19sChIJwb6sOXUQ2jERqaYodQ4L_hw
 https://www.google.com/maps/place/poppy+days/data=!4m7!3m6!1s0x31da1b744b5271c5:0x13937f2f139f9c63!8m2!3d1.3196292!4d103.7641351!16s%2Fg%2F11xmq_y9hc!19sChIJxXFSS3Qb2jERY5yfEy9_kxM
+https://www.google.com/maps/place/Grade+Builder+Education+Centre+-+Clementi+Branch/data=!4m7!3m6!1s0x31da1a91ece2bdd3:0x251e6eb70e423004!8m2!3d1.3133742!4d103.7622598!16s%2Fg%2F1ptxpqm2y!19sChIJ073i7JEa2jERBDBCDrduHiU
+https://www.google.com/maps/place/Bridging+Gaps+Consulting/data=!4m7!3m6!1s0x31da1a92471aaaab:0x35c5236d12e90e22!8m2!3d1.3116756!4d103.7617289!16s%2Fg%2F11hzv4znll!19sChIJq6oaR5Ia2jERIg7pEm0jxTU
+https://www.google.com/maps/place/Injob+Management+Consultancy+Pte+Ltd/data=!4m7!3m6!1s0x31da1a8a988b9c47:0x10047e56b73a0e1e!8m2!3d1.3095707!4d103.7745058!16s%2Fg%2F11c59xjffl!19sChIJR5yLmIoa2jERHg46t1Z-BBA
+https://www.google.com/maps/place/ADEKA+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1a9613735103:0x9a466585d2787db9!8m2!3d1.313413!4d103.753422!16s%2Fg%2F1tdxyf3f!19sChIJA1FzE5Ya2jERuX140oVlRpo
