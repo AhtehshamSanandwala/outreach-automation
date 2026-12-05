@@ -23396,3 +23396,6 @@ https://www.google.com/maps/place/Royce+Dental+Surgery+-+Sembawang/data=!4m7!3m6
 https://www.google.com/maps/place/The+Dental+Lodge+Sembawang/data=!4m7!3m6!1s0x31da1485b3b05bc3:0xaeaf0804ddae41e0!8m2!3d1.4453835!4d103.8309873!16s%2Fg%2F11fx8yff2j!19sChIJw1uws4UU2jER4EGu3QQIr64
 https://www.google.com/maps/place/Q+%26+M+Dental+Surgery+%28Sembawang+Way%29/data=!4m7!3m6!1s0x31da136cbe5a695b:0x5caa8a01fc6562d!8m2!3d1.4495992!4d103.8190237!16s%2Fg%2F11k02r05yd!19sChIJW2lavmwT2jERLVbGH6CoygU
 https://www.google.com/maps/place/NHG+Khatib+Polyclinic/data=!4m7!3m6!1s0x31da158aa9731d8d:0xd98f8663b909aeb!8m2!3d1.4182475!4d103.8344284!16s%2Fg%2F11r7n5cpmk!19sChIJjR1zqYoV2jER65qQO2b4mA0
+https://www.google.com/maps/place/Dental+Clinic+-+2+Yishun+Street/data=!4m7!3m6!1s0x31da147055b5446d:0xd1117c3fe0fa2061!8m2!3d1.427671!4d103.830498!16s%2Fg%2F1ptwx_lm_!19sChIJbUS1VXAU2jERYSD64D98EdE
+https://www.google.com/maps/place/Q+%26+M+Dental+Surgery+%28Canberra%29+Pte+Ltd/data=!4m7!3m6!1s0x31da15eec3616845:0x84fcdccc94433813!8m2!3d1.4461798!4d103.834442!16s%2Fg%2F11q889qs4d!19sChIJRWhhw-4V2jEREzhDlMzc_IQ
+https://www.google.com/maps/place/Atrio+Family+Clinic/data=!4m7!3m6!1s0x31da1463a302f9eb:0x15e252e285db224b!8m2!3d1.4357891!4d103.8369322!16s%2Fg%2F1tdcjgnz!19sChIJ6_kCo2MU2jERSyLbheJS4hU
