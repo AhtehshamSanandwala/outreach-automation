@@ -22367,3 +22367,5 @@ https://www.google.com/maps/place/Casa+Spring+@+Yishun/data=!4m7!3m6!1s0x31da159
 https://www.google.com/maps/place/Park+Grove+@+Yishun/data=!4m7!3m6!1s0x31da146ae565547b:0x49294b857ed7ad2f!8m2!3d1.4218358!4d103.843378!16s%2Fg%2F11gc7hrq9z!19sChIJe1Rl5WoU2jERL63XfoVLKUk
 https://www.google.com/maps/place/Apple+Techno+Link/data=!4m7!3m6!1s0x31da140d6d033a1d:0x5044acc1a2c8862!8m2!3d1.418776!4d103.831909!16s%2Fg%2F1ptypxwrj!19sChIJHToDbQ0U2jERYogsGsxKBAU
 https://www.google.com/maps/place/PURSLANE/data=!4m7!3m6!1s0x31da15f17d0c9e49:0x67b57413c47fe8d7!8m2!3d1.4382912!4d103.8313592!16s%2Fg%2F11vr1r_x_5!19sChIJSZ4MffEV2jER1-h_xBN0tWc
+https://www.google.com/maps/place/Secure+POS+System/data=!4m7!3m6!1s0x31da15a16dd416bd:0xcfda4a47129edc48!8m2!3d1.4289411!4d103.845221!16s%2Fg%2F11lsbw946m!19sChIJvRbUbaEV2jERSNyeEkdK2s8
+https://www.google.com/maps/place/CCTV+Singapore/data=!4m7!3m6!1s0x31da152b389b92c5:0x439973d954fc9d!8m2!3d1.4362285!4d103.8428764!16s%2Fg%2F11llwl34jr!19sChIJxZKbOCsV2jERnfxU2XOZQwA
