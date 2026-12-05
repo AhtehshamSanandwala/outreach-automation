@@ -22713,3 +22713,4 @@ https://www.google.com/maps/place/Chop+Wan+Ying/data=!4m7!3m6!1s0x31da146527a598
 https://www.google.com/maps/place/Star+Asia+Far+East+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da14633d628b3f:0x288cab92ec712a1b!8m2!3d1.4361479!4d103.8346548!16s%2Fg%2F1ptvzh0hd!19sChIJP4tiPWMU2jERGypx7JKrjCg
 https://www.google.com/maps/place/Born+in+Colour+-+Yishun+Warehouse+Outlet/data=!4m7!3m6!1s0x31da1488c9b881cf:0xc88960f10c2a5d24!8m2!3d1.4434719!4d103.8347593!16s%2Fg%2F11b5qt9vpl!19sChIJz4G4yYgU2jERJF0qDPFgicg
 https://www.google.com/maps/place/The+Signmakers+International+Pte+Ltd/data=!4m7!3m6!1s0x31da1461d9c41ed1:0x6f11cfcf265fab68!8m2!3d1.435675!4d103.84331!16s%2Fg%2F1vfn44l9!19sChIJ0R7E2WEU2jERaKtfJs_PEW8
+https://www.google.com/maps/place/SKP/data=!4m7!3m6!1s0x31da14624a8f1999:0xa397cb8f00151173!8m2!3d1.4359642!4d103.8381782!16s%2Fg%2F1thc_9rf!19sChIJmRmPSmIU2jERcxEVAI_Ll6M
