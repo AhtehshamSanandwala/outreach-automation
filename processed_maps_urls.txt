@@ -22431,3 +22431,5 @@ https://www.google.com/maps/place/Yishun+Sapphire/data=!4m7!3m6!1s0x31da1487a71d
 https://www.google.com/maps/place/SGniceproperty/data=!4m7!3m6!1s0x31da14607144fce3:0xfbc944691b4cb7b1!8m2!3d1.4375973!4d103.8443937!16s%2Fg%2F11_0g598cb!19sChIJ4_xEcWAU2jERsbdMG2lEyfs
 https://www.google.com/maps/place/AFM+The+Cleaning+Company/data=!4m7!3m6!1s0x31da1700a43fe2c7:0xd3792eec9c95ab58!8m2!3d1.4361532!4d103.8429904!16s%2Fg%2F11h8qyxx2q!19sChIJx-I_pAAX2jERWKuVnOwuedM
 https://www.google.com/maps/place/John+Chong+%E2%80%94+Commercial+%26+Industrial+Property/data=!4m7!3m6!1s0x204c0cf250af30d9:0xc5875266ce87f5c5!8m2!3d1.314!4d103.84425!16s%2Fg%2F11nvx_l0pg!19sChIJ2TCvUPIMTCARxfWHzmZSh8U
+https://www.google.com/maps/place/Yishun+Emerald/data=!4m7!3m6!1s0x31da15bcbce041d3:0x6ef552ddb612bd8d!8m2!3d1.439061!4d103.8306339!16s%2Fg%2F11sf7wrw5m!19sChIJ00HgvLwV2jERjb0Stt1S9W4
+https://www.google.com/maps/place/Block+716+HDB+Yishun/data=!4m7!3m6!1s0x31da14714b2eb9b1:0x3aeac0941ccf1e50!8m2!3d1.4263727!4d103.8277623!16s%2Fg%2F12hlsjl0w!19sChIJsbkuS3EU2jERUB7PHJTA6jo
