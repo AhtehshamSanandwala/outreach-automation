@@ -24552,3 +24552,5 @@ https://www.google.com/maps/place/Presico+Engineering+Pte.+Ltd./data=!4m7!3m6!1s
 https://www.google.com/maps/place/Shing+Leck+Engineering+Service+Pte+Ltd/data=!4m7!3m6!1s0x31da191347407179:0x32b3ca039db485ab!8m2!3d1.328382!4d103.752966!16s%2Fg%2F1ptyhyvm1!19sChIJeXFARxMZ2jERq4W0nQPKszI
 https://www.google.com/maps/place/Tomy+Hui+Electrical+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da1012b1cd8411:0xb605572726f7f6ae!8m2!3d1.3369043!4d103.751269!16s%2Fg%2F1tlcypr8!19sChIJEYTNsRIQ2jERrvb3JidXBbY
 https://www.google.com/maps/place/Hong+Yuen+Electrical+Engineering+Co+Pte+Ltd/data=!4m7!3m6!1s0x31da1975d820715b:0xe25c63a073d9c950!8m2!3d1.3378461!4d103.7566604!16s%2Fg%2F1tk88n7h!19sChIJW3Eg2HUZ2jERUMnZc6BjXOI
+https://www.google.com/maps/place/Essar+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da1ab384719edb:0xf1d4e54258efc75b!8m2!3d1.3086875!4d103.7554458!16s%2Fg%2F1td19ymr!19sChIJ255xhLMa2jERW8fvWELl1PE
+https://www.google.com/maps/place/EPD+Singapore+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da10756ab689ad:0xd05063763d4363dc!8m2!3d1.328382!4d103.752966!16s%2Fg%2F11b5plf3z9!19sChIJrYm2anUQ2jER3GNDPXZjUNA
