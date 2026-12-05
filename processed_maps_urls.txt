@@ -23161,3 +23161,5 @@ https://www.google.com/maps/place/Block+298+HDB+Yishun/data=!4m7!3m6!1s0x31da146
 https://www.google.com/maps/place/Block+161+HDB+Yishun/data=!4m7!3m6!1s0x31da147b323dcee7:0x3c6b46545a5a11d3!8m2!3d1.4323866!4d103.8327913!16s%2Fg%2F12hpfnkwl!19sChIJ5849MnsU2jER0xFaWlRGazw
 https://www.google.com/maps/place/Block+266+HDB+Yishun/data=!4m7!3m6!1s0x31da1521cdcaad81:0x32d283062fd4f0ab!8m2!3d1.4370515!4d103.8388803!16s%2Fg%2F11ryh1_c_5!19sChIJga3KzSEV2jERq_DULwaD0jI
 https://www.google.com/maps/place/Block+159+HDB+Yishun/data=!4m7!3m6!1s0x31da1464ce48b99f:0x624126731c6662ed!8m2!3d1.432825!4d103.8340797!16s%2Fg%2F12hptkr5_!19sChIJn7lIzmQU2jER7WJmHHMmQWI
+https://www.google.com/maps/place/Block+743+HDB+Yishun/data=!4m7!3m6!1s0x31da14655435ab21:0x57b5948813e8f70b!8m2!3d1.4299473!4d103.8336948!16s%2Fg%2F12hkg4cln!19sChIJIas1VGUU2jERC_foE4iUtVc
+https://www.google.com/maps/place/Block+278+HDB+Yishun/data=!4m7!3m6!1s0x31da146214634645:0x94249286d79b1165!8m2!3d1.4382313!4d103.8379745!16s%2Fg%2F12hlhd6jl!19sChIJRUZjFGIU2jERZRGb14aSJJQ
