@@ -24392,3 +24392,5 @@ https://www.google.com/maps/place/Koi+Marine+Engrg+Services+Pte+Ltd/data=!4m7!3m
 https://www.google.com/maps/place/Universal+Marine+Surveying+%26+Consultancy+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1075c96337ef:0xc82388ac085d6f33!8m2!3d1.3291204!4d103.7566345!16s%2Fg%2F1pty8tksg!19sChIJ7zdjyXUQ2jERM29dCKyII8g
 https://www.google.com/maps/place/Edaran+Pte.+Ltd./data=!4m7!3m6!1s0x31da1ba9490cdc9b:0x6a71bd6509a389b7!8m2!3d1.3284277!4d103.75307!16s%2Fg%2F12llc2_hq!19sChIJm9wMSakb2jERt4mjCWW9cWo
 https://www.google.com/maps/place/School+of+Mechanical+%26+Aeronautical+Engineering+-+Singapore+Polytechnic/data=!4m7!3m6!1s0x31da1a60543b4835:0xd3eb11602c5bab9b!8m2!3d1.3108699!4d103.7777138!16s%2Fg%2F11bwnd2zdt!19sChIJNUg7VGAa2jERm6tbLGAR69M
+https://www.google.com/maps/place/Raicon+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da1168f604d58f:0x18127d24e3bcf591!8m2!3d1.3301063!4d103.7446487!16s%2Fg%2F11qpxy5xzc!19sChIJj9UE9mgR2jERkfW84yR9Ehg
+https://www.google.com/maps/place/Beyond+Marine+Safety+Pte+Ltd/data=!4m7!3m6!1s0x31da1139fee9d2e3:0xb16392da95707f65!8m2!3d1.3281153!4d103.7548469!16s%2Fg%2F11qmmr4lly!19sChIJ49Lp_jkR2jERZX9wldqSY7E
