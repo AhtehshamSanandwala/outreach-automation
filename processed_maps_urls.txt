@@ -23908,3 +23908,5 @@ https://www.google.com/maps/place/AppXperts+Solutions+Pte+Ltd/data=!4m7!3m6!1s0x
 https://www.google.com/maps/place/Alenu+IT+Business+Solutions/data=!4m7!3m6!1s0x31da1984f8faed47:0x31ba3f5f57e3417!8m2!3d1.3048868!4d103.7980353!16s%2Fg%2F1td5nswq!19sChIJR-36-IQZ2jERFzR-9fWjGwM
 https://www.google.com/maps/place/TEC/data=!4m7!3m6!1s0x31da11106219af43:0x4053a9f49240fd27!8m2!3d1.33733!4d103.7596196!16s%2Fg%2F11rx645y5z!19sChIJQ68ZYhAR2jERJ_1AkvSpU0A
 https://www.google.com/maps/place/L+K+Management+and+Consultancy+Pte+Ltd/data=!4m7!3m6!1s0x31da1a9d2d736821:0xdd9167c1c375eea4!8m2!3d1.3251755!4d103.7635136!16s%2Fg%2F1ptw1_0jm!19sChIJIWhzLZ0a2jERpO51w8Fnkd0
+https://www.google.com/maps/place/Adway+International/data=!4m7!3m6!1s0x31da1bac594a521f:0x82834943369a49a3!8m2!3d1.320993!4d103.764748!16s%2Fg%2F11mvmv8qq9!19sChIJH1JKWawb2jERo0maNkNJg4I
+https://www.google.com/maps/place/PAL+Consultancy+Pte+Ltd/data=!4m7!3m6!1s0x31da10756763ec1b:0x2424141693bd9d0f!8m2!3d1.3274228!4d103.7536269!16s%2Fg%2F1ptzsbkng!19sChIJG-xjZ3UQ2jERD529kxYUJCQ
