@@ -6,6 +6,7 @@ const path = require('path');
 const { spawn, execSync } = require('child_process');
 const { notify } = require('./notifier');
 const { loadNextBatch } = require('./batch_loader');
+const { runBackup } = require('./backup_data');
 const { URL_FILE, OUTPUT_DIR, PROGRESS_FILE } = require('./config');
 
 // Prevent crash when terminal emulator is closed (EPIPE)
@@ -422,7 +423,8 @@ async function startOrchestrator() {
     console.log(`\n🏁 [${getTargetTime().timeStr}] Batch #${completedBatchesToday} execution finished.`);
     notify('✅ DigiForge: Batch Finished', `Batch #${completedBatchesToday} complete! Results recorded, leads added to Cold Email queue & Git synced.`);
 
-    // 6. Git Sync
+    // 6. Local Rolling Backup + Git Sync
+    runBackup(`batch-${completedBatchesToday}`);
     syncGitAfterBatch(completedBatchesToday);
 
     // 7. Calculate Randomized Cooldown Break (e.g. 75 - 120 minutes)
@@ -456,6 +458,7 @@ function cleanupAndExit(code = 0) {
     stopScraperForOutreach({ silent: true });
   }
 
+  runBackup('orchestrator-stop');
   updateStatus('stopped', { message: 'Orchestrator stopped cleanly' });
   releaseLock();
   notify('🛑 DigiForge: Service Stopped', 'Outreach & scraper stopped cleanly. All progress preserved.');

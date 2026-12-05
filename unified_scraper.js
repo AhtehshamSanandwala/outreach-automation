@@ -90,6 +90,10 @@ let notify = () => {};
 try {
     ({ notify } = require('./notifier'));
 } catch (_) {}
+let runBackup = () => {};
+try {
+    ({ runBackup } = require('./backup_data'));
+} catch (_) {}
 
 // Google Apps Script Web App endpoint (deployed from code.gs) that appends
 // each scraped row to a live Google Sheet ("MapData" tab) in real time.
@@ -644,16 +648,29 @@ async function scrapeUnified() {
     let { browser, page } = await launchScraperBrowser();
     let scraperStopping = false;
 
+    const hourlyBackupTimer = setInterval(() => {
+        try { runBackup('hourly'); } catch (_) {}
+    }, 60 * 60 * 1000);
+    if (hourlyBackupTimer.unref) hourlyBackupTimer.unref();
+
     const handleScraperShutdown = async (sig) => {
         if (scraperStopping) return;
         scraperStopping = true;
-        console.log(`\n🛑 Received ${sig} — saving progress and closing browser...`);
+        clearInterval(hourlyBackupTimer);
+        console.log(`\n🛑 Received ${sig} — saving progress, backing up CSVs, and closing browser...`);
         try { saveProgress(); } catch (_) {}
+        try { runBackup(`stop-${sig}`); } catch (_) {}
         try { if (browser) await browser.close().catch(() => {}); } catch (_) {}
         process.exit(0);
     };
     process.once('SIGINT', () => handleScraperShutdown('SIGINT'));
     process.once('SIGTERM', () => handleScraperShutdown('SIGTERM'));
+    process.once('uncaughtException', (err) => {
+        console.error('❌ Uncaught scraper exception:', err);
+        try { saveProgress(); } catch (_) {}
+        try { runBackup('crash'); } catch (_) {}
+        process.exit(1);
+    });
     process.on('SIGHUP', () => {});
 
     let totalCompanies = 0;
@@ -1197,6 +1214,8 @@ async function scrapeUnified() {
         }
 
     } finally {
+        clearInterval(hourlyBackupTimer);
+        try { runBackup('complete'); } catch (_) {}
         try {
             if (browser) await browser.close().catch(() => {});
         } catch (_) {}

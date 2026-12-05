@@ -34,12 +34,16 @@
 
 const { spawn } = require('child_process');
 
-// Start autopush in background
-// detached + unref: autopush.js runs independently of this process's
-// lifecycle and won't keep Node alive on its own.
-const autopush = spawn('node', ['autopush.js'], { cwd: __dirname, stdio: 'ignore', detached: true });
-autopush.unref();
-console.log('🔄 Autopush started\n');
+// Autopush is disabled by default to avoid GitHub rate limits and repo bloat;
+// unified_scraper.js now performs hourly + on-stop atomic backups to ~/DigiForge-Backups.
+// Set ENABLE_AUTOPUSH=true only if you explicitly want continuous git pushes.
+if (process.env.ENABLE_AUTOPUSH === 'true') {
+  const autopush = spawn('node', ['autopush.js'], { cwd: __dirname, stdio: 'ignore', detached: true });
+  autopush.unref();
+  console.log('🔄 Autopush started (ENABLE_AUTOPUSH=true)\n');
+} else {
+  console.log('💾 Rolling CSV backups active (hourly + on-stop → ~/DigiForge-Backups)\n');
+}
 
 // Start scraper
 console.log('🗺️  Starting Google Maps Scraper...\n');
