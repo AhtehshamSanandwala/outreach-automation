@@ -22690,3 +22690,4 @@ https://www.google.com/maps/place/PBA+Group/data=!4m7!3m6!1s0x31da14892e4001b3:0
 https://www.google.com/maps/place/Merit+Medical+Systems/data=!4m7!3m6!1s0x31da14881a643247:0xb017498aa2dfe598!8m2!3d1.439707!4d103.834158!16s%2Fg%2F11b5ytfgl3!19sChIJRzJkGogU2jERmOXfoopJF7A
 https://www.google.com/maps/place/JM+Plastic+Industries+Pte+Ltd/data=!4m7!3m6!1s0x31da148859a8a15b:0xab501fbefd9fe9a9!8m2!3d1.44154!4d103.83535!16s%2Fg%2F1ptyhb9gt!19sChIJW6GoWYgU2jERqemf_b4fUKs
 https://www.google.com/maps/place/ASMPT+SMT+Singapore+Pte.+Ltd./data=!4m7!3m6!1s0x31da14893536e3b3:0x284d1dc6ba8622a3!8m2!3d1.4438167!4d103.8374184!16s%2Fg%2F1t_wlw4_!19sChIJs-M2NYkU2jERoyKGusYdTSg
+https://www.google.com/maps/place/HellermannTyton+Pte+Ltd/data=!4m7!3m6!1s0x31da14898146a16f:0x7a5a056dcd813fac!8m2!3d1.441966!4d103.8385411!16s%2Fg%2F1tgwk5_9!19sChIJb6FGgYkU2jERrD-BzW0FWno
