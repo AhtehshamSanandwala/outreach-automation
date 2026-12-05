@@ -1,11 +1,10 @@
 {
-  "state": "cooldown",
+  "state": "stopped",
   "pid": 12006,
-  "singapore_time": "03:33:15 SGT",
+  "singapore_time": "03:33:43 SGT",
   "date": "2026-12-06",
   "today_batches_completed": 0,
   "max_daily_batches": 3,
-  "last_updated": "2026-12-05T19:33:15.515Z",
-  "message": "Sleeping until next business window (267m remaining)",
-  "next_wake_sgt": "8:00:00 AM"
+  "last_updated": "2026-12-05T19:33:44.800Z",
+  "message": "All outreach processes stopped cleanly"
 }
