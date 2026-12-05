@@ -24208,3 +24208,6 @@ https://www.google.com/maps/place/Taste+Asia+Vending+Machine+@+420A+Clementi/dat
 https://www.google.com/maps/place/Philip+Morris+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da1077f39b073d:0xa433e9b21766760f!8m2!3d1.328001!4d103.763257!16s%2Fg%2F1pv2l7mlz!19sChIJPQeb83cQ2jERD3ZmF7LpM6Q
 https://www.google.com/maps/place/Ampor+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da106d7716c7e1:0x5900cfc37f50044a!8m2!3d1.3368729!4d103.7540797!16s%2Fg%2F1ptwx6krg!19sChIJ4ccWd20Q2jERSgRQf8PPAFk
 https://www.google.com/maps/place/Art+Friend/data=!4m7!3m6!1s0x31da1a42883052b7:0x7e315d7281fdde0d!8m2!3d1.3127667!4d103.7655617!16s%2Fg%2F1q5hr6gpw!19sChIJt1IwiEIa2jERDd79gXJdMX4
+https://www.google.com/maps/place/Allswell+Trading+Pte+Ltd/data=!4m7!3m6!1s0x31da1a83bdb8ed13:0xa9bfbc690044f40e!8m2!3d1.323497!4d103.767503!16s%2Fg%2F1tj30mv6!19sChIJE-24vYMa2jERDvREAGm8v6k
+https://www.google.com/maps/place/Cerisi/data=!4m7!3m6!1s0x31da1a8e0d78a0c9:0xedd08f15e7852f16!8m2!3d1.313502!4d103.764943!16s%2Fg%2F11b6dq_jps!19sChIJyaB4DY4a2jERFi-F5xWP0O0
+https://www.google.com/maps/place/Oscar+Photocopy+Enterprises/data=!4m7!3m6!1s0x31da1a891a0b62ef:0x87130257074aa006!8m2!3d1.3164853!4d103.7573965!16s%2Fg%2F11bwhb5rgr!19sChIJ72ILGoka2jERBqBKB1cCE4c
