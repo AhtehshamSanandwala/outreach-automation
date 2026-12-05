@@ -24314,3 +24314,5 @@ https://www.google.com/maps/place/Alpha+Industrial+Building/data=!4m7!3m6!1s0x31
 https://www.google.com/maps/place/Aik+Lee+Industries+Supply+Pte+Ltd/data=!4m7!3m6!1s0x31da106b31ea1d8b:0x9dcc4ad40f6b677a!8m2!3d1.3425121!4d103.7529027!16s%2Fg%2F1ptymr92d!19sChIJix3qMWsQ2jERemdrD9RKzJ0
 https://www.google.com/maps/place/Hua+Kun+Food+Industry+Pte+Ltd/data=!4m7!3m6!1s0x31da1a95dd677fe9:0x84b402d268aba668!8m2!3d1.3126535!4d103.75364!16s%2Fg%2F1tjx_07h!19sChIJ6X9n3ZUa2jERaKaraNICtIQ
 https://www.google.com/maps/place/Thelma+Industries+Pte+Ltd/data=!4m7!3m6!1s0x31da107567e322fb:0xa76ed3baacd9dd4e!8m2!3d1.3284723!4d103.7531374!16s%2Fg%2F1td22ywq!19sChIJ-yLjZ3UQ2jERTt3ZrLrTbqc
+https://www.google.com/maps/place/Engen+Singapore/data=!4m7!3m6!1s0x31da1aeeb076271f:0x568a3b065dcc29da!8m2!3d1.302924!4d103.758605!16s%2Fg%2F1ptyjwfv2!19sChIJHyd2sO4a2jER2inMXQY7ilY
+https://www.google.com/maps/place/A-Ok+Tools+Supply/data=!4m7!3m6!1s0x31da1a86a94a7379:0x20dd0b8969451193!8m2!3d1.3219114!4d103.7698854!16s%2Fg%2F1tdc2r8n!19sChIJeXNKqYYa2jERkxFFaYkL3SA
