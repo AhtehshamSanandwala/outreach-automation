@@ -23631,3 +23631,5 @@ https://www.google.com/maps/place/Taste+Asia+Vending+Machine+@+308B+Punggol/data
 https://www.google.com/maps/place/Blackroll+SG/data=!4m7!3m6!1s0x31da193e1faeb00f:0xf22d5c22336ad3e7!8m2!3d1.4060408!4d103.9022552!16s%2Fg%2F11j6vgxzg1!19sChIJD7CuHz4Z2jER59NqMyJcLfI
 https://www.google.com/maps/place/365+juice+bar/data=!4m7!3m6!1s0x31da150030303043:0x4887fe20766d6e8f!8m2!3d1.4171246!4d103.9017228!16s%2Fg%2F11xl_5fckb!19sChIJQzAwMAAV2jERj25tdiD-h0g
 https://www.google.com/maps/place/Taste+Asia+Vending+Machine+@+411B+Northshore/data=!4m7!3m6!1s0x31da150e43dfa4a3:0xb587e71e6ed941c1!8m2!3d1.4182895!4d103.9061686!16s%2Fg%2F11zyx8xfd_!19sChIJo6TfQw4V2jERwUHZbh7nh7U
+https://www.google.com/maps/place/Taste+Asia+Vending+Machine+@+402B+Northshore/data=!4m7!3m6!1s0x31da15d9c64ec4f9:0x419b126b9d528092!8m2!3d1.415179!4d103.9004121!16s%2Fg%2F11zyx9b383!19sChIJ-cROxtkV2jERkoBSnWsSm0E
+https://www.google.com/maps/place/Punggol+Coast+Community+Vending+Care+@+673C/data=!4m7!3m6!1s0x31da15005dc145e9:0x862c4e5e0da635cd!8m2!3d1.4072336!4d103.9106527!16s%2Fg%2F11zfs57vsk!19sChIJ6UXBXQAV2jERzTWmDV5OLIY
