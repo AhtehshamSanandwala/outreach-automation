@@ -23837,3 +23837,5 @@ https://www.google.com/maps/place/Ventionex+International+Pte+Ltd/data=!4m7!3m6!
 https://www.google.com/maps/place/NCX+Corporation+Pte+Ltd/data=!4m7!3m6!1s0x31da106db6778e51:0x885b45b1d6106a19!8m2!3d1.3373233!4d103.759633!16s%2Fg%2F1ptz53ynr!19sChIJUY53tm0Q2jERGWoQ1rFFW4g
 https://www.google.com/maps/place/Tecan+Asia+Pte+Ltd/data=!4m7!3m6!1s0x31da10753759016f:0xb934a03af35a10cc!8m2!3d1.328479!4d103.7528!16s%2Fg%2F11f3vqgz8s!19sChIJbwFZN3UQ2jERzBBa8zqgNLk
 https://www.google.com/maps/place/Innomax+Solutions/data=!4m7!3m6!1s0x31da106e7c07cb1d:0x1897a95b6baf2172!8m2!3d1.3384557!4d103.7582893!16s%2Fg%2F1ptwg682d!19sChIJHcsHfG4Q2jERciGva1uplxg
+https://www.google.com/maps/place/Philip+Tang+%26+Sons+Pte+Ltd/data=!4m7!3m6!1s0x31da106e2359f501:0xb4868804f76d7222!8m2!3d1.3367725!4d103.7595207!16s%2Fg%2F1thw479y!19sChIJAfVZI24Q2jERInJt9wSIhrQ
+https://www.google.com/maps/place/QST+Technologies+Pte+Ltd/data=!4m7!3m6!1s0x31da1a94fbf79f33:0x90f7e7079aabc765!8m2!3d1.3103523!4d103.7512461!16s%2Fg%2F11hzvb__xd!19sChIJM5_3-5Qa2jERZcermgfn95A
