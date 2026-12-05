@@ -24239,3 +24239,6 @@ https://www.google.com/maps/place/Canter+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31d
 https://www.google.com/maps/place/Tiong+Bahru+Fried+Fishball/data=!4m7!3m6!1s0x31da1aed89c54ac9:0xe4c694cf5a97089c!8m2!3d1.3037163!4d103.7643882!16s%2Fg%2F1tc_65t6!19sChIJyUrFie0a2jERnAiXWs-UxuQ
 https://www.google.com/maps/place/BBQ+Delights+-+The+Clementi+Mall/data=!4m7!3m6!1s0x31da1a8e2e400001:0x636416f784333a00!8m2!3d1.3149421!4d103.7642368!16s%2Fg%2F1ptzvgy6t!19sChIJAQBALo4a2jERADozhPcWZGM
 https://www.google.com/maps/place/BlenderBottle+Singapore/data=!4m7!3m6!1s0x31da1be078acb5c5:0xdfaafd282c50f8dc!8m2!3d1.311175!4d103.752811!16s%2Fg%2F11pwxwsynf!19sChIJxbWseOAb2jER3PhQLCj9qt8
+https://www.google.com/maps/place/Alt-To-Fit/data=!4m7!3m6!1s0x31da1a8e3e4381b3:0x242230d994d1d7f1!8m2!3d1.318362!4d103.7652575!16s%2Fg%2F11bzws5kmt!19sChIJs4FDPo4a2jER8dfRlNkwIiQ
+https://www.google.com/maps/place/Fu+Kwee+Siang+Foodstuffs+Pte+Ltd/data=!4m7!3m6!1s0x31da1a8e218b7675:0xf1d982c7ddd0cea9!8m2!3d1.3140881!4d103.7638817!16s%2Fg%2F1pty9wfxk!19sChIJdXaLIY4a2jERqc7Q3ceC2fE
+https://www.google.com/maps/place/MonsterPrints+T-Shirt+%26+Gifts+Printing/data=!4m7!3m6!1s0x31da1017ff901cf1:0x1fc69e9707d8fe1d!8m2!3d1.339484!4d103.7567082!16s%2Fg%2F11g86lb8pg!19sChIJ8RyQ_xcQ2jERHf7YB5eexh8
