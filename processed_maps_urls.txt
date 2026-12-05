@@ -24021,3 +24021,4 @@ https://www.google.com/maps/place/Gates+Lee/data=!4m7!3m6!1s0x8d1cb05a9ac3dad5:0
 https://www.google.com/maps/place/KMAC+CLEANING+SG/data=!4m7!3m6!1s0x31da11280663d977:0x6fd37b8edc840f65!8m2!3d1.328296!4d103.7531194!16s%2Fg%2F11fctkgy8l!19sChIJd9ljBigR2jERZQ-E3I57028
 https://www.google.com/maps/place/HDB+Clementi+Branch/data=!4m7!3m6!1s0x31da1a8dc8e3845f:0xa36904a258c9b664!8m2!3d1.311944!4d103.7660743!16s%2Fg%2F1tj_2s5s!19sChIJX4TjyI0a2jERZLbJWKIEaaM
 https://www.google.com/maps/place/Sunpro+Singapore/data=!4m7!3m6!1s0x31da10741fcb9f7d:0x4f5f35f8258aa59c!8m2!3d1.3306923!4d103.7581141!16s%2Fg%2F1v8w_pmy!19sChIJfZ_LH3QQ2jERnKWKJfg1X08
+https://www.google.com/maps/place/Clementi+Cascadia/data=!4m7!3m6!1s0x31da1a8e33b61919:0x94b460c0967c6732!8m2!3d1.3162396!4d103.7635765!16s%2Fg%2F11fnwh82dq!19sChIJGRm2M44a2jERMmd8lsBgtJQ
