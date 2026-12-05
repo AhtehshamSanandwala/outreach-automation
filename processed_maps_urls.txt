@@ -24420,3 +24420,6 @@ https://www.google.com/maps/place/WSS+Marine+%26+Offshore+Services+Pte+Ltd/data=
 https://www.google.com/maps/place/HL+Marine+Offshore+Supply+%28S%29+Pte.+Ltd.+Pantech+Business+Hub/data=!4m7!3m6!1s0x31da1a95853553cd:0x9146e6352602d828!8m2!3d1.311175!4d103.752811!16s%2Fg%2F11gcmrvq4h!19sChIJzVM1hZUa2jERKNgCJjXmRpE
 https://www.google.com/maps/place/Semco+Maritime/data=!4m7!3m6!1s0x31da10729bcc90e7:0x332f56dc4e58c4d3!8m2!3d1.3335767!4d103.7484052!16s%2Fg%2F1ts_4307!19sChIJ55DMm3IQ2jER08RYTtxWLzM
 https://www.google.com/maps/place/Musasino+Marine+and+Offshore+Pte+Ltd/data=!4m7!3m6!1s0x31da100d8930a969:0x2b7381767d9ee6bd!8m2!3d1.3274418!4d103.753684!16s%2Fg%2F11cs5phsdp!19sChIJaakwiQ0Q2jERveaefXaBcys
+https://www.google.com/maps/place/SC+Marine+%26+Transportation+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da1a93eef5f6c9:0xdc0039c379476e10!8m2!3d1.3115906!4d103.7587771!16s%2Fg%2F1ttdkhrd!19sChIJyfb17pMa2jEREG5HecM5ANw
+https://www.google.com/maps/place/Island+Marine+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da100ad6d4d115:0xd1db33fde6b9ea8c!8m2!3d1.328483!4d103.7529335!16s%2Fg%2F1tzgg4ng!19sChIJFdHU1goQ2jERjOq55v0z29E
+https://www.google.com/maps/place/WPC+Marine+%26+Offshore+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da1a40c1ac70e3:0x189dbb070ff361ec!8m2!3d1.3044351!4d103.7967941!16s%2Fg%2F1ptx3xjx5!19sChIJ43CswUAa2jER7GHzDwe7nRg
