@@ -24231,3 +24231,4 @@ https://www.google.com/maps/place/SKP/data=!4m7!3m6!1s0x31da1af1e2ebd191:0xd8baf
 https://www.google.com/maps/place/Singapore+Guru+Groceries/data=!4m7!3m6!1s0x31da1aecdaefffff:0x54c1b97205d8720a!8m2!3d1.3075861!4d103.7601899!16s%2Fg%2F1ptzbnbd1!19sChIJ___v2uwa2jERCnLYBXK5wVQ
 https://www.google.com/maps/place/SWORKE+Singapore/data=!4m7!3m6!1s0x31da1aec6746b033:0x7fa7423e2801cc17!8m2!3d1.305599!4d103.759259!16s%2Fg%2F1pty_t0_n!19sChIJM7BGZ-wa2jERF8wBKD5Cp38
 https://www.google.com/maps/place/PCS+Pte.+Ltd./data=!4m7!3m6!1s0x31da04c7795615bf:0xf5abfa1d8468ffc7!8m2!3d1.2730838!4d103.7138911!16s%2Fg%2F1tds46bv!19sChIJvxVWeccE2jERx_9ohB36q_U
+https://www.google.com/maps/place/Pinnacle+Marine+%28Singapore%29+Pte+Ltd./data=!4m7!3m6!1s0x31da106e4342a309:0x92c857d4237ca8a5!8m2!3d1.3072132!4d103.7548942!16s%2Fg%2F1vv2prpz!19sChIJCaNCQ24Q2jERpah8I9RXyJI
