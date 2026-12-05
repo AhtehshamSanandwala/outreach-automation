@@ -23207,3 +23207,4 @@ https://www.google.com/maps/place/Evo+Precision+Engineering+Pte+Ltd/data=!4m7!3m
 https://www.google.com/maps/place/Choonkai+Precision+Engineering/data=!4m7!3m6!1s0x31da1461dff0fe2d:0x8ddc3e9a9186aa2b!8m2!3d1.4384371!4d103.8414092!16s%2Fg%2F1tflzzvb!19sChIJLf7w32EU2jERK6qGkZo-3I0
 https://www.google.com/maps/place/Li-cartel+Precision+Engineering+Services/data=!4m7!3m6!1s0x31da1487c9c0bd13:0x249449e44438b271!8m2!3d1.4417552!4d103.8318606!16s%2Fg%2F1th592hh!19sChIJE73AyYcU2jERcbI4RORJlCQ
 https://www.google.com/maps/place/Yangbum+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da13656da24ca9:0xa2b0eed8974d0000!8m2!3d1.4506304!4d103.8109303!16s%2Fg%2F1td7qp__!19sChIJqUyibWUT2jERAABNl9jusKI
+https://www.google.com/maps/place/Yixin+Precision+Engineering/data=!4m7!3m6!1s0x31da13657840d1a5:0xfc61f59c0c5ef702!8m2!3d1.450379!4d103.811297!16s%2Fg%2F1v9grzdj!19sChIJpdFAeGUT2jERAvdeDJz1Yfw
