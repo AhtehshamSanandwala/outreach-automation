@@ -24222,3 +24222,4 @@ https://www.google.com/maps/place/The+JellyHearts@The+Clementi+Mall/data=!4m7!3m
 https://www.google.com/maps/place/Aims+Design+%26+Renovation/data=!4m7!3m6!1s0x31da1a9196305041:0xeaac36d3bc9e1e89!8m2!3d1.3140837!4d103.76172!16s%2Fg%2F11c1wsx7bp!19sChIJQVAwlpEa2jERiR6evNM2rOo
 https://www.google.com/maps/place/SP2+Singapore/data=!4m7!3m6!1s0x31da1b63b2e40489:0x5bf2e66f9e34265!8m2!3d1.3141513!4d103.7639921!16s%2Fg%2F11sw44mdlz!19sChIJiQTksmMb2jERZULj-WYuvwU
 https://www.google.com/maps/place/Precision+Optical+Systems+Singapore+Pte.+Ltd./data=!4m7!3m6!1s0x31da1075154ce94d:0xb3c35efee07ac820!8m2!3d1.3282339!4d103.753597!16s%2Fg%2F1232klff5!19sChIJTelMFXUQ2jERIMh64P5ew7M
+https://www.google.com/maps/place/Gryphon+Singapore/data=!4m7!3m6!1s0x31da1abe0cd40b23:0x69a3e106aebecc17!8m2!3d1.3125434!4d103.7506624!16s%2Fg%2F11bbycrw70!19sChIJIwvUDL4a2jERF8y-rgbho2k
