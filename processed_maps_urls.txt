@@ -23884,3 +23884,4 @@ https://www.google.com/maps/place/Clementi+Towers/data=!4m7!3m6!1s0x31da1b84dd76
 https://www.google.com/maps/place/Casa+Clementi/data=!4m7!3m6!1s0x31da1bcf5a97cc9b:0xebe8c4e641680e9c!8m2!3d1.3103694!4d103.77117!16s%2Fg%2F11flbrdrl2!19sChIJm8yXWs8b2jERnA5oQebE6Os
 https://www.google.com/maps/place/LKH+Precicon+Pte+Ltd/data=!4m7!3m6!1s0x31da0591239efb3f:0x5f0ac73ed92f2e0c!8m2!3d1.3572746!4d103.7629392!16s%2Fg%2F1tmg4173!19sChIJP_ueI5EF2jERDC4v2T7HCl8
 https://www.google.com/maps/place/SPADE+Consulting+and+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da1b567c2856ab:0x1bf6c595aaab18db!8m2!3d1.2979591!4d103.7874864!16s%2Fg%2F11tgf2k98_!19sChIJq1YofFYb2jER2xirqpXF9hs
+https://www.google.com/maps/place/Xcellink+Pte.+Ltd./data=!4m7!3m6!1s0x31da1a40f2529a35:0x1d3b4636d99d5625!8m2!3d1.3044545!4d103.7968082!16s%2Fg%2F1vfzbp_n!19sChIJNZpS8kAa2jERJVad2TZGOx0
