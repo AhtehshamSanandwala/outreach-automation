@@ -23388,3 +23388,5 @@ https://www.google.com/maps/place/Comfort+Dental+Surgery/data=!4m7!3m6!1s0x31da1
 https://www.google.com/maps/place/Joy+Dental+Centre+%28Canberra%29/data=!4m7!3m6!1s0x31da1526761697e5:0xe92dff8557479bbc!8m2!3d1.4435169!4d103.8304675!16s%2Fg%2F11qpyylb1r!19sChIJ5ZcWdiYV2jERvJtHV4X_Lek
 https://www.google.com/maps/place/Universal+Medical+Clinic/data=!4m7!3m6!1s0x31da1463f7887f01:0x4fdcf53976644dec!8m2!3d1.4346743!4d103.8385107!16s%2Fg%2F1tjl3dp2!19sChIJAX-I92MU2jER7E1kdjn13E8
 https://www.google.com/maps/place/I-Health+Medical+Clinic+%28Yishun%29+-+after+hours+clinic+open+everyday+to+10pm,+last+reg+930pm/data=!4m7!3m6!1s0x31da15075fce5e3d:0x78fffee67022412!8m2!3d1.4369365!4d103.8373069!16s%2Fg%2F11s4zdkf0j!19sChIJPV7OXwcV2jEREiQCZ-7_jwc
+https://www.google.com/maps/place/Dental+Clinic+-+10+Yishun+Street/data=!4m7!3m6!1s0x31da147b4b94b609:0xfa9217c21e9c0889!8m2!3d1.4336469!4d103.8329088!16s%2Fg%2F1pty_mvxr!19sChIJCbaUS3sU2jERiQicHsIXkvo
+https://www.google.com/maps/place/The+Dental+Hub+%28Canberra%29/data=!4m7!3m6!1s0x31da154f0e14ff5d:0x9224e5489b3bbf98!8m2!3d1.4488354!4d103.8323588!16s%2Fg%2F11w2zl24mp!19sChIJXf8UDk8V2jERmL87m0jlJJI
