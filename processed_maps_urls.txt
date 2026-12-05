@@ -23703,3 +23703,4 @@ https://www.google.com/maps/place/SIMBA.sg+-+Clementi+MRT/data=!4m7!3m6!1s0x31da
 https://www.google.com/maps/place/MovementLab/data=!4m7!3m6!1s0x31da1baed1b78abb:0x92c3781d11a21fb8!8m2!3d1.3130285!4d103.7673148!16s%2Fg%2F11_0t31q58!19sChIJu4q30a4b2jERuB-iER14w5I
 https://www.google.com/maps/place/PX+Design+Singapore/data=!4m7!3m6!1s0x31da0f952f0339ff:0x5ae4560932c32310!8m2!3d1.3272959!4d103.7537999!16s%2Fg%2F11j1btw0hg!19sChIJ_zkDL5UP2jERECPDMglW5Fo
 https://www.google.com/maps/place/AcePLP+%28Tradehub+21%29/data=!4m7!3m6!1s0x31da10753369fddf:0xa7cbd5f8f27ac172!8m2!3d1.3290433!4d103.7519761!16s%2Fg%2F1tfjn67z!19sChIJ3_1pM3UQ2jERcsF68vjVy6c
+https://www.google.com/maps/place/ACE+International+Pte+Ltd/data=!4m7!3m6!1s0x31da1bcc10b9d831:0xfb30c9296d69f167!8m2!3d1.3214811!4d103.765935!16s%2Fg%2F11fl5tt1ql!19sChIJMdi5EMwb2jERZ_FpbSnJMPs
