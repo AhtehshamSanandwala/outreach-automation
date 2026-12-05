@@ -23863,3 +23863,4 @@ https://www.google.com/maps/place/Scantist/data=!4m7!3m6!1s0x31da1abdfc6d8a69:0x
 https://www.google.com/maps/place/Howli+Pte+Ltd/data=!4m7!3m6!1s0x31da1995d4dbca7d:0xfc5e728bce0cc82d!8m2!3d1.328382!4d103.752966!16s%2Fg%2F11j2wl0_1t!19sChIJfcrb1JUZ2jERLcgMzotyXvw
 https://www.google.com/maps/place/ED+Viston+Pte+Ltd/data=!4m7!3m6!1s0x31da1036438c327d:0x4234734218ad015d!8m2!3d1.3368729!4d103.7540797!16s%2Fg%2F11fmw_7t1t!19sChIJfTKMQzYQ2jERXQGtGEJzNEI
 https://www.google.com/maps/place/SECOM+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1071f34bd597:0x42d1d463bc301285!8m2!3d1.3352277!4d103.7583535!16s%2Fg%2F1tdb6bqc!19sChIJl9VL83EQ2jERhRIwvGPU0UI
+https://www.google.com/maps/place/Aetos+Security+%28West+Coast%29/data=!4m7!3m6!1s0x31da1af0143bd0ad:0x433ba4e9be7911a7!8m2!3d1.3000764!4d103.7652537!16s%2Fg%2F1q69zbd29!19sChIJrdA7FPAa2jERpxF5vumkO0M
