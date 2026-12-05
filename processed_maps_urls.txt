@@ -23873,3 +23873,4 @@ https://www.google.com/maps/place/Clementi+Gateway/data=!4m7!3m6!1s0x31da1a9ca3d
 https://www.google.com/maps/place/Techno+Global+SG+Pte+Ltd/data=!4m7!3m6!1s0x31da11a588355491:0x22f35e6ea998a8d3!8m2!3d1.330109!4d103.744756!16s%2Fg%2F11f766v56t!19sChIJkVQ1iKUR2jER06iYqW5e8yI
 https://www.google.com/maps/place/National+Cybersecurity+R%26D+Laboratory+%28NCL%29/data=!4m7!3m6!1s0x31da1b0c5ed2750b:0xb708f4ed191cfe0d!8m2!3d1.2948237!4d103.7742064!16s%2Fg%2F11sww0bkzk!19sChIJC3XSXgwb2jERDf4cGe30CLc
 https://www.google.com/maps/place/CyberG7/data=!4m7!3m6!1s0x31da11003929d123:0xc0b515014539269c!8m2!3d1.328382!4d103.752966!16s%2Fg%2F11vz921hby!19sChIJI9EpOQAR2jERnCY5RQEVtcA
+https://www.google.com/maps/place/School+of+Infocomm+Technology/data=!4m7!3m6!1s0x31da107d87883dd1:0xc4d6ef954bf5163d!8m2!3d1.3336617!4d103.7747319!16s%2Fg%2F11cmt8pdjd!19sChIJ0T2Ih30Q2jERPRb1S5Xv1sQ
