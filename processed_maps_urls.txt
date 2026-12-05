@@ -22529,3 +22529,4 @@ https://www.google.com/maps/place/Nylect+Engineering/data=!4m7!3m6!1s0x31da136e9
 https://www.google.com/maps/place/K.+Yang+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da1545b857642d:0x13b6862495bd3aa9!8m2!3d1.436958!4d103.8421412!16s%2Fg%2F11qffk5kkt!19sChIJLWRXuEUV2jERqTq9lSSGthM
 https://www.google.com/maps/place/3Tel+International+Pte+Ltd/data=!4m7!3m6!1s0x31da3debc6bb17cb:0x26b87941d2f4a297!8m2!3d1.4377614!4d103.8445644!16s%2Fg%2F1yfh_j8sf!19sChIJyxe7xus92jERl6L00kF5uCY
 https://www.google.com/maps/place/Safesure+Engineering+Pte.+Ltd./data=!4m7!3m6!1s0x31da146042424735:0x30cedfa0f4345bda!8m2!3d1.4368724!4d103.8434679!16s%2Fg%2F11fnwhm6s4!19sChIJNUdCQmAU2jER2ls09KDfzjA
+https://www.google.com/maps/place/Orion+Integrated+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da146054500001:0x529f807da6b7faed!8m2!3d1.436958!4d103.8421412!16s%2Fg%2F11h4djj9nk!19sChIJAQBQVGAU2jER7fq3pn2An1I
