@@ -22632,3 +22632,6 @@ https://www.google.com/maps/place/yx/data=!4m7!3m6!1s0x31da1595d1be2fa3:0xe2877c
 https://www.google.com/maps/place/Wallowin+Interior+Design+Singapore/data=!4m7!3m6!1s0x31da136d3a731943:0x5c7a73f1442c9d80!8m2!3d1.442306!4d103.8184676!16s%2Fg%2F11vq55kr0c!19sChIJQxlzOm0T2jERgJ0sRPFzelw
 https://www.google.com/maps/place/De+link+Construction/data=!4m7!3m6!1s0x268bb35fb194883b:0x657bc7fda6645f4f!8m2!3d1.4362285!4d103.8428764!16s%2Fg%2F11vstv80bf!19sChIJO4iUsV-ziyYRT19kpv3He2U
 https://www.google.com/maps/place/CAD+Drafting+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da138440b8748f:0x6e48924df05be8fb!8m2!3d1.4430857!4d103.8162953!16s%2Fg%2F11gy1yh1l4!19sChIJj3S4QIQT2jER--hb8E2SSG4
+https://www.google.com/maps/place/Yuan+Ju+Construction+Pte.+Ltd./data=!4m7!3m6!1s0x31da147a8afa2b59:0x1babdd62f29dfed7!8m2!3d1.4307895!4d103.8304726!16s%2Fg%2F11h51k542h!19sChIJWSv6inoU2jER1_6d8mLdqxs
+https://www.google.com/maps/place/Oh+Heng+Huat+Pte+Ltd/data=!4m7!3m6!1s0x31da1460840eff53:0xc23d8ef475fc95e7!8m2!3d1.4373508!4d103.8417174!16s%2Fg%2F11fnwhqpq_!19sChIJU_8OhGAU2jER55X8dfSOPcI
+https://www.google.com/maps/place/Builders.SG+-+For+Builders,+Designers,+Architects+%26+Suppliers+Singapore/data=!4m7!3m6!1s0x31da13169bc446fb:0xf8dc399d3a55d6a3!8m2!3d1.4351985!4d103.8049144!16s%2Fg%2F11s_xc1wky!19sChIJ-0bEmxYT2jERo9ZVOp053Pg
