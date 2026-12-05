@@ -23875,3 +23875,4 @@ https://www.google.com/maps/place/National+Cybersecurity+R%26D+Laboratory+%28NCL
 https://www.google.com/maps/place/CyberG7/data=!4m7!3m6!1s0x31da11003929d123:0xc0b515014539269c!8m2!3d1.328382!4d103.752966!16s%2Fg%2F11vz921hby!19sChIJI9EpOQAR2jERnCY5RQEVtcA
 https://www.google.com/maps/place/School+of+Infocomm+Technology/data=!4m7!3m6!1s0x31da107d87883dd1:0xc4d6ef954bf5163d!8m2!3d1.3336617!4d103.7747319!16s%2Fg%2F11cmt8pdjd!19sChIJ0T2Ih30Q2jERPRb1S5Xv1sQ
 https://www.google.com/maps/place/SHIELD/data=!4m7!3m6!1s0x31da106e2359f501:0x9ac57cc7f7c0fdb2!8m2!3d1.3307171!4d103.7954462!16s%2Fg%2F1tfw9_j0!19sChIJAfVZI24Q2jERsv3A98d8xZo
+https://www.google.com/maps/place/Cloudsine+Pte+Ltd/data=!4m7!3m6!1s0x31da1b7d57dc4e19:0xb01587ec0e7a2bf1!8m2!3d1.2887447!4d103.7911245!16s%2Fg%2F11h6g2gttc!19sChIJGU7cV30b2jER8St6DuyHFbA
