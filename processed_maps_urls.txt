@@ -23040,3 +23040,6 @@ https://www.google.com/maps/place/Frame+Interiors+Design+Studio/data=!4m7!3m6!1s
 https://www.google.com/maps/place/Nelia+Esoteriko/data=!4m7!3m6!1s0x31da138968714c8b:0xc8c8ae0446e29083!8m2!3d1.4304954!4d103.8274521!16s%2Fg%2F11j5q583z8!19sChIJi0xxaIkT2jERg5DiRgSuyMg
 https://www.google.com/maps/place/YCT+Interior+Design+Pte+Ltd/data=!4m7!3m6!1s0x31da15a3dee83e31:0xd1ca533edce484b5!8m2!3d1.4386873!4d103.8413713!16s%2Fg%2F11v9kmz7f6!19sChIJMT7o3qMV2jERtYTk3D5TytE
 https://www.google.com/maps/place/Cosy+Iris+LLP/data=!4m7!3m6!1s0x31da14719482a4b3:0x9f2b6299cc76e5a!8m2!3d1.4259819!4d103.8316302!16s%2Fg%2F11f340q6bz!19sChIJs6SClHEU2jERWm7HnCm28gk
+https://www.google.com/maps/place/Lee+Atelier+SG/data=!4m7!3m6!1s0x31da15d68d5855c3:0x5828574eaa7ccdae!8m2!3d1.443484!4d103.834748!16s%2Fg%2F11kt8s8rkc!19sChIJw1VYjdYV2jERrs18qk5XKFg
+https://www.google.com/maps/place/Habitech+Design+Pte+Ltd/data=!4m7!3m6!1s0x31da146017def227:0x8bc56613ae647268!8m2!3d1.4387794!4d103.8439409!16s%2Fg%2F11g6rkjdnk!19sChIJJ_LeF2AU2jERaHJkrhNmxYs
+https://www.google.com/maps/place/The+Eclectic+Interior+Pte+Ltd/data=!4m7!3m6!1s0x31da158ed3033575:0x9865d9afe6915b75!8m2!3d1.436406!4d103.8429194!16s%2Fg%2F11hk35_lcm!19sChIJdTUD044V2jERdVuR5q_ZZZg
