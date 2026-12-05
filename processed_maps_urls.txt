@@ -24344,3 +24344,5 @@ https://www.google.com/maps/place/Mei+Heong+Yuen+Food+Industries+Pte+Ltd/data=!4
 https://www.google.com/maps/place/Fujitsu+General+%28Asia%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1aeb6081f745:0xece7666dfd1f92bb!8m2!3d1.307252!4d103.7573291!16s%2Fg%2F1tjyr3mg!19sChIJRfeBYOsa2jERu5If_W1m5-w
 https://www.google.com/maps/place/Unistream+Engineering+%28s%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1abfd66d65f7:0xd90a5471e6ce015!8m2!3d1.311175!4d103.752811!16s%2Fg%2F11clsfc1bc!19sChIJ92Vt1r8a2jERFeBsHkelkA0
 https://www.google.com/maps/place/Society+of+Naval+Architects+%26+Marine+Engineers+Singapore+%28SNAMES%29/data=!4m7!3m6!1s0x31da1bd794ac65dd:0xd0fe9721dbb7b17e!8m2!3d1.3105119!4d103.751873!16s%2Fg%2F1pv5v5flj!19sChIJ3WWslNcb2jERfrG32yGX_tA
+https://www.google.com/maps/place/MESPL+Marine+Engineering+Services/data=!4m7!3m6!1s0x31da100a00d73e2d:0x864e2a47f08b5bf8!8m2!3d1.327229!4d103.746618!16s%2Fg%2F11cs5s4p0k!19sChIJLT7XAAoQ2jER-FuL8EcqToY
+https://www.google.com/maps/place/Viking+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da1aeadbdc6b19:0xfeb2189639a6101c!8m2!3d1.307182!4d103.7549383!16s%2Fg%2F1tf_qd9c!19sChIJGWvc2-oa2jERHBCmOZYYsv4
