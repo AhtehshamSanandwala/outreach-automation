@@ -24235,3 +24235,7 @@ https://www.google.com/maps/place/Pinnacle+Marine+%28Singapore%29+Pte+Ltd./data=
 https://www.google.com/maps/place/Citi+Beauty+Aesthetics/data=!4m7!3m6!1s0x31da1a8e198b6a51:0xbf8b7ef915797ab9!8m2!3d1.3139996!4d103.764518!16s%2Fg%2F11c1wyt_1_!19sChIJUWqLGY4a2jERuXp5Ffl-i78
 https://www.google.com/maps/place/ARYZTA+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da1a95a197f205:0xe4558e7b80a19cfa!8m2!3d1.309466!4d103.752665!16s%2Fg%2F11btxcmnpq!19sChIJBfKXoZUa2jER-pyhgHuOVeQ
 https://www.google.com/maps/place/Soon+Ho+Electrical+Centre/data=!4m7!3m6!1s0x31da1a91de67d719:0x56db628df53be00e!8m2!3d1.312296!4d103.7641026!16s%2Fg%2F1tdctmwh!19sChIJGddn3pEa2jERDuA79Y1i21Y
+https://www.google.com/maps/place/Canter+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da1a95ecc71de9:0xa58ca6c74b071f79!8m2!3d1.3111045!4d103.7526312!16s%2Fg%2F119v8jltc!19sChIJ6R3H7JUa2jEReR8HS8emjKU
+https://www.google.com/maps/place/Tiong+Bahru+Fried+Fishball/data=!4m7!3m6!1s0x31da1aed89c54ac9:0xe4c694cf5a97089c!8m2!3d1.3037163!4d103.7643882!16s%2Fg%2F1tc_65t6!19sChIJyUrFie0a2jERnAiXWs-UxuQ
+https://www.google.com/maps/place/BBQ+Delights+-+The+Clementi+Mall/data=!4m7!3m6!1s0x31da1a8e2e400001:0x636416f784333a00!8m2!3d1.3149421!4d103.7642368!16s%2Fg%2F1ptzvgy6t!19sChIJAQBALo4a2jERADozhPcWZGM
+https://www.google.com/maps/place/BlenderBottle+Singapore/data=!4m7!3m6!1s0x31da1be078acb5c5:0xdfaafd282c50f8dc!8m2!3d1.311175!4d103.752811!16s%2Fg%2F11pwxwsynf!19sChIJxbWseOAb2jER3PhQLCj9qt8
