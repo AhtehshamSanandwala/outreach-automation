@@ -23242,3 +23242,5 @@ https://www.google.com/maps/place/Store-Y+Self+Storage/data=!4m7!3m6!1s0x31da134
 https://www.google.com/maps/place/MustardSeed@SG+%28Serviced+Office%2FColdStore%2FWorkStore%29/data=!4m7!3m6!1s0x31da16b6ece92119:0x5daf532c147eaef2!8m2!3d1.3865233!4d103.8289996!16s%2Fg%2F1pp2vn0mc!19sChIJGSHp7LYW2jER8q5-FCxTr10
 https://www.google.com/maps/place/Lock%2BStore+Sembawang/data=!4m7!3m6!1s0x31da1385095a6e73:0xb543937757378b13!8m2!3d1.4440771!4d103.8137975!16s%2Fg%2F11xst383t1!19sChIJc25aCYUT2jERE4s3V3eTQ7U
 https://www.google.com/maps/place/Vimbox+Movers/data=!4m7!3m6!1s0x31da139930d2dc75:0x48dfdc045cbcb528!8m2!3d1.4423817!4d103.8342841!16s%2Fg%2F1jkwpdwc5!19sChIJddzSMJkT2jERKLW8XATc30g
+https://www.google.com/maps/place/United+Brothers/data=!4m7!3m6!1s0x31da1576e4e6ed9d:0xf9b01b8858fed574!8m2!3d1.4366681!4d103.8437831!16s%2Fg%2F11knpnt90c!19sChIJne3m5HYV2jERdNX-WIgbsPk
+https://www.google.com/maps/place/Hong+An+Vegetarian+Supplier/data=!4m7!3m6!1s0x31da14705ccaec3f:0xe06b7e65cf3fd4fd!8m2!3d1.42841!4d103.831038!16s%2Fg%2F1ptz6hwxw!19sChIJP-zKXHAU2jER_dQ_z2V-a-A
