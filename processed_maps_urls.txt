@@ -24595,3 +24595,4 @@ https://www.google.com/maps/place/Shinryo+Corporation+%28Singapore+Branch%29/dat
 https://www.google.com/maps/place/Hock+Seong+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da0f8efc555555:0x257c2b126f816e0d!8m2!3d1.3287498!4d103.7520947!16s%2Fg%2F11gfh9_7g_!19sChIJVVVV_I4P2jERDW6BbxIrfCU
 https://www.google.com/maps/place/Line8+Singapore+Pte+Ltd+%28Showroom+%2F+Office%29/data=!4m7!3m6!1s0x31da1125121ddbb7:0xeaaa7f720f630145!8m2!3d1.33701!4d103.7525771!16s%2Fg%2F11h8fs4fvr!19sChIJt9sdEiUR2jERRQFjD3J_quo
 https://www.google.com/maps/place/MK+Electric+%28s%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1aec721bebd7:0xcb8dd06ea15fff68!8m2!3d1.3050039!4d103.7584977!16s%2Fg%2F1tmkhh63!19sChIJ1-sbcuwa2jERaP9foW7Qjcs
+https://www.google.com/maps/place/CableNet+and+Engineering+Pvt+Ltd/data=!4m7!3m6!1s0x31da1bf77229e7e3:0xa9d822e9d02003e1!8m2!3d1.313235!4d103.751605!16s%2Fg%2F11gxs5_z_v!19sChIJ4-cpcvcb2jER4QMg0Oki2Kk
