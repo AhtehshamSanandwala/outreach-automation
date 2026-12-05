@@ -22585,3 +22585,6 @@ https://www.google.com/maps/place/Tuan+Engineering+%28S%29+Pte+Ltd/data=!4m7!3m6
 https://www.google.com/maps/place/Yanlee+Engineering+Enterprise/data=!4m7!3m6!1s0x31da14864af94515:0xc1201771ba164780!8m2!3d1.4417135!4d103.8316856!16s%2Fg%2F11cs5nh0n_!19sChIJFUX5SoYU2jERgEcWunEXIME
 https://www.google.com/maps/place/ADITECH+ENGINEERING+PTE+LTD/data=!4m7!3m6!1s0x31da15c3670b3805:0x82a9507fa5f126b1!8m2!3d1.4366681!4d103.8437831!16s%2Fg%2F11nwxbfd2w!19sChIJBTgLZ8MV2jERsSbxpX9QqYI
 https://www.google.com/maps/place/Synergy+Industries+Pte+Ltd/data=!4m7!3m6!1s0x31da1461b619a9bd:0xe73655c53173db1d!8m2!3d1.4380349!4d103.8413797!16s%2Fg%2F1ptx7_4gl!19sChIJvakZtmEU2jERHdtzMcVVNuc
+https://www.google.com/maps/place/Ventshield+Design+%26+Engineering+Pte.+Ltd./data=!4m7!3m6!1s0x31da14895e65a045:0x4ae9803fa608a8db!8m2!3d1.442782!4d103.838711!16s%2Fg%2F11c59xdmdv!19sChIJRaBlXokU2jER26gIpj-A6Uo
+https://www.google.com/maps/place/Mint+Engineering+Works/data=!4m7!3m6!1s0x31da14864af94515:0x471531522fdce5f1!8m2!3d1.4417135!4d103.8316856!16s%2Fg%2F11c59xhryv!19sChIJFUX5SoYU2jER8eXcL1IxFUc
+https://www.google.com/maps/place/LBD+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da1226ffffffff:0x7e977e28b182b8c6!8m2!3d1.386018!4d103.8278528!16s%2Fg%2F11b70fcxvb!19sChIJ_____yYS2jERxriCsSh-l34
