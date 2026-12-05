@@ -23434,3 +23434,4 @@ https://www.google.com/maps/place/Vista+Dental+Surgery/data=!4m7!3m6!1s0x31da13a
 https://www.google.com/maps/place/Luminous+Singapore/data=!4m7!3m6!1s0x31da159ff7aab94d:0x35ea0770b680f769!8m2!3d1.4287823!4d103.8361546!16s%2Fg%2F11hdjg4wcq!19sChIJTbmq958V2jERafeAtnAH6jU
 https://www.google.com/maps/place/Bethesda+Medical+@+Yishun/data=!4m7!3m6!1s0x31da151f49759e4d:0xd788178404bc4488!8m2!3d1.4363967!4d103.8379745!16s%2Fg%2F11kk50nbx1!19sChIJTZ51SR8V2jERiES8BIQXiNc
 https://www.google.com/maps/place/Syngrid+Technologies+Pte+Ltd/data=!4m7!3m6!1s0x31da15e08effee5f:0xa2aa393b8ad7d04c!8m2!3d1.4152285!4d103.9087141!16s%2Fg%2F11x311fpn3!19sChIJX-7_juAV2jERTNDXijs5qqI
+https://www.google.com/maps/place/GovTech+%28Punggol+Digital+District%29/data=!4m7!3m6!1s0x31da1500187bd699:0xd835c458bf4f49a2!8m2!3d1.4152106!4d103.9083775!16s%2Fg%2F11wj3j0lrc!19sChIJmdZ7GAAV2jERoklPv1jENdg
