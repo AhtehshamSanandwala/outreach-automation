@@ -22611,3 +22611,6 @@ https://www.google.com/maps/place/TFAM+Architects/data=!4m7!3m6!1s0x31da146ca686
 https://www.google.com/maps/place/The+Alchemists+Design/data=!4m7!3m6!1s0x31da137eb3ac4c03:0xd545f2ae84852bb2!8m2!3d1.4435645!4d103.8152639!16s%2Fg%2F11p56n23q_!19sChIJA0yss34T2jERsiuFhK7yRdU
 https://www.google.com/maps/place/Archtur+Pte.+Ltd./data=!4m7!3m6!1s0x31da1783c2dfd685:0x40344ebc0b55f50c!8m2!3d1.3832751!4d103.8331481!16s%2Fg%2F11krmkz5cv!19sChIJhdbfwoMX2jERDPVVC7xONEA
 https://www.google.com/maps/place/JD+Interior+Pte+Ltd/data=!4m7!3m6!1s0x31da1500722a3427:0xcb01d083ba301cb0!8m2!3d1.4369957!4d103.8432506!16s%2Fg%2F11w42q9xhj!19sChIJJzQqcgAV2jERsBwwuoPQAcs
+https://www.google.com/maps/place/R+INTERIOR+%7C+R+%E8%AE%BE%E8%AE%A1%E5%9B%A2%E9%98%9F/data=!4m7!3m6!1s0x31da17d884cc2635:0x9081168b518c11ac!8m2!3d1.4369764!4d103.8436905!16s%2Fg%2F11rg8t1p49!19sChIJNSbMhNgX2jERrBGMUYsWgZA
+https://www.google.com/maps/place/Evergreen+96+Design+Construction+Pte+Ltd/data=!4m7!3m6!1s0x31da14605d377537:0x167d8c69fb58ad63!8m2!3d1.4362285!4d103.8428764!16s%2Fg%2F11h51k03vt!19sChIJN3U3XWAU2jERY61Y-2mMfRY
+https://www.google.com/maps/place/UPhoria+Architecture+Design/data=!4m7!3m6!1s0x31da19b81a53a2cf:0xb85a2276d855ed8f!8m2!3d1.442306!4d103.8184676!16s%2Fg%2F1ptyx9bt8!19sChIJz6JTGrgZ2jERj-1V2HYiWrg
