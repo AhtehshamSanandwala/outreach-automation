@@ -22916,3 +22916,5 @@ https://www.google.com/maps/place/Multi+Contracts+Pte.+Ltd./data=!4m7!3m6!1s0x31
 https://www.google.com/maps/place/LU+HUA+CONSTRUCTION+PTE+LTD/data=!4m7!3m6!1s0x31da15685bc5fb89:0xa419ce45ca462309!8m2!3d1.4377888!4d103.8442699!16s%2Fg%2F11sn8qbqr9!19sChIJifvFW2gV2jERCSNGykXOGaQ
 https://www.google.com/maps/place/TIANMING+CONSTRUCTION+PTE+LTD/data=!4m7!3m6!1s0x4de3fb8c9b3f0b75:0xa6317490df68b924!8m2!3d1.4378215!4d103.8442761!16s%2Fg%2F11xmxtx618!19sChIJdQs_m4z7400RJLlo35B0MaY
 https://www.google.com/maps/place/1+Chuan+Pte+Ltd/data=!4m7!3m6!1s0x31da1461b619a9bd:0x528ac7accab4a4ec!8m2!3d1.4380349!4d103.8413797!16s%2Fg%2F1ptvxt9r0!19sChIJvakZtmEU2jER7KS0yqzHilI
+https://www.google.com/maps/place/Cielo+Billion+Construction+Pte+Ltd/data=!4m7!3m6!1s0x31da153fe9c87a0b:0x8b1a0cdd2478782!8m2!3d1.4370076!4d103.8421023!16s%2Fg%2F11sq5fg53t!19sChIJC3rI6T8V2jERgodH0s2gsQg
+https://www.google.com/maps/place/Din+Fung+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da106d7714c181:0xca5159cd28901333!8m2!3d1.4362285!4d103.8428764!16s%2Fg%2F11cs5n7s0w!19sChIJgcEUd20Q2jERMxOQKM1ZUco
