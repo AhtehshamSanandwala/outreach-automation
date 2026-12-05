@@ -23907,3 +23907,4 @@ https://www.google.com/maps/place/Asurix/data=!4m7!3m6!1s0x31da1b5c3ef6552b:0xfc
 https://www.google.com/maps/place/AppXperts+Solutions+Pte+Ltd/data=!4m7!3m6!1s0x31da11757b9a59a7:0xc23d077708cacd04!8m2!3d1.3525534!4d103.7577367!16s%2Fg%2F11ss2fvr4c!19sChIJp1mae3UR2jERBM3KCHcHPcI
 https://www.google.com/maps/place/Alenu+IT+Business+Solutions/data=!4m7!3m6!1s0x31da1984f8faed47:0x31ba3f5f57e3417!8m2!3d1.3048868!4d103.7980353!16s%2Fg%2F1td5nswq!19sChIJR-36-IQZ2jERFzR-9fWjGwM
 https://www.google.com/maps/place/TEC/data=!4m7!3m6!1s0x31da11106219af43:0x4053a9f49240fd27!8m2!3d1.33733!4d103.7596196!16s%2Fg%2F11rx645y5z!19sChIJQ68ZYhAR2jERJ_1AkvSpU0A
+https://www.google.com/maps/place/L+K+Management+and+Consultancy+Pte+Ltd/data=!4m7!3m6!1s0x31da1a9d2d736821:0xdd9167c1c375eea4!8m2!3d1.3251755!4d103.7635136!16s%2Fg%2F1ptw1_0jm!19sChIJIWhzLZ0a2jERpO51w8Fnkd0
