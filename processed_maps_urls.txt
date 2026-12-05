@@ -24028,3 +24028,5 @@ https://www.google.com/maps/place/Carabelle/data=!4m7!3m6!1s0x31da1a975fcf718f:0
 https://www.google.com/maps/place/Clementi+NorthArc/data=!4m7!3m6!1s0x31da1b28fa5d3963:0x527774a4e3ee44d8!8m2!3d1.3226591!4d103.7632013!16s%2Fg%2F11t88g20wt!19sChIJYzld-igb2jER2ETu46R0d1I
 https://www.google.com/maps/place/MG+Global+Pte.+Ltd./data=!4m7!3m6!1s0x31da103fe1c3c8b9:0xb6585b110cb8d839!8m2!3d1.3458865!4d103.7508988!16s%2Fg%2F11c59w715w!19sChIJucjD4T8Q2jEROdi4DBFbWLY
 https://www.google.com/maps/place/Ki+Residences/data=!4m7!3m6!1s0x31da15aa627c9909:0xe15be951ce31824f!8m2!3d1.3305699!4d103.7685188!16s%2Fg%2F11kv82cbkz!19sChIJCZl8YqoV2jERT4IxzlHpW-E
+https://www.google.com/maps/place/Clementi+Peaks/data=!4m7!3m6!1s0x31da1a8cc1742633:0x1e4c252a2d4e5ffc!8m2!3d1.3112658!4d103.7685678!16s%2Fg%2F11dymr3ry8!19sChIJMyZ0wYwa2jER_F9OLSolTB4
+https://www.google.com/maps/place/West+Bay+Condominium/data=!4m7!3m6!1s0x31da1af075f85a77:0x610514c970521a9d!8m2!3d1.2991307!4d103.7659674!16s%2Fg%2F1pt_gxy11!19sChIJd1r4dfAa2jERnRpScMkUBWE
