@@ -22437,3 +22437,4 @@ https://www.google.com/maps/place/Block+846+HDB+Yishun/data=!4m7!3m6!1s0x31da141
 https://www.google.com/maps/place/Kruegar+Contract+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da1461dff0fe2d:0x549616cea3869f1f!8m2!3d1.4384371!4d103.8414092!16s%2Fg%2F1td4xc96!19sChIJLf7w32EU2jERH5-Go84WllQ
 https://www.google.com/maps/place/North+Spring+BizHub/data=!4m7!3m6!1s0x31da15274a121c97:0xa5a5819479d6e56!8m2!3d1.4383768!4d103.8433687!16s%2Fg%2F11kk4lvh4s!19sChIJlxwSSicV2jERVm6dRxlYWgo
 https://www.google.com/maps/place/Ka+Ais+Con/data=!4m7!3m6!1s0x31da15ceb0eec0d5:0x9b9d29565a8e7ad9!8m2!3d1.4320911!4d103.8414025!16s%2Fg%2F11k9s4yny8!19sChIJ1cDusM4V2jER2XqOWlYpnZs
+https://www.google.com/maps/place/North+View+BizHub/data=!4m7!3m6!1s0x31da157b7c594afb:0xc632b16a92e7ff57!8m2!3d1.4366681!4d103.8437831!16s%2Fg%2F11l1p59w5w!19sChIJ-0pZfHsV2jERV__nkmqxMsY
