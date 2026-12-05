@@ -22885,3 +22885,5 @@ https://www.google.com/maps/place/West+Marine+Technologies+Pte+Ltd/data=!4m7!3m6
 https://www.google.com/maps/place/Yew+Hock+Marine+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da17e4dcdf3233:0xb141e69d5609b47e!8m2!3d1.4352387!4d103.8050069!16s%2Fg%2F1tgmssqd!19sChIJMzLf3OQX2jERfrQJVp3mQbE
 https://www.google.com/maps/place/Fuego+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da130197ad17f9:0x5d56ee70e2338ceb!8m2!3d1.444887!4d103.8128722!16s%2Fg%2F11p5rj5pv7!19sChIJ-RetlwET2jER64wz4nDuVl0
 https://www.google.com/maps/place/Amm+Marine+Systems+Pte.+Ltd./data=!4m7!3m6!1s0x31da13656da74ba7:0xe9759865be16adb7!8m2!3d1.4365586!4d103.8426232!16s%2Fg%2F1ptyrv6l_!19sChIJp0unbWUT2jERt60WvmWYdek
+https://www.google.com/maps/place/Coastline+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da19af23e254e3:0xee95711fec45b69!8m2!3d1.4377614!4d103.8445644!16s%2Fg%2F11sw_04vm8!19sChIJ41TiI68Z2jERaVvE_hFX6Q4
+https://www.google.com/maps/place/Polytech+Marine/data=!4m7!3m6!1s0x31da146f218fffff:0x62a6c8fc9eaf0692!8m2!3d1.4276666!4d103.8377028!16s%2Fg%2F11h51k8v63!19sChIJ__-PIW8U2jERkgavnvzIpmI
