@@ -23435,3 +23435,5 @@ https://www.google.com/maps/place/Luminous+Singapore/data=!4m7!3m6!1s0x31da159ff
 https://www.google.com/maps/place/Bethesda+Medical+@+Yishun/data=!4m7!3m6!1s0x31da151f49759e4d:0xd788178404bc4488!8m2!3d1.4363967!4d103.8379745!16s%2Fg%2F11kk50nbx1!19sChIJTZ51SR8V2jERiES8BIQXiNc
 https://www.google.com/maps/place/Syngrid+Technologies+Pte+Ltd/data=!4m7!3m6!1s0x31da15e08effee5f:0xa2aa393b8ad7d04c!8m2!3d1.4152285!4d103.9087141!16s%2Fg%2F11x311fpn3!19sChIJX-7_juAV2jERTNDXijs5qqI
 https://www.google.com/maps/place/GovTech+%28Punggol+Digital+District%29/data=!4m7!3m6!1s0x31da1500187bd699:0xd835c458bf4f49a2!8m2!3d1.4152106!4d103.9083775!16s%2Fg%2F11wj3j0lrc!19sChIJmdZ7GAAV2jERoklPv1jENdg
+https://www.google.com/maps/place/Punggol+Digital+District+site+office/data=!4m7!3m6!1s0x31da1568a9f991fb:0x9b35de6b056e1d22!8m2!3d1.411361!4d103.9109756!16s%2Fg%2F11l25hdfh2!19sChIJ-5H5qWgV2jERIh1uBWveNZs
+https://www.google.com/maps/place/Tower+98+%28Punggol+Digital+District%29/data=!4m7!3m6!1s0x31da15006f95b34b:0x3512ce535e046d85!8m2!3d1.4149021!4d103.9129122!16s%2Fg%2F11w2n20gg0!19sChIJS7OVbwAV2jERhW0EXlPOEjU
