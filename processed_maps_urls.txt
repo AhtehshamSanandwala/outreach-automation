@@ -23643,3 +23643,4 @@ https://www.google.com/maps/place/Moki+Marine+Engineering/data=!4m7!3m6!1s0x31da
 https://www.google.com/maps/place/Mister+Minit+%28Waterway+Point%29/data=!4m7!3m6!1s0x31da15e4ad78b33d:0x13e1f3e79e9154f8!8m2!3d1.4064526!4d103.9026354!16s%2Fg%2F11fxcgbz4g!19sChIJPbN4reQV2jER-FSRnufz4RM
 https://www.google.com/maps/place/Cakebar+%28Waterway+Point%29/data=!4m7!3m6!1s0x31da15d2bbe343bb:0x2df249949d147a2e!8m2!3d1.4059939!4d103.9021693!16s%2Fg%2F11w88yhbtq!19sChIJu0Pju9IV2jERLnoUnZRJ8i0
 https://www.google.com/maps/place/RedMan+by+Phoon+Huat+@+Northshore+Plaza/data=!4m7!3m6!1s0x31da1513e8f9502b:0x52bbd0694a20f660!8m2!3d1.4171179!4d103.9017195!16s%2Fg%2F11rfbfrb0m!19sChIJK1D56BMV2jERYPYgSmnQu1I
+https://www.google.com/maps/place/SKP+%28Waterway+Point%29/data=!4m7!3m6!1s0x31da15c04263700b:0xe88d64681569593e!8m2!3d1.4067759!4d103.9028467!16s%2Fg%2F11h3_f4grb!19sChIJC3BjQsAV2jERPllpFWhkjeg
