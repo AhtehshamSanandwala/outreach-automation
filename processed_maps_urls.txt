@@ -23404,3 +23404,5 @@ https://www.google.com/maps/place/Aesthetic+Dentist+Yishun/data=!4m7!3m6!1s0x31d
 https://www.google.com/maps/place/Healthway+Medical+%28Yishun+Ave+11%29/data=!4m7!3m6!1s0x31da144192a34fad:0xd94cd1b7ccf0ffea!8m2!3d1.4245605!4d103.8463689!16s%2Fg%2F1tqpwrww!19sChIJrU-jkkEU2jER6v_wzLfRTNk
 https://www.google.com/maps/place/Khoo+Teck+Puat+Hospital/data=!4m7!3m6!1s0x31da146c6e9a63af:0x6961b610a7be48b9!8m2!3d1.4242972!4d103.8385907!16s%2Fm%2F02rpnh6!19sChIJr2OabmwU2jERuUi-pxC2YWk
 https://www.google.com/maps/place/Royce+Dental+Surgery+-+Woodlands/data=!4m7!3m6!1s0x31da13af81add22d:0x5bb13bee2d28d7fa!8m2!3d1.4323082!4d103.7868073!16s%2Fg%2F12hp61br5!19sChIJLdKtga8T2jER-tcoLe47sVs
+https://www.google.com/maps/place/Q+%26+M+Dental+Surgery+%28Woodlands+Drive+16%29/data=!4m7!3m6!1s0x31da13ef9d1603b3:0xeb9dce7d26b5a938!8m2!3d1.4311165!4d103.7984587!16s%2Fg%2F11g0hsn66m!19sChIJswMWne8T2jEROKm1Jn3Ones
+https://www.google.com/maps/place/FamFirst+Medical+Clinic+Pte+Ltd/data=!4m7!3m6!1s0x31da1566dafaa651:0xa62125363979439d!8m2!3d1.4160618!4d103.8440032!16s%2Fg%2F11h7kvv903!19sChIJUab62mYV2jERnUN5OTYlIaY
