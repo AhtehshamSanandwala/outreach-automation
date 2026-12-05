@@ -24272,3 +24272,5 @@ https://www.google.com/maps/place/Tengen+Pte+Ltd/data=!4m7!3m6!1s0x31da1133b8b24
 https://www.google.com/maps/place/SnackFirst+-+Tradehub21+%28Packing+Facility%29/data=!4m7!3m6!1s0x31da1bd0f0d36a37:0x4f6d0dc190b81ac9!8m2!3d1.3282854!4d103.7531725!16s%2Fg%2F11c6pqb0rm!19sChIJN2rT8NAb2jERyRq4kMENbU8
 https://www.google.com/maps/place/HMLY+Pte+Ltd/data=!4m7!3m6!1s0x31da0ff0c910a3f9:0xa035a85075bcc787!8m2!3d1.3328542!4d103.7175357!16s%2Fg%2F1v1shqj3!19sChIJ-aMQyfAP2jERh8e8dVCoNaA
 https://www.google.com/maps/place/CC+Collectibles+@+Clementi/data=!4m7!3m6!1s0x31da1bef15f84773:0x61c06e826603587c!8m2!3d1.3167723!4d103.7651688!16s%2Fg%2F11x_498_cb!19sChIJc0f4Fe8b2jERfFgDZoJuwGE
+https://www.google.com/maps/place/Hazardous+Packaging+%26+Supply+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da1abfd6127163:0x857106febfba7036!8m2!3d1.310338!4d103.752013!16s%2Fg%2F1ptw82z3z!19sChIJY3ES1r8a2jERNnC6v_4GcYU
+https://www.google.com/maps/place/gadgetbox/data=!4m7!3m6!1s0x31da1b7cd97275cf:0xa643fd6863b45b03!8m2!3d1.3144705!4d103.7645089!16s%2Fg%2F11lh7q6pg5!19sChIJz3Vy2Xwb2jERA1u0Y2j9Q6Y
