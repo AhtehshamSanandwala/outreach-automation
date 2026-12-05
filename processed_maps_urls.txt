@@ -22869,3 +22869,5 @@ https://www.google.com/maps/place/Minmed+Clinic+%28Yishun+Ring%29/data=!4m7!3m6!
 https://www.google.com/maps/place/Sembawang+Teck+Hing+Pawnshop+Pte+Ltd/data=!4m7!3m6!1s0x31da1463f9c5a2b5:0x69206063c88e081a!8m2!3d1.4345403!4d103.8385407!16s%2Fg%2F1q65d7cz_!19sChIJtaLF-WMU2jERGgiOyGNgIGk
 https://www.google.com/maps/place/WCS+Enterprise+2003/data=!4m7!3m6!1s0x31da1413680bab27:0xc08ce960bd456afb!8m2!3d1.418151!4d103.837677!16s%2Fg%2F1ptxybrg3!19sChIJJ6sLaBMU2jER-2pFvWDpjMA
 https://www.google.com/maps/place/McDonald%27s+SAFRA+Yishun/data=!4m7!3m6!1s0x31da146bbb2ca721:0xf6abe011b9b914c1!8m2!3d1.4232734!4d103.840973!16s%2Fg%2F11b75dtnv7!19sChIJIacsu2sU2jERwRS5uRHgq_Y
+https://www.google.com/maps/place/Ay+Enterprises/data=!4m7!3m6!1s0x31da1443363c0d09:0x484ede4e0faff12a!8m2!3d1.4293695!4d103.8489488!16s%2Fg%2F1ptyk09zf!19sChIJCQ08NkMU2jERKvGvD07eTkg
+https://www.google.com/maps/place/Sheng+Siong+Supermarket/data=!4m7!3m6!1s0x31da1466e7d54851:0x7b4168e61a14b2ce!8m2!3d1.4332086!4d103.8419101!16s%2Fg%2F11c1qw7h08!19sChIJUUjV52YU2jERzrIUGuZoQXs
