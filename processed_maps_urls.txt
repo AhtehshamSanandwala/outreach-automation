@@ -23208,3 +23208,5 @@ https://www.google.com/maps/place/Choonkai+Precision+Engineering/data=!4m7!3m6!1
 https://www.google.com/maps/place/Li-cartel+Precision+Engineering+Services/data=!4m7!3m6!1s0x31da1487c9c0bd13:0x249449e44438b271!8m2!3d1.4417552!4d103.8318606!16s%2Fg%2F1th592hh!19sChIJE73AyYcU2jERcbI4RORJlCQ
 https://www.google.com/maps/place/Yangbum+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da13656da24ca9:0xa2b0eed8974d0000!8m2!3d1.4506304!4d103.8109303!16s%2Fg%2F1td7qp__!19sChIJqUyibWUT2jERAABNl9jusKI
 https://www.google.com/maps/place/Yixin+Precision+Engineering/data=!4m7!3m6!1s0x31da13657840d1a5:0xfc61f59c0c5ef702!8m2!3d1.450379!4d103.811297!16s%2Fg%2F1v9grzdj!19sChIJpdFAeGUT2jERAvdeDJz1Yfw
+https://www.google.com/maps/place/Champion+Precision+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da1367c46499d5:0x9007c487cc16f891!8m2!3d1.456599!4d103.810965!16s%2Fg%2F1pv5w2f51!19sChIJ1ZlkxGcT2jERkfgWzIfEB5A
+https://www.google.com/maps/place/Univac+Precision+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da136638403045:0x8f920d375e8c2e12!8m2!3d1.4552409!4d103.8117546!16s%2Fg%2F1tf84lx3!19sChIJRTBAOGYT2jEREi6MXjcNko8
