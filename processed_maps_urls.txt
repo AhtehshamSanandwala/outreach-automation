@@ -24040,3 +24040,6 @@ https://www.google.com/maps/place/Lucror+Property+Pte+Ltd/data=!4m7!3m6!1s0x31da
 https://www.google.com/maps/place/Botannia/data=!4m7!3m6!1s0x31da1a9822752035:0xb04fe153998b2960!8m2!3d1.3189513!4d103.7536957!16s%2Fg%2F11gbzc9hhf!19sChIJNSB1Ipga2jERYCmLmVPhT7A
 https://www.google.com/maps/place/The+Clementi+Mall/data=!4m7!3m6!1s0x31da1a8e2606c5ab:0x985ee23240622ad3!8m2!3d1.314918!4d103.7643089!16s%2Fm%2F0gtv3gk!19sChIJq8UGJo4a2jER0ypiQDLiXpg
 https://www.google.com/maps/place/Helena+Choo+%E7%BE%8E%E7%87%95/data=!4m7!3m6!1s0x31da1b850fd40205:0xa56c094ea08232b5!8m2!3d1.3206636!4d103.7789561!16s%2Fg%2F11v10hxwgv!19sChIJBQLUD4Ub2jERtTKCoE4JbKU
+https://www.google.com/maps/place/GoToKelvin+Singapore+Property+Agent/data=!4m7!3m6!1s0x88f9f8945f7bb0a9:0x2fc7b0722de7078!8m2!3d1.314!4d103.84425!16s%2Fg%2F11rsv5mhct!19sChIJqbB7X5T4-YgReHDeIgd7_AI
+https://www.google.com/maps/place/Blk+501+West+Coast+Dr/data=!4m7!3m6!1s0x31da1bba4f107ef1:0x3bfba95656d64bad!8m2!3d1.3115906!4d103.758777!16s%2Fg%2F11thfn2zwz!19sChIJ8X4QT7ob2jERrUvWVlap-zs
+https://www.google.com/maps/place/The+Infiniti/data=!4m7!3m6!1s0x31da1a99ca522c9f:0x129831826a6188c3!8m2!3d1.3188474!4d103.7554376!16s%2Fg%2F1ptz3rps3!19sChIJnyxSypka2jERw4hhaoIxmBI
