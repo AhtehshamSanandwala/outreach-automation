@@ -24164,3 +24164,5 @@ https://www.google.com/maps/place/SUCCESS+Engineering+%26+Steel+Pte+Ltd/data=!4m
 https://www.google.com/maps/place/Singapore+Food+Industries+Ltd/data=!4m7!3m6!1s0x31da1abd878b9e67:0xc3343240be983133!8m2!3d1.3148545!4d103.7515602!16s%2Fg%2F1tj5hp2v!19sChIJZ56Lh70a2jERMzGYvkAyNMM
 https://www.google.com/maps/place/Rheem+Manufacturing+Company+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1aec721cd315:0x6684a468e19590bb!8m2!3d1.3054141!4d103.7583694!16s%2Fg%2F1tdhbjy9!19sChIJFdMccuwa2jERu5CV4WikhGY
 https://www.google.com/maps/place/Tektronix+Southeast+Asia+Pte+Ltd/data=!4m7!3m6!1s0x31da19e770c9e2af:0xdaee0ec3ada9f3a0!8m2!3d1.3251755!4d103.7635136!16s%2Fg%2F11cn0v1tq1!19sChIJr-LJcOcZ2jERoPOprcMO7to
+https://www.google.com/maps/place/SONGWON+Industrial+Co.+Ltd.+%28Singapore+Branch%29/data=!4m7!3m6!1s0x31da1153708c7f9d:0x20d34b9657679f0d!8m2!3d1.3284113!4d103.7529593!16s%2Fg%2F11fsq5vpwc!19sChIJnX-McFMR2jERDZ9nV5ZL0yA
+https://www.google.com/maps/place/Kinetics/data=!4m7!3m6!1s0x31da1a82ca302583:0x122ac8b63a32312a!8m2!3d1.3250246!4d103.7634036!16s%2Fg%2F1tgnp539!19sChIJgyUwyoIa2jERKjEyOrbIKhI
