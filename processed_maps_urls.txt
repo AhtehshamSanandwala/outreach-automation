@@ -24131,3 +24131,6 @@ https://www.google.com/maps/place/J-Tech+Engineering+Supplies+%26+Consultancy+Pt
 https://www.google.com/maps/place/Air+Role+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da106d0b41518b:0x1aeb4c172f97f7a!8m2!3d1.3375285!4d103.7547136!16s%2Fg%2F1ptw3d5t1!19sChIJi1FBC20Q2jERen_5csG0rgE
 https://www.google.com/maps/place/Electric+Pte+Ltd/data=!4m7!3m6!1s0x31da11b6f6fea811:0xb5ebb3f560e92386!8m2!3d1.3368729!4d103.7540797!16s%2Fg%2F11t9_652gs!19sChIJEaj-9rYR2jERhiPpYPWz67U
 https://www.google.com/maps/place/Hydro+Dynamic+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da17862581d3dd:0x4542c6fe1f5b9bf7!8m2!3d1.3369704!4d103.7546623!16s%2Fg%2F1tfmf9y4!19sChIJ3dOBJYYX2jER95tbH_7GQkU
+https://www.google.com/maps/place/A+%26+D+Automation+%26+Electrical+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da106d49c43c0d:0xc18d1791841807db!8m2!3d1.336575!4d103.7544323!16s%2Fg%2F11bwdl3dyb!19sChIJDTzESW0Q2jER2wcYhJEXjcE
+https://www.google.com/maps/place/San+Hup+Seng+Engineering+Contractor/data=!4m7!3m6!1s0x31da1a92ca9f87a9:0x63db9af74941975!8m2!3d1.3083358!4d103.7621135!16s%2Fg%2F11c59wmfrw!19sChIJqYefypIa2jERdRmUdK-5PQY
+https://www.google.com/maps/place/Wen+Hong+Engineering+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da10364483e87d:0xc0308cdafe6f967f!8m2!3d1.3365508!4d103.7537887!16s%2Fg%2F1ptw9j35y!19sChIJfeiDRDYQ2jERf5Zv_tqMMMA
