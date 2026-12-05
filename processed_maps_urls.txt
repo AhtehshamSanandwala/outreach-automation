@@ -23803,3 +23803,4 @@ https://www.google.com/maps/place/Nautarex+Systems+Pte+Ltd/data=!4m7!3m6!1s0x31d
 https://www.google.com/maps/place/New+Mode+Technologies+Pte+Ltd/data=!4m7!3m6!1s0x31da17f5bb2ca369:0x7f02e6921f4024a3!8m2!3d1.3282025!4d103.7535719!16s%2Fg%2F1ptxkrbs7!19sChIJaaMsu_UX2jERoyRAH5LmAn8
 https://www.google.com/maps/place/OpenFeel+Pte+Ltd/data=!4m7!3m6!1s0x31da19aff49159a1:0xa3d1e0f12542e935!8m2!3d1.3289578!4d103.7486799!16s%2Fg%2F1tggl4lz!19sChIJoVmR9K8Z2jERNelCJfHg0aM
 https://www.google.com/maps/place/Wonder+Engineering+Technologies+Pte+Ltd/data=!4m7!3m6!1s0x31da106e7a155555:0xb9e300499d744623!8m2!3d1.3049977!4d103.7585152!16s%2Fg%2F11mr2_wp8m!19sChIJVVUVem4Q2jERI0Z0nUkA47k
+https://www.google.com/maps/place/Singapore+WEFIC+Ocean+Technologies+Pte+Ltd/data=!4m7!3m6!1s0x31da100a883fffff:0x443c639f0ca2526b!8m2!3d1.3278797!4d103.7492604!16s%2Fg%2F11fm4yk086!19sChIJ__8_iAoQ2jERa1KiDJ9jPEQ
