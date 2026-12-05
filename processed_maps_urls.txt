@@ -22343,3 +22343,4 @@ https://www.google.com/maps/place/ANGLER+Technologies+Singapore+Pte+Ltd/data=!4m
 https://www.google.com/maps/place/Suntech+Security+Pte+Ltd/data=!4m7!3m6!1s0x31da171b9d30cf11:0x356a091bf51221f0!8m2!3d1.4362285!4d103.8428764!16s%2Fg%2F11fm4sf3zh!19sChIJEc8wnRsX2jER8CES9RsJajU
 https://www.google.com/maps/place/Ariel+Security+Academy+Pte.+Ltd./data=!4m7!3m6!1s0x31da19bc66f678d1:0x417d10669a1a5f9!8m2!3d1.436958!4d103.8421412!16s%2Fg%2F1tf730xv!19sChIJ0Xj2ZrwZ2jER-aWhaQbRFwQ
 https://www.google.com/maps/place/Network+Box+%28SIN%29+Pte+Ltd/data=!4m7!3m6!1s0x31da190ce5c4ac17:0xb9ae4562341ba49c!8m2!3d1.4345134!4d103.8025929!16s%2Fg%2F1ttyt7z9!19sChIJF6zE5QwZ2jERnKQbNGJFrrk
+https://www.google.com/maps/place/Qavar/data=!4m7!3m6!1s0x31da1a5021428ef1:0x95fd11a92aca1f0e!8m2!3d1.3840141!4d103.8260558!16s%2Fg%2F11cmh108xl!19sChIJ8Y5CIVAa2jERDh_KKqkR_ZU
