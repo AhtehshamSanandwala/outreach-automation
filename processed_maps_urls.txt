@@ -22554,3 +22554,5 @@ https://www.google.com/maps/place/MILWORKS+SOLUTIONS+PTE.+LTD.,+MILWORKS+COMMUNI
 https://www.google.com/maps/place/Otaka+Engineering+And+Supplies+Pte+Ltd/data=!4m7!3m6!1s0x31da139c490272f5:0xdf2886ae40c8ef4c!8m2!3d1.4365288!4d103.8431014!16s%2Fg%2F11fz7n97__!19sChIJ9XICSZwT2jERTO_IQK6GKN8
 https://www.google.com/maps/place/Digi+Engineering+Pte.+Ltd./data=!4m7!3m6!1s0x31da1461dff0fe2d:0x44dff911f5c4d1cf!8m2!3d1.4386873!4d103.8413713!16s%2Fg%2F1tdbt89r!19sChIJLf7w32EU2jERz9HE9RH530Q
 https://www.google.com/maps/place/Enggsol+Pte+Ltd/data=!4m7!3m6!1s0x31da1696bbcead33:0x45e8ea4d03ba8775!8m2!3d1.4378194!4d103.8431185!16s%2Fg%2F1tj2kzv2!19sChIJM63Ou5YW2jERdYe6A03q6EU
+https://www.google.com/maps/place/IQC+Associates/data=!4m7!3m6!1s0x31da144192a6578b:0x62b0d7a39c8a0646!8m2!3d1.4245605!4d103.8463689!16s%2Fg%2F1ptz2phwv!19sChIJi1emkkEU2jERRgaKnKPXsGI
+https://www.google.com/maps/place/HPD+Machinery+%26+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da1461cb4829ab:0xcc0de0c820679085!8m2!3d1.438171!4d103.8418787!16s%2Fg%2F11hz17mzf8!19sChIJqylIy2EU2jERhZBnIMjgDcw
