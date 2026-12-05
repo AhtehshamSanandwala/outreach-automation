@@ -24211,3 +24211,6 @@ https://www.google.com/maps/place/Art+Friend/data=!4m7!3m6!1s0x31da1a42883052b7:
 https://www.google.com/maps/place/Allswell+Trading+Pte+Ltd/data=!4m7!3m6!1s0x31da1a83bdb8ed13:0xa9bfbc690044f40e!8m2!3d1.323497!4d103.767503!16s%2Fg%2F1tj30mv6!19sChIJE-24vYMa2jERDvREAGm8v6k
 https://www.google.com/maps/place/Cerisi/data=!4m7!3m6!1s0x31da1a8e0d78a0c9:0xedd08f15e7852f16!8m2!3d1.313502!4d103.764943!16s%2Fg%2F11b6dq_jps!19sChIJyaB4DY4a2jERFi-F5xWP0O0
 https://www.google.com/maps/place/Oscar+Photocopy+Enterprises/data=!4m7!3m6!1s0x31da1a891a0b62ef:0x87130257074aa006!8m2!3d1.3164853!4d103.7573965!16s%2Fg%2F11bwhb5rgr!19sChIJ72ILGoka2jERBqBKB1cCE4c
+https://www.google.com/maps/place/METTLER+TOLEDO+Singapore/data=!4m7!3m6!1s0x31da1b0074e4441d:0x31c1503d34749fb!8m2!3d1.3251757!4d103.7635606!16s%2Fg%2F11y9qrd8g8!19sChIJHUTkdAAb2jER-0lH0wMVHAM
+https://www.google.com/maps/place/111+Recruitment+Singapore+Pte.+Ltd./data=!4m7!3m6!1s0x31da11443c586395:0xec8dd2481ec3f9cd!8m2!3d1.3284464!4d103.7529338!16s%2Fg%2F11jx2bv_tc!19sChIJlWNYPEQR2jERzfnDHkjSjew
+https://www.google.com/maps/place/Delifrance+Singapore+Wholesale+Pte+Ltd/data=!4m7!3m6!1s0x31da1abe18b866eb:0xc95cce1ad14ece74!8m2!3d1.311175!4d103.752811!16s%2Fg%2F11fnwhhg_c!19sChIJ62a4GL4a2jERdM5O0RrOXMk
