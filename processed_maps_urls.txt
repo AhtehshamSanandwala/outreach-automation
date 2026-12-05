@@ -22360,3 +22360,5 @@ https://www.google.com/maps/place/Intra+Link+Systems+Pte.+Ltd./data=!4m7!3m6!1s0
 https://www.google.com/maps/place/Cygnus+Gennassy/data=!4m7!3m6!1s0x31da15e7c98fdcd1:0x8ba86613610e3c19!8m2!3d1.4393994!4d103.8389709!16s%2Fg%2F11vj94bd8y!19sChIJ0dyPyecV2jERGTwOYRNmqIs
 https://www.google.com/maps/place/Nectiq/data=!4m7!3m6!1s0x31da146089917555:0x54893aa525ce4a40!8m2!3d1.4366681!4d103.8437831!16s%2Fg%2F11hh1vy0fc!19sChIJVXWRiWAU2jERQErOJaU6iVQ
 https://www.google.com/maps/place/Win+5/data=!4m7!3m6!1s0x31da1ab340454b95:0xc06359daf7e6436a!8m2!3d1.4375574!4d103.8441281!16s%2Fg%2F11b6j8cx10!19sChIJlUtFQLMa2jERakPm99pZY8A
+https://www.google.com/maps/place/Vista+Spring+@+Yishun/data=!4m7!3m6!1s0x31da15305c6ec4f5:0x5dbdbbaa1e86efda!8m2!3d1.4189179!4d103.846738!16s%2Fg%2F11ssb3kt2_!19sChIJ9cRuXDAV2jER2u-GHqq7vV0
+https://www.google.com/maps/place/BeyondSensor+Pte+Ltd/data=!4m7!3m6!1s0x31da15c0add152fd:0x47d5b60518c43805!8m2!3d1.436958!4d103.8421412!16s%2Fg%2F11tnjwszch!19sChIJ_VLRrcAV2jERBTjEGAW21Uc
