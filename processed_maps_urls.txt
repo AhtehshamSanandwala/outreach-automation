@@ -23610,3 +23610,5 @@ https://www.google.com/maps/place/Project+19+Interior+Design/data=!4m7!3m6!1s0x3
 https://www.google.com/maps/place/My+Digital+Lock+%28Waterway+Point%29/data=!4m7!3m6!1s0x31da15ca471bf86f:0x11db58c8cd314f29!8m2!3d1.4065783!4d103.9027876!16s%2Fg%2F11s864fxpf!19sChIJb_gbR8oV2jERKU8xzchY2xE
 https://www.google.com/maps/place/eco-id+architects/data=!4m7!3m6!1s0x31da1912c68752ab:0x4812cd29c57130ef!8m2!3d1.2808029!4d103.819176!16s%2Fg%2F1hm2qd0dd!19sChIJq1KHxhIZ2jER7zBxxSnNEkg
 https://www.google.com/maps/place/Ministry+Of+Design/data=!4m7!3m6!1s0x31da197330c09db5:0xa63359683ded19bf!8m2!3d1.3118611!4d103.8633524!16s%2Fg%2F1td2rdrc!19sChIJtZ3AMHMZ2jERvxntPWhZM6Y
+https://www.google.com/maps/place/Interior+Angles/data=!4m7!3m6!1s0x31da150d211c04ff:0xb8dbc185654e74f5!8m2!3d1.4185701!4d103.906126!16s%2Fg%2F11x5t7l0bg!19sChIJ_wQcIQ0V2jER9XROZYXB27g
+https://www.google.com/maps/place/10+Design/data=!4m7!3m6!1s0x31da190c102e4dc1:0x1d47015ffd32de84!8m2!3d1.2786916!4d103.8428504!16s%2Fg%2F11q3rchbg5!19sChIJwU0uEAwZ2jERhN4y_V8BRx0
