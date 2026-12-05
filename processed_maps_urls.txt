@@ -24644,3 +24644,5 @@ https://www.google.com/maps/place/DAS+Interior+Design+Pte+Ltd/data=!4m7!3m6!1s0x
 https://www.google.com/maps/place/Homu+Homu+Interior/data=!4m7!3m6!1s0x31da1129e0c11433:0x15b1abf5406ef07d!8m2!3d1.3287445!4d103.7526692!16s%2Fg%2F11nxqyrnpk!19sChIJMxTB4CkR2jERffBuQPWrsRU
 https://www.google.com/maps/place/GRITLINE+Pte+Ltd/data=!4m7!3m6!1s0x31da116bcef75b95:0x365b3636d1e3b1c1!8m2!3d1.3366855!4d103.7550963!16s%2Fg%2F11y2n9m96c!19sChIJlVv3zmsR2jERwbHj0TY2WzY
 https://www.google.com/maps/place/ZenithNova+Design/data=!4m7!3m6!1s0x31da1979aadc4ab3:0xe20240d237be7a9c!8m2!3d1.316788!4d103.7709067!16s%2Fg%2F11t_zbmq6_!19sChIJs0rcqnkZ2jERnHq-N9JAAuI
+https://www.google.com/maps/place/Home+Concepts+Interior+%26Design+Pte+Ltd/data=!4m7!3m6!1s0x31da107567e322fb:0xc308c65705991b39!8m2!3d1.327701!4d103.7528953!16s%2Fg%2F1td3cjqd!19sChIJ-yLjZ3UQ2jERORuZBVfGCMM
+https://www.google.com/maps/place/Penta+Design+%26+Contracts+Pte+Ltd/data=!4m7!3m6!1s0x31da10753a00d039:0x18d66b8b69d5928a!8m2!3d1.3285289!4d103.75249!16s%2Fg%2F1tcx4j8c!19sChIJOdAAOnUQ2jERipLVaYtr1hg
