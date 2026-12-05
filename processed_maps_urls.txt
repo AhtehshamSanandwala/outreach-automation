@@ -24530,3 +24530,5 @@ https://www.google.com/maps/place/Fullton+Engineering/data=!4m7!3m6!1s0x31da1a91
 https://www.google.com/maps/place/Weihub+Contracts+Pte+Ltd/data=!4m7!3m6!1s0x31da1babf5b12bcf:0x10aaed794bb092e!8m2!3d1.3105271!4d103.7511828!16s%2Fg%2F11fqkr6whs!19sChIJzyux9asb2jERLgm7lNeuCgE
 https://www.google.com/maps/place/China+Exquisite+Building+Construction+and+Aluminium+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da10753a04034f:0xd4f4ca172078f8fc!8m2!3d1.3284914!4d103.7528165!16s%2Fg%2F1ptyxmqpm!19sChIJTwMEOnUQ2jER_Ph4IBfK9NQ
 https://www.google.com/maps/place/Evergloss+Pte+Ltd/data=!4m7!3m6!1s0x31da182c28e2b0f5:0x8c5ac95cc9e11fdd!8m2!3d1.3290213!4d103.7519224!16s%2Fg%2F1tf265bq!19sChIJ9bDiKCwY2jER3R_hyVzJWow
+https://www.google.com/maps/place/Air.IQ+Engineering+and+Marketing/data=!4m7!3m6!1s0x31da1a8df5f7b4b5:0x52543364712e5c85!8m2!3d1.3120215!4d103.763682!16s%2Fg%2F1pv610k66!19sChIJtbT39Y0a2jERhVwucWQzVFI
+https://www.google.com/maps/place/Clementi+Meadows/data=!4m7!3m6!1s0x31da1bf954397a2b:0x16f0994fe98b6e44!8m2!3d1.320917!4d103.7648521!16s%2Fg%2F11sy0rr86v!19sChIJK3o5VPkb2jERRG6L6U-Z8BY
