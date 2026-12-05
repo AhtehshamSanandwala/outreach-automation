@@ -22703,3 +22703,5 @@ https://www.google.com/maps/place/Disk+Precision+Industries+Pte+Ltd/data=!4m7!3m
 https://www.google.com/maps/place/Singapore+Pump+Products+Pte.+Ltd./data=!4m7!3m6!1s0x31da131498410f09:0xe0f98db6f6c524c1!8m2!3d1.4417648!4d103.8371252!16s%2Fg%2F1tfttgvr!19sChIJCQ9BmBQT2jERwSTF9raN-eA
 https://www.google.com/maps/place/Gold+%26+Co.+Pte+Ltd+%28Yishun%29/data=!4m7!3m6!1s0x31da15de14ba6135:0x288182fa441a16b2!8m2!3d1.4314885!4d103.8278456!16s%2Fg%2F11gslvfksr!19sChIJNWG6FN4V2jERshYaRPqCgSg
 https://www.google.com/maps/place/Asm+Assembly+Systems+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da148bdcffffff:0x4c5ee45d271c3053!8m2!3d1.4425208!4d103.8400049!16s%2Fg%2F11j00s7d9p!19sChIJ____3IsU2jERUzAcJ13kXkw
+https://www.google.com/maps/place/Goodform+Fibreglass+Co./data=!4m7!3m6!1s0x31da14887912210f:0xc47d1013c5741e4a!8m2!3d1.4404542!4d103.833824!16s%2Fg%2F1ptxn239l!19sChIJDyESeYgU2jERSh50xRMQfcQ
+https://www.google.com/maps/place/3m+Touch+Systems+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da148a41ce93b1:0x3eb99583b460c937!8m2!3d1.440348!4d103.840661!16s%2Fg%2F1tdjz33l!19sChIJsZPOQYoU2jERN8lgtIOVuT4
