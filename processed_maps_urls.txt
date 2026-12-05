@@ -24612,3 +24612,5 @@ https://www.google.com/maps/place/Chameleon+Abstract+Interior+Design/data=!4m7!3
 https://www.google.com/maps/place/IPC+INTERIOR+PTE+LTD/data=!4m7!3m6!1s0x31da1ba4e6e3a395:0x2d0814b692b597fe!8m2!3d1.3037119!4d103.766029!16s%2Fg%2F11kjg49rjj!19sChIJlaPj5qQb2jER_pe1krYUCC0
 https://www.google.com/maps/place/LXY+Designs/data=!4m7!3m6!1s0x2e89f0693eb25be9:0x59bb610c11f69a62!8m2!3d1.3382332!4d103.7583341!16s%2Fg%2F11sw_1r1s1!19sChIJ6VuyPmnwiS4RYpr2EQxhu1k
 https://www.google.com/maps/place/Conzept+Design/data=!4m7!3m6!1s0x31da1af1eab1babb:0xf975b23aedfaf52d!8m2!3d1.3027288!4d103.7644117!16s%2Fg%2F1tk60mq4!19sChIJu7qx6vEa2jERLfX67Tqydfk
+https://www.google.com/maps/place/Kintsu+Interior+Studio+Pte+Ltd/data=!4m7!3m6!1s0x31da11d87b6906eb:0x2d67221f8a23a141!8m2!3d1.338864!4d103.7590781!16s%2Fg%2F11ygp6s5p3!19sChIJ6wZpe9gR2jERQaEjih8iZy0
+https://www.google.com/maps/place/Sozo+Concept+Studio+Pte+Ltd/data=!4m7!3m6!1s0x31da103d9a6e0ab3:0x20fbd7d9d5ac3c4f!8m2!3d1.327445!4d103.753555!16s%2Fg%2F11h51k9zp7!19sChIJswpumj0Q2jERTzys1dnX-yA
