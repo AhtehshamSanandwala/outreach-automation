@@ -24177,3 +24177,5 @@ https://www.google.com/maps/place/The+Lincoln+Electric+Company+%28Asia+Pacific%2
 https://www.google.com/maps/place/KIM+YONG+HUA+SEWING+MACHINE+TRADING+CO./data=!4m7!3m6!1s0x31da1a91e12116a9:0xbe959a09ed8826b0!8m2!3d1.3137116!4d103.7623577!16s%2Fg%2F1tgft477!19sChIJqRYh4ZEa2jERsCaI7Qmalb4
 https://www.google.com/maps/place/The+East+Asiatic+Co.+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1077f39b073d:0xa6752aceec248807!8m2!3d1.328001!4d103.763257!16s%2Fg%2F1ptwc0n1_!19sChIJPQeb83cQ2jERB4gk7M4qdaY
 https://www.google.com/maps/place/Splendour+International+Coffee+Pte+Ltd+%7C+Singapore+Coffee+Bean+Roaster/data=!4m7!3m6!1s0x31da1828040cc531:0x7cdc43579ff4275d!8m2!3d1.3111672!4d103.7519065!16s%2Fg%2F1tjyl73g!19sChIJMcUMBCgY2jERXSf0n1dD3Hw
+https://www.google.com/maps/place/Pyramid+Manufacturing+Industries+Pte+Ltd/data=!4m7!3m6!1s0x31da1aeb5de0d33b:0x71e8c61edc55466b!8m2!3d1.307191!4d103.757497!16s%2Fg%2F1ptw_zthh!19sChIJO9PgXesa2jERa0ZV3B7G6HE
+https://www.google.com/maps/place/Eagle+Engineering+Aerospace+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da165bafd1c8c9:0xff6c34192a0f9c06!8m2!3d1.3369926!4d103.7546401!16s%2Fg%2F11c59xxtmw!19sChIJycjRr1sW2jERBpwPKhk0bP8
