@@ -22610,3 +22610,4 @@ https://www.google.com/maps/place/Hash+Interior+Pte+Ltd/data=!4m7!3m6!1s0x31da14
 https://www.google.com/maps/place/TFAM+Architects/data=!4m7!3m6!1s0x31da146ca686a367:0x86686e78334f3827!8m2!3d1.421111!4d103.8386809!16s%2Fg%2F11cs5q0wlk!19sChIJZ6OGpmwU2jERJzhPM3huaIY
 https://www.google.com/maps/place/The+Alchemists+Design/data=!4m7!3m6!1s0x31da137eb3ac4c03:0xd545f2ae84852bb2!8m2!3d1.4435645!4d103.8152639!16s%2Fg%2F11p56n23q_!19sChIJA0yss34T2jERsiuFhK7yRdU
 https://www.google.com/maps/place/Archtur+Pte.+Ltd./data=!4m7!3m6!1s0x31da1783c2dfd685:0x40344ebc0b55f50c!8m2!3d1.3832751!4d103.8331481!16s%2Fg%2F11krmkz5cv!19sChIJhdbfwoMX2jERDPVVC7xONEA
+https://www.google.com/maps/place/JD+Interior+Pte+Ltd/data=!4m7!3m6!1s0x31da1500722a3427:0xcb01d083ba301cb0!8m2!3d1.4369957!4d103.8432506!16s%2Fg%2F11w42q9xhj!19sChIJJzQqcgAV2jERsBwwuoPQAcs
