@@ -24594,3 +24594,4 @@ https://www.google.com/maps/place/ABS+WORKS+LLP/data=!4m7!3m6!1s0x31da1b465b46d0
 https://www.google.com/maps/place/Shinryo+Corporation+%28Singapore+Branch%29/data=!4m7!3m6!1s0x31da191248fbee0f:0xcc5b05261310d824!8m2!3d1.3032592!4d103.796675!16s%2Fg%2F11fyx9w5yw!19sChIJD-77SBIZ2jERJNgQEyYFW8w
 https://www.google.com/maps/place/Hock+Seong+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da0f8efc555555:0x257c2b126f816e0d!8m2!3d1.3287498!4d103.7520947!16s%2Fg%2F11gfh9_7g_!19sChIJVVVV_I4P2jERDW6BbxIrfCU
 https://www.google.com/maps/place/Line8+Singapore+Pte+Ltd+%28Showroom+%2F+Office%29/data=!4m7!3m6!1s0x31da1125121ddbb7:0xeaaa7f720f630145!8m2!3d1.33701!4d103.7525771!16s%2Fg%2F11h8fs4fvr!19sChIJt9sdEiUR2jERRQFjD3J_quo
+https://www.google.com/maps/place/MK+Electric+%28s%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1aec721bebd7:0xcb8dd06ea15fff68!8m2!3d1.3050039!4d103.7584977!16s%2Fg%2F1tmkhh63!19sChIJ1-sbcuwa2jERaP9foW7Qjcs
