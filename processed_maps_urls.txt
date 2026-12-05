@@ -22490,3 +22490,5 @@ https://www.google.com/maps/place/REGENT+MAID+AGENCY/data=!4m7!3m6!1s0x31da176fc
 https://www.google.com/maps/place/Innovative+Pest/data=!4m7!3m6!1s0x31da1a950c2fb9a7:0x450b5d215778572b!8m2!3d1.4362285!4d103.8428764!16s%2Fg%2F11b7stl0c9!19sChIJp7kvDJUa2jERK1d4VyFdC0U
 https://www.google.com/maps/place/Jerlyn+Ng+Real+Estate/data=!4m7!3m6!1s0x60d3e5b59514ddb9:0xc1ce0662a19725b6!8m2!3d1.314!4d103.84425!16s%2Fg%2F11nr4p1gk2!19sChIJud0UlbXl02ARtiWXoWIGzsE
 https://www.google.com/maps/place/CYCLECT+FACILITIES+MANAGEMENT+PTE.+LTD./data=!4m7!3m6!1s0x31da14891ddb265b:0x2baa790cf3b30156!8m2!3d1.4421959!4d103.8365901!16s%2Fg%2F1tk1khm_!19sChIJWybbHYkU2jERVgGz8wx5qis
+https://www.google.com/maps/place/The+Wisteria/data=!4m7!3m6!1s0x31da1527ea9fe0ed:0xe98fa7a4d471e5c0!8m2!3d1.4183816!4d103.8412543!16s%2Fg%2F11k0t8rc_x!19sChIJ7eCf6icV2jERwOVx1KSnj-k
+https://www.google.com/maps/place/VICOM+Inspection+Centre+%28Yishun%29/data=!4m7!3m6!1s0x31da14892ae010ff:0x4d4c6a463b99ba1f!8m2!3d1.4440377!4d103.8362107!16s%2Fg%2F1tdy6kxr!19sChIJ_xDgKokU2jERH7qZO0ZqTE0
