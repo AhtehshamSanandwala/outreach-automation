@@ -22341,3 +22341,4 @@ https://www.google.com/maps/place/Techcom+Engineering+Pte.+Ltd./data=!4m7!3m6!1s
 https://www.google.com/maps/place/Blubrill+Technologies/data=!4m7!3m6!1s0x31da1521f61980c1:0xbbf4701be6c09f80!8m2!3d1.4269847!4d103.8250397!16s%2Fg%2F11r3v9vwmf!19sChIJwYAZ9iEV2jERgJ_A5htw9Ls
 https://www.google.com/maps/place/ANGLER+Technologies+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da144192a6578b:0x3a07c1fe3e7c9159!8m2!3d1.4245605!4d103.8463689!16s%2Fg%2F1ptxmsbrp!19sChIJi1emkkEU2jERWZF8Pv7BBzo
 https://www.google.com/maps/place/Suntech+Security+Pte+Ltd/data=!4m7!3m6!1s0x31da171b9d30cf11:0x356a091bf51221f0!8m2!3d1.4362285!4d103.8428764!16s%2Fg%2F11fm4sf3zh!19sChIJEc8wnRsX2jER8CES9RsJajU
+https://www.google.com/maps/place/Ariel+Security+Academy+Pte.+Ltd./data=!4m7!3m6!1s0x31da19bc66f678d1:0x417d10669a1a5f9!8m2!3d1.436958!4d103.8421412!16s%2Fg%2F1tf730xv!19sChIJ0Xj2ZrwZ2jER-aWhaQbRFwQ
