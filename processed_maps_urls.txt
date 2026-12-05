@@ -24592,3 +24592,5 @@ https://www.google.com/maps/place/Sputnik+Electrical+Services/data=!4m7!3m6!1s0x
 https://www.google.com/maps/place/CSK+TRADERS+PTE+LTD/data=!4m7!3m6!1s0x31da11ef2cbd2a13:0xf9c27aa9df311754!8m2!3d1.3291995!4d103.7563692!16s%2Fg%2F11x11pqw48!19sChIJEyq9LO8R2jERVBcx36l6wvk
 https://www.google.com/maps/place/ABS+WORKS+LLP/data=!4m7!3m6!1s0x31da1b465b46d0c5:0x5f262975c45802b1!8m2!3d1.3060182!4d103.7612959!16s%2Fg%2F11yym37s26!19sChIJxdBGW0Yb2jERsQJYxHUpJl8
 https://www.google.com/maps/place/Shinryo+Corporation+%28Singapore+Branch%29/data=!4m7!3m6!1s0x31da191248fbee0f:0xcc5b05261310d824!8m2!3d1.3032592!4d103.796675!16s%2Fg%2F11fyx9w5yw!19sChIJD-77SBIZ2jERJNgQEyYFW8w
+https://www.google.com/maps/place/Hock+Seong+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da0f8efc555555:0x257c2b126f816e0d!8m2!3d1.3287498!4d103.7520947!16s%2Fg%2F11gfh9_7g_!19sChIJVVVV_I4P2jERDW6BbxIrfCU
+https://www.google.com/maps/place/Line8+Singapore+Pte+Ltd+%28Showroom+%2F+Office%29/data=!4m7!3m6!1s0x31da1125121ddbb7:0xeaaa7f720f630145!8m2!3d1.33701!4d103.7525771!16s%2Fg%2F11h8fs4fvr!19sChIJt9sdEiUR2jERRQFjD3J_quo
