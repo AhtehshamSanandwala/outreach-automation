@@ -23144,3 +23144,4 @@ https://www.google.com/maps/place/Block+155+HDB+Yishun/data=!4m7!3m6!1s0x31da146
 https://www.google.com/maps/place/Block+704+HDB+Yishun/data=!4m7!3m6!1s0x31da1470a318bcd9:0xdaa7f92b6416c72f!8m2!3d1.4292363!4d103.8287554!16s%2Fg%2F12hldysrk!19sChIJ2bwYo3AU2jERL8cWZCv5p9o
 https://www.google.com/maps/place/Block+165+HDB+Yishun/data=!4m7!3m6!1s0x31da147cebb22e1b:0x64f285bdfbf4074b!8m2!3d1.4357944!4d103.8320059!16s%2Fg%2F12hmflq78!19sChIJGy6y63wU2jERSwf0-72F8mQ
 https://www.google.com/maps/place/Block+928+HDB+Yishun/data=!4m7!3m6!1s0x31da146ee05ae14b:0xb14815be09f50b05!8m2!3d1.4272696!4d103.8376298!16s%2Fg%2F12hlrxfj1!19sChIJS-Fa4G4U2jERBQv1Cb4VSLE
+https://www.google.com/maps/place/Block+216+HDB+Yishun/data=!4m7!3m6!1s0x31da146455c60deb:0xfefae67ab1453c55!8m2!3d1.4323539!4d103.8365291!16s%2Fg%2F12hqp9t3z!19sChIJ6w3GVWQU2jERVTxFsXrm-v4
