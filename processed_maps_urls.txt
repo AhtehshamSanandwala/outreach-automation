@@ -24517,3 +24517,6 @@ https://www.google.com/maps/place/MH-27+%28Guan+Joo%29/data=!4m7!3m6!1s0x31da1b0
 https://www.google.com/maps/place/Jack+Enterprise+Pte+Ltd/data=!4m7!3m6!1s0x31da1a9500000001:0xb67e98f9b7dfafbb!8m2!3d1.3105271!4d103.7511828!16s%2Fg%2F11mqbh3mll!19sChIJAQAAAJUa2jERu6_ft_mYfrY
 https://www.google.com/maps/place/Pream+Construction+Pte+Ltd/data=!4m7!3m6!1s0x31da10750e1e693f:0x5ef2e567dc5787fa!8m2!3d1.3285068!4d103.754106!16s%2Fg%2F1ptxwz5rh!19sChIJP2keDnUQ2jER-odX3Gfl8l4
 https://www.google.com/maps/place/Lift+C/data=!4m7!3m6!1s0x31da1be701fde70f:0xa55bd872a53eeb35!8m2!3d1.3139753!4d103.7621348!16s%2Fg%2F11sh0b6nft!19sChIJD-f9Aecb2jERNes-pXLYW6U
+https://www.google.com/maps/place/Teng+Sheng+Construction+Pte+Ltd/data=!4m7!3m6!1s0x31da1100664cd89f:0xa2db7579ecbb48ba!8m2!3d1.3367513!4d103.7544706!16s%2Fg%2F11ydwpy6wb!19sChIJn9hMZgAR2jERuki77Hl126I
+https://www.google.com/maps/place/JK+Plumbing+%26+Sanitary+Services/data=!4m7!3m6!1s0x31da1a91ec38750f:0xec9b99f07d7f33af!8m2!3d1.3133742!4d103.7622598!16s%2Fg%2F11f375vzmh!19sChIJD3U47JEa2jERrzN_ffCZm-w
+https://www.google.com/maps/place/Optimistic+Construction+%26+Engineering+Pte.+Ltd./data=!4m7!3m6!1s0x31da11a20e43388f:0x3410b56d71697f09!8m2!3d1.328382!4d103.752966!16s%2Fg%2F11t1h5yp5t!19sChIJjzhDDqIR2jERCX9pcW21EDQ
