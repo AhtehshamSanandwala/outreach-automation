@@ -22480,3 +22480,5 @@ https://www.google.com/maps/place/Mr+Designer+Gallery/data=!4m7!3m6!1s0x31da1548
 https://www.google.com/maps/place/Royal+Master+Pte.+Ltd./data=!4m7!3m6!1s0x31da153d7740511b:0x7319809f14f43a5c!8m2!3d1.4376419!4d103.8431863!16s%2Fg%2F11s43bznk8!19sChIJG1FAdz0V2jERXDr0FJ-AGXM
 https://www.google.com/maps/place/Ciel+Interior/data=!4m7!3m6!1s0x31da15d858502e51:0x1715bb267a85bd89!8m2!3d1.4362285!4d103.8428764!16s%2Fg%2F11yb65_yxb!19sChIJUS5QWNgV2jERib2Feia7FRc
 https://www.google.com/maps/place/SFR+Logistics/data=!4m7!3m6!1s0x31da15c4a0a09041:0x311e19b1f5867bf5!8m2!3d1.4376465!4d103.8427157!16s%2Fg%2F11vjf3_rbt!19sChIJQZCgoMQV2jER9XuG9bEZHjE
+https://www.google.com/maps/place/Oritech+Pte.+Ltd./data=!4m7!3m6!1s0x31da146e173d529f:0x6742478db06c4313!8m2!3d1.4260358!4d103.8340793!16s%2Fg%2F11ggs_zcp3!19sChIJn1I9F24U2jERE0NssI1HQmc
+https://www.google.com/maps/place/Laohero+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da150e9d5ae5c5:0x15571fdceafe7666!8m2!3d1.4362285!4d103.8428764!16s%2Fg%2F11jmxyzczg!19sChIJxeVanQ4V2jERZnb-6twfVxU
