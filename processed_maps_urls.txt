@@ -23933,3 +23933,4 @@ https://www.google.com/maps/place/Mainaksh/data=!4m7!3m6!1s0x31da1a922cdaaaab:0x
 https://www.google.com/maps/place/hrtech/data=!4m7!3m6!1s0x31da107539acbec1:0x39d3b212cb9da6c7!8m2!3d1.3283627!4d103.7530157!16s%2Fg%2F11rcvb36k5!19sChIJwb6sOXUQ2jERx6adyxKy0zk
 https://www.google.com/maps/place/SFMC+Consultants/data=!4m7!3m6!1s0x31da1af23d494249:0xc57cdba5f56157a6!8m2!3d1.3041155!4d103.7654316!16s%2Fg%2F1tfjst5k!19sChIJSUJJPfIa2jERpldh9aXbfMU
 https://www.google.com/maps/place/KRTC+Clementi/data=!4m7!3m6!1s0x31da1a8e3fac45cd:0xd995a61a2e5bca9f!8m2!3d1.3142186!4d103.7651332!16s%2Fg%2F1hhhd_5ld!19sChIJzUWsP44a2jERn8pbLhqmldk
+https://www.google.com/maps/place/LSP+Consultants+Pte+Ltd/data=!4m7!3m6!1s0x31da1abfd7443cad:0x68213799f4a61fec!8m2!3d1.311175!4d103.752811!16s%2Fg%2F1tdfw7cz!19sChIJrTxE178a2jER7B-m9Jk3IWg
