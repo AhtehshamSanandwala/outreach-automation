@@ -22394,3 +22394,5 @@ https://www.google.com/maps/place/Meridian+Summit/data=!4m7!3m6!1s0x31da15ed1c7e
 https://www.google.com/maps/place/HBBSG_WWGEM/data=!4m7!3m6!1s0x31da151f5d134305:0x6cb4ad16cf9b0a51!8m2!3d1.436958!4d103.842141!16s%2Fg%2F11tp6cd9lb!19sChIJBUMTXR8V2jERUQqbzxattGw
 https://www.google.com/maps/place/J-Star+Safety+Consultancy+Pte+Ltd/data=!4m7!3m6!1s0x31da139c1ae757f7:0x1a48db35bd4ab7ed!8m2!3d1.4372991!4d103.8420794!16s%2Fg%2F11c6cv3ffx!19sChIJ91fnGpwT2jER7bdKvTXbSBo
 https://www.google.com/maps/place/Urban+Care+Employment+Agency/data=!4m7!3m6!1s0x31da15be0bcc5815:0xa1961ac6db058fa6!8m2!3d1.4266417!4d103.8371531!16s%2Fg%2F11mdk9dq4b!19sChIJFVjMC74V2jERpo8F28YalqE
+https://www.google.com/maps/place/SSB+Consultant+%28int%29+Pte+Ltd/data=!4m7!3m6!1s0x31da0532ec5b0d39:0x8fbf2b11cdf619ac!8m2!3d1.4362285!4d103.8428764!16s%2Fg%2F11fmd95xqg!19sChIJOQ1b7DIF2jERrBn2zRErv48
+https://www.google.com/maps/place/Nas+BizAdvisory+Pte+Ltd/data=!4m7!3m6!1s0x31da1382e0639eb9:0x213ec827cf9ab6e2!8m2!3d1.436958!4d103.8421412!16s%2Fg%2F11w3mgkdrv!19sChIJuZ5j4IIT2jER4raazyfIPiE
