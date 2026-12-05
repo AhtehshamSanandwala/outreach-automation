@@ -24192,3 +24192,4 @@ https://www.google.com/maps/place/Taste+Asia+Vending+Machine+@+113+Clementi/data
 https://www.google.com/maps/place/Taste+Asia+Vending+Machine+@+344+Clementi/data=!4m7!3m6!1s0x31da1b63368aa86b:0x22d730c367bae50a!8m2!3d1.3180754!4d103.7690618!16s%2Fg%2F11nw5j88_8!19sChIJa6iKNmMb2jERCuW6Z8Mw1yI
 https://www.google.com/maps/place/Emway+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da1ab340454b95:0xfebfe2cd55199489!8m2!3d1.3281572!4d103.7635581!16s%2Fg%2F1ptwzrfst!19sChIJlUtFQLMa2jERiZQZVc3iv_4
 https://www.google.com/maps/place/Huber%27s+Office+%26+Factory+-+Pandan+Loop/data=!4m7!3m6!1s0x31da1a95c53b26b5:0x3353d6c119cf8541!8m2!3d1.3123548!4d103.7542796!16s%2Fg%2F1pt_6_mkn!19sChIJtSY7xZUa2jERQYXPGcHWUzM
+https://www.google.com/maps/place/Taste+Asia+Vending+Machine+@+429+Clementi/data=!4m7!3m6!1s0x31da1b6bed1f23c1:0x851df94a8bdbae3d!8m2!3d1.312934!4d103.762813!16s%2Fg%2F11zyx8tvqx!19sChIJwSMf7Wsb2jERPa7bi0r5HYU
