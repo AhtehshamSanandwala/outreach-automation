@@ -24091,3 +24091,5 @@ https://www.google.com/maps/place/GTM+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da
 https://www.google.com/maps/place/Plant+Engineering+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da11e0b317bd31:0xf52accc4263ed543!8m2!3d1.32854!4d103.7523602!16s%2Fg%2F11hdgdb_gs!19sChIJMb0Xs-AR2jERQ9U-JsTMKvU
 https://www.google.com/maps/place/Hanvex/data=!4m7!3m6!1s0x31da1124b56a2065:0x24460003792d2cf5!8m2!3d1.3274677!4d103.753653!16s%2Fg%2F11zd5yhjjx!19sChIJZSBqtSQR2jER9SwteQMARiQ
 https://www.google.com/maps/place/L-Vision+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da106db630684b:0x6fa755592f472007!8m2!3d1.3380661!4d103.756206!16s%2Fg%2F1thcpvww!19sChIJS2gwtm0Q2jERByBHL1lVp28
+https://www.google.com/maps/place/Blueprint+Engineering+Consultants/data=!4m7!3m6!1s0x31da101282d8cba1:0xa36c71448fd466a7!8m2!3d1.3365919!4d103.7498484!16s%2Fg%2F11j2xmrzr_!19sChIJocvYghIQ2jERp2bUj0RxbKM
+https://www.google.com/maps/place/Balanced+Engineering+%26+Construction+Pte+Ltd/data=!4m7!3m6!1s0x31da1bac1c5a583d:0x70710c0e7e33d8d9!8m2!3d1.328382!4d103.752966!16s%2Fg%2F1whdfwkk!19sChIJPVhaHKwb2jER2dgzfg4McXA
