@@ -22567,3 +22567,4 @@ https://www.google.com/maps/place/TFM+Engineering+Pte.+Ltd./data=!4m7!3m6!1s0x8f
 https://www.google.com/maps/place/TJ+Consultants/data=!4m7!3m6!1s0x31da147e206f3aa7:0x59732bca3952bfcf!8m2!3d1.4391012!4d103.8259612!16s%2Fg%2F1ptxl139b!19sChIJpzpvIH4U2jERz79SOcorc1k
 https://www.google.com/maps/place/YSP+Industrial+Pte+Ltd/data=!4m7!3m6!1s0x31da1488a2da9521:0xe7674c9fec2b6605!8m2!3d1.4431951!4d103.8343402!16s%2Fg%2F1tgwps68!19sChIJIZXaoogU2jERBWYr7J9MZ-c
 https://www.google.com/maps/place/SC+Integrated+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da17258d55ec5d:0x268957f9fc7ad9a2!8m2!3d1.4377614!4d103.8445644!16s%2Fg%2F1ptx_nls5!19sChIJXexVjSUX2jERotl6_PlXiSY
+https://www.google.com/maps/place/Cyclect+Nismix+Pte+Ltd/data=!4m7!3m6!1s0x31da14891c5eafa5:0xc133d681ae764f4b!8m2!3d1.4422576!4d103.8363691!16s%2Fg%2F11lgy36ygq!19sChIJpa9eHIkU2jERS092roHWM8E
