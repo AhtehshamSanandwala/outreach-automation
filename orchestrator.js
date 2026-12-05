@@ -225,59 +225,82 @@ function runBatchProcess() {
 }
 
 // ── Scraper Coordination Helpers ────────────────────────────────────────────
-function isScraperRunning() {
+const SCRAPER_LOG = path.join(OUTPUT_DIR, 'scraper.log');
+
+function getScraperPid() {
   try {
     if (fs.existsSync(SCRAPER_PID_FILE)) {
       const pid = parseInt(fs.readFileSync(SCRAPER_PID_FILE, 'utf8').trim(), 10);
       if (!isNaN(pid)) {
         process.kill(pid, 0);
-        return true;
+        // Verify PID is actually unified_scraper.js (not a recycled PID after reboot)
+        const cmd = execSync(`ps -p ${pid} -o args=`, { stdio: ['ignore', 'pipe', 'ignore'] }).toString();
+        if (cmd.includes('unified_scraper.js')) {
+          return pid;
+        }
       }
+      try { fs.unlinkSync(SCRAPER_PID_FILE); } catch (_) {}
     }
-  } catch (_) {}
-  try {
-    const out = execSync('pgrep -f "node.*unified_scraper.js"', { stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim();
-    return out.length > 0;
   } catch (_) {
-    return false;
+    try { fs.unlinkSync(SCRAPER_PID_FILE); } catch (_) {}
   }
+  try {
+    const out = execSync('pgrep -f "node.*unified_scraper\\.js"', { stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim();
+    const firstPid = parseInt(out.split('\n')[0], 10);
+    if (!isNaN(firstPid)) return firstPid;
+  } catch (_) {}
+  return null;
+}
+
+function isScraperRunning() {
+  return getScraperPid() !== null;
 }
 
 function startScraperForCooldown() {
   if (!AUTO_SCRAPE_IN_COOLDOWN || isShuttingDown) return;
-  if (!fs.existsSync(SCRAPER_SERVICE)) return;
-  if (isScraperRunning()) return;
+  if (isScraperRunning()) {
+    console.log(`\n🗺️  [Scraper] Already running in background (PID: ${getScraperPid()}).`);
+    return;
+  }
 
   try {
     console.log(`\n🗺️  [Scraper] Outreach idle/cooldown — starting Google Maps scraper in background...`);
-    execSync(`bash "${SCRAPER_SERVICE}" start`, {
+    if (!fs.existsSync(OUTPUT_DIR)) fs.mkdirSync(OUTPUT_DIR, { recursive: true });
+    const logFd = fs.openSync(SCRAPER_LOG, 'a');
+    const child = spawn('node', [path.join(__dirname, 'unified_scraper.js')], {
       cwd: __dirname,
-      stdio: 'pipe',
-      env: { ...process.env, SCRAPER_SILENT: '1' }
+      detached: true,
+      stdio: ['ignore', logFd, logFd],
+      env: { ...process.env }
     });
-    scraperStartedByOrchestrator = true;
-    notify('🗺️ DigiForge: Scraper Active', 'Outreach in cooldown/off-hours — Google Maps scraper running.', {
-      icon: 'system-search'
-    });
+    child.unref();
+    fs.closeSync(logFd);
+
+    if (child.pid) {
+      fs.writeFileSync(SCRAPER_PID_FILE, String(child.pid), 'utf8');
+      scraperStartedByOrchestrator = true;
+      console.log(`   ✅ Scraper started cleanly (PID: ${child.pid}).`);
+      notify('🗺️ DigiForge: Scraper Active', `Outreach in cooldown/off-hours — Google Maps scraper running (PID: ${child.pid}).`, {
+        icon: 'system-search'
+      });
+    }
   } catch (err) {
     console.log(`⚠️  [Scraper] Could not auto-start scraper: ${err.message}`);
   }
 }
 
 function stopScraperForOutreach() {
-  if (!fs.existsSync(SCRAPER_SERVICE)) return;
-  if (!isScraperRunning()) {
+  const pid = getScraperPid();
+  if (!pid) {
     scraperStartedByOrchestrator = false;
     return;
   }
 
   try {
-    console.log(`\n🛑 [Scraper] Outreach starting — stopping Google Maps scraper cleanly...`);
-    execSync(`bash "${SCRAPER_SERVICE}" stop`, {
-      cwd: __dirname,
-      stdio: 'pipe',
-      env: { ...process.env, SCRAPER_SILENT: '1' }
-    });
+    console.log(`\n🛑 [Scraper] Outreach starting — stopping Google Maps scraper cleanly (PID: ${pid})...`);
+    try { execSync(`pkill -TERM -P ${pid}`, { stdio: 'ignore' }); } catch (_) {}
+    try { process.kill(pid, 'SIGTERM'); } catch (_) {}
+    try { fs.unlinkSync(SCRAPER_PID_FILE); } catch (_) {}
     scraperStartedByOrchestrator = false;
     notify('🛑 DigiForge: Scraper Paused', 'Outreach starting (8am SGT / batch ready) — scraper stopped cleanly.', {
       icon: 'process-stop'

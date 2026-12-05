@@ -18,12 +18,12 @@ function notify(summary, body, options = {}) {
   const safeBody = (body || '').replace(/["`$\\]/g, '');
   const urgencyByte = options.urgency === 'critical' ? 2 : (options.urgency === 'low' ? 0 : 1);
   const icon = options.icon || (options.urgency === 'critical' ? 'dialog-warning' : 'mail-send');
-  const timeoutMs = options.timeoutMs !== undefined ? options.timeoutMs : -1;
+  const timeoutMs = options.timeoutMs !== undefined ? options.timeoutMs : 0;
 
   // 1. Freedesktop standard notification over D-Bus via gdbus
-  // Notice: hints dictionary uses transient: <false>, resident: <true>, and exact desktop-entry.
-  // This explicitly instructs KDE Plasma / GNOME to keep the notification in the notification area
-  // after the popup banner disappears (just like Discover / system update notifications).
+  // Notice: timeout=0 (never expire), transient: <false>, resident: <true>, and exact desktop-entry.
+  // This explicitly instructs KDE Plasma 6 / GNOME to keep the notification in the notification area
+  // until the user manually dismisses/clears it.
   const gdbusCmd = `gdbus call --session \\
     --dest org.freedesktop.Notifications \\
     --object-path /org/freedesktop/Notifications \\
