@@ -22494,3 +22494,5 @@ https://www.google.com/maps/place/The+Wisteria/data=!4m7!3m6!1s0x31da1527ea9fe0e
 https://www.google.com/maps/place/VICOM+Inspection+Centre+%28Yishun%29/data=!4m7!3m6!1s0x31da14892ae010ff:0x4d4c6a463b99ba1f!8m2!3d1.4440377!4d103.8362107!16s%2Fg%2F1tdy6kxr!19sChIJ_xDgKokU2jERH7qZO0ZqTE0
 https://www.google.com/maps/place/Taccuino+Interior+Studio/data=!4m7!3m6!1s0x827de8b8c211dfc9:0xb828a91b6f0b241!8m2!3d1.436958!4d103.8421412!16s%2Fg%2F11s9jtqkh5!19sChIJyd8RwrjofYIRQbLwtpGKggs
 https://www.google.com/maps/place/Singapore+Furniture+Rental+Pte+Ltd/data=!4m7!3m6!1s0x31da191343eb5b27:0x9a2b4d148a27a358!8m2!3d1.4377316!4d103.8425887!16s%2Fg%2F1q5bm57w5!19sChIJJ1vrQxMZ2jERWKMnihRNK5o
+https://www.google.com/maps/place/Yishun+Gardens/data=!4m7!3m6!1s0x31da14648e5567ad:0x134382283787fc46!8m2!3d1.4334419!4d103.8353506!16s%2Fg%2F12624302c!19sChIJrWdVjmQU2jERRvyHNyiCQxM
+https://www.google.com/maps/place/Airple/data=!4m7!3m6!1s0x31da154048a39233:0xe3adf53152f57f6f!8m2!3d1.4378215!4d103.8442761!16s%2Fg%2F11y6p1hwg5!19sChIJM5KjSEAV2jERb3_1UjH1reM
