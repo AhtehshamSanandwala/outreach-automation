@@ -23880,3 +23880,5 @@ https://www.google.com/maps/place/ASD+Information+Technology+Pte+Ltd/data=!4m7!3
 https://www.google.com/maps/place/A-Tech+Security+%26+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da106c2f91bba5:0xa283cb62fc13c6c1!8m2!3d1.3395139!4d103.757403!16s%2Fg%2F1w10_q4s!19sChIJpbuRL2wQ2jERwcYT_GLLg6I
 https://www.google.com/maps/place/Smart+Integrated+Solutions+%28S%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1b9b0e0697b9:0x5e50f109dbc47fb9!8m2!3d1.3103527!4d103.7520385!16s%2Fg%2F11jcfzlw5q!19sChIJuZcGDpsb2jERuX_E2wnxUF4
 https://www.google.com/maps/place/Simplexity-Tech/data=!4m7!3m6!1s0x31da136fe26aaaab:0xd44dbeb114cf19df!8m2!3d1.3309225!4d103.7441626!16s%2Fg%2F11qpkd54r7!19sChIJq6pq4m8T2jER3xnPFLG-TdQ
+https://www.google.com/maps/place/Clementi+Towers/data=!4m7!3m6!1s0x31da1b84dd76762f:0x905b9f795f42699e!8m2!3d1.314864!4d103.764058!16s%2Fg%2F11r82xlnry!19sChIJL3Z23YQb2jERnmlCX3mfW5A
+https://www.google.com/maps/place/Casa+Clementi/data=!4m7!3m6!1s0x31da1bcf5a97cc9b:0xebe8c4e641680e9c!8m2!3d1.3103694!4d103.77117!16s%2Fg%2F11flbrdrl2!19sChIJm8yXWs8b2jERnA5oQebE6Os
