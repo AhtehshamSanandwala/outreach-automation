@@ -24034,3 +24034,5 @@ https://www.google.com/maps/place/Clementi+Park+Condo/data=!4m7!3m6!1s0x31da1078
 https://www.google.com/maps/place/The+Trilinq/data=!4m7!3m6!1s0x31da1a9a9fcd5483:0x25a9c4635d70ede!8m2!3d1.3187273!4d103.7616745!16s%2Fg%2F11c30qkgf8!19sChIJg1TNn5oa2jER3g7XNUacWgI
 https://www.google.com/maps/place/Progressive+Builders+Pte+Ltd/data=!4m7!3m6!1s0x31da107567e322fb:0x2e2a37813b32a030!8m2!3d1.328382!4d103.752966!16s%2Fg%2F1tjs2ft5!19sChIJ-yLjZ3UQ2jERMKAyO4E3Ki4
 https://www.google.com/maps/place/CSA+Real+Estate/data=!4m7!3m6!1s0xe5500d4ce05cf81:0x39b0619023f5b06!8m2!3d1.314!4d103.84425!16s%2Fg%2F11vzbxxsm2!19sChIJgc8FztQAVQ4RBls_AhkGmwM
+https://www.google.com/maps/place/West+Coast+Parkview/data=!4m7!3m6!1s0x31da1bbc1061c5ad:0xcb8ed216fb8b5e98!8m2!3d1.300747!4d103.7636981!16s%2Fg%2F11j1wbdsgv!19sChIJrcVhELwb2jERmF6L-xbSjss
+https://www.google.com/maps/place/Parc+Riviera/data=!4m7!3m6!1s0x31da1a9890713bc1:0xe63e40d5d13797e2!8m2!3d1.3207402!4d103.7529727!16s%2Fg%2F11hzsvvsbx!19sChIJwTtxkJga2jER4pc30dVAPuY
