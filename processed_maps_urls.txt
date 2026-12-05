@@ -23399,3 +23399,6 @@ https://www.google.com/maps/place/NHG+Khatib+Polyclinic/data=!4m7!3m6!1s0x31da15
 https://www.google.com/maps/place/Dental+Clinic+-+2+Yishun+Street/data=!4m7!3m6!1s0x31da147055b5446d:0xd1117c3fe0fa2061!8m2!3d1.427671!4d103.830498!16s%2Fg%2F1ptwx_lm_!19sChIJbUS1VXAU2jERYSD64D98EdE
 https://www.google.com/maps/place/Q+%26+M+Dental+Surgery+%28Canberra%29+Pte+Ltd/data=!4m7!3m6!1s0x31da15eec3616845:0x84fcdccc94433813!8m2!3d1.4461798!4d103.834442!16s%2Fg%2F11q889qs4d!19sChIJRWhhw-4V2jEREzhDlMzc_IQ
 https://www.google.com/maps/place/Atrio+Family+Clinic/data=!4m7!3m6!1s0x31da1463a302f9eb:0x15e252e285db224b!8m2!3d1.4357891!4d103.8369322!16s%2Fg%2F1tdcjgnz!19sChIJ6_kCo2MU2jERSyLbheJS4hU
+https://www.google.com/maps/place/Q+%26+M+Dental+Surgery+%28Sembawang+MRT%29/data=!4m7!3m6!1s0x31da1482a5076ba7:0x5d5b302ef956e979!8m2!3d1.4487849!4d103.8197705!16s%2Fg%2F1v6p6cf1!19sChIJp2sHpYIU2jEReelW-S4wW10
+https://www.google.com/maps/place/Aesthetic+Dentist+Yishun/data=!4m7!3m6!1s0x31da196b5f00f94f:0xb761d265059b43cc!8m2!3d1.42959!4d103.8357694!16s%2Fg%2F12hlh2rqs!19sChIJT_kAX2sZ2jERzEObBWXSYbc
+https://www.google.com/maps/place/Healthway+Medical+%28Yishun+Ave+11%29/data=!4m7!3m6!1s0x31da144192a34fad:0xd94cd1b7ccf0ffea!8m2!3d1.4245605!4d103.8463689!16s%2Fg%2F1tqpwrww!19sChIJrU-jkkEU2jER6v_wzLfRTNk
