@@ -24400,3 +24400,7 @@ https://www.google.com/maps/place/Tcl+Marine+%26+Engrg+Services+Pte+Ltd/data=!4m
 https://www.google.com/maps/place/Essar+International+%28S%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1abdfc69dad5:0x35cf26f6c155eb92!8m2!3d1.313235!4d103.751605!16s%2Fg%2F1q5gqh8qd!19sChIJ1dpp_L0a2jERkutVwfYmzzU
 https://www.google.com/maps/place/Ark+Marine+Consultancy+Pte.+Ltd./data=!4m7!3m6!1s0x31da1b5d5f83894b:0x4d7a501ee92f3a48!8m2!3d1.2953737!4d103.7683878!16s%2Fg%2F11mdsh9yng!19sChIJS4mDX10b2jERSDov6R5Qek0
 https://www.google.com/maps/place/Avalontec+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da106d7716c7e1:0xeb1563d3a57e667!8m2!3d1.3367807!4d103.7543319!16s%2Fg%2F1ptw8s9p9!19sChIJ4ccWd20Q2jERZ-ZXOj1WsQ4
+https://www.google.com/maps/place/Delton+Marine+Pte.+Ltd./data=!4m7!3m6!1s0x31da11ddb5539a47:0x382d9cf4a73dc34!8m2!3d1.3368729!4d103.7540797!16s%2Fg%2F11jgcpt4t1!19sChIJR5pTtd0R2jERNNxzSs_ZggM
+https://www.google.com/maps/place/C+A+S+Marine+Pte+Ltd/data=!4m7!3m6!1s0x31da0f5910719277:0x5ce3a7241bada83a!8m2!3d1.3333264!4d103.7584247!16s%2Fg%2F1td78npg!19sChIJd5JxEFkP2jEROqitGySn41w
+https://www.google.com/maps/place/TG+Marine+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da106db2db69c9:0x446cd6ae3596be8f!8m2!3d1.3384864!4d103.7556863!16s%2Fg%2F1ptz4n_5g!19sChIJyWnbsm0Q2jERj76WNa7WbEQ
+https://www.google.com/maps/place/Kongsberg+Maritime+Pte.+Ltd./data=!4m7!3m6!1s0x31da1071f34bd597:0xf8dab777fc971598!8m2!3d1.3257329!4d103.7470508!16s%2Fg%2F1v9l885d!19sChIJl9VL83EQ2jERmBWX_He32vg
