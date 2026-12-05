@@ -23468,3 +23468,6 @@ https://www.google.com/maps/place/Campus+Heart+Sit+Plot+1+Public+Space/data=!4m7
 https://www.google.com/maps/place/De%27sauce+studio/data=!4m7!3m6!1s0x31da15a11846a6d5:0x68a93ec03d7a1752!8m2!3d1.402646!4d103.9126145!16s%2Fg%2F11v0pbbpsj!19sChIJ1aZGGKEV2jERUhd6PcA-qWg
 https://www.google.com/maps/place/Copopz+Marketing+Pte+Ltd/data=!4m7!3m6!1s0x31da160636ab0f0d:0xeb3a83e6c5a6760f!8m2!3d1.3986056!4d103.9039672!16s%2Fg%2F11c1wszxw2!19sChIJDQ-rNgYW2jERD3amxeaDOus
 https://www.google.com/maps/place/Pictureland+%28Waterway+Point%29/data=!4m7!3m6!1s0x31da15e4bbc606f7:0x30f5b9c65f705b2c!8m2!3d1.4067259!4d103.9018449!16s%2Fg%2F11d_bd0pws!19sChIJ9wbGu-QV2jERLFtwX8a59TA
+https://www.google.com/maps/place/Vansh+Writes/data=!4m7!3m6!1s0x31da155eb572072b:0xeb9c64f765e17092!8m2!3d1.4015217!4d103.9010092!16s%2Fg%2F11k4r_btxz!19sChIJKwdytV4V2jERknDhZfdknOs
+https://www.google.com/maps/place/Xiaomi+Authorized+Store+Punggol+Coast+Mall/data=!4m7!3m6!1s0x31da15422c36efb3:0x4a73037e36365c9b!8m2!3d1.4149358!4d103.9104114!16s%2Fg%2F11zd67fb66!19sChIJs-82LEIV2jERm1w2Nn4Dc0o
+https://www.google.com/maps/place/ServiceSG+Centre+One+Punggol/data=!4m7!3m6!1s0x31da15ea57bae4dd:0x9462905514b99bee!8m2!3d1.4082333!4d103.9051866!16s%2Fg%2F11tcvgml2h!19sChIJ3eS6V-oV2jER7pu5FFWQYpQ
