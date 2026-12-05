@@ -23665,3 +23665,4 @@ https://www.google.com/maps/place/Kitchen%2BWare+%28Waterway+Point%29/data=!4m7!
 https://www.google.com/maps/place/Subway+%28PDD%29/data=!4m7!3m6!1s0x31da15006e1cd5af:0x9bb90ba301d417cb!8m2!3d1.4147718!4d103.9089188!16s%2Fg%2F11m5tn8g55!19sChIJr9UcbgAV2jERyxfUAaMLuZs
 https://www.google.com/maps/place/Kuriya+Japanese+Market+%28Waterway+Point%29/data=!4m7!3m6!1s0x31da15e4a9a8e6a1:0xbb4775a68d82d29b!8m2!3d1.4067759!4d103.9028467!16s%2Fg%2F11cjh_vytj!19sChIJoeaoqeQV2jERm9KCjaZ1R7s
 https://www.google.com/maps/place/MUJI+%28Punggol+Coast+Mall%29/data=!4m7!3m6!1s0x31da15002ef33f6d:0x927e78c080d5d439!8m2!3d1.4147708!4d103.9091882!16s%2Fg%2F11m5vvzb4x!19sChIJbT_zLgAV2jEROdTVgMB4fpI
+https://www.google.com/maps/place/Toast+Box+%28Punggol+Coast+Mall%29/data=!4m7!3m6!1s0x31da150028eee4e5:0xe86a2b3f3446f778!8m2!3d1.4151513!4d103.9107361!16s%2Fg%2F11x7n2_8y4!19sChIJ5eTuKAAV2jERePdGND8raug
