@@ -24174,3 +24174,5 @@ https://www.google.com/maps/place/Symrise+Asia+Pacific+Pte+Ltd/data=!4m7!3m6!1s0
 https://www.google.com/maps/place/Chuan+Hiap+Hin+Sauce+Factory+Pte+Ltd/data=!4m7!3m6!1s0x31da1a95d88bed4b:0xdf9900e4398a72c6!8m2!3d1.3127929!4d103.7539441!16s%2Fg%2F1tdp2kpg!19sChIJS-2L2JUa2jERxnKKOeQAmd8
 https://www.google.com/maps/place/Lego+Singapore+Pte.+Ltd./data=!4m7!3m6!1s0x31da1aec6746b033:0x6a57685e269c0bfe!8m2!3d1.305599!4d103.759259!16s%2Fg%2F11c59xhs2v!19sChIJM7BGZ-wa2jER_gucJl5oV2o
 https://www.google.com/maps/place/The+Lincoln+Electric+Company+%28Asia+Pacific%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1aef276e1ced:0x5661b1688f1b87d5!8m2!3d1.307252!4d103.7573291!16s%2Fg%2F1thc_b29!19sChIJ7RxuJ-8a2jER1Ycbj2ixYVY
+https://www.google.com/maps/place/KIM+YONG+HUA+SEWING+MACHINE+TRADING+CO./data=!4m7!3m6!1s0x31da1a91e12116a9:0xbe959a09ed8826b0!8m2!3d1.3137116!4d103.7623577!16s%2Fg%2F1tgft477!19sChIJqRYh4ZEa2jERsCaI7Qmalb4
+https://www.google.com/maps/place/The+East+Asiatic+Co.+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da1077f39b073d:0xa6752aceec248807!8m2!3d1.328001!4d103.763257!16s%2Fg%2F1ptwc0n1_!19sChIJPQeb83cQ2jERB4gk7M4qdaY
