@@ -24404,3 +24404,4 @@ https://www.google.com/maps/place/Delton+Marine+Pte.+Ltd./data=!4m7!3m6!1s0x31da
 https://www.google.com/maps/place/C+A+S+Marine+Pte+Ltd/data=!4m7!3m6!1s0x31da0f5910719277:0x5ce3a7241bada83a!8m2!3d1.3333264!4d103.7584247!16s%2Fg%2F1td78npg!19sChIJd5JxEFkP2jEROqitGySn41w
 https://www.google.com/maps/place/TG+Marine+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da106db2db69c9:0x446cd6ae3596be8f!8m2!3d1.3384864!4d103.7556863!16s%2Fg%2F1ptz4n_5g!19sChIJyWnbsm0Q2jERj76WNa7WbEQ
 https://www.google.com/maps/place/Kongsberg+Maritime+Pte.+Ltd./data=!4m7!3m6!1s0x31da1071f34bd597:0xf8dab777fc971598!8m2!3d1.3257329!4d103.7470508!16s%2Fg%2F1v9l885d!19sChIJl9VL83EQ2jERmBWX_He32vg
+https://www.google.com/maps/place/Viking+Inert+Gas+Pte.+Ltd./data=!4m7!3m6!1s0x31da1a957e10e59d:0x7a06db35e7ccffca!8m2!3d1.310424!4d103.752142!16s%2Fg%2F11bx1hlpnr!19sChIJneUQfpUa2jERyv_M5zXbBno
