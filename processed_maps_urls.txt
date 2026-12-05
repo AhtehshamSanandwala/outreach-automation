@@ -23350,3 +23350,4 @@ https://www.google.com/maps/place/Yishun+Central+Clinic/data=!4m7!3m6!1s0x31da14
 https://www.google.com/maps/place/Public+Medical+Clinic+%26+Surgery/data=!4m7!3m6!1s0x31da1414cc1f2447:0x97a3b9a811d528df!8m2!3d1.420297!4d103.841045!16s%2Fg%2F1tdmg_2z!19sChIJRyQfzBQU2jER3yjVEai5o5c
 https://www.google.com/maps/place/PLATINUM+MEDICAL+CENTRE+PTE+LTD/data=!4m7!3m6!1s0x31da143fd861b82d:0x17fbf5e620ca0c3d!8m2!3d1.4183343!4d103.8446365!16s%2Fg%2F11c1wy3vtx!19sChIJLbhh2D8U2jERPQzKIOb1-xc
 https://www.google.com/maps/place/Niks+Maple+North+Clinic/data=!4m7!3m6!1s0x31da1549913ef34f:0xc8e5fb76bfdee5ed!8m2!3d1.4278609!4d103.8379486!16s%2Fg%2F11lf97vxxt!19sChIJT_M-kUkV2jER7eXev3b75cg
+https://www.google.com/maps/place/KidsHealth+Paediatric+Clinic/data=!4m7!3m6!1s0x31da14652bc0f0b7:0x2eb926662302962!8m2!3d1.43474!4d103.8383704!16s%2Fg%2F11c3159q_t!19sChIJt_DAK2UU2jERYikwYmaS6wI
