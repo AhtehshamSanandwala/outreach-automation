@@ -24232,3 +24232,6 @@ https://www.google.com/maps/place/Singapore+Guru+Groceries/data=!4m7!3m6!1s0x31d
 https://www.google.com/maps/place/SWORKE+Singapore/data=!4m7!3m6!1s0x31da1aec6746b033:0x7fa7423e2801cc17!8m2!3d1.305599!4d103.759259!16s%2Fg%2F1pty_t0_n!19sChIJM7BGZ-wa2jERF8wBKD5Cp38
 https://www.google.com/maps/place/PCS+Pte.+Ltd./data=!4m7!3m6!1s0x31da04c7795615bf:0xf5abfa1d8468ffc7!8m2!3d1.2730838!4d103.7138911!16s%2Fg%2F1tds46bv!19sChIJvxVWeccE2jERx_9ohB36q_U
 https://www.google.com/maps/place/Pinnacle+Marine+%28Singapore%29+Pte+Ltd./data=!4m7!3m6!1s0x31da106e4342a309:0x92c857d4237ca8a5!8m2!3d1.3072132!4d103.7548942!16s%2Fg%2F1vv2prpz!19sChIJCaNCQ24Q2jERpah8I9RXyJI
+https://www.google.com/maps/place/Citi+Beauty+Aesthetics/data=!4m7!3m6!1s0x31da1a8e198b6a51:0xbf8b7ef915797ab9!8m2!3d1.3139996!4d103.764518!16s%2Fg%2F11c1wyt_1_!19sChIJUWqLGY4a2jERuXp5Ffl-i78
+https://www.google.com/maps/place/ARYZTA+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da1a95a197f205:0xe4558e7b80a19cfa!8m2!3d1.309466!4d103.752665!16s%2Fg%2F11btxcmnpq!19sChIJBfKXoZUa2jER-pyhgHuOVeQ
+https://www.google.com/maps/place/Soon+Ho+Electrical+Centre/data=!4m7!3m6!1s0x31da1a91de67d719:0x56db628df53be00e!8m2!3d1.312296!4d103.7641026!16s%2Fg%2F1tdctmwh!19sChIJGddn3pEa2jERDuA79Y1i21Y
