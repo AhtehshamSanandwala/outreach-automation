@@ -23890,3 +23890,4 @@ https://www.google.com/maps/place/Centurion+Investigation+%26+Security+Services+
 https://www.google.com/maps/place/Alizent+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da101500000001:0xd2d6fcd3e1facfb5!8m2!3d1.3444493!4d103.7495671!16s%2Fg%2F1v8w_pmc!19sChIJAQAAABUQ2jERtc_64dP81tI
 https://www.google.com/maps/place/Protos+Labs/data=!4m7!3m6!1s0x31da19fbe320b183:0x81bf2e7b02f47de!8m2!3d1.297072!4d103.7873873!16s%2Fg%2F11n_yf425p!19sChIJg7Eg4_sZ2jER3kcvsOfyGwg
 https://www.google.com/maps/place/Numen+Cyber+Technology+Pte.Ltd./data=!4m7!3m6!1s0x2075d926ee19e90d:0xf3d562b3c6210d71!8m2!3d1.2975069!4d103.7910649!16s%2Fg%2F11w9rb5_hx!19sChIJDekZ7ibZdSARcQ0hxrNi1fM
+https://www.google.com/maps/place/Stikitech+Pte+Ltd/data=!4m7!3m6!1s0x31da11a0e1cb7f9d:0x5f739bd3baba377c!8m2!3d1.3355903!4d103.7466569!16s%2Fg%2F11jbdhhn23!19sChIJnX_L4aAR2jERfDe6utObc18
