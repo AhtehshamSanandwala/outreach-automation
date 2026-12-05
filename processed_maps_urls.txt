@@ -22482,3 +22482,5 @@ https://www.google.com/maps/place/Ciel+Interior/data=!4m7!3m6!1s0x31da15d858502e
 https://www.google.com/maps/place/SFR+Logistics/data=!4m7!3m6!1s0x31da15c4a0a09041:0x311e19b1f5867bf5!8m2!3d1.4376465!4d103.8427157!16s%2Fg%2F11vjf3_rbt!19sChIJQZCgoMQV2jER9XuG9bEZHjE
 https://www.google.com/maps/place/Oritech+Pte.+Ltd./data=!4m7!3m6!1s0x31da146e173d529f:0x6742478db06c4313!8m2!3d1.4260358!4d103.8340793!16s%2Fg%2F11ggs_zcp3!19sChIJn1I9F24U2jERE0NssI1HQmc
 https://www.google.com/maps/place/Laohero+Services+Pte+Ltd/data=!4m7!3m6!1s0x31da150e9d5ae5c5:0x15571fdceafe7666!8m2!3d1.4362285!4d103.8428764!16s%2Fg%2F11jmxyzczg!19sChIJxeVanQ4V2jERZnb-6twfVxU
+https://www.google.com/maps/place/Yishun+Sunshine/data=!4m7!3m6!1s0x31da15f77e87d5bf:0x4954906fcadd956f!8m2!3d1.4350422!4d103.842584!16s%2Fg%2F11jyk2d03n!19sChIJv9WHfvcV2jERb5Xdym-QVEk
+https://www.google.com/maps/place/Joy+Movers+%7C+Professional+Moving+%26+Storage+Services/data=!4m7!3m6!1s0x31da130db38d4e59:0x86ea11c1deabb99c!8m2!3d1.443064!4d103.8338533!16s%2Fg%2F11lg7y0lkm!19sChIJWU6Nsw0T2jERnLmr3sER6oY
