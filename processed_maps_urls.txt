@@ -24489,3 +24489,6 @@ https://www.google.com/maps/place/Kenpo+Construction+Pte+Ltd/data=!4m7!3m6!1s0x3
 https://www.google.com/maps/place/CT+Civil+Construction+Pte+Ltd/data=!4m7!3m6!1s0x31da11005eb76359:0xe9d6f7826bae83b0!8m2!3d1.328382!4d103.752966!16s%2Fg%2F11xdmb2j22!19sChIJWWO3XgAR2jERsIOua4L31uk
 https://www.google.com/maps/place/CR208+Contractor+office/data=!4m7!3m6!1s0x31da1b0c3877c175:0xf6d484514380cc12!8m2!3d1.3160763!4d103.7670798!16s%2Fg%2F11yb0zvx7k!19sChIJdcF3OAwb2jEREsyAQ1GE1PY
 https://www.google.com/maps/place/Uni-Zone+Structural+Pte+Ltd/data=!4m7!3m6!1s0x31da106d774ffe25:0xedbe7e1546723e29!8m2!3d1.3368729!4d103.7540797!16s%2Fg%2F11h4dhxms2!19sChIJJf5Pd20Q2jERKT5yRhV-vu0
+https://www.google.com/maps/place/Height+Construction+Pte+Ltd/data=!4m7!3m6!1s0x31da1a91ece2bdd3:0x457f357c6e72ce2!8m2!3d1.3133742!4d103.7622598!16s%2Fg%2F1pty8b9nj!19sChIJ073i7JEa2jER4iznxlfzVwQ
+https://www.google.com/maps/place/Office/data=!4m7!3m6!1s0x31da11000eeffd4f:0x26d0144f6f93c40!8m2!3d1.327445!4d103.753555!16s%2Fg%2F11x5nmhh9v!19sChIJT_3vDgAR2jERQDz59kQBbQI
+https://www.google.com/maps/place/Ningbo+Construction+Group+Co.,+Ltd+%28Singapore+Branch%29/data=!4m7!3m6!1s0x31da106c2f91bba5:0x66edf0b0b25c57a2!8m2!3d1.33934!4d103.7572884!16s%2Fg%2F1tdm5v40!19sChIJpbuRL2wQ2jERoldcsrDw7WY
