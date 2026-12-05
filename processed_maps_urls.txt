@@ -24219,3 +24219,4 @@ https://www.google.com/maps/place/BIS+International+Pte+Ltd/data=!4m7!3m6!1s0x31
 https://www.google.com/maps/place/Singapore+Food+Industries+Ltd+Headquaters/data=!4m7!3m6!1s0x31da1abe1404404d:0xbd85116072944f5!8m2!3d1.3118886!4d103.7507649!16s%2Fg%2F11cs5pdhpg!19sChIJTUAEFL4a2jER9UQpBxZR2As
 https://www.google.com/maps/place/SKP+@+Clementi+Mall/data=!4m7!3m6!1s0x31da1a8e28a28239:0x3e35771f57969da2!8m2!3d1.314918!4d103.7643089!16s%2Fg%2F12hmp6k0t!19sChIJOYKiKI4a2jERop2WVx93NT4
 https://www.google.com/maps/place/The+JellyHearts@The+Clementi+Mall/data=!4m7!3m6!1s0x31da1a8e2e400001:0xe1c6efa7798af1a2!8m2!3d1.3147138!4d103.7640572!16s%2Fg%2F11fxw0x00l!19sChIJAQBALo4a2jERovGKeafvxuE
+https://www.google.com/maps/place/Aims+Design+%26+Renovation/data=!4m7!3m6!1s0x31da1a9196305041:0xeaac36d3bc9e1e89!8m2!3d1.3140837!4d103.76172!16s%2Fg%2F11c1wsx7bp!19sChIJQVAwlpEa2jERiR6evNM2rOo
