@@ -23672,3 +23672,5 @@ https://www.google.com/maps/place/Kenneth+Tan+Medical+Clinic/data=!4m7!3m6!1s0x3
 https://www.google.com/maps/place/Unihealth+Medical+Imaging+%28Punggol%29/data=!4m7!3m6!1s0x31da15f6554b0f43:0xb3be17c76ef23629!8m2!3d1.4155822!4d103.9104767!16s%2Fg%2F11ym7311ps!19sChIJQw9LVfYV2jERKTbybscXvrM
 https://www.google.com/maps/place/Minmed+Clinic+%28Punggol+Coast%29/data=!4m7!3m6!1s0x31da15bf8496a86d:0xc2e8b28f8c6b6429!8m2!3d1.4146082!4d103.9090035!16s%2Fg%2F11md4_pp3m!19sChIJbaiWhL8V2jERKWRrjI-y6MI
 https://www.google.com/maps/place/Northshore+Family+Clinic/data=!4m7!3m6!1s0x31da15baac8e4ce5:0xf184bf39a68e3e7f!8m2!3d1.4190858!4d103.9051911!16s%2Fg%2F11s8zf9394!19sChIJ5UyOrLoV2jERfz6Opjm_hPE
+https://www.google.com/maps/place/Minmed+Clinic,+Punggol+%28Waterway+Point%29/data=!4m7!3m6!1s0x31da15e35aa5a3a5:0x1e6a78c75901fcf5!8m2!3d1.4065092!4d103.9015814!16s%2Fg%2F11cmh128tc!19sChIJpaOlWuMV2jER9fwBWcd4ah4
+https://www.google.com/maps/place/MY+FAMILY+CLINIC+%28PUNGGOL+CENTRAL%29/data=!4m7!3m6!1s0x31da15fc50508cb1:0xa0dfbf1302c8cb9!8m2!3d1.4034956!4d103.9059468!16s%2Fg%2F1v3kkl3z!19sChIJsYxQUPwV2jERuYwsMPH7DQo
