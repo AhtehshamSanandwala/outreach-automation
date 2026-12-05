@@ -24429,3 +24429,5 @@ https://www.google.com/maps/place/Lee+Marine+Services+Pte+Ltd/data=!4m7!3m6!1s0x
 https://www.google.com/maps/place/Zale+Offshore+Response/data=!4m7!3m6!1s0x31da1b8051682523:0x5e30e481af0fc122!8m2!3d1.302117!4d103.731942!16s%2Fg%2F11qm_1940c!19sChIJIyVoUYAb2jERIsEPr4HkMF4
 https://www.google.com/maps/place/Ideal+Marine+Services/data=!4m7!3m6!1s0x31da107545d3e669:0xfd80c29006dd17e1!8m2!3d1.327445!4d103.753555!16s%2Fg%2F1hm28hpp1!19sChIJaebTRXUQ2jER4RfdBpDCgP0
 https://www.google.com/maps/place/Subsea+Global+Solutions+Singapore/data=!4m7!3m6!1s0x31da1b8012d57b29:0xf97c075aa86740a7!8m2!3d1.3024852!4d103.7529195!16s%2Fg%2F11nl7kmksb!19sChIJKXvVEoAb2jERp0BnqFoHfPk
+https://www.google.com/maps/place/Ve+Marine+Services+Pte.+Ltd./data=!4m7!3m6!1s0x31da1a40ec169fed:0x88a415c60886642b!8m2!3d1.3049173!4d103.7966993!16s%2Fg%2F11h51k24q8!19sChIJ7Z8W7EAa2jERK2SGCMYVpIg
+https://www.google.com/maps/place/Titan+Offshore+Equipment/data=!4m7!3m6!1s0x31da1ae814ca272b:0xbd9c30ceabdedbe!8m2!3d1.3001577!4d103.754034!16s%2Fg%2F11b6b6vrs8!19sChIJKyfKFOga2jERvu296gzD2Qs
