@@ -22694,3 +22694,5 @@ https://www.google.com/maps/place/HellermannTyton+Pte+Ltd/data=!4m7!3m6!1s0x31da
 https://www.google.com/maps/place/Lim+Tong+Seng+Co+Pte+Ltd/data=!4m7!3m6!1s0x31da1461b619a9bd:0xc29c3ab8cd7a1121!8m2!3d1.4386873!4d103.8413713!16s%2Fg%2F1ptwns6q7!19sChIJvakZtmEU2jERIRF6zbg6nMI
 https://www.google.com/maps/place/Pharmex+Healthcare+-+Yishun+%28HQ%29/data=!4m7!3m6!1s0x31da17fa7aaaaaab:0xbeff3e0f70adec39!8m2!3d1.4386561!4d103.8438041!16s%2Fg%2F1q62f9zj8!19sChIJq6qqevoX2jEROeytcA8-_74
 https://www.google.com/maps/place/PBA+Systems+Pte+Ltd+-+Experts+in+Ultra-precision+Motion+Control/data=!4m7!3m6!1s0x31da1489328f05e1:0xe442343ca9ff2618!8m2!3d1.4423767!4d103.8386958!16s%2Fg%2F1pp2wyrq3!19sChIJ4QWPMokU2jERGCb_qTw0QuQ
+https://www.google.com/maps/place/Alpha+Centuri+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da19cd8c2514af:0xe3d49ff56ad9d31d!8m2!3d1.4366536!4d103.8436809!16s%2Fg%2F1tglkf3n!19sChIJrxQljM0Z2jERHdPZavWf1OM
+https://www.google.com/maps/place/Cordlife+-+Singapore+Office+and+Laboratory+Facility/data=!4m7!3m6!1s0x31da1460528a55e1:0xbf5378278c95118c!8m2!3d1.437056!4d103.8420226!16s%2Fg%2F1hm5npxr8!19sChIJ4VWKUmAU2jERjBGVjCd4U78
