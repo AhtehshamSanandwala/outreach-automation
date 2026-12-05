@@ -23882,3 +23882,4 @@ https://www.google.com/maps/place/Smart+Integrated+Solutions+%28S%29+Pte+Ltd/dat
 https://www.google.com/maps/place/Simplexity-Tech/data=!4m7!3m6!1s0x31da136fe26aaaab:0xd44dbeb114cf19df!8m2!3d1.3309225!4d103.7441626!16s%2Fg%2F11qpkd54r7!19sChIJq6pq4m8T2jER3xnPFLG-TdQ
 https://www.google.com/maps/place/Clementi+Towers/data=!4m7!3m6!1s0x31da1b84dd76762f:0x905b9f795f42699e!8m2!3d1.314864!4d103.764058!16s%2Fg%2F11r82xlnry!19sChIJL3Z23YQb2jERnmlCX3mfW5A
 https://www.google.com/maps/place/Casa+Clementi/data=!4m7!3m6!1s0x31da1bcf5a97cc9b:0xebe8c4e641680e9c!8m2!3d1.3103694!4d103.77117!16s%2Fg%2F11flbrdrl2!19sChIJm8yXWs8b2jERnA5oQebE6Os
+https://www.google.com/maps/place/LKH+Precicon+Pte+Ltd/data=!4m7!3m6!1s0x31da0591239efb3f:0x5f0ac73ed92f2e0c!8m2!3d1.3572746!4d103.7629392!16s%2Fg%2F1tmg4173!19sChIJP_ueI5EF2jERDC4v2T7HCl8
