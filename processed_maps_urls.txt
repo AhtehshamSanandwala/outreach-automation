@@ -24545,3 +24545,5 @@ https://www.google.com/maps/place/Great+Team+Electrical+Engineering+Pte+Ltd/data
 https://www.google.com/maps/place/IFME+WORKS+PTE+LTD/data=!4m7!3m6!1s0x31da1107ca3816ed:0x948eae577eec90da!8m2!3d1.328296!4d103.7531194!16s%2Fg%2F11h3bfqm4j!19sChIJ7RY4ygcR2jER2pDsfleujpQ
 https://www.google.com/maps/place/MR+Handyman+Singapore/data=!4m7!3m6!1s0x31da113c20cd9ce3:0x66ea578a5401e53d!8m2!3d1.3369696!4d103.7598043!16s%2Fg%2F11k3lr2sp3!19sChIJ45zNIDwR2jERPeUBVIpX6mY
 https://www.google.com/maps/place/CWC+Electrical+Engineering+Service/data=!4m7!3m6!1s0x31da190e81029a3b:0x9b9331380cd0ce53!8m2!3d1.3439082!4d103.7533573!16s%2Fg%2F1tdwmm36!19sChIJO5oCgQ4Z2jERU87QDDgxk5s
+https://www.google.com/maps/place/Sin+%26+Goh+Electrical+Engineering/data=!4m7!3m6!1s0x31da11b98de064ad:0x2770f01ebbdb4f0b!8m2!3d1.342069!4d103.7758729!16s%2Fg%2F11tfzwyh5y!19sChIJrWTgjbkR2jERC0_bux7wcCc
+https://www.google.com/maps/place/Peh+Tian+Sung+Electrical+Contractor/data=!4m7!3m6!1s0x31da1a47ac4a42ad:0x46b3bb02a5adf533!8m2!3d1.301047!4d103.7971943!16s%2Fg%2F1vljcw3n!19sChIJrUJKrEca2jERM_WtpQK7s0Y
