@@ -1,75 +1,51 @@
 'use strict';
 
-const fs = require('fs');
-const path = require('path');
-const { exec } = require('child_process');
-
-const NOTIFY_ID_FILE = path.join(__dirname, 'form_results', 'notify_id.txt');
-
-function readLastNotifyId() {
-  try {
-    if (fs.existsSync(NOTIFY_ID_FILE)) {
-      const id = parseInt(fs.readFileSync(NOTIFY_ID_FILE, 'utf8').trim(), 10);
-      if (!isNaN(id) && id > 0) return id;
-    }
-  } catch (_) {}
-  return 0;
-}
-
-function saveNotifyId(id) {
-  try {
-    const dir = path.dirname(NOTIFY_ID_FILE);
-    if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
-    fs.writeFileSync(NOTIFY_ID_FILE, String(id), 'utf8');
-  } catch (_) {}
-}
+const { spawnSync, exec } = require('child_process');
 
 /**
  * Universal desktop notification helper for Linux KDE Plasma / GNOME
  *
- * Defaults to low urgency + timeout=0 + resident=true + replaces_id:
- * - Does NOT clutter the screen with permanent floating popup banners.
- * - Persists cleanly inside the KDE Bell Icon (Notifications tray) until manually dismissed.
- * - Updates the existing status notification in place via replaces_id so you always see
- *   the current status of the running script instead of stacked duplicates.
+ * Uses normal auto-expiring popups (5s, transient=false) for milestone events:
+ * - Popups appear briefly for 5s and disappear cleanly (never pinned permanently on screen).
+ * - Logged to KDE Notification History (Bell Icon) without overwriting prior events.
+ * - Uses synchronous spawnSync (1.5s cap) so notifications fired right before process.exit()
+ *   are guaranteed to be delivered without racing.
  */
 function notify(summary, body, options = {}) {
-  const safeApp = (options.appName || 'DigiForge Outreach').replace(/["`$\\]/g, '');
-  const desktopEntry = (options.desktopEntry || 'DigiForge-Outreach').replace(/["`$\\']/g, '');
-  const safeTitle = (summary || safeApp).replace(/["`$\\]/g, '');
-  const safeBody = (body || '').replace(/["`$\\]/g, '');
-  const urgencyByte = options.urgency === 'critical' ? 2 : (options.urgency === 'normal' ? 1 : 0);
+  const appName = options.appName || 'DigiForge Outreach';
+  const desktopEntry = options.desktopEntry || 'DigiForge-Outreach';
+  const title = summary || appName;
+  const message = body || '';
+  const urgencyByte = options.urgency === 'critical' ? 2 : (options.urgency === 'low' ? 0 : 1);
   const icon = options.icon || (options.urgency === 'critical' ? 'dialog-warning' : 'mail-send');
-  const timeoutMs = options.timeoutMs !== undefined ? options.timeoutMs : 0;
-  const replaceId = options.replace === false ? 0 : readLastNotifyId();
+  const timeoutMs = options.timeoutMs !== undefined ? options.timeoutMs : 5000;
 
-  // 1. Freedesktop standard notification over D-Bus via gdbus
-  const gdbusCmd = `gdbus call --session \\
-    --dest org.freedesktop.Notifications \\
-    --object-path /org/freedesktop/Notifications \\
-    --method org.freedesktop.Notifications.Notify \\
-    "${safeApp}" \\
-    ${replaceId} \\
-    "${icon}" \\
-    "${safeTitle}" \\
-    "${safeBody}" \\
-    "[]" \\
-    "{'urgency': <byte ${urgencyByte}>, 'transient': <false>, 'resident': <true>, 'desktop-entry': <'${desktopEntry}'>}" \\
-    ${timeoutMs} 2>/dev/null`;
+  const hints = `{'urgency': <byte ${urgencyByte}>, 'transient': <false>, 'desktop-entry': <'${desktopEntry}'>}`;
 
-  // 2. Fallback: KDE native kdialog
-  const kdialogCmd = `kdialog --passivepopup "${safeBody}" 6 --title "${safeTitle}" >/dev/null 2>&1`;
+  const res = spawnSync(
+    'gdbus',
+    [
+      'call', '--session',
+      '--dest', 'org.freedesktop.Notifications',
+      '--object-path', '/org/freedesktop/Notifications',
+      '--method', 'org.freedesktop.Notifications.Notify',
+      appName,
+      '0',
+      icon,
+      title,
+      message,
+      '[]',
+      hints,
+      String(timeoutMs)
+    ],
+    { timeout: 1500, stdio: 'ignore' }
+  );
 
-  exec(gdbusCmd, (err, stdout) => {
-    if (err) {
-      exec(kdialogCmd, () => {});
-      return;
-    }
-    if (options.replace !== false && stdout) {
-      const match = stdout.match(/uint32\s+(\d+)/);
-      if (match) saveNotifyId(parseInt(match[1], 10));
-    }
-  });
+  if (res.error || res.status !== 0) {
+    const safeTitle = title.replace(/["`$\\]/g, '');
+    const safeBody = message.replace(/["`$\\]/g, '');
+    exec(`kdialog --passivepopup "${safeBody}" ${Math.max(1, Math.round(timeoutMs / 1000))} --title "${safeTitle}" >/dev/null 2>&1`, () => {});
+  }
 }
 
 module.exports = { notify };

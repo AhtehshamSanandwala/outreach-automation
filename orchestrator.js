@@ -289,7 +289,7 @@ function startScraperForCooldown() {
   }
 }
 
-function stopScraperForOutreach() {
+function stopScraperForOutreach(options = {}) {
   const pid = getScraperPid();
   if (!pid) {
     scraperStartedByOrchestrator = false;
@@ -297,14 +297,16 @@ function stopScraperForOutreach() {
   }
 
   try {
-    console.log(`\n🛑 [Scraper] Outreach starting — stopping Google Maps scraper cleanly (PID: ${pid})...`);
+    console.log(`\n🛑 [Scraper] Stopping Google Maps scraper cleanly (PID: ${pid})...`);
     try { execSync(`pkill -TERM -P ${pid}`, { stdio: 'ignore' }); } catch (_) {}
     try { process.kill(pid, 'SIGTERM'); } catch (_) {}
     try { fs.unlinkSync(SCRAPER_PID_FILE); } catch (_) {}
     scraperStartedByOrchestrator = false;
-    notify('🛑 DigiForge: Scraper Paused', 'Outreach starting (8am SGT / batch ready) — scraper stopped cleanly.', {
-      icon: 'process-stop'
-    });
+    if (!options.silent) {
+      notify('🛑 DigiForge: Scraper Paused', 'Outreach starting (8am SGT / batch ready) — scraper stopped cleanly.', {
+        icon: 'process-stop'
+      });
+    }
   } catch (err) {
     console.log(`⚠️  [Scraper] Could not stop scraper cleanly: ${err.message}`);
   }
@@ -451,12 +453,12 @@ function cleanupAndExit(code = 0) {
   }
 
   if (scraperStartedByOrchestrator) {
-    stopScraperForOutreach();
+    stopScraperForOutreach({ silent: true });
   }
 
   updateStatus('stopped', { message: 'Orchestrator stopped cleanly' });
   releaseLock();
-  notify('🛑 DigiForge: Service Stopped', 'Outreach orchestrator stopped cleanly. All progress preserved.');
+  notify('🛑 DigiForge: Service Stopped', 'Outreach & scraper stopped cleanly. All progress preserved.');
   process.exit(code);
 }
 

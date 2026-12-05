@@ -80,6 +80,10 @@ start_service() {
   sleep 1
 
   if kill -0 "$ORCH_PID" 2>/dev/null; then
+    # Start native KDE System Tray status indicator if not already running
+    if ! pgrep -f "tray_indicator\.py" >/dev/null 2>&1 && command -v python3 >/dev/null 2>&1; then
+      nohup python3 "$PROJECT_DIR/tray_indicator.py" >/dev/null 2>&1 &
+    fi
     echo "✅ Orchestrator started in background (PID: $ORCH_PID)."
     echo "   • Operating Hours: 08:00 – 20:00 SGT (Mon–Fri)"
     echo "   • Notifications:   Logged to KDE Notification History (Bell Icon)"
