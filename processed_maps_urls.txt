@@ -23821,3 +23821,4 @@ https://www.google.com/maps/place/Clavon+Engineering+Pte.+Ltd./data=!4m7!3m6!1s0
 https://www.google.com/maps/place/InTech+Design+Pte+Ltd/data=!4m7!3m6!1s0x31da106e22d62d01:0x8670478190e3b2c6!8m2!3d1.3369546!4d103.7595088!16s%2Fg%2F11vr562y5x!19sChIJAS3WIm4Q2jERxrLjkIFHcIY
 https://www.google.com/maps/place/Structure+Development+Trading/data=!4m7!3m6!1s0x31da1abfcc8e0721:0xea9218c24445539a!8m2!3d1.310563!4d103.751069!16s%2Fg%2F1ptw8rq8g!19sChIJIQeOzL8a2jERmlNFRMIYkuo
 https://www.google.com/maps/place/Cristal+Technology+Corporation+Pte+Ltd/data=!4m7!3m6!1s0x31da1a95013d9b21:0x57094f29fe9f1975!8m2!3d1.3105117!4d103.7546257!16s%2Fg%2F1tj8_1f8!19sChIJIZs9AZUa2jERdRmf_ilPCVc
+https://www.google.com/maps/place/The+Pineapple/data=!4m7!3m6!1s0xa806f7ba381a4a93:0x4cc25022ce53085b!8m2!3d1.314!4d103.84425!16s%2Fg%2F11p2b3v_p2!19sChIJk0oaOLr3BqgRWwhTziJQwkw
