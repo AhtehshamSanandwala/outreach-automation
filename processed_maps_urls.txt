@@ -24843,3 +24843,4 @@ https://www.google.com/maps/place/Clementi+Family+Health+Point+Clinic+%26+Surger
 https://www.google.com/maps/place/SBCC+Women%27s+Clinic+%28Grantral+Mall%29/data=!4m7!3m6!1s0x31da1a8e218b7675:0xc2d7d46279a73c37!8m2!3d1.3136691!4d103.7653695!16s%2Fg%2F1ptwhlj5k!19sChIJdXaLIY4a2jERNzyneWLU18I
 https://www.google.com/maps/place/Parkway+Shenton+Medical+Clinic,+Clementi+Central/data=!4m7!3m6!1s0x31da1a8dc330ccf7:0x2aac751323d48a17!8m2!3d1.3126424!4d103.7656225!16s%2Fg%2F11c6q37234!19sChIJ98www40a2jERF4rUIxN1rCo
 https://www.google.com/maps/place/Clementi+Polyclinic/data=!4m7!3m6!1s0x31da1a8dd987c505:0x2e05551fede30b74!8m2!3d1.3128033!4d103.7657387!16s%2Fg%2F1tj7yhhw!19sChIJBcWH2Y0a2jERdAvj7R9VBS4
+https://www.google.com/maps/place/CarePlus+Clinic/data=!4m7!3m6!1s0x31da1bb1dcee1bd7:0x89a525a7d1360e3f!8m2!3d1.3099958!4d103.7679696!16s%2Fg%2F11vkpyqwf9!19sChIJ1xvu3LEb2jERPw420aclpYk
