@@ -24803,3 +24803,5 @@ https://www.google.com/maps/place/Soul+Yummy/data=!4m7!3m6!1s0x31da1b004265a1d1:
 https://www.google.com/maps/place/MOI+International+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da1abddc811aa5:0xd160c909a3cc7b29!8m2!3d1.313471!4d103.750292!16s%2Fg%2F1ptypm3c0!19sChIJpRqB3L0a2jERKXvMownJYNE
 https://www.google.com/maps/place/Kendo+Trading+Pte+Ltd/data=!4m7!3m6!1s0x31da1abd90000001:0x56e387aad4386b30!8m2!3d1.314178!4d103.7510662!16s%2Fg%2F1vntgdzz!19sChIJAQAAkL0a2jERMGs41KqH41Y
 https://www.google.com/maps/place/Dapur+Pandan+by+UFS+Food+SG/data=!4m7!3m6!1s0x31da1b56e7ababc3:0xb5daebbc1000957b!8m2!3d1.3130342!4d103.7537656!16s%2Fg%2F11qgxkrt3_!19sChIJw6ur51Yb2jERe5UAELzr2rU
+https://www.google.com/maps/place/NEW+CHENNAI+STORE/data=!4m7!3m6!1s0x31da1b0075cc8e87:0x271c536e386bd5b4!8m2!3d1.3084833!4d103.7616349!16s%2Fg%2F11vph21h67!19sChIJh47MdQAb2jERtNVrOG5THCc
+https://www.google.com/maps/place/Link+Trade+Pte.+Ltd./data=!4m7!3m6!1s0x31da1b0044772941:0xa79316c6eaf0f4c4!8m2!3d1.3132793!4d103.7515323!16s%2Fg%2F11m607ljl4!19sChIJQSl3RAAb2jERxPTw6sYWk6c
