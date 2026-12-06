@@ -25911,3 +25911,5 @@ https://www.google.com/maps/place/MCK+Architects/data=!4m7!3m6!1s0x6b12ae180c36a
 https://www.google.com/maps/place/PTW+Architects/data=!4m7!3m6!1s0x6b12ae402c224f4b:0xe094787de67155f0!8m2!3d-33.8648815!4d151.2118194!16s%2Fg%2F1tcv1llg!19sChIJS08iLECuEmsR8FVx5n14lOA
 https://www.google.com/maps/place/Luigi+Rosselli+Architects/data=!4m7!3m6!1s0x6b12ae21a1198905:0x3021e4a4f0f778f7!8m2!3d-33.8895978!4d151.2071596!16s%2Fg%2F1thpw_74!19sChIJBYkZoSGuEmsR93j38KTkITA
 https://www.google.com/maps/place/BVN/data=!4m7!3m6!1s0x6b12ae3ef498ae11:0x8dec34c4cabc7533!8m2!3d-33.871811!4d151.2075846!16s%2Fg%2F1tdrfj19!19sChIJEa6Y9D6uEmsRM3W8ysQ07I0
+https://www.google.com/maps/place/DesignInc+Sydney/data=!4m7!3m6!1s0x6b12aef321336ec5:0xee4f4f214dc5a00b!8m2!3d-33.867247!4d151.2115647!16s%2Fg%2F1tdg_fw8!19sChIJxW4zIfOuEmsRC6DFTSFPT-4
+https://www.google.com/maps/place/Architeria+Architects+Sydney/data=!4m7!3m6!1s0x6b12afaadcf3e0b3:0x8edb823ba06e5aa1!8m2!3d-33.8622142!4d151.2098002!16s%2Fg%2F11jzw5g1lf!19sChIJs-Dz3KqvEmsRoVpuoDuC244
