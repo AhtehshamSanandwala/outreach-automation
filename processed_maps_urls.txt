@@ -24780,3 +24780,4 @@ https://www.google.com/maps/place/Sam+Fruit+Trading+Pte+Ltd/data=!4m7!3m6!1s0x31
 https://www.google.com/maps/place/Ha+Li+Fa+Pte+Ltd/data=!4m7!3m6!1s0x31da1abe69745dfb:0xf415b25c5c3f619c!8m2!3d1.3121199!4d103.7501661!16s%2Fg%2F1ths6wcg!19sChIJ-110ab4a2jERnGE_XFyyFfQ
 https://www.google.com/maps/place/Kee+Guan+Huat+Supermarket/data=!4m7!3m6!1s0x31da1a845c8acdf1:0xe7a7883feead410f!8m2!3d1.3211791!4d103.7668137!16s%2Fg%2F1vpfg1v_!19sChIJ8c2KXIQa2jERD0Gt7j-Ip-c
 https://www.google.com/maps/place/HSC+International+Pte+Ltd/data=!4m7!3m6!1s0x31da0fee1b94c8db:0x32b495e51809d3be!8m2!3d1.3355909!4d103.7580978!16s%2Fg%2F11c5t0vkdk!19sChIJ28iUG-4P2jERvtMJGOWVtDI
+https://www.google.com/maps/place/Sheng+Siong+Supermarket/data=!4m7!3m6!1s0x31da1af1e0366bf1:0x4a156bbda3f2897a!8m2!3d1.3023852!4d103.7637463!16s%2Fg%2F1v6l509c!19sChIJ8Ws24PEa2jEReonyo71rFUo
