@@ -24833,3 +24833,5 @@ https://www.google.com/maps/place/SingMedical+Clinic+Clementi/data=!4m7!3m6!1s0x
 https://www.google.com/maps/place/Central+24-Hr+Clinic+%28Clementi%29+-+CHAS+%7C+GP+Clinic+%7C+24+%E5%B0%8F%E6%97%B6+%E8%AF%8A%E6%89%80/data=!4m7!3m6!1s0x31da1a8dd426182d:0xaa0bb3fdc5ad9ed3!8m2!3d1.3135577!4d103.7654405!16s%2Fg%2F1twyx15g!19sChIJLRgm1I0a2jER056txf2zC6o
 https://www.google.com/maps/place/My+Family+Clinic+%28Clementi%29/data=!4m7!3m6!1s0x31da1a8c90c40a4d:0xb1ff4ecda9d0ae61!8m2!3d1.3097501!4d103.7685434!16s%2Fg%2F1ptyytkrq!19sChIJTQrEkIwa2jERYa7Qqc1O_7E
 https://www.google.com/maps/place/The+CHONG+Family+Clinic/data=!4m7!3m6!1s0x31da1a8e10887d49:0x6bd21f1ac6f4bf1b!8m2!3d1.31375!4d103.7644154!16s%2Fg%2F11dxkb8ldf!19sChIJSX2IEI4a2jERG7_0xhof0ms
+https://www.google.com/maps/place/The+Dublin+Clinic/data=!4m7!3m6!1s0x31da1a86b48757b3:0x9822ce961aa200a0!8m2!3d1.32197!4d103.770853!16s%2Fg%2F1tdxsjwh!19sChIJs1eHtIYa2jERoACiGpbOIpg
+https://www.google.com/maps/place/National+Clinic/data=!4m7!3m6!1s0x31da1a8911bddfdd:0xf345b98f093b186b!8m2!3d1.3146016!4d103.7716207!16s%2Fg%2F1trqdqtl!19sChIJ3d-9EYka2jERaxg7CY-5RfM
