@@ -24730,3 +24730,4 @@ https://www.google.com/maps/place/LM+Precision+Engraving/data=!4m7!3m6!1s0x31da1
 https://www.google.com/maps/place/Hencaster+Precision+Industries/data=!4m7!3m6!1s0x31da106b7a7e2299:0xb6fbcd548c25b794!8m2!3d1.3421302!4d103.7544418!16s%2Fg%2F1tkqxslk!19sChIJmSJ-emsQ2jERlLcljFTN-7Y
 https://www.google.com/maps/place/Hongtech+Precision+Engrg+Pte+Ltd/data=!4m7!3m6!1s0x31da106b7a7eb9bf:0x24f3e273cdf6de36!8m2!3d1.3423163!4d103.7544605!16s%2Fg%2F1ptwk0lkf!19sChIJv7l-emsQ2jERNt72zXPi8yQ
 https://www.google.com/maps/place/Eureka+Tools+Pte+Ltd/data=!4m7!3m6!1s0x31da1abfd66d65f7:0xf8e2ed117fbe18d9!8m2!3d1.3105119!4d103.751873!16s%2Fg%2F1wzs_x6s!19sChIJ92Vt1r8a2jER2Ri-fxHt4vg
+https://www.google.com/maps/place/Aalloy+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da115055479365:0xb4627324fa2de257!8m2!3d1.328624!4d103.7523609!16s%2Fg%2F11h6qcqgl1!19sChIJZZNHVVAR2jERV-It-iRzYrQ
