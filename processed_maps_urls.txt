@@ -25920,3 +25920,4 @@ https://www.google.com/maps/place/BEAU+Architecture/data=!4m7!3m6!1s0x6b12b17f3a
 https://www.google.com/maps/place/Koichi+Takada+Architects/data=!4m7!3m6!1s0x6b12ae2ca8213253:0x8e8f75fbd9c907e7!8m2!3d-33.8722851!4d151.2054249!16s%2Fg%2F1ptwkcwrp!19sChIJUzIhqCyuEmsR5wfJ2ft1j44
 https://www.google.com/maps/place/lead+architects/data=!4m7!3m6!1s0x6b12ae3f30740003:0x2452e49ad440af4c!8m2!3d-33.8682348!4d151.201776!16s%2Fg%2F11fj0_0qn8!19sChIJAwB0MD-uEmsRTK9A1JrkUiQ
 https://www.google.com/maps/place/GroupGSA/data=!4m7!3m6!1s0x6b12ae147592ad8d:0xed164f56880f3f8a!8m2!3d-33.8684838!4d151.2041531!16s%2Fg%2F1vc6dk9x!19sChIJja2SdRSuEmsRij8PiFZPFu0
+https://www.google.com/maps/place/Studio.SC/data=!4m7!3m6!1s0x6b12ae6858da1f4d:0xf2ebff1bce19d41f!8m2!3d-33.8679581!4d151.2049631!16s%2Fg%2F1tg_g601!19sChIJTR_aWGiuEmsRH9QZzhv_6_I
