@@ -24735,3 +24735,5 @@ https://www.google.com/maps/place/Alpex+Precision+Engrg/data=!4m7!3m6!1s0x31da10
 https://www.google.com/maps/place/IMI+Climate+Control+-+Singapore/data=!4m7!3m6!1s0x31da197434d5b95d:0x4a36494041fc2ca!8m2!3d1.3289885!4d103.7486487!16s%2Fg%2F1vbl52gt!19sChIJXbnVNHQZ2jERysIfBJRkowQ
 https://www.google.com/maps/place/Wheeler+Mectrade+%28S%29+Pte+Ltd/data=!4m7!3m6!1s0x31da10729bcc90e7:0xab05da445535c83b!8m2!3d1.3367735!4d103.7541101!16s%2Fg%2F1tdpzmyq!19sChIJ55DMm3IQ2jERO8g1VUTaBas
 https://www.google.com/maps/place/Spindex+Industries+Limited/data=!4m7!3m6!1s0x31da0561004a2185:0xfb143bcb2cab2ac7!8m2!3d1.3271402!4d103.7544338!16s%2Fg%2F1tfzd85_!19sChIJhSFKAGEF2jERxyqrLMs7FPs
+https://www.google.com/maps/place/Topmost+Engineering+Pte.+Ltd./data=!4m7!3m6!1s0x31da106d8e43e479:0x806bb8ca205466e6!8m2!3d1.3369324!4d103.7559571!16s%2Fg%2F1tmk600m!19sChIJeeRDjm0Q2jER5mZUIMq4a4A
+https://www.google.com/maps/place/Spheredex+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da106b72ecf2a7:0x8dcca6fb2100275f!8m2!3d1.3422621!4d103.7541574!16s%2Fg%2F1tdp2k9f!19sChIJp_LscmsQ2jERXycAIfumzI0
