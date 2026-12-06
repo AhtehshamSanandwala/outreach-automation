@@ -25298,3 +25298,4 @@ https://www.google.com/maps/place/Macquarie+Cloud+Services/data=!4m7!3m6!1s0x6b1
 https://www.google.com/maps/place/nowcloud/data=!4m7!3m6!1s0x6b12ae3e9404a29b:0x7e863424d7a47a8f!8m2!3d-33.8669849!4d151.2088077!16s%2Fg%2F11hy_x_1fr!19sChIJm6IElD6uEmsRj3qk1yQ0hn4
 https://www.google.com/maps/place/Cloud+Collective/data=!4m7!3m6!1s0x6b12afae2a62e963:0x7129d03f9a742600!8m2!3d-33.869645!4d151.2058952!16s%2Fg%2F11fnb5t94d!19sChIJY-liKq6vEmsRACZ0mj_QKXE
 https://www.google.com/maps/place/Cloud+Native/data=!4m7!3m6!1s0x6b12ae698a0e60e9:0x563a084a6cf4725d!8m2!3d-33.8643297!4d151.2120024!16s%2Fg%2F11hbghrsg9!19sChIJ6WAOimmuEmsRXXL0bEoIOlY
+https://www.google.com/maps/place/Cloud+Awakening+Pty+Ltd/data=!4m7!3m6!1s0x6b12ae4018fc8b6d:0x446915c734dfd6d8!8m2!3d-33.867934!4d151.2096295!16s%2Fg%2F1pp2vd0r_!19sChIJbYv8GECuEmsR2NbfNMcVaUQ
