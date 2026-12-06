@@ -24744,3 +24744,4 @@ https://www.google.com/maps/place/Action+Tech/data=!4m7!3m6!1s0x31da103fe1c3c8b9
 https://www.google.com/maps/place/Gecko+Precision/data=!4m7!3m6!1s0x31da106dd3117fcd:0xd26eb2fdb937d28a!8m2!3d1.3385198!4d103.7570868!16s%2Fg%2F1v5_6yfc!19sChIJzX8R020Q2jERitI3uf2ybtI
 https://www.google.com/maps/place/Toll+Global+Logistics/data=!4m7!3m6!1s0x31da1a9d76e2be3f:0x84acbbf5dd238f6!8m2!3d1.3257301!4d103.7610668!16s%2Fg%2F1tcw5qc0!19sChIJP77idp0a2jER9jjSXb_LSgg
 https://www.google.com/maps/place/Sankyu+%28Singapore%29+Pte.+Ltd/data=!4m7!3m6!1s0x31da3c0cf60df547:0xd2bbabbbe7294606!8m2!3d1.3282527!4d103.761502!16s%2Fg%2F1pt_lfjkl!19sChIJR_UN9gw82jERBkYp57uru9I
+https://www.google.com/maps/place/Frostex+Logistics+Pte+Ltd/data=!4m7!3m6!1s0x31da11700524cdf9:0x74b32d83cc0792d2!8m2!3d1.328382!4d103.752966!16s%2Fg%2F11l9xp1_qc!19sChIJ-c0kBXAR2jER0pIHzIMts3Q
