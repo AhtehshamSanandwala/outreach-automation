@@ -24813,3 +24813,4 @@ https://www.google.com/maps/place/K.K.+MiniMart/data=!4m7!3m6!1s0x31da1b95011cac
 https://www.google.com/maps/place/My+Little+Coconut+-+NEWest/data=!4m7!3m6!1s0x31da1ba34d4a1005:0x7478011bc535cc8a!8m2!3d1.3164853!4d103.7573965!16s%2Fg%2F11ptv62s54!19sChIJBRBKTaMb2jERisw1xRsBeHQ
 https://www.google.com/maps/place/Sip+Inn/data=!4m7!3m6!1s0x31da1125e83a00eb:0x68912b911240f44a!8m2!3d1.3305857!4d103.7685162!16s%2Fg%2F11lz8wf4kt!19sChIJ6wA66CUR2jERSvRAEpErkWg
 https://www.google.com/maps/place/Clementi+Arcade/data=!4m7!3m6!1s0x31da1a83bd84bcb5:0x48f869b8fbeeb1ef!8m2!3d1.3234653!4d103.7674974!16s%2Fg%2F11ckdw76s_!19sChIJtbyEvYMa2jER77Hu-7hp-Eg
+https://www.google.com/maps/place/Axton+Pte+Ltd/data=!4m7!3m6!1s0x31da1abfd7443cad:0x4e8d06dcfecdc594!8m2!3d1.3102303!4d103.751907!16s%2Fg%2F1tcy1v0x!19sChIJrTxE178a2jERlMXN_twGjU4
