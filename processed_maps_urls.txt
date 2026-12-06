@@ -24928,3 +24928,5 @@ https://www.google.com/maps/place/Q+%26+M+Dental+Centre%28JEM-Jurong+East%29/dat
 https://www.google.com/maps/place/Q+%26+M+Dental+Surgery+%28Bukit+Timah%29+%28Beauty+World+Mrt+Exit+B%29/data=!4m7!3m6!1s0x31da108a10000001:0x9ba5bf216561e9cc!8m2!3d1.3424163!4d103.7752646!16s%2Fg%2F11b6lln8bw!19sChIJAQAAEIoQ2jERzOlhZSG_pZs
 https://www.google.com/maps/place/Q+%26+M+Dental+Surgery+%28Toh+Yi%29+%28Beauty+World+Mrt+Exit+C%29/data=!4m7!3m6!1s0x31da1062156ed031:0xfebd2ad477116564!8m2!3d1.339938!4d103.7739506!16s%2Fg%2F1ptxkkk2v!19sChIJMdBuFWIQ2jERZGURd9Qqvf4
 https://www.google.com/maps/place/Tay+Dental+Surgery/data=!4m7!3m6!1s0x31da10890211d0dd:0xf150526438028fd6!8m2!3d1.3387832!4d103.7784531!16s%2Fg%2F1tfb_jv8!19sChIJ3dARAokQ2jER1o8COGRSUPE
+https://www.google.com/maps/place/Teban+Dental+Centre+Pte+Ltd/data=!4m7!3m6!1s0x31da1aaf30c0260f:0x36ed21d4edc319c7!8m2!3d1.3220796!4d103.7384984!16s%2Fg%2F1td5z7lk!19sChIJDybAMK8a2jERxxnD7dQh7TY
+https://www.google.com/maps/place/Bukit+Timah+Nam+Seng+Dental+Surgery+Pte+Ltd/data=!4m7!3m6!1s0x31da108a6a44061f:0x312ee5d3548d0736!8m2!3d1.3423741!4d103.7762593!16s%2Fg%2F1wh4ccmz!19sChIJHwZEaooQ2jERNgeNVNPlLjE
