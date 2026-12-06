@@ -24864,3 +24864,9 @@ https://www.google.com/maps/place/%E3%81%93%E3%81%A8%E3%81%B3%E3%81%82%E3%82%AF%
 https://www.google.com/maps/place/Lan+Medical+Clinic+%26+Surgery/data=!4m7!3m6!1s0x31da1a845e127413:0x30524e1be9c7c315!8m2!3d1.3210934!4d103.7669924!16s%2Fg%2F1tmg8yv9!19sChIJE3QSXoQa2jERFcPH6RtOUjA
 https://www.google.com/maps/place/Q+%26+M+Dental+Surgery+%28Clementi+Central%29%28Clementi+Mrt+Exit+D%29/data=!4m7!3m6!1s0x31da1a8e7201c423:0x8928a7124eb7b452!8m2!3d1.3133365!4d103.7655924!16s%2Fg%2F11f15mhb3s!19sChIJI8QBco4a2jERUrS3ThKnKIk
 https://www.google.com/maps/place/Healthway+Medical+%28727+West+Coast%29/data=!4m7!3m6!1s0x31da1aed844396c5:0x30c88e2f2e9f69cb!8m2!3d1.3045683!4d103.7641776!16s%2Fg%2F1v62f57j!19sChIJxZZDhO0a2jERy2mfLi-OyDA
+https://www.google.com/maps/place/Royce+Dental+Surgery+-+Clementi+HDB+Block+328/data=!4m7!3m6!1s0x31da1a8e8e9bfa6b:0x2f089d4770f3d4e5!8m2!3d1.3139144!4d103.7670701!16s%2Fg%2F1pp2x9mmz!19sChIJa_qbjo4a2jER5dTzcEedCC8
+https://www.google.com/maps/place/Ally+Health/data=!4m7!3m6!1s0x31da1bcb316b3f63:0xe75aa19827b613b2!8m2!3d1.315087!4d103.7667985!16s%2Fg%2F11jmpcvvd_!19sChIJYz9rMcsb2jERshO2J5ihWuc
+https://www.google.com/maps/place/Yarra+Medical+Clinic+@+NEWest/data=!4m7!3m6!1s0x31da1a9742c38e8f:0xf2526fa0e0c1d028!8m2!3d1.3162939!4d103.7572164!16s%2Fg%2F11c70ctktk!19sChIJj47DQpca2jERKNDB4KBvUvI
+https://www.google.com/maps/place/MYHEALTH+MEDICAL+CENTRE/data=!4m7!3m6!1s0x31da1a938f988f45:0xcb62a31bc6a8e5c!8m2!3d1.312146!4d103.75895!16s%2Fg%2F11b76mgv87!19sChIJRY-Yj5Ma2jERXI5qvDEqtgw
+https://www.google.com/maps/place/One+Spine+Chiropractic+Singapore+-+Clementi/data=!4m7!3m6!1s0x31da1b0dbaae9eb3:0xecf990d31cf9aba6!8m2!3d1.3119864!4d103.7650332!16s%2Fg%2F11g_qqztrd!19sChIJs56uug0b2jERpqv5HNOQ-ew
+https://www.google.com/maps/place/Si+En+TCM+Medical+Clinic+Pte+Ltd/data=!4m7!3m6!1s0x31da1a8df04cc1a7:0xada0f2e4146e6be0!8m2!3d1.3140422!4d103.76199!16s%2Fg%2F1tj82cpd!19sChIJp8FM8I0a2jER4GtuFOTyoK0
