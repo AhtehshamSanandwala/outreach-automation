@@ -24941,3 +24941,5 @@ https://www.google.com/maps/place/1st+Impressions+Dental+Surgery+Pte+Ltd/data=!4
 https://www.google.com/maps/place/A+Star+Dental+Surgery/data=!4m7!3m6!1s0x31da1a5d6347ac13:0x4a9fbf681eed3b5c!8m2!3d1.3081064!4d103.7862514!16s%2Fg%2F11ggs71m48!19sChIJE6xHY10a2jERXDvtHmi_n0o
 https://www.google.com/maps/place/B+%26+F+Dental+Clinic/data=!4m7!3m6!1s0x31da1137afe9f26b:0xbc6aa55a89b89196!8m2!3d1.3311889!4d103.7946594!16s%2Fg%2F11glgb3rc_!19sChIJa_LprzcR2jERlpG4iVqlarw
 https://www.google.com/maps/place/Providentia+Medical+and+Dental+Clinic/data=!4m7!3m6!1s0x31da1b0165b0a945:0x593c0ef3e32afec1!8m2!3d1.3166462!4d103.7830885!16s%2Fg%2F11shtp8p7v!19sChIJRamwZQEb2jERwf4q4_MOPFk
+https://www.google.com/maps/place/NUH+Dental+Centre+3/data=!4m7!3m6!1s0x31da1a5168b24671:0x88db847ee584ef87!8m2!3d1.295276!4d103.7827796!16s%2Fg%2F11b768wq3p!19sChIJcUayaFEa2jERh--E5X6E24g
+https://www.google.com/maps/place/Azure+Dental/data=!4m7!3m6!1s0x31da109eddaa2f2b:0xa577c2848799da28!8m2!3d1.3310716!4d103.7963743!16s%2Fg%2F11cspbdhb1!19sChIJKy-q3Z4Q2jERKNqZh4TCd6U
