@@ -24777,3 +24777,5 @@ https://www.google.com/maps/place/Quality+Meat+Pte.+Ltd./data=!4m7!3m6!1s0x31da0
 https://www.google.com/maps/place/FairPrice/data=!4m7!3m6!1s0x31da1a8dd9d64537:0x4c46b8d9d46edc43!8m2!3d1.3127067!4d103.7656936!16s%2Fg%2F1tdjz3fb!19sChIJN0XW2Y0a2jERQ9xu1Nm4Rkw
 https://www.google.com/maps/place/Soon+Supplier/data=!4m7!3m6!1s0x31da1a93eb844dfd:0x5e85cb940b80a4c0!8m2!3d1.3117989!4d103.7590932!16s%2Fg%2F11jngbbvzt!19sChIJ_U2E65Ma2jERwKSAC5TLhV4
 https://www.google.com/maps/place/Sam+Fruit+Trading+Pte+Ltd/data=!4m7!3m6!1s0x31da1b329235b78f:0x3b15797836568681!8m2!3d1.314153!4d103.7648296!16s%2Fg%2F11jctfx3mp!19sChIJj7c1kjIb2jERgYZWNnh5FTs
+https://www.google.com/maps/place/Ha+Li+Fa+Pte+Ltd/data=!4m7!3m6!1s0x31da1abe69745dfb:0xf415b25c5c3f619c!8m2!3d1.3121199!4d103.7501661!16s%2Fg%2F1ths6wcg!19sChIJ-110ab4a2jERnGE_XFyyFfQ
+https://www.google.com/maps/place/Kee+Guan+Huat+Supermarket/data=!4m7!3m6!1s0x31da1a845c8acdf1:0xe7a7883feead410f!8m2!3d1.3211791!4d103.7668137!16s%2Fg%2F1vpfg1v_!19sChIJ8c2KXIQa2jERD0Gt7j-Ip-c
