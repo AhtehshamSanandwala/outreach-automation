@@ -24705,3 +24705,4 @@ https://www.google.com/maps/place/Umeca+Precision+Engineering/data=!4m7!3m6!1s0x
 https://www.google.com/maps/place/Unity+Precision+Engineering/data=!4m7!3m6!1s0x31da1a4de0fbc6d3:0x6f7fae2a2785a678!8m2!3d1.2938349!4d103.7881102!16s%2Fg%2F1vc_mwd9!19sChIJ08b74E0a2jEReKaFJyquf28
 https://www.google.com/maps/place/COMDEST+PRECISION+ENGINEERING+PTE+LTD/data=!4m7!3m6!1s0x31da106e73cd53e3:0x92a4e747c9febe35!8m2!3d1.3378286!4d103.7584233!16s%2Fg%2F11d_z827yc!19sChIJ41PNc24Q2jERNb7-yUfnpJI
 https://www.google.com/maps/place/Mintech+Precision+Pte+Ltd/data=!4m7!3m6!1s0x31da106ad51193ef:0xef8dd384bd1231c3!8m2!3d1.343563!4d103.752217!16s%2Fg%2F11fzf5nnx1!19sChIJ75MR1WoQ2jERwzESvYTTje8
+https://www.google.com/maps/place/CORE+PRETECH+%28S%29+PTE+LTD/data=!4m7!3m6!1s0x31da17a00a7e6047:0x11fbe7d85f64b4e9!8m2!3d1.3377767!4d103.7544869!16s%2Fg%2F11pq13g409!19sChIJR2B-CqAX2jER6bRkX9jn-xE
