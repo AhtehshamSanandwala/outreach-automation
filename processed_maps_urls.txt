@@ -25918,3 +25918,5 @@ https://www.google.com/maps/place/COX+Architecture/data=!4m7!3m6!1s0x6b12ae3ec00
 https://www.google.com/maps/place/Purcell+Architects+Sydney/data=!4m7!3m6!1s0x6b12ae27883108db:0x41ba38ba131500f8!8m2!3d-33.8683127!4d151.2073728!16s%2Fg%2F11dfx4x_mk!19sChIJ2wgxiCeuEmsR-AAVE7o4ukE
 https://www.google.com/maps/place/BEAU+Architecture/data=!4m7!3m6!1s0x6b12b17f3a1f0e87:0x536a9fb39cdbc6dd!8m2!3d-33.8683441!4d151.2071632!16s%2Fg%2F11wv4bps7x!19sChIJhw4fOn-xEmsR3cbbnLOfalM
 https://www.google.com/maps/place/Koichi+Takada+Architects/data=!4m7!3m6!1s0x6b12ae2ca8213253:0x8e8f75fbd9c907e7!8m2!3d-33.8722851!4d151.2054249!16s%2Fg%2F1ptwkcwrp!19sChIJUzIhqCyuEmsR5wfJ2ft1j44
+https://www.google.com/maps/place/lead+architects/data=!4m7!3m6!1s0x6b12ae3f30740003:0x2452e49ad440af4c!8m2!3d-33.8682348!4d151.201776!16s%2Fg%2F11fj0_0qn8!19sChIJAwB0MD-uEmsRTK9A1JrkUiQ
+https://www.google.com/maps/place/GroupGSA/data=!4m7!3m6!1s0x6b12ae147592ad8d:0xed164f56880f3f8a!8m2!3d-33.8684838!4d151.2041531!16s%2Fg%2F1vc6dk9x!19sChIJja2SdRSuEmsRij8PiFZPFu0
