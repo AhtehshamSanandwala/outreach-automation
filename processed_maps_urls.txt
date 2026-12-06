@@ -25701,3 +25701,5 @@ https://www.google.com/maps/place/Laing%2BSimmons+CBD/data=!4m7!3m6!1s0x6b12ae3e
 https://www.google.com/maps/place/Raine+%26+Horne+Commercial+Sydney+CBD/data=!4m7!3m6!1s0x6b12af2aa8b6e271:0x6f123031fe317942!8m2!3d-33.8722477!4d151.2048257!16s%2Fg%2F11vc3pzpdg!19sChIJceK2qCqvEmsRQnkx_jEwEm8
 https://www.google.com/maps/place/Vertical+Property%E2%84%A2/data=!4m7!3m6!1s0x6b12ae477f163b5b:0x38b6127c701a619d!8m2!3d-33.864384!4d151.2022388!16s%2Fg%2F1tcz8gnn!19sChIJWzsWf0euEmsRnWEacHwStjg
 https://www.google.com/maps/place/Cushman+%26+Wakefield+-+Commercial+Real+Estate+Services/data=!4m7!3m6!1s0x6b12ae4077c1b31d:0x7ccb0fcd2d2bcecf!8m2!3d-33.8643921!4d151.2099561!16s%2Fg%2F11bxflf6zp!19sChIJHbPBd0CuEmsRz84rLc0Py3w
+https://www.google.com/maps/place/Steven+Kruyer+-+Property+Broker/data=!4m7!3m6!1s0x6b12ae402e7bcd8f:0x5a8566407269bbdb!8m2!3d-33.8666739!4d151.2096645!16s%2Fg%2F11c52h00q0!19sChIJj817LkCuEmsR27tpckBmhVo
+https://www.google.com/maps/place/Ray+White+Residential+Sydney+CBD/data=!4m7!3m6!1s0x6b12ae3ff33bac73:0x44fd55acd24187b1!8m2!3d-33.867405!4d151.2094949!16s%2Fg%2F11ckvvj7pd!19sChIJc6w78z-uEmsRsYdB0qxV_UQ
