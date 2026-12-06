@@ -24939,3 +24939,5 @@ https://www.google.com/maps/place/G+Dental+Center+-+Ghim+Moh/data=!4m7!3m6!1s0x3
 https://www.google.com/maps/place/Premier+Dental+Clinic/data=!4m7!3m6!1s0x31da1a91ec12d681:0xdd21d9e3696dbb9!8m2!3d1.3137256!4d103.7624988!16s%2Fg%2F1vj5xr93!19sChIJgdYS7JEa2jERuduWNp4d0g0
 https://www.google.com/maps/place/1st+Impressions+Dental+Surgery+Pte+Ltd/data=!4m7!3m6!1s0x31da1a91ece2bdd3:0xafb8ac8109e5bcdf!8m2!3d1.3133742!4d103.7622598!16s%2Fg%2F11cs5p5r3t!19sChIJ073i7JEa2jER37zlCYGsuK8
 https://www.google.com/maps/place/A+Star+Dental+Surgery/data=!4m7!3m6!1s0x31da1a5d6347ac13:0x4a9fbf681eed3b5c!8m2!3d1.3081064!4d103.7862514!16s%2Fg%2F11ggs71m48!19sChIJE6xHY10a2jERXDvtHmi_n0o
+https://www.google.com/maps/place/B+%26+F+Dental+Clinic/data=!4m7!3m6!1s0x31da1137afe9f26b:0xbc6aa55a89b89196!8m2!3d1.3311889!4d103.7946594!16s%2Fg%2F11glgb3rc_!19sChIJa_LprzcR2jERlpG4iVqlarw
+https://www.google.com/maps/place/Providentia+Medical+and+Dental+Clinic/data=!4m7!3m6!1s0x31da1b0165b0a945:0x593c0ef3e32afec1!8m2!3d1.3166462!4d103.7830885!16s%2Fg%2F11shtp8p7v!19sChIJRamwZQEb2jERwf4q4_MOPFk
