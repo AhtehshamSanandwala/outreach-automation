@@ -24742,3 +24742,4 @@ https://www.google.com/maps/place/Arytron+Precision+Engrg/data=!4m7!3m6!1s0x31da
 https://www.google.com/maps/place/Global+Advanced-tech+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da106b26dcc6a9:0x15c40f676dbc8137!8m2!3d1.342997!4d103.7529832!16s%2Fg%2F1thv_nyq!19sChIJqcbcJmsQ2jERN4G8bWcPxBU
 https://www.google.com/maps/place/Action+Tech/data=!4m7!3m6!1s0x31da103fe1c3c8b9:0x30d999108d9f657e!8m2!3d1.3459189!4d103.7508977!16s%2Fg%2F11c59xx276!19sChIJucjD4T8Q2jERfmWfjRCZ2TA
 https://www.google.com/maps/place/Gecko+Precision/data=!4m7!3m6!1s0x31da106dd3117fcd:0xd26eb2fdb937d28a!8m2!3d1.3385198!4d103.7570868!16s%2Fg%2F1v5_6yfc!19sChIJzX8R020Q2jERitI3uf2ybtI
+https://www.google.com/maps/place/Toll+Global+Logistics/data=!4m7!3m6!1s0x31da1a9d76e2be3f:0x84acbbf5dd238f6!8m2!3d1.3257301!4d103.7610668!16s%2Fg%2F1tcw5qc0!19sChIJP77idp0a2jER9jjSXb_LSgg
