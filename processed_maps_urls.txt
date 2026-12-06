@@ -25314,3 +25314,5 @@ https://www.google.com/maps/place/Intrix+Cyber+Security/data=!4m7!3m6!1s0x6b12af
 https://www.google.com/maps/place/Empire+Technologies+-+Cyber+Security+and+IT+Support/data=!4m7!3m6!1s0x6b12af1d80f387a9:0x5309c448d9226cd3!8m2!3d-33.8679255!4d151.2057294!16s%2Fg%2F11j8vvcf74!19sChIJqYfzgB2vEmsR02wi2UjECVM
 https://www.google.com/maps/place/CyberStash+Eclipse.XDR+Cyber+Defence+Platform+and+Service+%28Australia%29/data=!4m7!3m6!1s0x6b12af70ee63d3e7:0x1bc0f63c05aebf20!8m2!3d-33.8714074!4d151.2074582!16s%2Fg%2F11h035n2ck!19sChIJ59Nj7nCvEmsRIL-uBTz2wBs
 https://www.google.com/maps/place/Cyooda+Security/data=!4m7!3m6!1s0x471af0cf42e5433:0xeeece6efe9eb15f0!8m2!3d-33.8668341!4d151.2053177!16s%2Fg%2F11l66p3m1d!19sChIJM1Qu9AyvcQQR8BXr6e_m7O4
+https://www.google.com/maps/place/Vertex+Cyber+Security/data=!4m7!3m6!1s0x6b12afa281b7d801:0x68701d7e509ec9d4!8m2!3d-33.8802622!4d151.2062221!16s%2Fg%2F11g5zwk8d5!19sChIJAdi3gaKvEmsR1MmeUH4dcGg
+https://www.google.com/maps/place/ZIRILIO+Cyber+Security/data=!4m7!3m6!1s0x6b12ae3f1fa7066d:0xa5280724c21ad4c7!8m2!3d-33.8686118!4d151.2017966!16s%2Fg%2F11ckvvnmsq!19sChIJbQanHz-uEmsRx9QawiQHKKU
