@@ -24807,3 +24807,5 @@ https://www.google.com/maps/place/NEW+CHENNAI+STORE/data=!4m7!3m6!1s0x31da1b0075
 https://www.google.com/maps/place/Link+Trade+Pte.+Ltd./data=!4m7!3m6!1s0x31da1b0044772941:0xa79316c6eaf0f4c4!8m2!3d1.3132793!4d103.7515323!16s%2Fg%2F11m607ljl4!19sChIJQSl3RAAb2jERxPTw6sYWk6c
 https://www.google.com/maps/place/Ceres+Vegetables/data=!4m7!3m6!1s0x31da1b97521a6667:0xb9ea62177c811651!8m2!3d1.2862414!4d103.7768031!16s%2Fg%2F11z3b74fh7!19sChIJZ2YaUpcb2jERURaBfBdi6rk
 https://www.google.com/maps/place/WHL+Ginseng+%26+Herbs+Pte.+Ltd.+%E6%B0%B8%E7%99%BC%E9%9A%86%E5%8F%83%E8%8C%B8%E7%A7%81%E4%BA%BA%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/data=!4m7!3m6!1s0x31da1abe0d057457:0xdc0ade18dc44e1bb!8m2!3d1.312611!4d103.750869!16s%2Fg%2F1th196yn!19sChIJV3QFDb4a2jERu-FE3BjeCtw
+https://www.google.com/maps/place/Hai+Oh+Cake+Shop/data=!4m7!3m6!1s0x31da1a93c5077561:0x2e62e2e1e4c11b19!8m2!3d1.3122896!4d103.7599634!16s%2Fg%2F1ptz03qyd!19sChIJYXUHxZMa2jERGRvB5OHiYi4
+https://www.google.com/maps/place/A+Cake+History+Pte+Ltd/data=!4m7!3m6!1s0x31da1a8e0dacf2dd:0x99b6377c389a87bf!8m2!3d1.313385!4d103.764914!16s%2Fg%2F1pv5vsb_r!19sChIJ3fKsDY4a2jERv4eaOHw3tpk
