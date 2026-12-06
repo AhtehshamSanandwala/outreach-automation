@@ -24911,3 +24911,5 @@ https://www.google.com/maps/place/1728+Dental+Practice+Singapore/data=!4m7!3m6!1
 https://www.google.com/maps/place/Dental+Clinic/data=!4m7!3m6!1s0x31da1af2ed400001:0x53ec5194232b67db!8m2!3d1.3065701!4d103.7652142!16s%2Fg%2F11h51k2sjn!19sChIJAQBA7fIa2jER22crI5RR7FM
 https://www.google.com/maps/place/Royce+Dental+Surgery+-+JEM/data=!4m7!3m6!1s0x31da11c9f6992a0f:0x22ee689d534d07a0!8m2!3d1.3336469!4d103.7435166!16s%2Fg%2F11ll8x4_l_!19sChIJDyqZ9skR2jERoAdNU51o7iI
 https://www.google.com/maps/place/Pure+NZ+Dental/data=!4m7!3m6!1s0x31da106217db9f07:0xecc1bf089b72b5cb!8m2!3d1.3405831!4d103.7739585!16s%2Fg%2F11b6z60wld!19sChIJB5_bF2IQ2jERy7Vymwi_wew
+https://www.google.com/maps/place/Lucent+Dental+Clinic+Pte+Ltd/data=!4m7!3m6!1s0x31da1a8ea05a92e1:0xbf1ccac689913287!8m2!3d1.3130272!4d103.7679182!16s%2Fg%2F1tdxmz9_!19sChIJ4ZJaoI4a2jERhzKRicbKHL8
+https://www.google.com/maps/place/WE+Dental+Clinic+-+Bukit+Timah/data=!4m7!3m6!1s0x31da113df1ebeb81:0x1c3795ab6cf31afb!8m2!3d1.3385771!4d103.7786733!16s%2Fg%2F11s7pgxkcn!19sChIJgevr8T0R2jER-xrzbKuVNxw
