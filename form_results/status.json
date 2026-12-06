@@ -1,11 +1,11 @@
 {
   "state": "cooldown",
   "pid": 12834,
-  "singapore_time": "11:40:13 SGT",
+  "singapore_time": "11:41:43 SGT",
   "date": "2026-12-06",
   "today_batches_completed": 0,
   "max_daily_batches": 3,
-  "last_updated": "2026-12-06T03:40:13.687Z",
-  "message": "Sleeping until next business window (1220m remaining)",
+  "last_updated": "2026-12-06T03:41:43.745Z",
+  "message": "Sleeping until next business window (1219m remaining)",
   "next_wake_sgt": "8:00:00 AM"
 }
