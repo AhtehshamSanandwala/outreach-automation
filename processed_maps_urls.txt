@@ -25330,3 +25330,4 @@ https://www.google.com/maps/place/Asontu/data=!4m7!3m6!1s0xab37030e35a2fa7f:0x7e
 https://www.google.com/maps/place/Cyber+Leadership+Institute/data=!4m7!3m6!1s0x6b12ae41a46aaaab:0x4ec58935fdb7861a!8m2!3d-33.8666763!4d151.2083773!16s%2Fg%2F11hz2ld0f0!19sChIJq6pqpEGuEmsRGoa3_TWJxU4
 https://www.google.com/maps/place/Click+IT+Solutions/data=!4m7!3m6!1s0x6b12af53b08bbb1b:0xe4a8558870b819e1!8m2!3d-33.8697054!4d151.2045612!16s%2Fg%2F11tdpg948t!19sChIJG7uLsFOvEmsR4Rm4cIhVqOQ
 https://www.google.com/maps/place/Cyber+Citadel/data=!4m7!3m6!1s0x6b12afaed88181dd:0x42187680203c3bfa!8m2!3d-33.8637025!4d151.2020765!16s%2Fg%2F11f7r4phvs!19sChIJ3YGB2K6vEmsR-js8IIB2GEI
+https://www.google.com/maps/place/Cyber+Security+Defence/data=!4m7!3m6!1s0x6b12af73e60066e1:0xd17b8bf744f90e58!8m2!3d-33.86841!4d151.2092987!16s%2Fg%2F11q4c_l93m!19sChIJ4WYA5nOvEmsRWA75RPeLe9E
