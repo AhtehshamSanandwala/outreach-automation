@@ -24759,3 +24759,7 @@ https://www.google.com/maps/place/Hong+Food+Enterprise+Pte+Ltd/data=!4m7!3m6!1s0
 https://www.google.com/maps/place/Foodgears+Singapore+Pte+Ltd/data=!4m7!3m6!1s0x31da0fc70f4bd1fd:0x607359292a94a478!8m2!3d1.3274418!4d103.753684!16s%2Fg%2F11h_tr970d!19sChIJ_dFLD8cP2jEReKSUKilZc2A
 https://www.google.com/maps/place/CT+FoodChain/data=!4m7!3m6!1s0x31da1b33eac71725:0x51c96312c8a6a6f0!8m2!3d1.3111642!4d103.7517862!16s%2Fg%2F11j039j7mp!19sChIJJRfH6jMb2jER8KamyBJjyVE
 https://www.google.com/maps/place/353+Clementi+Food+Centre/data=!4m7!3m6!1s0x31da1a88d1e6f555:0x5182bf7935a4e82f!8m2!3d1.3143046!4d103.7708145!16s%2Fg%2F1tk8l32x!19sChIJVfXm0Yga2jERL-ikNXm_glE
+https://www.google.com/maps/place/Fresh+Gourmet+Pte+Ltd/data=!4m7!3m6!1s0x31da1bba819a0a95:0xede609a9ad9bc047!8m2!3d1.3111642!4d103.7517862!16s%2Fg%2F11h60w0qz0!19sChIJlQqagbob2jERR8CbrakJ5u0
+https://www.google.com/maps/place/Kim+Chuan+Edible+Oil+%26+Food+Products+Pte+Ltd/data=!4m7!3m6!1s0x31da1a95db38fff5:0x529ad466e13c10d9!8m2!3d1.3119089!4d103.7534276!16s%2Fg%2F1tcwt7g_!19sChIJ9f8425Ua2jER2RA84WbUmlI
+https://www.google.com/maps/place/Delight+Supermart+Pte+Ltd/data=!4m7!3m6!1s0x31da1b4d39e01577:0xdcd7fdec68468cc5!8m2!3d1.3061881!4d103.7615478!16s%2Fg%2F11rglk1d0h!19sChIJdxXgOU0b2jERxYxGaOz919w
+https://www.google.com/maps/place/Clementi+448+Market+%26+Food+Centre/data=!4m7!3m6!1s0x31da1a8e08cbc30f:0x1b708efb57762481!8m2!3d1.3134126!4d103.7645571!16s%2Fg%2F1tjl3dzc!19sChIJD8PLCI4a2jERgSR2V_uOcBs
