@@ -26470,3 +26470,4 @@ https://www.google.com/maps/place/TSM+Strata+-+Sydney+CBD/data=!4m7!3m6!1s0x6b12
 https://www.google.com/maps/place/Dominion+Property/data=!4m7!3m6!1s0x6b12af315d27eae9:0xfb69fdc004f60c4b!8m2!3d-33.8706137!4d151.2075366!16s%2Fg%2F11zg1vz58v!19sChIJ6eonXTGvEmsRSwz2BMD9afs
 https://www.google.com/maps/place/Henson+Properties+%E6%81%92%E7%94%9F%E5%9C%B0%E4%BA%A7/data=!4m7!3m6!1s0x6b12ae3c9f253c79:0xad4987a4fd510116!8m2!3d-33.8762756!4d151.204693!16s%2Fg%2F1tdw_ptt!19sChIJeTwlnzyuEmsRFgFR_aSHSa0
 https://www.google.com/maps/place/Genesis+Strata+Management+Pty+Ltd/data=!4m7!3m6!1s0x6b12ae3c8c81e84d:0x240d1771f36941d0!8m2!3d-33.8758625!4d151.2058616!16s%2Fg%2F11f4r23z7w!19sChIJTeiBjDyuEmsR0EFp83EXDSQ
+https://www.google.com/maps/place/The+Strata+Collective/data=!4m7!3m6!1s0x6b12ae6a41fa8d57:0xa494d769ef19929d!8m2!3d-33.8705692!4d151.2066064!16s%2Fg%2F11fyxntb40!19sChIJV436QWquEmsRnZIZ72nXlKQ
