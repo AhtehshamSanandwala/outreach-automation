@@ -24727,3 +24727,6 @@ https://www.google.com/maps/place/Affinity+Precision+Pte+Ltd/data=!4m7!3m6!1s0x2
 https://www.google.com/maps/place/Maxcraft+Precision+Engineering/data=!4m7!3m6!1s0x31da106c70c1ad75:0x30d953b28bf71f74!8m2!3d1.3407633!4d103.7558218!16s%2Fg%2F11c1ws_7vt!19sChIJda3BcGwQ2jERdB_3i7JT2TA
 https://www.google.com/maps/place/3E+Precision+SDN+BHD/data=!4m7!3m6!1s0x31da73144363edb3:0xcb9b17638ac9f19!8m2!3d1.4999434!4d103.6432797!16s%2Fg%2F11g8h6cyy8!19sChIJs-1jQxRz2jERGZ-sOHaxuQw
 https://www.google.com/maps/place/LM+Precision+Engraving/data=!4m7!3m6!1s0x31da1014d4072e5f:0x4efa5aa28ee7a71c!8m2!3d1.3391488!4d103.7575708!16s%2Fg%2F1td45gr1!19sChIJXy4H1BQQ2jERHKfnjqJa-k4
+https://www.google.com/maps/place/Hencaster+Precision+Industries/data=!4m7!3m6!1s0x31da106b7a7e2299:0xb6fbcd548c25b794!8m2!3d1.3421302!4d103.7544418!16s%2Fg%2F1tkqxslk!19sChIJmSJ-emsQ2jERlLcljFTN-7Y
+https://www.google.com/maps/place/Hongtech+Precision+Engrg+Pte+Ltd/data=!4m7!3m6!1s0x31da106b7a7eb9bf:0x24f3e273cdf6de36!8m2!3d1.3423163!4d103.7544605!16s%2Fg%2F1ptwk0lkf!19sChIJv7l-emsQ2jERNt72zXPi8yQ
+https://www.google.com/maps/place/Eureka+Tools+Pte+Ltd/data=!4m7!3m6!1s0x31da1abfd66d65f7:0xf8e2ed117fbe18d9!8m2!3d1.3105119!4d103.751873!16s%2Fg%2F1wzs_x6s!19sChIJ92Vt1r8a2jER2Ri-fxHt4vg
