@@ -25985,3 +25985,4 @@ https://www.google.com/maps/place/Kingcade+Home/data=!4m7!3m6!1s0x6b12afd069c3a9
 https://www.google.com/maps/place/Architecture+Republic+-+Sydney/data=!4m7!3m6!1s0x270bb6feeb133209:0xbc5f775fa1a3beeb!8m2!3d-33.6072592!4d150.8983362!16s%2Fg%2F11v0jdcr5j!19sChIJCTIT6_62CycR676joV93X7w
 https://www.google.com/maps/place/Tobias+Partners/data=!4m7!3m6!1s0x6b12ae042ef4310f:0xe93bf48492fed6ec!8m2!3d-33.884425!4d151.2307895!16s%2Fg%2F1vkxmdv2!19sChIJDzH0LgSuEmsR7Nb-koT0O-k
 https://www.google.com/maps/place/Rob+Mills+Architecture+%26+Interiors/data=!4m7!3m6!1s0x6b12ae0d118f1325:0x8b83d5bad3b7601d!8m2!3d-33.886836!4d151.2310845!16s%2Fg%2F11clsxyh11!19sChIJJROPEQ2uEmsRHWC307rVg4s
+https://www.google.com/maps/place/Archistar+-+Property+Research+Platform/data=!4m7!3m6!1s0x6b12a1ee9a18fbf7:0x8f2c6e4b906f5e9c!8m2!3d-33.8683127!4d151.2073728!16s%2Fg%2F11btsvdg0v!19sChIJ9_sYmu6hEmsRnF5vkEtuLI8
