@@ -24915,3 +24915,6 @@ https://www.google.com/maps/place/Lucent+Dental+Clinic+Pte+Ltd/data=!4m7!3m6!1s0
 https://www.google.com/maps/place/WE+Dental+Clinic+-+Bukit+Timah/data=!4m7!3m6!1s0x31da113df1ebeb81:0x1c3795ab6cf31afb!8m2!3d1.3385771!4d103.7786733!16s%2Fg%2F11s7pgxkcn!19sChIJgevr8T0R2jER-xrzbKuVNxw
 https://www.google.com/maps/place/Neptune+Dental+Group/data=!4m7!3m6!1s0x31da1a8f8dbced27:0x7ca70d1178598f8e!8m2!3d1.3172492!4d103.7655704!16s%2Fg%2F1tp8xkh6!19sChIJJ-28jY8a2jERjo9ZeBENp3w
 https://www.google.com/maps/place/Clear+Dental+Clinic/data=!4m7!3m6!1s0x31da1b9a0fd8247b:0x647e2821f61261bd!8m2!3d1.3211122!4d103.7428562!16s%2Fg%2F11h3b0hhf4!19sChIJeyTYD5ob2jERvWES9iEofmQ
+https://www.google.com/maps/place/Q+%26+M+Dental+Centre+%28Jurong+East%29-IMM+Outlet+Mall/data=!4m7!3m6!1s0x31da1198622ad9d1:0xf6312b7f8167d354!8m2!3d1.3348154!4d103.7468395!16s%2Fg%2F11n_tqww_r!19sChIJ0dkqYpgR2jERVNNngX8rMfY
+https://www.google.com/maps/place/Royce+Dental+Surgery+-+Ghim+Moh/data=!4m7!3m6!1s0x31da1a8e8c4fffff:0x743c0fe2625c4718!8m2!3d1.3107027!4d103.7887028!16s%2Fg%2F1tfw9_w7!19sChIJ__9PjI4a2jERGEdcYuIPPHQ
+https://www.google.com/maps/place/Tag+Dental+%28Beauty+World%29/data=!4m7!3m6!1s0x31da108a1259989f:0x1a62eff41ba99b64!8m2!3d1.3419436!4d103.7760819!16s%2Fg%2F11gbfcbm5r!19sChIJn5hZEooQ2jERZJupG_TvYho
