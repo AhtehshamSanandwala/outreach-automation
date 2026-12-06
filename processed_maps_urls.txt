@@ -25964,3 +25964,4 @@ https://www.google.com/maps/place/Pace+Architects/data=!4m7!3m6!1s0x6b12aec33945
 https://www.google.com/maps/place/TaylorEllis+Architecture/data=!4m7!3m6!1s0x6b12af831f9c38c3:0x83d45f89d3435f5f!8m2!3d-33.868913!4d151.2063283!16s%2Fg%2F11z7nrnzs2!19sChIJwzicH4OvEmsRX19D04lf1IM
 https://www.google.com/maps/place/Weir+Phillips+Architects/data=!4m7!3m6!1s0x1b48ca77c7f1779:0x39cb80dc2645d33d!8m2!3d-33.8740971!4d151.2169557!16s%2Fg%2F11b76hnxzg!19sChIJeRd_fKeMtAERPdNFJtyAyzk
 https://www.google.com/maps/place/Jasmax+Sydney/data=!4m7!3m6!1s0x9f6633b186468eb:0x304e2bb783bf60bf!8m2!3d-33.8724313!4d151.2054798!16s%2Fg%2F11x20_8dgp!19sChIJ62hkGDtj9gkRv2C_g7crTjA
+https://www.google.com/maps/place/Studio+STH+Pty+Ltd/data=!4m7!3m6!1s0x6b12af2f2b46eb85:0xb38c1836cd9b8a1e!8m2!3d-33.8696273!4d151.2059526!16s%2Fg%2F11v5fvcl0l!19sChIJhetGKy-vEmsRHoqbzTYYjLM
