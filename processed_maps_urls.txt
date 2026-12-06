@@ -24722,3 +24722,5 @@ https://www.google.com/maps/place/IMI+Critical+Engineering+%28APAC%29+Pte+Ltd/da
 https://www.google.com/maps/place/Sonkai+Precision+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da106b6a9cd087:0x8445623eaf83b064!8m2!3d1.3437017!4d103.7524403!16s%2Fg%2F11b5pj5x28!19sChIJh9CcamsQ2jERZLCDrz5iRYQ
 https://www.google.com/maps/place/Norgren+Pte.+Ltd./data=!4m7!3m6!1s0x31da05f1e841544b:0x95cd5408491682d!8m2!3d1.3289885!4d103.7486487!16s%2Fg%2F1tj7sxbl!19sChIJS1RB6PEF2jERLWiRhEDVXAk
 https://www.google.com/maps/place/Kefth+Precision+Engineering+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da106b26dcc6a9:0xa1a1706d8eb0c589!8m2!3d1.3432834!4d103.7530994!16s%2Fg%2F1tdm5v3_!19sChIJqcbcJmsQ2jERicWwjm1woaE
+https://www.google.com/maps/place/G+%26+L+Precision+Engineering/data=!4m7!3m6!1s0x31da106de8558293:0x178867989bbe9bb1!8m2!3d1.3374625!4d103.7570107!16s%2Fg%2F11q1j23563!19sChIJk4JV6G0Q2jERsZu-m5hniBc
+https://www.google.com/maps/place/Affinity+Precision+Pte+Ltd/data=!4m7!3m6!1s0x25dd7dc4e50c5d15:0x14e3d34720bdc2c!8m2!3d1.3380661!4d103.756206!16s%2Fg%2F11y_gs7_dt!19sChIJFV0M5cR93SURLNwLcjQ9TgE
