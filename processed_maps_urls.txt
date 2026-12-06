@@ -26474,3 +26474,4 @@ https://www.google.com/maps/place/The+Strata+Collective/data=!4m7!3m6!1s0x6b12ae
 https://www.google.com/maps/place/Hi-Tech+Precision+Engineering/data=!4m7!3m6!1s0x6b12a3703110481b:0xe68dd7fd20802492!8m2!3d-33.8139969!4d151.0328989!16s%2Fg%2F1vfp3sqc!19sChIJG0gQMXCjEmsRkiSAIP3XjeY
 https://www.google.com/maps/place/Precision+Engineering+Group+Pty+Ltd/data=!4m7!3m6!1s0x6ab0b6899cc7f11f:0xe0ea2709a087bbed!8m2!3d-34.8137922!4d138.6196252!16s%2Fg%2F11h272gss3!19sChIJH_HHnIm2sGoR7buHoAkn6uA
 https://www.google.com/maps/place/Precision+Engineering+Services/data=!4m7!3m6!1s0x6b13a30580f76e29:0x64ae14d4423997bc!8m2!3d-34.4516747!4d150.4340913!16s%2Fg%2F1tfpjzq9!19sChIJKW73gAWjE2sRvJc5QtQUrmQ
+https://www.google.com/maps/place/CNC+Precision+Machining+Pty+Ltd/data=!4m7!3m6!1s0x6b12ec873c230d4f:0x1ab9801fe80f9ef5!8m2!3d-34.0003633!4d150.8608155!16s%2Fg%2F1tlw96xg!19sChIJTw0jPIfsEmsR9Z4P6B-AuRo
