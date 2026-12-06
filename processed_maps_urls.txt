@@ -25023,3 +25023,5 @@ https://www.google.com/maps/place/Knobin+Digital/data=!4m7!3m6!1s0x6b12a502fc6e8
 https://www.google.com/maps/place/Digital+Empire+Consultancy/data=!4m7!3m6!1s0x6b12a8889b0fc51b:0xcd9953b085ede5ce!8m2!3d-33.8659457!4d151.20519!16s%2Fg%2F12q4r7gl5!19sChIJG8UPm4ioEmsRzuXthbBTmc0
 https://www.google.com/maps/place/Zeal+Digital/data=!4m7!3m6!1s0x6b12a3cfa635f85d:0x27a48199fe11a5d8!8m2!3d-33.8138225!4d151.0091444!16s%2Fg%2F11gjh21yh2!19sChIJXfg1ps-jEmsR2KUR_pmBpCc
 https://www.google.com/maps/place/Marketix+Digital/data=!4m7!3m6!1s0x6b12a5dff9c6c04d:0x221655e8e741ad45!8m2!3d-33.8403745!4d150.9463968!16s%2Fg%2F11h022h80z!19sChIJTcDG-d-lEmsRRa1B5-hVFiI
+https://www.google.com/maps/place/Atlas/data=!4m7!3m6!1s0x6b12ae97e3def21d:0x872003f00f8595d6!8m2!3d-33.8645034!4d151.2101525!16s%2Fg%2F1tfdy_wj!19sChIJHfLe45euEmsR1pWFD_ADIIc
+https://www.google.com/maps/place/Resonate/data=!4m7!3m6!1s0x6b12ae3e639c9c87:0x2f5708058e9c9ef7!8m2!3d-33.8769342!4d151.2065286!16s%2Fg%2F11g7z9_n4s!19sChIJh5ycYz6uEmsR956cjgUIVy8
