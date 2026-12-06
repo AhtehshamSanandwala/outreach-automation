@@ -26168,3 +26168,5 @@ https://www.google.com/maps/place/Waveform+Marine+Electrical/data=!4m7!3m6!1s0x6
 https://www.google.com/maps/place/Polaris+Marine+Group/data=!4m7!3m6!1s0x6b12afcc2d5a5f07:0xe8ef27e097e46aeb!8m2!3d-33.8702759!4d151.1757593!16s%2Fg%2F1tx8tc7w!19sChIJB19aLcyvEmsR62rkl-An7-g
 https://www.google.com/maps/place/Marine+%26+Civil+Maintenance+Pty+Ltd/data=!4m7!3m6!1s0x6b12a57763287c57:0xe3f760cbde8f2d3b!8m2!3d-33.8174128!4d151.1234681!16s%2Fg%2F1pwftz9b7!19sChIJV3woY3elEmsROy2P3stg9-M
 https://www.google.com/maps/place/Pacific+Marine+Pty+Ltd./data=!4m7!3m6!1s0x6b0d55787e5267ef:0x277d739004a2f39a!8m2!3d-33.7357104!4d151.2804435!16s%2Fg%2F1tfwkhp8!19sChIJ72dSfnhVDWsRmvOiBJBzfSc
+https://www.google.com/maps/place/One2three+Naval+Architects/data=!4m7!3m6!1s0x6b12b9df1b6c8d3f:0xa5534576525a6bbf!8m2!3d-33.867167!4d151.1892544!16s%2Fg%2F1tgxj68x!19sChIJP41sG9-5EmsRv2taUnZFU6U
+https://www.google.com/maps/place/Ship+N+Shore+Electrical/data=!4m7!3m6!1s0x6b12afc8b8362131:0x81ab47f80409ad99!8m2!3d-33.8648612!4d151.1765824!16s%2Fg%2F11dd_lbbfx!19sChIJMSE2uMivEmsRma0JBPhHq4E
