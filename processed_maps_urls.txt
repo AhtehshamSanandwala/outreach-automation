@@ -26493,3 +26493,4 @@ https://www.google.com/maps/place/College+Street+Specialists/data=!4m7!3m6!1s0x6
 https://www.google.com/maps/place/Sydney+Medical+Specialists/data=!4m7!3m6!1s0x6b12ae698873dc8b:0x3b59d126d4e7f4ca!8m2!3d-33.8642583!4d151.2124146!16s%2Fg%2F11b7rtql5f!19sChIJi9xziGmuEmsRyvTn1CbRWTs
 https://www.google.com/maps/place/Sydney+Clinic+Space+%E2%80%93+Sydney+CBD/data=!4m7!3m6!1s0x6b12afe743363c05:0x703b2b3254a57ff7!8m2!3d-33.87657!4d151.2047519!16s%2Fg%2F11zy51h7qf!19sChIJBTw2Q-evEmsR93-lVDIrO3A
 https://www.google.com/maps/place/Central+Sydney+Dermatology/data=!4m7!3m6!1s0x6b12ae6ac12502e7:0xca41163a9885ec6a!8m2!3d-33.868351!4d151.2118719!16s%2Fg%2F11b5ylkp0c!19sChIJ5wIlwWquEmsRauyFmDoWQco
+https://www.google.com/maps/place/Next+Practice+Sydney+CBD+-+Medical+Centre/data=!4m7!3m6!1s0x6b12af153c1746e5:0x4ddc5dde3282f2b3!8m2!3d-33.8633846!4d151.2086289!16s%2Fg%2F11h_78g83z!19sChIJ5UYXPBWvEmsRs_KCMt5d3E0
