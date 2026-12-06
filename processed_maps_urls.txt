@@ -24908,3 +24908,6 @@ https://www.google.com/maps/place/Tag+Dental+%28Clementi%29/data=!4m7!3m6!1s0x31
 https://www.google.com/maps/place/Asia+Pacific+Dental+Centre+%28Clementi%29/data=!4m7!3m6!1s0x31da1b4de1d1ef01:0xfff6e567dbe07608!8m2!3d1.322682!4d103.7698766!16s%2Fg%2F11xp69t11j!19sChIJAe_R4U0b2jERCHbg22fl9v8
 https://www.google.com/maps/place/DentalTrendz+@West+Coast/data=!4m7!3m6!1s0x31da1b1de263f459:0xcb5da1f73b7dc6ca!8m2!3d1.3037119!4d103.766029!16s%2Fg%2F11fcsy7853!19sChIJWfRj4h0b2jERysZ9O_ehXcs
 https://www.google.com/maps/place/1728+Dental+Practice+Singapore/data=!4m7!3m6!1s0x31da11159174e3ef:0x12132895ee6c30c4!8m2!3d1.3338318!4d103.7397319!16s%2Fg%2F11g0hlzgzq!19sChIJ7-N0kRUR2jERxDBs7pUoExI
+https://www.google.com/maps/place/Dental+Clinic/data=!4m7!3m6!1s0x31da1af2ed400001:0x53ec5194232b67db!8m2!3d1.3065701!4d103.7652142!16s%2Fg%2F11h51k2sjn!19sChIJAQBA7fIa2jER22crI5RR7FM
+https://www.google.com/maps/place/Royce+Dental+Surgery+-+JEM/data=!4m7!3m6!1s0x31da11c9f6992a0f:0x22ee689d534d07a0!8m2!3d1.3336469!4d103.7435166!16s%2Fg%2F11ll8x4_l_!19sChIJDyqZ9skR2jERoAdNU51o7iI
+https://www.google.com/maps/place/Pure+NZ+Dental/data=!4m7!3m6!1s0x31da106217db9f07:0xecc1bf089b72b5cb!8m2!3d1.3405831!4d103.7739585!16s%2Fg%2F11b6z60wld!19sChIJB5_bF2IQ2jERy7Vymwi_wew
