@@ -24721,3 +24721,4 @@ https://www.google.com/maps/place/Victoria+Mechanical+Engineering+Works/data=!4m
 https://www.google.com/maps/place/IMI+Critical+Engineering+%28APAC%29+Pte+Ltd/data=!4m7!3m6!1s0x31da11129401c029:0x81c742204b7455ba!8m2!3d1.3290421!4d103.7481981!16s%2Fg%2F11rx3v772h!19sChIJKcABlBIR2jERulV0SyBCx4E
 https://www.google.com/maps/place/Sonkai+Precision+Engineering+Pte+Ltd/data=!4m7!3m6!1s0x31da106b6a9cd087:0x8445623eaf83b064!8m2!3d1.3437017!4d103.7524403!16s%2Fg%2F11b5pj5x28!19sChIJh9CcamsQ2jERZLCDrz5iRYQ
 https://www.google.com/maps/place/Norgren+Pte.+Ltd./data=!4m7!3m6!1s0x31da05f1e841544b:0x95cd5408491682d!8m2!3d1.3289885!4d103.7486487!16s%2Fg%2F1tj7sxbl!19sChIJS1RB6PEF2jERLWiRhEDVXAk
+https://www.google.com/maps/place/Kefth+Precision+Engineering+%28Singapore%29+Pte+Ltd/data=!4m7!3m6!1s0x31da106b26dcc6a9:0xa1a1706d8eb0c589!8m2!3d1.3432834!4d103.7530994!16s%2Fg%2F1tdm5v3_!19sChIJqcbcJmsQ2jERicWwjm1woaE
