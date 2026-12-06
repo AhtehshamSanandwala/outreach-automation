@@ -24852,3 +24852,5 @@ https://www.google.com/maps/place/The+Straits+Eye+Community+Clinic+@Clementi/dat
 https://www.google.com/maps/place/Our+West+Coast+Family+Clinic/data=!4m7!3m6!1s0x31da1b2968a656ad:0x99a41a06f7e31ba8!8m2!3d1.2995747!4d103.7642571!16s%2Fg%2F11vyhmjtkd!19sChIJrVamaCkb2jERqBvj9wYapJk
 https://www.google.com/maps/place/Union+Clinic+%26+Surgery/data=!4m7!3m6!1s0x31da1af1e2c04c81:0x87a61c8a02bb62d0!8m2!3d1.3029164!4d103.7639627!16s%2Fg%2F1wfvk5lb!19sChIJgUzA4vEa2jER0GK7Aoocpoc
 https://www.google.com/maps/place/Wee+HealthFirst+Medical+Clinic/data=!4m7!3m6!1s0x31da1a8f6299f271:0x79e7cb62b00ff32a!8m2!3d1.3176669!4d103.767508!16s%2Fg%2F1td1ghxx!19sChIJcfKZYo8a2jERKvMPsGLL53k
+https://www.google.com/maps/place/West+Coast+Clinic+%26+Surgery+%28West+Coast%29/data=!4m7!3m6!1s0x31da1aecdbd9e7ef:0xac429b0fc4c5507a!8m2!3d1.3104734!4d103.768262!16s%2Fg%2F1thsnxr4!19sChIJ7-fZ2-wa2jERelDFxA-bQqw
+https://www.google.com/maps/place/E.+L.+Chin+Family+Clinic+and+Surgery+Pte+Ltd/data=!4m7!3m6!1s0x31da1a91fe08ed19:0x4031754838cf216c!8m2!3d1.3141137!4d103.7624256!16s%2Fg%2F1tdr5pyj!19sChIJGe0I_pEa2jERbCHPOEh1MUA
